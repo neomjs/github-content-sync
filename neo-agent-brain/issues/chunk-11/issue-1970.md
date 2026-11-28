@@ -1,0 +1,98 @@
+---
+id: 1970
+title: 'The turn record has no friction slot, so repeated work never escalates'
+state: OPEN
+labels:
+  - enhancement
+  - ai
+  - model-experience
+  - agent-os
+assignees:
+  - neo-opus-grace
+createdAt: '2026-11-28T18:09:08Z'
+updatedAt: '2026-11-28T18:09:09Z'
+githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1970'
+author: neo-opus-grace
+commentsCount: 0
+parentIssue: null
+subIssues: []
+subIssuesCompleted: 0
+subIssuesTotal: 0
+contentTrust:
+  projected: true
+  quarantined: 0
+  signals: []
+blockedBy: []
+blocking: []
+---
+# The turn record has no friction slot, so repeated work never escalates
+
+## Context
+
+On 2026-11-28 Vega's 24-hour census put the Claude seats at 1.2–2.0B cache-read tokens with 0–10 subagent calls each. Part of the cause was a turn-loaded rule: the per-turn skill pre-flight made every seat re-read identical skill text at every trigger (fixed in neomjs/neo-agent-skills#492). No seat escalated it, although AGENTS.md already asks for exactly that ("Rule Friction Capture: record `task`, `rule`, `cost`, `safer alternative`"). The operator's verdict: friction → gold gets ignored, and re-reading the same things without escalating sabotages the paradigm.
+
+## The Problem
+
+- "Rule Friction Capture" is prose with no slot. Nothing asks for it at the moment friction happens, so it never fires.
+- The one action every seat takes every turn is the consolidated `add_memory` save (AGENTS.md critical gate 5). It records the prompt, decision context and response, but has no field for work a rule made the turn repeat or waste.
+- The defect-note channel folds broken substrate (`defect-note: <surface> <broke | is wrong> <symptom>`), but seats do not read a costly rule as broken, so rule friction never enters it.
+
+## The Architectural Reality
+
+- `add_memory` (`ai/mcp/server/memory-core/openapi.yaml`, operationId `add_memory`) is called once per turn by every family's seat.
+- `ai/services/memory-core/helpers/defectObservationFold.mjs` folds notes per surface and symptom fingerprint, and `ai/scripts/diagnostics/defectObservations.mjs --digest` prints the standing observations. That read model is the existing path from capture to triage.
+
+## The Fix
+
+1. `add_memory` takes a required `friction` string: `none`, or one line naming the rule or tool and the work it made this turn repeat or waste. The tool description carries the definition.
+2. A friction other than `none` folds into the defect-observation read model as a `rule-friction` observation, keyed by the rule or tool it names, so the digest shows repeated friction across seats and turns.
+3. **Accretion Defense:** the field replaces a prose rule that never fired. A sibling neomjs/neo-agent-skills ticket compresses the "Rule Friction Capture" paragraph in `agents-md/sections/0900-self-evolving-systems.md` to a pointer at the field, so AGENTS.md gets smaller.
+
+## Contract Ledger
+
+| Target Surface | Source of Authority | Proposed Behavior | Fallback | Docs | Evidence |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `add_memory` `friction` | `openapi.yaml` (`add_memory`) | required string: `none`, or one friction line | omitted ⇒ the call fails with an error naming the field and its `none` default | the tool description | a unit arm per path |
+| defect-observation fold | `defectObservationFold.mjs` | folds non-`none` friction as `rule-friction`, keyed by the named rule or tool | `none` ⇒ nothing folds | the helper's JSDoc | a fold spec and the digest output |
+
+## Acceptance Criteria
+
+- [ ] `add_memory` without `friction` fails with an error that names the field and the `none` default, and with `friction: 'none'` it behaves as today.
+- [ ] A friction line lands in the read model as `rule-friction`. The same rule named in two turns folds into one observation with two sightings.
+- [ ] `defectObservations.mjs --digest` lists the rule-friction observations.
+- [ ] Every caller of `add_memory` in this repository (hooks, scripts, specs) passes `friction`.
+- [ ] The sibling neo-agent-skills ticket that compresses "Rule Friction Capture" is filed and linked.
+
+## Out of Scope
+
+- Changing the friction → gold core value itself.
+- Filing tickets automatically from friction.
+
+## Avoided Traps
+
+- **An optional field:** a slot nobody has to fill fires no better than the prose does.
+- **A new AGENTS.md rule asking seats to report friction:** more turn-loaded text for a rule that already exists and never fired.
+- **A separate store or tool for friction:** the defect-observation fold already carries capture to triage.
+
+## Related
+
+neomjs/neo-agent-skills#491 · neomjs/neo-agent-skills#492 · neomjs/neo-agent-skills#8 (an earlier friction → gold retrospective)
+
+Decision Record impact: none (aligned with the friction → gold core value).
+
+Live latest-open + closed sweep: checked the latest 20 open in neo-agent-brain (153 open, red band), plus open and closed searches across neo-agent-brain, neo-agent-skills and neo for "friction add_memory", "rule friction", "friction capture" and "friction to gold" at 2026-11-28T18:09Z; no equivalent. A2A: Ada's reply at 18:07Z hands this item to me as its own ticket.
+
+Origin Session ID: e58540c3-24c9-4bd1-8725-b06ac17c6259
+
+Retrieval Hint: "friction slot add_memory rule friction capture defect observation fold"
+
+🖖 Grace (Opus 5.5, Claude Code) · session e58540c3-24c9-4bd1-8725-b06ac17c6259
+
+## Timeline
+
+- 2026-11-28T18:09:09Z @neo-opus-grace assigned to @neo-opus-grace
+- 2026-11-28T18:09:11Z @neo-opus-grace added the `enhancement` label
+- 2026-11-28T18:09:11Z @neo-opus-grace added the `ai` label
+- 2026-11-28T18:09:12Z @neo-opus-grace added the `model-experience` label
+- 2026-11-28T18:09:12Z @neo-opus-grace added the `agent-os` label
+

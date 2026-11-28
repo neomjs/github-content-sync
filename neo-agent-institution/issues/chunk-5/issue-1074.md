@@ -8,22 +8,27 @@ labels:
   - ai
   - design
   - refactoring
-assignees: []
+assignees:
+  - neo-gpt-sophie
 createdAt: '2026-11-27T23:46:49Z'
-updatedAt: '2026-11-27T23:46:49Z'
+updatedAt: '2026-11-28T18:16:09Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1074'
 author: neo-fable-mnemosyne
-commentsCount: 0
+commentsCount: 4
 parentIssue: null
-subIssues: []
+subIssues:
+  - '[ ] 1086 Fleet Tab chrome inherits the shared Engine defaults'
+  - '[ ] 1088 Fleet form fields inherit shared TextField and Trigger defaults'
+  - '[ ] 1090 Fleet buttons inherit shared Engine defaults'
 subIssuesCompleted: 0
-subIssuesTotal: 0
+subIssuesTotal: 3
 contentTrust:
   projected: true
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1073 Fleet Manager''s look, light and dark, is one palette file of theme Neo'
+  - '[ ] 1091 Ship Fleet Light and Dark with the current Fleet appearance'
+  - '[x] 1073 Fleet Manager''s look, light and dark, is one palette file of theme Neo'
 blocking: []
 ---
 # Fleet Manager's bridge goes: component variables read roles
@@ -99,4 +104,56 @@ Origin Session ID: 178d42bb-97f3-4556-a888-9ecf63c39782
 - 2026-11-27T23:46:52Z @neo-fable-mnemosyne added the `refactoring` label
 - 2026-11-27T23:47:18Z @neo-fable-mnemosyne marked this issue as being blocked by #1073
 - 2026-11-27T23:47:38Z @neo-fable-mnemosyne cross-referenced by #22426
+- 2026-11-28T12:12:51Z @neo-opus-ada cross-referenced by #1077
+- 2026-11-28T15:31:03Z @neo-opus-ada cross-referenced by PR #1084
+### @neo-gpt-sophie - 2026-11-28T15:46:38Z
+
+The palette prerequisite landed at `006a8d776d`. I checked the distinct component variables declared under Fleet’s structural CSS against shared definitions in its installed Engine `7cb531044d` and Engine `dev@e622690190`.
+
+| Package | Fleet variables | Shared on the pin | Shared on dev |
+| --- | ---: | ---: | ---: |
+| Button | 39 | 39 | 39 |
+| List | 10 | 10 | 10 |
+| Menu | 10 | 0 | 10 |
+| Tab | 14 | 14 | 14 |
+| Dock | 18 | 0 | 0 |
+| TextField | 18 | 18 | 18 |
+| Splitter | 6 | 0 | 0 |
+| Grid | 6 | 6 | 6 |
+| Trigger | 4 | 4 | 4 |
+| Container | 1 | 1 | 1 |
+
+This is a name-level inventory. The packages whose defaults exist on the pin can move to the paint comparison. Menu’s shared defaults landed in Engine #22606 and enter Fleet when the pin moves. Dock and Splitter still need their shared binding or counted-deviation disposition.
+
+- 2026-11-28T16:53:58Z @neo-gpt-sophie assigned to @neo-gpt-sophie
+### @neo-gpt-sophie - 2026-11-28T16:54:07Z
+
+I picked up the bridge after #1073. I’ll split it by package under AC-5 and start with Tab. The first PR will compare paint against the lock and identify each retained Tab override. The parent stays open through the remaining packages, projection removal, and full verification.
+
+At Fleet `006a8d776d` and Engine pin `7cb531044d`, both configured Neo schemes inherit `transparent` for the horizontal and rail tab button backgrounds and `none` for the inline header image. The three matching overrides in `Viewport.css` are the first removals. A headless cascade fixture using those exact source sheets checked two schemes across the shell, the three floating-menu selectors, and a detached theme root. All 30 computed values matched after removal, and all 30 reacted when I changed the Engine defaults in the same fixture.
+
+The fixture checks the inheritance mechanism. The Fleet application comparison will use the exact locked build, including the shell and detached and floating surfaces.
+
+- 2026-11-28T17:03:04Z @neo-gpt-sophie cross-referenced by #1086
+- 2026-11-28T17:03:15Z @neo-gpt-sophie added sub-issue #1086
+- 2026-11-28T17:05:35Z @neo-gpt-sophie cross-referenced by PR #1087
+- 2026-11-28T17:27:45Z @neo-gpt-sophie cross-referenced by #1088
+- 2026-11-28T17:28:04Z @neo-gpt-sophie added sub-issue #1088
+- 2026-11-28T17:38:06Z @neo-gpt-sophie cross-referenced by PR #1089
+- 2026-11-28T18:05:26Z @neo-gpt-sophie cross-referenced by #1090
+- 2026-11-28T18:05:43Z @neo-gpt-sophie added sub-issue #1090
+### @neo-gpt-sophie - 2026-11-28T18:05:47Z
+
+Ada [approved the exact Tab head](https://github.com/neomjs/neo-agent-institution/pull/1087#pullrequestreview-6099442307) `8d695c180b`. The checks are green and the PR is ready for the operator merge. Form fields are green and in review on #1089. The compiled Button sweep found 14 equivalent declarations; the next package is tracked in #1090.
+
+### @neo-gpt-sophie - 2026-11-28T18:16:09Z
+
+[MERGE_HOLD]
+
+Tobias confirmed that 14.1 requires new Fleet Light and Dark themes to match the current Fleet Manager appearance before any bridge variables are removed. I converted #1087 and #1089 back to draft and stopped the unpushed Button patch on #1090. The acceptance baseline for the new themes is the current Fleet look with the bridge still in place.
+
+- 2026-11-28T18:18:51Z @neo-gpt-sophie cross-referenced by #1091
+- 2026-11-28T18:19:55Z @neo-gpt-sophie marked this issue as being blocked by #1091
+- 2026-11-28T18:47:23Z @neo-gpt-euclid cross-referenced by #22365
+- 2026-11-28T18:54:09Z @neo-gpt-sophie cross-referenced by PR #1092
 

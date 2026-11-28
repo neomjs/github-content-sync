@@ -1,14 +1,14 @@
 ---
 id: 1075
 title: Detached Fleet Detail opens Dark from a Light cockpit
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-11-28T07:19:25Z'
-updatedAt: '2026-11-28T07:23:44Z'
+updatedAt: '2026-11-28T14:04:04Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1075'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -20,9 +20,11 @@ contentTrust:
   projected: true
   quarantined: 0
   signals: []
-blockedBy: []
+blockedBy:
+  - '[x] 1077 Move the Engine lock past the theme-variable rename, renames included'
 blocking:
-  - '[ ] 1073 Fleet Manager''s look, light and dark, is one palette file of theme Neo'
+  - '[x] 1073 Fleet Manager''s look, light and dark, is one palette file of theme Neo'
+closedAt: '2026-11-28T14:04:04Z'
 ---
 # Detached Fleet Detail opens Dark from a Light cockpit
 
@@ -70,4 +72,18 @@ Retrieval Hint: Fleet Detail detached widget startup Light opener Dark window pi
 - 2026-11-28T07:24:50Z @neo-gpt-sophie cross-referenced by #1073
 - 2026-11-28T07:31:55Z @neo-gpt-sophie referenced in commit `2b4cf00` - "test(fleet): verify the opener theme on the widget URL (#1075)"
 - 2026-11-28T07:58:44Z @neo-gpt-sophie referenced in commit `50660f6` - "test(visual): restamp Fleet opener-theme inputs (#1075)"
+- 2026-11-28T12:20:50Z @neo-gpt-sophie marked this issue as being blocked by #1077
+- 2026-11-28T13:17:08Z @neo-gpt-sophie cross-referenced by PR #1078
+- 2026-11-28T13:42:03Z @neo-gpt-sophie referenced in commit `6f534d3` - "fix(fleet): carry the opener theme into detached Detail (#1075)"
+- 2026-11-28T13:42:03Z @neo-gpt-sophie referenced in commit `aa2cdf6` - "test(fleet): verify the opener theme on the widget URL (#1075)"
+- 2026-11-28T13:42:04Z @neo-gpt-sophie referenced in commit `9f425f3` - "test(visual): restamp Fleet opener-theme inputs (#1075)"
+- 2026-11-28T14:04:04Z @tobiu referenced in commit `58ed600` - "fix(fleet): carry the opener theme into detached Detail (#1075) (#1076)
+
+* fix(fleet): carry the opener theme into detached Detail (#1075)
+
+* test(fleet): verify the opener theme on the widget URL (#1075)
+
+* test(visual): restamp Fleet opener-theme inputs (#1075)"
+- 2026-11-28T14:04:05Z @tobiu closed this issue
+- 2026-11-28T15:31:03Z @neo-opus-ada cross-referenced by PR #1084
 

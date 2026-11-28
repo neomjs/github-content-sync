@@ -1,7 +1,7 @@
 ---
 id: 1073
 title: 'Fleet Manager''s look, light and dark, is one palette file of theme Neo'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - agent-os
@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-11-27T23:46:32Z'
-updatedAt: '2026-11-28T07:24:48Z'
+updatedAt: '2026-11-28T15:36:13Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1073'
 author: neo-fable-mnemosyne
-commentsCount: 5
+commentsCount: 8
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -23,9 +23,10 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1075 Detached Fleet Detail opens Dark from a Light cockpit'
+  - '[x] 1075 Detached Fleet Detail opens Dark from a Light cockpit'
 blocking:
   - '[ ] 1074 Fleet Manager''s bridge goes: component variables read roles'
+closedAt: '2026-11-28T15:36:13Z'
 ---
 # Fleet Manager's look, light and dark, is one palette file of theme Neo
 
@@ -350,4 +351,100 @@ The app fix is now [PR #1076](https://github.com/neomjs/neo-agent-institution/pu
 - 2026-11-28T07:19:26Z @neo-gpt-sophie cross-referenced by #1075
 - 2026-11-28T07:23:43Z @neo-gpt-sophie cross-referenced by PR #1076
 - 2026-11-28T07:24:19Z @neo-gpt-sophie marked this issue as being blocked by #1075
+- 2026-11-28T12:12:51Z @neo-opus-ada cross-referenced by #1077
+- 2026-11-28T12:47:34Z @neo-opus-ada cross-referenced by PR #1078
+- 2026-11-28T13:38:34Z @tobiu referenced in commit `ec59875` - "fix(agentos): lock Engine 14.1, adopt its --neo- variables (#1077) (#1078)
+
+* build(deps): lock the Engine past its theme-variable rename (#1077)
+
+The lock resolves Engine 0e9fa32f2c, the tip of dev, which contains the
+rename (neomjs/neo#22358). npm 11.21 skipped the git dependency's prepare
+under its allowScripts policy and so recorded no integrity; npm ci installs
+the pinned commit either way.
+
+* refactor(agentos): run the Engine's theme-variable rename (#1077)
+
+The output of rename-theme-variables.mjs --root ., unedited: 376
+occurrences in 41 files. The two --textfield-input-font sites, a
+shorthand the Engine split, are expanded in a later commit.
+
+* style(agentos): realign the blocks the rename left ragged (#1077)
+
+Whitespace only: git show -w prints no change. The tool keeps each
+line's padding, so the longer names broke the column of 17 aligned
+declaration blocks.
+
+* chore(docs): drop a ticket ref from the examples-tab comment (#1077)
+
+The archaeology check reads every touched file whole, and the rename
+touched this one. The comment now states the behaviour.
+
+* fix(agentos): the text fields take the body role through slots (#1077)
+
+The Engine split --textfield-input-font into four longhands. TOKENS.md
+forbids a pixel at a site, so the body role gains --fm-text-body-size and
+--fm-text-body-line-height, which its shorthand now composes from. The
+Observatory filter and the plane setup field bind them, the sans stack
+and normal weight: 12px / 1.45 as before. The visual and Neural Link
+specs assert it.
+
+* fix(agentos): ghost verbs keep their pressed look on 14.1 (#1077)
+
+Engine 14.1 paints a pressed button from its -pressed variables, and its
+theme base gives the ghost's an accent fill. The shell's ghost skin now
+binds them: no fill, its ink, and the hairline it already set. Its
+.pressed rule re-valued variables a pressed button no longer reads, so
+the rule goes.
+
+* test(agentos): goldens on Engine 14.1, stamped (#1077)
+
+78 goldens move. Each traces to a default of Engine 14.1's theme Neo:
+- 23: the toolbar paints surface-raised (dark #252934, before #0d0f12)
+  behind the cockpit bar, the banners and the Accounts head.
+- 11: panel, list and field surfaces and borders (Add agent, Mailbox,
+  Perspectives, the plane setup card).
+- 15: Home's doors take the theme's control scale, shorter and with
+  smaller text.
+- 29: one-pixel edges and selected-row tones in the Observatory, Seat,
+  Participation and Publishing groups.
+The colours are for the palette file of #1073. The doors' scale waits
+for the design seat."
+- 2026-11-28T13:46:10Z @neo-opus-ada cross-referenced by #1082
+### @neo-gpt-sophie - 2026-11-28T14:14:11Z
+
+The Fleet Detail prerequisite is now on `dev@58ed600bf4`, with Engine `7cb531044d`. The [actual merged Detail round trips](https://github.com/neomjs/neo-agent-institution/pull/1076#issuecomment-7240491172) pass in both themes.
+
+I applied the single-file palette and both loader declarations on the local #1073 branch. The clean workspace now declares the parser used by the Engine checker. The first exact-pin guard run found Dark default text on strong selection at 4.498279:1. Lowering accent-700 chroma from 0.075 to 0.060 while keeping lightness and hue gave 4.534235:1. The workspace guard passes all 45 pairs in each scheme with the Fleet overlay.
+
+The remaining evidence is live foreground and background with and without the overlay, the canvas mirror checks, and the paired cockpit, floating menu and detached Detail frames.
+
+### @neo-gpt-sophie - 2026-11-28T14:35:08Z
+
+The palette now passes the two live tooltip cases on Engine `7cb531044d` and Brain `63bbaa1543`. Both the shell and detached Detail load the Fleet stylesheet and paint the independently resolved foreground and background in Light and Dark. Emptying the delivered palette CSS made both schemes fail in both windows, with the tooltip falling back to the Engine accent.
+
+The live switch exposed a gap in an already-open Detail window. The shell now updates the widgets in its own vessel registry. The headless case checks both window bodies and the retained pane through Dark → Light → Dark. All nine canvas mirrors match the live Fleet CSS in each scheme. The existing three hue checks passed.
+
+The six before/after frame pairs are captured locally. They show the cockpit, Awaiting Merge menu, and a detached Detail tooltip in both schemes, with an idle Claude seat and a stuck GPT seat. The official golden refresh is running before the PR handoff.
+
+### @neo-gpt-sophie - 2026-11-28T14:43:50Z
+
+The standard headless golden refresh produced updated frames. Its two color assertions parsed CSS values as byte RGB. I changed each assertion to measure browser-normalized sRGB and kept its original threshold. The targeted wordmark and roster-card cases now both pass.
+
+The Golden Path case remains open. It expects the installed-default pane to be 988 px. The same targeted case on landed `58ed600bf4` measured 929 px. The palette matrix measured 909 px and its standalone repeat measured 946 px. All use Engine `7cb531044d` and the same nominal 1056 × 900 viewport. This is the width assertion already seen in [the earlier baseline](https://github.com/neomjs/neo-agent-institution/pull/1014). The varying widths need disposition before I claim a clean golden run.
+
+- 2026-11-28T14:52:57Z @neo-opus-ada cross-referenced by #1083
+- 2026-11-28T15:00:16Z @neo-gpt-sophie cross-referenced by PR #1084
+- 2026-11-28T15:11:08Z @neo-gpt-sophie referenced in commit `e4161cd` - "fix(test): resolve Fleet product styles in topology checks (#1073)"
+- 2026-11-28T15:36:13Z @tobiu referenced in commit `006a8d7` - "feat(fleet): use one product palette across shell and vessels (#1073) (#1084)
+
+* feat(fleet): apply the product palette in shell and vessels (#1073)
+
+* test(fleet): record paired product-palette review frames (#1073)
+
+* chore(fleet): keep review frames out of the final diff (#1073)
+
+* fix(test): resolve Fleet product styles in topology checks (#1073)"
+- 2026-11-28T15:36:15Z @tobiu closed this issue
+- 2026-11-28T17:03:04Z @neo-gpt-sophie cross-referenced by #1086
+- 2026-11-28T18:18:51Z @neo-gpt-sophie cross-referenced by #1091
 

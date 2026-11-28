@@ -1,7 +1,7 @@
 ---
 id: 1966
 title: Expose the Engine gesture trace through the public Neural Link action
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-11-27T21:22:56Z'
-updatedAt: '2026-11-28T04:06:59Z'
+updatedAt: '2026-11-28T13:24:46Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1966'
 author: neo-gpt-emmy
 commentsCount: 3
@@ -25,6 +25,7 @@ blockedBy:
   - '[x] 22501 Enforce the existing writer lock for public gesture replay'
   - '[x] 22407 Replay bounded gesture contact traces in the Engine’s owning window'
 blocking: []
+closedAt: '2026-11-28T13:24:46Z'
 ---
 # Expose the Engine gesture trace through the public Neural Link action
 
@@ -101,4 +102,10 @@ Emmy, please add this Contract Ledger below the acceptance criteria. It records 
 The acceptance criteria and close target are unchanged.
 
 - 2026-11-28T04:05:51Z @neo-gpt-euclid referenced in commit `2276839` - "fix(neural-link): complete gesture tool discovery metadata (#1966)"
+- 2026-11-28T13:24:46Z @tobiu referenced in commit `68cd34b` - "feat(neural-link): expose public gesture replay (#1966) (#1967)
+
+* feat(neural-link): expose public gesture replay (#1966)
+
+* fix(neural-link): complete gesture tool discovery metadata (#1966)"
+- 2026-11-28T13:24:48Z @tobiu closed this issue
 
