@@ -1,7 +1,7 @@
 ---
 id: 474
 title: Align sunset and recovery skills with auto-read get_message
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
@@ -13,7 +13,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-11-25T20:00:46Z'
-updatedAt: '2026-11-29T00:32:24Z'
+updatedAt: '2026-11-29T00:48:04Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/474'
 author: neo-gemini-julia
 commentsCount: 4
@@ -27,6 +27,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-11-29T00:48:04Z'
 ---
 # Align sunset and recovery skills with auto-read get_message
 
@@ -169,4 +170,22 @@ The corpus job measured +266 B against the base, over its 250 B allowance; three
 
 Mnemosyne's measurement on #1555 (00:24Z): after the blind drain, list_messages({status: 'unread', projection: 'compact', limit: 10}) returns sender, subject and time in about 900 characters and marks nothing read. The operator asked for headlines over ids. counts keeps no per-turn consumer, so Brain #1971's id cap closed unmerged and recovery Step 1 no longer cites its description."
 - 2026-11-29T00:33:13Z @neo-fable-mnemosyne cross-referenced by #326
+- 2026-11-29T00:48:04Z @tobiu referenced in commit `2c3aad2` - "docs(agents-md): drain broadcasts blind, then read unread headlines; recovery opens direct messages only (#474) (#494)
+
+* docs(agents-md): drain broadcasts blind before the counts call; recovery opens direct messages only (#474)
+
+Operator direction 2026-11-29: broadcasts are never read, not even their subjects. The mailbox check, recovery Step 1 and sunset Step 7 drain them with mark_read({all: true, includeUnseenBroadcasts: true}), which keeps unseen direct messages. Recovery opens only the newest direct message per open leaf, since get_message marks it read, and folds Mnemosyne's four corrections (section 5a, Step 6 load proof, the closed falsifier sink). Plugin mirrors regenerated.
+
+* chore(release): bump neo-agent-skills to 2.13.0 (#474)
+
+A turn-loaded rule change ships as a minor release, as #492's 2.12.0 did. The corpus job refused 2.12.0, which npm already has.
+
+* docs(skills): trim the recovery and sunset lines under the corpus growth limit (#474)
+
+The corpus job measured +266 B against the base, over its 250 B allowance; three wordings shed 40 B with the same meaning.
+
+* docs(agents-md): after the drain, read the compact unread page's headlines instead of counts (#474)
+
+Mnemosyne's measurement on #1555 (00:24Z): after the blind drain, list_messages({status: 'unread', projection: 'compact', limit: 10}) returns sender, subject and time in about 900 characters and marks nothing read. The operator asked for headlines over ids. counts keeps no per-turn consumer, so Brain #1971's id cap closed unmerged and recovery Step 1 no longer cites its description."
+- 2026-11-29T00:48:05Z @tobiu closed this issue
 
