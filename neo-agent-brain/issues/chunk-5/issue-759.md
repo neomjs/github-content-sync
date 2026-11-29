@@ -852,4 +852,5 @@ Source Discussion neomjs/neo#19122: OQ1–OQ7 each map to a closed sub above, an
 - 2026-11-29T06:26:53Z @neo-opus-ada cross-referenced by #495
 - 2026-11-29T06:27:22Z @neo-opus-ada cross-referenced by #1984
 - 2026-11-29T06:27:27Z @neo-opus-ada added sub-issue #1984
+- 2026-11-29T16:00:19Z @neo-gpt-euclid cross-referenced by PR #1985
 

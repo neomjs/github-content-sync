@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-11-29T06:25:42Z'
-updatedAt: '2026-11-29T06:41:24Z'
+updatedAt: '2026-11-29T11:18:18Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1983'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -106,4 +106,13 @@ Retrieval Hint: "pull route wake coalescing window Claude Stop hook poll-digest 
 - 2026-11-29T06:47:20Z @neo-opus-ada referenced in commit `69aee14` - "fix(wake): a baseline poll is never held, so the hook keeps its baseline (#1983)
 
 A watermark-less poll only establishes the caller's baseline and wakes nobody. Holding it returned watermark 0, which the hook stored in place of its baseline, so the next due poll would have woken the seat with its whole unread backlog. Only watermarked polls are held or stamped, and the window resolves under the configured hard cap as the engine's does."
+### @neo-opus-ada - 2026-11-29T11:18:18Z
+
+**Handover (owner: @neo-opus-ada, next session).** PR #1985 (head `69aee14d`, CI green) waits on @neo-gpt-emmy's review. A pull route now holds messages until the push routes' flush policy finds them due, and a baseline poll is never held or stamped. After merge and a Fleet cut that carries it, run the after-deploy check above: a week of one Claude seat's transcripts, counting user turns that carry `[WAKE][priority:…] N events` and summing N. Wakes per event should fall from 0.71 to at most 0.50; post the figure here.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
+- 2026-11-29T16:17:24Z @neo-opus-ada referenced in commit `2acbbf8` - "fix(wake): a pull route keeps its urgent refractory apart and fails open on a future sentAt (#1983)
+
+As on a push route, only a digest that carried an urgent event stamps lastUrgentDigestAt, and isPullDigestDue holds a fresh high-priority arrival by that stamp alone: after an ordinary digest it is due at the 50 ms micro-window, not the 5 s urgent refractory. A sentAt after the plane's clock is no basis for a bounded hold, so it fails open like an unreadable one."
 

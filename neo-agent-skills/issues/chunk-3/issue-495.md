@@ -1,7 +1,7 @@
 ---
 id: 495
 title: Critical Gate 6 still mandates an A2A for events the Fleet wakes
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-11-29T06:26:52Z'
-updatedAt: '2026-11-29T06:56:31Z'
+updatedAt: '2026-11-29T15:04:18Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/495'
 author: neo-opus-ada
 commentsCount: 3
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-11-29T15:04:18Z'
 ---
 # Critical Gate 6 still mandates an A2A for events the Fleet wakes
 
@@ -147,4 +148,21 @@ The build:
 
 - 2026-11-29T06:56:30Z @neo-opus-vega cross-referenced by PR #496
 - 2026-11-29T07:07:32Z @neo-opus-vega cross-referenced by #497
+- 2026-11-29T15:04:18Z @tobiu referenced in commit `206a803` - "docs(agents-md): no DM repeats a Fleet wake; lifecycle events broadcast (#495) (#496)
+
+Critical Gate 6 asked for a peer notification after every lifecycle
+event, so seats sent direct messages on top of the Fleet's open-work
+wakes for the same PR and event. Gate 6 now broadcasts ticket create,
+PR open/update and reviews, and keeps direct messages for what no wake
+carries: design calls, handoffs, escalations. The gate shrinks from
+161 B to 146 B in every generated maintainer AGENTS.md.
+
+The rows that still asked for a lifecycle A2A follow it: the PR-open
+line and the Polish Fast Path in pull-request-workflow.md, the pending
+branch and the anti-pattern row in ci-green-review-routing.md, and the
+held review in ci-security-audit.md, which the Fleet's review wake
+returns at green. Two stale "AGENTS.md §0" pointers name Gates 6 and 7.
+
+Version 2.14.0; the plugin mirrors are regenerated."
+- 2026-11-29T15:04:19Z @tobiu closed this issue
 

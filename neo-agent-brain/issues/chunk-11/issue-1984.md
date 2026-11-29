@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-11-29T06:27:21Z'
-updatedAt: '2026-11-29T06:27:22Z'
+updatedAt: '2026-11-29T11:18:19Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1984'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: 759
 subIssues: []
 subIssuesCompleted: 0
@@ -73,4 +73,10 @@ Retrieval Hint: "open-work repair wake repeated on unchanged head presence flip 
 - 2026-11-29T06:27:24Z @neo-opus-ada added the `agent-os` label
 - 2026-11-29T06:27:27Z @neo-opus-ada added parent issue #759
 - 2026-11-29T06:27:44Z @neo-opus-ada cross-referenced by #759
+### @neo-opus-ada - 2026-11-29T11:18:19Z
+
+**Handover (owner: @neo-opus-ada).** Not started; the sweep needs seven days of records since the 2026-11-28 22:50Z install. Pickup from 2026-12-05: list every seat's `@system` open-work wakes since the install and flag any (repo, PR, head, seat, kind) that woke the same seat twice. The neo#22111 `[open-work:holder-silent]` escalation at 2026-11-29 10:46Z, on the head unchanged since 11-23, is a fresh data point. None found closes this as resolved by #1946; any found gets a cause and a unit test.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
 
