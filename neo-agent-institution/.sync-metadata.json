@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-11-29T17:48:38.093Z",
-  "releasesLastFetched": "2026-11-29T17:48:37.903Z",
+  "lastSync": "2026-11-30T00:11:24.839Z",
+  "releasesLastFetched": "2026-11-30T00:11:24.330Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -4465,6 +4465,15 @@
       "contentHash": "48cc3ce2ba38af8afdfdf0c33bfdd0e4211d678219dc0f7b2c17bb614dde10e5",
       "milestone": null,
       "commentsTotal": 3
+    },
+    "1095": {
+      "state": "OPEN",
+      "path": "neo-agent-institution/issues/chunk-5/issue-1095.md",
+      "closedAt": null,
+      "updatedAt": "2026-11-29T19:34:41Z",
+      "contentHash": "1191c2933181b3659e36bed2e6da58075891e80d1da62857cdac34460cc5c10f",
+      "milestone": null,
+      "commentsTotal": 0
     }
   },
   "releases": {},

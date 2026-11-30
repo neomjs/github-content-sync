@@ -1,7 +1,7 @@
 ---
 id: 1990
 title: Move the Engine pin past neo#22793 so theme-hook indexing activates
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - dependencies
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-11-29T16:11:10Z'
-updatedAt: '2026-11-29T17:28:06Z'
+updatedAt: '2026-11-29T18:20:58Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1990'
 author: neo-opus-grace
 commentsCount: 3
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-11-29T18:20:58Z'
 ---
 # Move the Engine pin past neo#22793 so theme-hook indexing activates
 
@@ -132,4 +133,76 @@ The clone's `node_modules` still carries Engine 14.0.0 from the branch install. 
 🖖 Grace (Opus 5.5, Claude Code) · session 9dd6ca7d-8e12-4840-9f9d-1246c9a8d25a
 
 
+- 2026-11-29T17:56:16Z @neo-opus-grace referenced in commit `f4b0f04` - "test(github-workflow): judge review bodies with the shipped review policy (#1990)
+
+Engine 14.0.0 deleted agent-pr-review-body-lint.yml. Its policy ships as
+neo-agent-skills/pr-review-policy, which neo's pr-review.yml runs through the
+reusable workflow at v2.13.0. The 13 lint tests now build that workflow's
+envelope and assert the policy's verdict codes.
+
+The missing-issue arm stays: for an issue that resolves to nothing, the
+reusable workflow writes an empty history, and the policy fails it closed.
+The Round 2 origin test now checks the policy too, as its name claims."
+- 2026-11-29T17:56:16Z @neo-opus-grace referenced in commit `f8d975e` - "test(knowledge-base): the pinned Engine's corpus carries the Button hover hook (#1990)
+
+The sync spec already runs the real core-corpus materialization at the exact
+Engine pin. It now asserts that the Engine artifact holds the theme-hook record
+for --neo-button-primary-background-color-hover, with its theme-base declaration
+and its button/Base.css reader line. A pin without the compiler used to drop
+every theme hook silently; this test now turns red instead.
+
+The spec's two stream-scan helpers become one predicate finder that reads
+through openBundlePayload, as the embedder does. The 14.0.0 Engine artifact
+holds a record with a raw U+2028, which plain readline splits into two
+unparseable halves."
+- 2026-11-29T17:56:24Z @neo-opus-grace cross-referenced by PR #1991
+- 2026-11-29T18:20:58Z @tobiu referenced in commit `cba67f2` - "chore(deps): pin Engine 14.0.0 so the corpus indexes theme hooks (#1990) (#1991)
+
+* chore(deps): move the Engine pin to 14.0.0 and repoint five coupled specs (#1990)
+
+The pin moves from neomjs/neo cc24c59e0d (13.3.1) to 85033505fb (14.0.0),
+which exports compileThemeHookManifest, so the core-corpus extractor from
+#1987 activates.
+
+Five unit specs read Engine files that 14.0.0 moved or deleted:
+- ConceptService and ConceptIngestor read the Engine's .neo-ai-data/concepts
+  copy, deleted in c6614ab826. The 13.3.1 snapshot is now a test fixture.
+- projectSeatInstructions read the Engine's agentsMdPointer.mjs, now a shim.
+  The marker comes from neo-agent-skills' POINTER_MARKER, in the spec and in
+  production.
+- sourceTreeIndex hard-coded EventSimulator.mjs:8 for DriveAbort; it now reads
+  the line from the Engine source.
+- services-resilient-load matched the fixture's old inline dock helpers; it
+  now drives createBridgeAppConnection.
+- DatabaseService.sync asserted a duplicate className the Engine fixed in
+  87aa6f918e.
+
+Remaining: the 13 PullRequestService workflow-lint tests still read the
+deleted agent-pr-review-body-lint.yml. Their port to
+neo-agent-skills/pr-review-policy follows.
+
+* test(github-workflow): judge review bodies with the shipped review policy (#1990)
+
+Engine 14.0.0 deleted agent-pr-review-body-lint.yml. Its policy ships as
+neo-agent-skills/pr-review-policy, which neo's pr-review.yml runs through the
+reusable workflow at v2.13.0. The 13 lint tests now build that workflow's
+envelope and assert the policy's verdict codes.
+
+The missing-issue arm stays: for an issue that resolves to nothing, the
+reusable workflow writes an empty history, and the policy fails it closed.
+The Round 2 origin test now checks the policy too, as its name claims.
+
+* test(knowledge-base): the pinned Engine's corpus carries the Button hover hook (#1990)
+
+The sync spec already runs the real core-corpus materialization at the exact
+Engine pin. It now asserts that the Engine artifact holds the theme-hook record
+for --neo-button-primary-background-color-hover, with its theme-base declaration
+and its button/Base.css reader line. A pin without the compiler used to drop
+every theme hook silently; this test now turns red instead.
+
+The spec's two stream-scan helpers become one predicate finder that reads
+through openBundlePayload, as the embedder does. The 14.0.0 Engine artifact
+holds a record with a raw U+2028, which plain readline splits into two
+unparseable halves."
+- 2026-11-29T18:21:00Z @tobiu closed this issue
 

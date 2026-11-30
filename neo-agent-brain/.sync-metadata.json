@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-11-29T17:48:32.669Z",
-  "releasesLastFetched": "2026-11-29T17:48:31.917Z",
+  "lastSync": "2026-11-30T00:11:21.801Z",
+  "releasesLastFetched": "2026-11-30T00:11:21.267Z",
   "issues": {
     "3": {
       "state": "CLOSED",
@@ -9480,13 +9480,22 @@
       "commentsTotal": 0
     },
     "1990": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-brain/issues/chunk-11/issue-1990.md",
-      "closedAt": null,
-      "updatedAt": "2026-11-29T17:28:06Z",
-      "contentHash": "ee0252c3bb384c5940a803471d3717e216352b515b5ace80d78aaaf731963384",
+      "closedAt": "2026-11-29T18:20:58Z",
+      "updatedAt": "2026-11-29T18:20:58Z",
+      "contentHash": "d1357a86e7b8d2be6be6bf121f4140d64ad34fd5272349c80d2e8bf8a938a52b",
       "milestone": null,
       "commentsTotal": 3
+    },
+    "1992": {
+      "state": "OPEN",
+      "path": "neo-agent-brain/issues/chunk-11/issue-1992.md",
+      "closedAt": null,
+      "updatedAt": "2026-11-29T23:33:26Z",
+      "contentHash": "fa3660107be874989141263b01cdb0c9f100d91de75e5099b702d9f478d40688",
+      "milestone": null,
+      "commentsTotal": 0
     }
   },
   "releases": {},
@@ -9499,15 +9508,6 @@
       "milestone": null,
       "updatedAt": "2026-11-26T11:11:31Z",
       "contentHash": "29e50e79894e3827472dc209b167f4a245e2fa508e755aa9109649648984c2d0"
-    },
-    "1936": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-10/pr-1936.md",
-      "closedAt": "2026-11-25T19:02:32Z",
-      "mergedAt": "2026-11-25T19:02:32Z",
-      "milestone": null,
-      "updatedAt": "2026-11-25T19:02:34Z",
-      "contentHash": "23ffe62b7793bd5e8a00aea9f108360e783c1e842e0d42d4d48809251d281013"
     },
     "1937": {
       "state": "MERGED",
@@ -9760,6 +9760,15 @@
       "milestone": null,
       "updatedAt": "2026-11-29T15:27:49Z",
       "contentHash": "162af77929d21f9276e7036830c6cdc5faa544f85e49a77ce34446398c5b20cf"
+    },
+    "1991": {
+      "state": "MERGED",
+      "path": "neo-agent-brain/pulls/chunk-10/pr-1991.md",
+      "closedAt": "2026-11-29T18:20:56Z",
+      "mergedAt": "2026-11-29T18:20:56Z",
+      "milestone": null,
+      "updatedAt": "2026-11-29T18:20:59Z",
+      "contentHash": "ba44f22c570f740c39874974bfd9c1f681c2b7787bb80ad104f0a57abba6d92f"
     }
   },
   "discussions": {}
