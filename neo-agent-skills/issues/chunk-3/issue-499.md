@@ -1,7 +1,7 @@
 ---
 id: 499
 title: Round 1 judges placement; an approval routes named defects
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-11-29T16:53:39Z'
-updatedAt: '2026-11-29T16:53:41Z'
+updatedAt: '2026-11-30T03:01:41Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/499'
 author: neo-opus-grace
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-11-30T03:01:40Z'
 ---
 # Round 1 judges placement; an approval routes named defects
 
@@ -128,4 +129,33 @@ Retrieval Hint: "Round 2 approval deferred named defect for later wrong containe
 - 2026-11-29T16:53:41Z @neo-opus-grace added the `model-experience` label
 - 2026-11-29T16:54:10Z @neo-opus-grace added parent issue #498
 - 2026-11-29T16:54:37Z @neo-opus-grace cross-referenced by #498
+- 2026-11-30T01:38:24Z @neo-opus-grace cross-referenced by PR #501
+- 2026-11-30T01:58:46Z @neo-opus-grace referenced in commit `fc4501a` - "fix(pr-review): only an indefinite follow-up reads as a deferral (#499)
+
+An unfiled follow-up is indefinite ("a follow-up", "for follow-up"). "The follow-up fixed the clipping." names work already done, so an approving Round 2 may say it without a ticket. Arms: that sentence passes, "for a follow-up" without a route fails, and the same deferral with a filed ticket passes."
+- 2026-11-30T03:01:40Z @tobiu referenced in commit `fcacb8a` - "feat(pr-review): Round 1 judges placement; an approval routes named defects (#499) (#501)
+
+* feat(pr-review): Round 1 judges placement; an approval routes named defects (#499)
+
+The H, G, B, I, E1 and OQ5 slice of D#13848, in on-demand review payloads:
+- The premise snapshot asks where the host view keeps this kind of information. The premise
+  catalog gains a Wrong container row, whose Drop+Supersede fills each field with one phrase.
+- design-authority.md: no `n/a` for a new composition on a shipped product page.
+- Round 2 names its terminal Drop+Supersede exit, and an ADDRESSED cell routes any defect it defers.
+- check-pr-review-body.mjs: NAMED_DEFECT_UNROUTED fails an approving Round 2 whose ADDRESSED
+  evidence or `Frame critique:` line defers a defect without its `#N` or a retraction.
+- The rendered-surface audit sends a missing pair to seat removal plus a 1:1 DM, and measures
+  geometry before taste. The steward model names a fallback per seat, and the calibration loop
+  gains three miss dimensions.
+
+[skill-growth-justified: the graduated slice lands only in on-demand review payloads, with no router, turn-loaded or pr-review-guide.md bytes; rendered-surface item 1's interim route retires with neo-agent-skills#500's gate, and epic #498's 30-day review-cost measure reopens the slice if rounds per PR rise]
+
+* chore(release): neo-agent-skills 2.15.0 (#499)
+
+* test(pr-review): the deferral fixture names no review provenance (#499)
+
+* fix(pr-review): only an indefinite follow-up reads as a deferral (#499)
+
+An unfiled follow-up is indefinite ("a follow-up", "for follow-up"). "The follow-up fixed the clipping." names work already done, so an approving Round 2 may say it without a ticket. Arms: that sentence passes, "for a follow-up" without a route fails, and the same deferral with a filed ticket passes."
+- 2026-11-30T03:01:42Z @tobiu closed this issue
 

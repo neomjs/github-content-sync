@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-11-29T17:48:41.159Z",
-  "releasesLastFetched": "2026-11-29T17:48:40.550Z",
+  "lastSync": "2026-11-30T08:17:36.690Z",
+  "releasesLastFetched": "2026-11-30T08:17:36.214Z",
   "issues": {
     "5": {
       "state": "OPEN",
@@ -2338,16 +2338,16 @@
       "path": "neo-agent-skills/issues/chunk-3/issue-498.md",
       "closedAt": null,
       "updatedAt": "2026-11-29T17:01:42Z",
-      "contentHash": "84897be8b7e60063924bb097cffc9479849c431c08477b6fb01195da75fa7af2",
+      "contentHash": "e0accfce19305559836eb3195bb0e2231cf43c5b34ded5cf29cce8d9f587eaaf",
       "milestone": null,
       "commentsTotal": 0
     },
     "499": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-skills/issues/chunk-3/issue-499.md",
-      "closedAt": null,
-      "updatedAt": "2026-11-29T16:53:41Z",
-      "contentHash": "9fd0f65ea709d1a50465215c84ba034559297b8b25717160c2094fe405da0c9e",
+      "closedAt": "2026-11-30T03:01:40Z",
+      "updatedAt": "2026-11-30T03:01:41Z",
+      "contentHash": "db340d6935491020f0e83aef80b1e30bb749185b9dcd7934117c17adb0557705",
       "milestone": null,
       "commentsTotal": 0
     },
@@ -2363,15 +2363,6 @@
   },
   "releases": {},
   "pulls": {
-    "440": {
-      "state": "MERGED",
-      "path": "neo-agent-skills/pulls/chunk-3/pr-440.md",
-      "closedAt": "2026-11-24T01:09:30Z",
-      "mergedAt": "2026-11-24T01:09:30Z",
-      "milestone": null,
-      "updatedAt": "2026-11-24T01:25:32Z",
-      "contentHash": "6c9326ec2893da24e3c032a9302797f394e4b21f4155ff5d066200c1e25d8ec7"
-    },
     "442": {
       "state": "MERGED",
       "path": "neo-agent-skills/pulls/chunk-3/pr-442.md",
@@ -2632,6 +2623,15 @@
       "milestone": null,
       "updatedAt": "2026-11-29T15:04:19Z",
       "contentHash": "924749db07e771db34208e3f2eb58809fd763d7e80bc0d10e3fba3f67fda5579"
+    },
+    "501": {
+      "state": "MERGED",
+      "path": "neo-agent-skills/pulls/chunk-3/pr-501.md",
+      "closedAt": "2026-11-30T03:01:38Z",
+      "mergedAt": "2026-11-30T03:01:38Z",
+      "milestone": null,
+      "updatedAt": "2026-11-30T03:01:41Z",
+      "contentHash": "9f72ec9789c508828dcd43ea2488df1db5902da368993aa791d7e56268d03985"
     }
   },
   "discussions": {}

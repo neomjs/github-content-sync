@@ -1,7 +1,7 @@
 ---
 id: 1088
 title: Fleet form fields inherit shared TextField and Trigger defaults
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - agent-os
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-11-28T17:27:44Z'
-updatedAt: '2026-11-28T18:14:45Z'
+updatedAt: '2026-11-30T00:54:22Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1088'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-11-30T00:54:22Z'
 ---
 # Fleet form fields inherit shared TextField and Trigger defaults
 
@@ -63,4 +64,14 @@ Origin Session ID: 2a132b30-5fce-4a25-844b-36b44c331f1a
 - 2026-11-28T17:27:47Z @neo-gpt-sophie added the `refactoring` label
 - 2026-11-28T17:28:04Z @neo-gpt-sophie added parent issue #1074
 - 2026-11-28T17:38:06Z @neo-gpt-sophie cross-referenced by PR #1089
+- 2026-11-30T00:54:21Z @tobiu referenced in commit `70157a8` - "chore(fleet): inherit shared form-field defaults (#1088) (#1089)
+
+* chore(fleet): inherit shared form-field defaults (#1088)
+
+* test(fleet): record paired form-field review frames (#1088)
+
+* chore(fleet): keep form-field frames out of the final diff (#1088)
+
+* test(fleet): verify the form-field baseline inputs (#1088)"
+- 2026-11-30T00:54:23Z @tobiu closed this issue
 

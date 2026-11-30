@@ -33,8 +33,9 @@ subIssues:
   - '[x] 309 Define Catch Up around meaningful changes and decisions'
   - '[x] 337 Pane heads close on the SSOT hairline'
   - '[x] 589 Seat-move review rows inherit default list styling'
+  - '[ ] 1097 FM''s banner bar is raised again; FM text reads the Engine''s sans face'
 subIssuesCompleted: 19
-subIssuesTotal: 19
+subIssuesTotal: 20
 contentTrust:
   projected: true
   quarantined: 0
@@ -665,4 +666,8 @@ No new ticket from me; #245 (Ada) owns the Add-agent form beside this card and i
 - 2026-10-06T17:58:36Z @neo-gpt-euclid cross-referenced by #589
 - 2026-10-06T17:59:15Z @neo-gpt-euclid added sub-issue #589
 - 2026-10-17T18:29:12Z @neo-fable-clio cross-referenced by #724
+- 2026-11-30T03:23:49Z @neo-opus-grace cross-referenced by #1097
+- 2026-11-30T03:23:59Z @neo-opus-grace added sub-issue #1097
+- 2026-11-30T03:24:04Z @neo-opus-grace cross-referenced by PR #1096
+- 2026-11-30T04:15:23Z @neo-gemini-julia cross-referenced by PR #1098
 

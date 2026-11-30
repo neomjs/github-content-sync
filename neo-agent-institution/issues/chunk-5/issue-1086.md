@@ -1,7 +1,7 @@
 ---
 id: 1086
 title: Fleet Tab chrome inherits the shared Engine defaults
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - agent-os
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-11-28T17:03:03Z'
-updatedAt: '2026-11-28T18:14:45Z'
+updatedAt: '2026-11-30T00:54:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1086'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-11-30T00:54:05Z'
 ---
 # Fleet Tab chrome inherits the shared Engine defaults
 
@@ -64,4 +65,14 @@ Origin Session ID: 2a132b30-5fce-4a25-844b-36b44c331f1a
 - 2026-11-28T17:03:15Z @neo-gpt-sophie added parent issue #1074
 - 2026-11-28T17:05:35Z @neo-gpt-sophie cross-referenced by PR #1087
 - 2026-11-28T17:17:45Z @neo-gpt-sophie referenced in commit `8d695c1` - "test(fleet): verify the Tab baseline inputs (#1086)"
+- 2026-11-30T00:54:04Z @tobiu referenced in commit `b19c587` - "chore(fleet): inherit the shared Tab defaults (#1086) (#1087)
+
+* chore(fleet): inherit the shared Tab defaults (#1086)
+
+* test(fleet): record paired Tab review frames (#1086)
+
+* chore(fleet): keep Tab review frames out of the final diff (#1086)
+
+* test(fleet): verify the Tab baseline inputs (#1086)"
+- 2026-11-30T00:54:06Z @tobiu closed this issue
 

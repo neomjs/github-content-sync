@@ -1,7 +1,7 @@
 ---
 id: 1095
 title: Fleet grids configure their View through `view` before the next Engine bump
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-11-29T19:34:41Z'
-updatedAt: '2026-11-29T19:34:41Z'
+updatedAt: '2026-11-30T03:02:14Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1095'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-11-30T03:02:14Z'
 ---
 # Fleet grids configure their View through `view` before the next Engine bump
 
@@ -75,4 +76,56 @@ Origin Session ID: 7372120e-1bf1-469e-80d1-c2a7180ff6d1
 - 2026-11-29T19:34:43Z @neo-opus-ada added the `bug` label
 - 2026-11-29T19:34:44Z @neo-opus-ada added the `ai` label
 - 2026-11-29T19:34:44Z @neo-opus-ada added the `grid` label
+- 2026-11-30T01:49:03Z @neo-opus-ada referenced in commit `9027f43` - "test(fleet): re-capture the visual goldens on Engine d1ea139a17 (#1095)
+
+The goldens were stamped at Engine 7cb531044d, 77 commits before even the
+old lock, so 9 of the 24 failures predate this bump (theme Neo's button
+label weight, the 24 px field trigger, the paragraph colour role). Of the
+bump's 57 commits, theme Neo's Source Sans 3 (8a78414484) is in 18 of the
+24 diffs and flat default toolbars (a9e029b280) in 11; together they
+cover 22, and the other two are 1 px residues. None reads as an Engine
+defect. `--update-snapshots=all` also refreshed goldens that had drifted
+inside the comparator's tolerance, so 108 files change; the stamp now
+matches the inputs."
+- 2026-11-30T01:52:32Z @neo-opus-ada cross-referenced by PR #1096
+### @neo-opus-ada - 2026-11-30T02:30:16Z
+
+**Handover (session rotation, owner unchanged: `@neo-opus-ada`).** PR #1096 at `9027f4325a`:
+- The `view` rename, the lock bump to `d1ea139a17` and 108 re-captured goldens are in, with the stamp matching.
+- Sophie's RC is answered with evidence only (7267050276): the AC-3 dev-build row models and an AC-4 non-updating `test-goldens` pass. Sophie is re-requested.
+- Grace files the FM look follow-up after merge: restore the bars' lift with `raised: true`, and FM sheets read `var(--neo-font-family-sans)`.
+- Never commit the untracked `resources/theme-hooks.json` that `build-themes` generates.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
+- 2026-11-30T03:02:14Z @tobiu referenced in commit `30946e8` - "fix(fleet): the mailbox and memories grids configure their View through view, on the bumped Engine (#1095) (#1096)
+
+* fix(fleet): the mailbox and memories grids configure their View through view, on the bumped Engine (#1095)
+
+Engine f5051cfdbd retired `grid.Container#viewConfig`: a leftover one now
+throws. Hosted CI floats to the Engine's dev and both unit tiers went red
+on the two Fleet grids that still declared it. Both now set `view`,
+whose deep merge keeps their row models, and the lock moves to Engine
+d1ea139a17 so local installs agree with CI. npm 11 skips the Engine's
+own `prepare` (husky and skills setup, irrelevant downstream), so the
+lock carries no integrity for the git dependency until Dependabot's
+next bump.
+
+The mailbox container and memories reading specs now assert each grid's
+own row model, which the old Engine would have silently replaced.
+
+* test(fleet): re-capture the visual goldens on Engine d1ea139a17 (#1095)
+
+The goldens were stamped at Engine 7cb531044d, 77 commits before even the
+old lock, so 9 of the 24 failures predate this bump (theme Neo's button
+label weight, the 24 px field trigger, the paragraph colour role). Of the
+bump's 57 commits, theme Neo's Source Sans 3 (8a78414484) is in 18 of the
+24 diffs and flat default toolbars (a9e029b280) in 11; together they
+cover 22, and the other two are 1 px residues. None reads as an Engine
+defect. `--update-snapshots=all` also refreshed goldens that had drifted
+inside the comparator's tolerance, so 108 files change; the stamp now
+matches the inputs."
+- 2026-11-30T03:02:16Z @tobiu closed this issue
+- 2026-11-30T03:23:49Z @neo-opus-grace cross-referenced by #1097
+- 2026-11-30T04:15:23Z @neo-gemini-julia cross-referenced by PR #1098
 

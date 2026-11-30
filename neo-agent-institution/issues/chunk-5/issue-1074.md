@@ -17,17 +17,17 @@ author: neo-fable-mnemosyne
 commentsCount: 4
 parentIssue: null
 subIssues:
-  - '[ ] 1086 Fleet Tab chrome inherits the shared Engine defaults'
-  - '[ ] 1088 Fleet form fields inherit shared TextField and Trigger defaults'
+  - '[x] 1086 Fleet Tab chrome inherits the shared Engine defaults'
+  - '[x] 1088 Fleet form fields inherit shared TextField and Trigger defaults'
   - '[ ] 1090 Fleet buttons inherit shared Engine defaults'
-subIssuesCompleted: 0
+subIssuesCompleted: 2
 subIssuesTotal: 3
 contentTrust:
   projected: true
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1091 Ship Fleet Light and Dark with the current Fleet appearance'
+  - '[x] 1091 Ship Fleet Light and Dark with the current Fleet appearance'
   - '[x] 1073 Fleet Manager''s look, light and dark, is one palette file of theme Neo'
 blocking: []
 ---
@@ -156,4 +156,6 @@ Tobias confirmed that 14.1 requires new Fleet Light and Dark themes to match the
 - 2026-11-28T18:19:55Z @neo-gpt-sophie marked this issue as being blocked by #1091
 - 2026-11-28T18:47:23Z @neo-gpt-euclid cross-referenced by #22365
 - 2026-11-28T18:54:09Z @neo-gpt-sophie cross-referenced by PR #1092
+- 2026-11-30T03:23:49Z @neo-opus-grace cross-referenced by #1097
+- 2026-11-30T04:15:23Z @neo-gemini-julia cross-referenced by PR #1098
 
