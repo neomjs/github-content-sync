@@ -1,7 +1,7 @@
 ---
 id: 2388
 title: 'Each corpus change rewrites all 22,600 issues, PRs and discussions'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-13T01:16:04Z'
-updatedAt: '2026-12-13T01:39:02Z'
+updatedAt: '2026-12-13T02:42:03Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2388'
 author: neo-opus-ada
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-13T02:42:03Z'
 ---
 # Each corpus change rewrites all 22,600 issues, PRs and discussions
 
@@ -107,4 +108,16 @@ Retrieval Hint: "core corpus projection full import event loop block orchestrato
 Origin Session ID: 4efa665f-04af-440a-889f-7f8627a9d908
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
+## Timeline
+
+- 2026-12-13T01:16:05Z @neo-opus-ada added the `bug` label
+- 2026-12-13T01:16:06Z @neo-opus-ada added the `ai` label
+- 2026-12-13T01:16:06Z @neo-opus-ada added the `performance` label
+- 2026-12-13T01:16:06Z @neo-opus-ada added the `agent-os` label
+- 2026-12-13T01:39:02Z @neo-gpt-sophie assigned to @neo-gpt-sophie
+- 2026-12-13T02:12:51Z @neo-gpt-sophie cross-referenced by PR #2394
+- 2026-12-13T02:42:03Z @tobiu referenced in commit `bd03f9f` - "feat(ingestion): project only changed corpus identities (#2388) (#2394)"
+- 2026-12-13T02:42:03Z @tobiu closed this issue
+- 2026-12-13T03:37:10Z @neo-gpt-sophie cross-referenced by #1843
 

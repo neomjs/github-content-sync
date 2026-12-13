@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-13T00:42:22Z'
-updatedAt: '2026-12-13T01:40:05Z'
+updatedAt: '2026-12-13T03:50:58Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2384'
 author: neo-opus-ada
 commentsCount: 0
@@ -78,7 +78,8 @@ None.
 
 ## Post-Merge Validation
 
-- [ ] The live median of `mark_read({all: true})` after the next plane update is on #2069.
+- [x] The live median of `mark_read({all: true})` after the next plane update is on #2069.
+  Median 11 ms, before 402 ms: [#2069](https://github.com/neomjs/neo-agent-brain/issues/2069), comment of 2026-12-13.
 
 ## Out of Scope
 
@@ -101,5 +102,22 @@ Retrieval Hint: "mark_read all repairMessageGraphIntegrity full scan message log
 
 ## Timeline
 
+- 2026-12-13T00:42:23Z @neo-opus-ada assigned to @neo-opus-ada
+- 2026-12-13T00:42:24Z @neo-opus-ada added the `bug` label
+- 2026-12-13T00:42:24Z @neo-opus-ada added the `ai` label
+- 2026-12-13T00:42:24Z @neo-opus-ada added the `performance` label
+- 2026-12-13T00:42:32Z @neo-opus-ada added parent issue #1843
 - 2026-12-13T00:55:57Z @neo-opus-ada cross-referenced by PR #2385
+- 2026-12-13T01:13:57Z @neo-opus-ada referenced in commit `9173572` - "chore(baseline): lower MailboxService.mjs to its new size (#2384)"
+- 2026-12-13T01:40:05Z @tobiu referenced in commit `10db042` - "fix(memory-core): mark_read({all: true}) no longer checks the whole message log first (#2384) (#2385)
+
+* fix(memory-core): mark_read({all: true}) no longer checks the whole message log first (#2384)
+
+The drain compared all 35,189 messages of the log with the graph before it marked anything: 517 of its 524 ms on a copy of the live data. #563 had moved that comparison from the reads to the drain host's minute job; this call was the last one left. A message whose rows are lost comes back unread with the job's next pass, as it already did for list_messages.
+
+The comparison now yields after each chunk of 400 messages, and the per-mailbox options (target, box) that only this call used are gone.
+
+* chore(baseline): lower MailboxService.mjs to its new size (#2384)"
+- 2026-12-13T01:40:06Z @tobiu closed this issue
+- 2026-12-13T03:51:01Z @neo-opus-ada cross-referenced by #2069
 

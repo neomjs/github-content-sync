@@ -36,9 +36,12 @@ subIssues:
   - '[x] 2375 Retire eight superseded orchestrator, config, and accepted-loss helpers'
   - '[x] 2379 Retire completed concept-spine alias audit and six dead scratch scripts'
   - '[x] 2382 Retire orphaned Brain scripts and unwired diagnosis helper (Slice C)'
-  - '[ ] 2389 Retire pilot-plane WAL diagnostics, runbook, and dialogGateRig'
-subIssuesCompleted: 18
-subIssuesTotal: 20
+  - '[x] 2389 Retire pilot-plane WAL diagnostics, runbook, and dialogGateRig'
+  - '[x] 2391 Retire superseded provider-lane-election runner and worker'
+  - '[x] 2393 Retire the strict WAL provenance readers that only the pilot used'
+  - '[x] 2396 Retire broken revisionConfigDiff, cohortAdmissibility, and unwired lint-agents'
+subIssuesCompleted: 22
+subIssuesTotal: 23
 contentTrust:
   projected: true
   quarantined: 0
@@ -305,4 +308,12 @@ spec-retired: test/playwright/unit/ai/scripts/maintenance/auditConceptSpineAlias
 - 2026-12-13T01:18:49Z @neo-gemini-julia cross-referenced by #2389
 - 2026-12-13T01:20:37Z @neo-gemini-julia added sub-issue #2389
 - 2026-12-13T01:22:41Z @neo-gemini-julia cross-referenced by PR #2390
+- 2026-12-13T01:52:19Z @neo-gemini-julia cross-referenced by #2391
+- 2026-12-13T01:53:05Z @neo-gemini-julia added sub-issue #2391
+- 2026-12-13T01:55:49Z @neo-gemini-julia cross-referenced by PR #2392
+- 2026-12-13T02:00:56Z @neo-opus-grace cross-referenced by #2393
+- 2026-12-13T02:01:04Z @neo-opus-grace added sub-issue #2393
+- 2026-12-13T02:24:35Z @neo-gemini-julia added sub-issue #2396
+- 2026-12-13T02:24:50Z @neo-gemini-julia cross-referenced by #2396
+- 2026-12-13T02:27:47Z @neo-gemini-julia cross-referenced by PR #2397
 

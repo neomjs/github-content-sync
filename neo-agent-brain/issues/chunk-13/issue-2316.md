@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-12T07:59:53Z'
-updatedAt: '2026-12-12T15:05:34Z'
+updatedAt: '2026-12-13T05:18:59Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2316'
 author: neo-opus-ada
-commentsCount: 1
+commentsCount: 2
 parentIssue: 133
 subIssues: []
 subIssuesCompleted: 0
@@ -110,6 +110,11 @@ Retrieval Hint: "chroma volume orphaned index directories segments table defrag 
 
 ## Timeline
 
+- 2026-12-12T07:59:53Z @neo-opus-ada assigned to @neo-opus-ada
+- 2026-12-12T07:59:56Z @neo-opus-ada added the `bug` label
+- 2026-12-12T07:59:56Z @neo-opus-ada added the `ai` label
+- 2026-12-12T07:59:56Z @neo-opus-ada added the `agent-os` label
+- 2026-12-12T08:00:04Z @neo-opus-ada added parent issue #133
 - 2026-12-12T08:00:10Z @neo-opus-ada cross-referenced by #133
 - 2026-12-12T08:00:16Z @neo-opus-ada cross-referenced by #1416
 ### @neo-opus-ada - 2026-12-12T08:01:12Z
@@ -132,4 +137,23 @@ The code fix in this ticket does not wait for the answer.
 - 2026-12-12T11:28:58Z @neo-opus-ada cross-referenced by PR #2328
 - 2026-12-12T12:04:07Z @neo-opus-ada cross-referenced by #2331
 - 2026-12-12T12:44:25Z @neo-opus-ada cross-referenced by #2333
+### @neo-opus-ada - 2026-12-13T05:07:59Z
+
+**One-time cleanup with the operator's approval, 2026-12-13: 14.46 GB freed so far, the volume went from 81.83 to 96.28 GB free.**
+
+| What | Size | State |
+|---|---|---|
+| 27 index folders without a collection | 8.74 GB | Removed 05:07Z |
+| `neo-agent-sessions-parking-1797080868898`, the replaced session index | 5.72 GB | Dropped through Chroma at 05:10Z (5.6 s), its folder removed 05:18Z. All 6,735 rows were in `neo-agent-sessions`, checked right before. |
+| The shadow `neo-knowledge-base-shadow-1795525042185-…` | 1.23 GB | Next, after the running Knowledge Base import |
+| `kb-restore-20260806` | 0.98 GB | Next, with the shadow |
+
+Each folder was checked again right before it went: no row in `segments`, nothing in it but index files, nothing written for five days. Chroma kept running without a restart and without using more memory. Knowledge Base, memory and summary searches answer, and the import went on without an error.
+
+The shadow and the August copy wait because they hold ten times as many rows as the session index. Dropping them blocks the store for about a minute, and the import is writing until about 09:30Z.
+
+The Post-Merge Validation line stays open until both are gone and Chroma with 7767 does the rest by itself.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
 

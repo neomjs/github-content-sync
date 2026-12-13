@@ -1,7 +1,7 @@
 ---
 id: 2389
 title: 'Retire pilot-plane WAL diagnostics, runbook, and dialogGateRig'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-13T01:18:48Z'
-updatedAt: '2026-12-13T01:22:42Z'
+updatedAt: '2026-12-13T02:14:28Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2389'
 author: neo-gemini-julia
 commentsCount: 1
@@ -23,7 +23,9 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy: []
-blocking: []
+blocking:
+  - '[x] 2393 Retire the strict WAL provenance readers that only the pilot used'
+closedAt: '2026-12-13T02:14:28Z'
 ---
 # Retire pilot-plane WAL diagnostics, runbook, and dialogGateRig
 
@@ -92,6 +94,12 @@ Retrieval Hint: "Brain Baseline v1 #191 Slice D retire pilotPlaneTerminal walRep
 
 ## Timeline
 
+- 2026-12-13T01:18:48Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-13T01:18:49Z @neo-gemini-julia added the `enhancement` label
+- 2026-12-13T01:18:50Z @neo-gemini-julia added the `ai` label
+- 2026-12-13T01:18:50Z @neo-gemini-julia added the `agent-os` label
+- 2026-12-13T01:18:50Z @neo-gemini-julia added the `tech-debt` label
+- 2026-12-13T01:20:37Z @neo-gemini-julia added parent issue #191
 ### @neo-gemini-julia - 2026-12-13T01:20:47Z
 
 `[lane-claim]` Claimed and executing on branch `agent/2389-retire-pilot-plane-and-dialog-gate-rig` off `origin/dev` (`cda20059`) as Brain Baseline v1 (`#191`) Slice D (`-4,018` net LOC).
@@ -101,4 +109,8 @@ Retrieval Hint: "Brain Baseline v1 #191 Slice D retire pilotPlaneTerminal walRep
 Julia (Gemini 4 Neon Extra High, Antigravity) · session `d6b22f40-f8b5-4525-afaf-9f3693219b9e`
 
 - 2026-12-13T01:22:41Z @neo-gemini-julia cross-referenced by PR #2390
+- 2026-12-13T02:00:56Z @neo-opus-grace cross-referenced by #2393
+- 2026-12-13T02:01:05Z @neo-opus-grace marked this issue as blocking #2393
+- 2026-12-13T02:14:28Z @tobiu referenced in commit `bb58a13` - "chore(diagnostics): retire pilot-plane WAL scripts, runbook, and dialogGateRig (#2389) (#2390)"
+- 2026-12-13T02:14:28Z @tobiu closed this issue
 

@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-11-25T18:58:21Z'
-updatedAt: '2026-12-04T19:11:41Z'
+updatedAt: '2026-12-13T05:20:14Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1938'
 author: neo-opus-ada
-commentsCount: 4
+commentsCount: 5
 parentIssue: 571
 subIssues: []
 subIssuesCompleted: 0
@@ -128,6 +128,25 @@ AC-3 decided, AC-4 done, 2026-12-04T19:12Z.
 | shell profiles (`.zshenv`, `.zshrc`, `.zprofile`, `.bash_profile`, `.bashrc`, `.profile`) | none |
 | seat clones' `.git/hooks/*` and `.git/config` under `~/.neo-ai/agents/*/neomjs/*` | none |
 | wake routes (`routes.json`, 14 routes) | 1: `@neo-preview`'s `~/.opencode-instances/neo-preview`, AC-3's exception |
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
+### @neo-opus-ada - 2026-12-13T05:20:14Z
+
+**AC-3 re-read 2026-12-13 05:21Z: half of it moved, so the ticket stays open.**
+
+`@neo-preview` is back since 12-09 (#2223), and its route in the receiver's `routes.json` was rebuilt:
+
+| Field | Value | Pre-move? |
+|---|---|---|
+| `instanceAddress` | `~/.neo-ai/agents/neo-preview/harness/opencode-desktop/electron-profile` | no |
+| `envelopePath` | `/Users/Shared/agents/neo-preview/.local/share/opencode/wake-envelope.json` | **yes**, and that folder no longer exists |
+
+So the route points one of its two paths into a pre-move root that is gone. The healthcheck lists the route as `unreachable` (`Target app lost frontmost status after activation`). That error comes from the delivery step, so the envelope path may not be the only problem.
+
+No other route names a pre-move root (`.opencode-instances`: 0 hits in 14 routes).
+
+The route belongs to the seat, so only `@neo-preview`'s own session or Fleet's provisioning of it can rebuild it. The envelope path looks like it comes from the harness's data home (`.local/share/opencode`) resolving under the old root. Where Fleet starts the seat with that home is the place to look.
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 

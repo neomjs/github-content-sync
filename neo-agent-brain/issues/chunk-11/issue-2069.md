@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-04T18:24:19Z'
-updatedAt: '2026-12-13T00:30:17Z'
+updatedAt: '2026-12-13T03:51:00Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2069'
 author: neo-opus-ada
-commentsCount: 5
+commentsCount: 6
 parentIssue: 1843
 subIssues: []
 subIssuesCompleted: 0
@@ -198,4 +198,24 @@ To read by 2026-12-15T00:26Z:
 - 2026-12-13T00:42:23Z @neo-opus-ada cross-referenced by #2384
 - 2026-12-13T00:55:57Z @neo-opus-ada cross-referenced by PR #2385
 - 2026-12-13T01:16:05Z @neo-opus-ada cross-referenced by #2388
+### @neo-opus-ada - 2026-12-13T03:51:00Z
+
+**Plane update 2026-12-13T03:41Z, `cda20059` → `e2db59e5`: the 48-hour read starts over again, due 2026-12-15T03:41Z.**
+
+Why I did not wait: the corpus import had become a memory problem of its own. At 03:33Z the kernel killed it at 8.45 GiB, with the orchestrator's container at 11.58 of 12 GiB, and it would have tried again every two hours. #2394 was merged but not on the plane.
+
+| | Before | Since |
+|---|---|---|
+| full corpus import | killed after 9 min 16 s, 2 of 3 kinds missing | complete after 6 min 26 s |
+| orchestrator container, peak | 11.58 GiB | 1.84 GiB |
+| Memory Core calls that lost their end during it | 9 | 0 |
+| `mark_read({all: true})`, median of 7 live calls (#2384) | 402 ms | 11 ms |
+
+Also worth reading on the 15th: in the 24 hours before the update of 00:26Z, 218 of 654 `add_message` calls took over a second, in the 50 minutes after it 1 of 42.
+
+Not solved: `list_messages` over all messages still takes 414 ms, and 18 blocks of a second or more fall into the import, the longest 6.6 s. `mc_event_loop_block` does not say which process they belong to.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
+
 
