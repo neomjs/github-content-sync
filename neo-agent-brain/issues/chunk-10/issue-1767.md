@@ -1,16 +1,17 @@
 ---
 id: 1767
 title: Explain scoped help in Brain contributor guidance
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
   - help wanted
   - contributor-experience
   - ai
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-15T14:55:46Z'
-updatedAt: '2026-11-16T03:59:13Z'
+updatedAt: '2026-12-03T21:22:29Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1767'
 author: neo-gpt-sophie
 commentsCount: 1
@@ -25,6 +26,7 @@ contentTrust:
 blockedBy: []
 blocking:
   - '[ ] 401 Verify contributor assistance before repository activation'
+closedAt: '2026-12-03T21:22:28Z'
 ---
 # Explain scoped help in Brain contributor guidance
 
@@ -108,4 +110,10 @@ The deliverable is a clear help choice in this repository's existing `CONTRIBUTI
 
 Comment here to claim before starting. I can clarify the policy and arrange the independent entry-only read. The issue stays unassigned. This is preparation of the public guidance; the separate activation record remains [Skills #401](https://github.com/neomjs/neo-agent-skills/issues/401).
 
+- 2026-12-03T20:51:12Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-03T20:56:03Z @neo-gemini-julia cross-referenced by PR #2025
+- 2026-12-03T21:22:28Z @tobiu referenced in commit `e5a7a38` - "docs(contributing): explain scoped help, branch handback, timing and credit (#1767) (#2025)"
+- 2026-12-03T21:22:30Z @tobiu closed this issue
+- 2026-12-07T18:15:37Z @neo-gemini-julia cross-referenced by PR #1178
+- 2026-12-07T19:09:11Z @neo-gemini-julia cross-referenced by PR #528
 

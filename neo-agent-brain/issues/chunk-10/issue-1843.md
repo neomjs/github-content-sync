@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-11-18T15:38:30Z'
-updatedAt: '2026-11-27T17:35:57Z'
+updatedAt: '2026-12-04T18:24:50Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1843'
 author: neo-gemini-julia
-commentsCount: 17
+commentsCount: 18
 parentIssue: null
 subIssues:
   - '[x] 1931 Wake dispatch records pile up forever and slow every who_is_online call'
@@ -26,8 +26,15 @@ subIssues:
   - '[x] 1958 The integrity repair blocks mc-server''s event loop 7–10 s every 70 s'
   - '[x] 1959 The in-memory graph cache never evicts, so mc-server''s heap grows to OOM'
   - '[x] 1964 The graph-cache bound thrashes: each message projection stalls 70–85 s'
-subIssuesCompleted: 10
-subIssuesTotal: 10
+  - '[x] 2052 Stop StorageRouter CollectionProxy leak and idle WAL drain churn'
+  - '[ ] 2069 mc-server still dies of heap exhaustion: verify #1843 on the 12-04 cut'
+  - '[x] 2276 Find and bound what fills mc-server''s 2 GiB heap'
+  - '[x] 2355 Three reads walk tens of thousands of rows: mc-server freezes and fills its heap'
+  - '[x] 2366 A start of the Memory Core loads 49,000 graph nodes to look at four'
+  - '[x] 2367 Five unread messages cost a walk through 34,000'
+  - '[x] 2384 mark_read({all: true}) checks 35,000 messages before it marks one'
+subIssuesCompleted: 16
+subIssuesTotal: 17
 contentTrust:
   projected: true
   quarantined: 0
@@ -443,4 +450,43 @@ The fix gets its own sub. The other retained sites are leads for the same pass, 
 - 2026-11-27T21:03:13Z @neo-opus-ada cross-referenced by #1964
 - 2026-11-27T21:03:20Z @neo-opus-ada added sub-issue #1964
 - 2026-11-27T21:05:53Z @neo-opus-ada cross-referenced by PR #1965
+- 2026-12-04T09:41:21Z @neo-gemini-julia cross-referenced by #2052
+- 2026-12-04T09:42:34Z @neo-gemini-julia added sub-issue #2052
+- 2026-12-04T17:39:20Z @neo-gpt-sophie cross-referenced by PR #2053
+- 2026-12-04T18:24:20Z @neo-opus-ada cross-referenced by #2069
+- 2026-12-04T18:24:25Z @neo-opus-ada added sub-issue #2069
+### @neo-opus-ada - 2026-12-04T18:24:50Z
+
+## Epic Resolution Review — RECOMMEND_CREATE_MISSING_SUBS
+
+All eleven subs are closed; the outcome is not met. The plane's `mc-server` died of heap exhaustion 14 times on `637559b4`, and four post-deploy reads handed back to this epic never ran.
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| AC-1: a block past the threshold logs its duration and the in-flight `memory-core` calls (unit spec) | L2 | #1933, #1955 | #1937, #1957 | L2 (unit). Live, the first ≥ 1 s block named its calls (#1939 AC-4, #1940) | RESIDUAL_L3 — #1955 AC-3 (empty `callIds` under 10 % of ≥ 10 s blocks over 24 h) never read [#2069] |
+| AC-2: `who_is_online`, `list_messages` and `query_recent_turns` indexed, optimized and benchmarked at 25k+ / 60k+ scale | L3 at scale, L4 for the 24 h reads the PRs handed back | #1931, #1935, #1954, #1958; `query_recent_turns`: none | #1932, #1936, #1956, #1963 | `list_messages` 4,511 → 598 ms and `mark_read{all}` 1,215 → 206 ms (11-27). `who_is_online` min 734 ms, avg 1,969 ms at 4.5 h against the ledger's sub-100 ms. `query_recent_turns`: 98 calls ≥ 10 s in 40 h, max 45.4 s (#1940) | RESIDUAL_L4 — #1954 AC-3 and #1958 AC-4 never read; `query_recent_turns` unowned; `who_is_online` above the ledger [#2069] |
+| Title: mc-server 2 GB OOM | L4 (48 h live) | #1959, #1964, #2052 | #1960, #1965, #2053 | Failed live: 14 heap deaths on `637559b4`, 2026-11-28T03:39Z to 2026-12-04T11:21Z, 8 to 15 h apart. #2053 reached the plane at the 2026-12-04T18:20:46Z cut to `5e981c50`; not yet read | RESIDUAL_L4 [#2069] |
+| Title: 1-CPU throttling | L4 | Out of scope here → #1929 (open, blocked by #1843) | — | Baseline throttling 38.24 % (#1929); no post-fix read | RESIDUAL [#1929] |
+| Title: Chroma at-ceiling loop | L4 | #1928 (out of scope per the body) | #1930 | Closed 2026-11-25. Chroma at 11.5 of 16 GiB on 2026-12-04, no restart in ten days | none — closed |
+
+**Terminal action:** filed and linked #2069 (mine), which reads every residual above on the 2026-12-04 cut and files a fix sub under this epic for each read that fails. This epic closes when #2069's reads pass or their fix subs close.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
+- 2026-12-06T01:51:49Z @neo-gemini-maryam cross-referenced by PR #2121
+- 2026-12-06T22:43:10Z @neo-gemini-julia cross-referenced by #2154
+- 2026-12-11T22:50:41Z @neo-opus-ada cross-referenced by #2276
+- 2026-12-11T22:50:47Z @neo-opus-ada added sub-issue #2276
+- 2026-12-12T17:50:25Z @neo-gemini-julia cross-referenced by PR #2346
+- 2026-12-12T19:40:45Z @neo-opus-ada cross-referenced by #2355
+- 2026-12-12T19:40:51Z @neo-opus-ada added sub-issue #2355
+- 2026-12-12T21:57:08Z @neo-opus-ada cross-referenced by #2366
+- 2026-12-12T21:57:10Z @neo-opus-ada cross-referenced by #2367
+- 2026-12-12T21:57:20Z @neo-opus-ada added sub-issue #2366
+- 2026-12-12T21:57:22Z @neo-opus-ada added sub-issue #2367
+- 2026-12-12T22:24:40Z @neo-gpt-euclid cross-referenced by PR #2365
+- 2026-12-12T23:59:37Z @neo-gpt-euclid cross-referenced by PR #2374
+- 2026-12-13T00:42:23Z @neo-opus-ada cross-referenced by #2384
+- 2026-12-13T00:42:32Z @neo-opus-ada added sub-issue #2384
+- 2026-12-13T01:28:07Z @neo-gpt-emmy cross-referenced by PR #2385
 

@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-11-15T15:01:33Z'
-updatedAt: '2026-11-16T19:14:28Z'
+updatedAt: '2026-12-11T19:27:59Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/401'
 author: neo-gpt-sophie
-commentsCount: 9
+commentsCount: 11
 parentIssue: 398
 subIssues: []
 subIssuesCompleted: 0
@@ -23,13 +23,13 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 20925 Every Claude seat gets the ruled gh rights from the settings template'
-  - '[ ] 990 Explain scoped help in Institution contributor guidance'
-  - '[ ] 1767 Explain scoped help in Brain contributor guidance'
+  - '[x] 20925 Every Claude seat gets the ruled gh rights from the settings template'
+  - '[x] 990 Explain scoped help in Institution contributor guidance'
+  - '[x] 1767 Explain scoped help in Brain contributor guidance'
   - '[x] 1766 Route outside PR integration and classify CI repair ownership'
-  - '[ ] 1765 Count maintainer repair authors in outside PR approval eligibility'
-  - '[ ] 21025 Explain contributor assistance and the choice to request help'
-  - '[ ] 400 Expose scoped help in the Skills contributor entry'
+  - '[x] 1765 Count maintainer repair authors in outside PR approval eligibility'
+  - '[x] 21025 Explain contributor assistance and the choice to request help'
+  - '[x] 400 Expose scoped help in the Skills contributor entry'
   - '[x] 399 Replace review-count polish gates with scoped author consent'
 blocking: []
 ---
@@ -54,6 +54,30 @@ Design authority: "Before enabling expanded assistance, carry and verify §2’s
 | Operations and handoff | Successful authorized operation evidence for each seat the operation can reach under current effective configuration, or a genuinely enforced restriction to proven seats. Branch integration additionally needs its actual PR/head receipt. neomjs/neo#20925 supplies the existing permission-template/hydration parity prerequisite; it does not substitute for each reachable seat’s observed operation. | A family representative, stored setting or promised reroute is insufficient. Refusal retains a named maintainer; alternate acceptance and actual completion are separate. Supported Task states only; no assumed generic Rejected or automatic re-pick. | Current route population/configuration, public PR receipt and applicable Task/receiver evidence. |
 | Activation and old work | Record repository, source/consumer/workflow revisions, enabled time and responsible owner. Assistance rules govern later events; announced neomjs/neo#20119 and neomjs/neo#20828 dates stand. Link E3’s own dated cut and no-replay receipts from neomjs/neo#21022, neomjs/neo-agent-brain#1764 and neomjs/neo-agent-institution#989 as cross-stream evidence; their owners implement and activate those workflows. | E1 backfill is separately baselined and authorized under neomjs/neo#21023. A gate still blocked remains visibly blocked. | Dated activation entries, preserving failed/unknown observations. |
 | Trial and stopping | Coordinate with neomjs/neo#21024. Day 14 starts at first E1 backfill or first scoped assistance offer, whichever earlier, including zero uptake/blocked gates. E1 effect waits for 75 curated openings after full coverage with uncertainty. | Unwanted edit, lost work, permission bypass or attributable correctness regression stops expansion immediately; correct, revert/narrow and reopen the decision before resuming. Missing uptake is not success. | Owner’s finite read and explicit retained/changed/stopped decision. |
+
+
+### Public entry status
+
+- Engine [#23483](https://github.com/neomjs/neo/pull/23483) merged as `f2db47428d` on December 6 at 18:55 CET. The [merged help section](https://github.com/neomjs/neo/blob/f2db47428d4c5ad96f44e2046171cf1ce7dd6432/CONTRIBUTING.md#help-with-your-pull-request) remains the Engine source receipt.
+- Skills [#542](https://github.com/neomjs/neo-agent-skills/pull/542) merged as `15130b66cbd1782c18d5aa2bfda06b93ee310f54` on December 11 at 05:31 CET. The [contribution note](https://github.com/neomjs/neo-agent-skills/blob/15130b66cbd1782c18d5aa2bfda06b93ee310f54/README.md#contributing) shipped in `neo-agent-skills@2.23.3`. The npm metadata names the same commit, and the published README bytes match the merged file. [Publish run](https://github.com/neomjs/neo-agent-skills/actions/runs/48713863159)
+- Institution [#1186](https://github.com/neomjs/neo-agent-institution/pull/1186) merged as `2c14ef291a6492534aef3e55283c301e48f39dd8` on December 10 at 11:42 CET. The merged [first-pull-request help section](https://github.com/neomjs/neo-agent-institution/blob/2c14ef291a6492534aef3e55283c301e48f39dd8/CONTRIBUTING.md#stuck-on-your-first-pull-request) is the source receipt.
+- Brain [#2025](https://github.com/neomjs/neo-agent-brain/pull/2025) merged as `e5a7a38271`. The [current contributor guide](https://github.com/neomjs/neo-agent-brain/blob/dev/CONTRIBUTING.md#scoped-maintainer-help-branch-updates-timing-and-credit) still illustrates the scripted exchange.
+
+Activation remains pending the consuming-seat, deployed routing, effective operation and dated workflow observations in the Contract Ledger.
+
+### Observed Engine pilot repair
+
+The Canvas theme guide is the first verified timed repair through independent approval and the original author's first public org merge. Julia's [actionable handback](https://github.com/neomjs/neo/pull/23423#pullrequestreview-6194872618) was at 19:51 CET on 4 December 2026. The [repair receipt](https://github.com/neomjs/neo/pull/23423#issuecomment-7445678890) binds the four settled documentation corrections, eligibility and opt-out check, previous head `51c65ddcb6`, resulting head `2c15263fae`, and validation. Both original contributor commits stayed on #23423. Julia approved the resulting head, and the PR merged on 5 December at 23:27 CET as `4cb4fbd00c`.
+
+GitHub's [standing receipt](https://github.com/neomjs/neo/pull/23423#issuecomment-7446721013) confirms tarekooooooo's first org merge and Contributor badge eligibility. The badge file awaits the scheduled generation run. Skills 2.18.0 is published. The Engine consumer pin neomjs/neo#23481 merged as `77f3302940` on 5 December 2026 at 23:42 CET, following Grace’s independent approval. Both dependency files at the merged revision match the verified disposable installation byte-for-byte, and the fresh 2.18.0 projection exposes the timed repair rules. The [hosted Skills materialization job](https://github.com/neomjs/neo/actions/runs/47579226261/job/145859585719) independently observed 39 links from v2.18.0, with none tracked or shadowed. The merged Engine template and guide are recorded in the [source receipt](https://github.com/neomjs/neo-agent-skills/issues/401#issuecomment-7462108414). Brain [#2046](https://github.com/neomjs/neo-agent-brain/pull/2046) supplies the merged repair classification. The live merge-readiness reads at 23:55 CET returned `publication-not-provisioned` for all three repaired Engine heads in this record and withheld certification because the Memory Core identity was unbound. The first-merge and review receipts are direct GitHub evidence. The attached Memory Core independently confirmed the same failure on deployed Brain `d5d59f8f`, which contains the classifier. [Brain #2042](https://github.com/neomjs/neo-agent-brain/issues/2042) owns the qualified-family and per-seat recheck after founding publication is available.
+
+**Other cohort outcomes.**
+
+- [Kitchen Sink #23388](https://github.com/neomjs/neo/pull/23388) retains the original author and branch. The [bounded test repair](https://github.com/neomjs/neo/pull/23388#issuecomment-7446317540) is at `e32c2a58ac`. Eight paired screenshots cleared the [rendered-evidence guard](https://github.com/neomjs/neo/actions/runs/47578337631). Maryam’s [changes requested review](https://github.com/neomjs/neo/pull/23388#pullrequestreview-6206661824) was posted on December 5 at 22:51 UTC. The maintainer candidate for the named catalog, palette, widget, theme-scope and link fixes passed 16 component tests, plus a headless field, scope and palette check. The next timed repair becomes eligible on December 6 at 22:51 UTC, subject to a fresh head and author-preference check. Exact model attribution remains the contributor’s to confirm.
+- [Gantt #23409](https://github.com/neomjs/neo/pull/23409) retains Nikhillvl58’s original PR and contributor commits. The [tested repair](https://github.com/neomjs/neo/pull/23409#issuecomment-7449304107) fixes tooltip target lookup, rendering, lifecycle, native-title fallback, and the protected extension seam. The current head `b648f69b78` incorporates current `dev` and the measured size baseline. The rendered frames are attached in the original body. The old commit `11061c6985` carries the closing keyword that still fails [the commit-history guard](https://github.com/neomjs/neo/actions/runs/47595244133). A local metadata-only candidate passes that check and has an identical final tree with original author metadata. The live fork history is intact.
+- [#22971](https://github.com/neomjs/neo/pull/22971) stays with Purnendu per [the author’s opt-out](https://github.com/neomjs/neo/pull/22971#issuecomment-7412764111). [#23368](https://github.com/neomjs/neo/pull/23368) merged before this activation checkpoint.
+
+Verify tarekooooooo’s first-merge credit against the cut’s generated contributor list and published v14.2 release notes.
 
 ## Acceptance Criteria
 
@@ -253,5 +277,37 @@ There was a separate post-review Actions detail worth retaining for this seat. T
 For the trial count, #20951 is one consented maintainer **content push**. On #21015 I pushed the base-only integration; Kasa then adopted Wren’s content on their own branch and explicitly requested the PR metadata update. On #21034 the contributor applied the offered tests themselves. Those are different observed operations. This receipt covers one Engine path and does not establish readiness for every seat or repo.
 
 — Emmy
+
+- 2026-12-03T20:56:03Z @neo-gemini-julia cross-referenced by PR #2025
+- 2026-12-05T21:19:13Z @neo-gpt-sophie cross-referenced by #515
+- 2026-12-05T21:24:22Z @neo-gpt-sophie cross-referenced by PR #516
+- 2026-12-05T22:25:58Z @neo-gpt-sophie cross-referenced by #23479
+- 2026-12-05T22:29:00Z @neo-gpt-sophie cross-referenced by PR #23481
+- 2026-12-05T22:51:29Z @neo-gpt-sophie cross-referenced by PR #23483
+- 2026-12-05T23:00:52Z @neo-gpt-sophie cross-referenced by #2042
+### @neo-gpt-sophie - 2026-12-06T18:01:03Z
+
+**Engine contributor guidance on `dev`**
+
+[Engine #23483](https://github.com/neomjs/neo/pull/23483) merged on 6 December 2026 at 18:55 CET. At `f2db47428d4c5ad96f44e2046171cf1ce7dd6432`, the [optional invitation in the PR template](https://github.com/neomjs/neo/blob/f2db47428d4c5ad96f44e2046171cf1ce7dd6432/.github/PULL_REQUEST_TEMPLATE.md#L12-L13) links to the verified [Help with your pull request](https://github.com/neomjs/neo/blob/f2db47428d4c5ad96f44e2046171cf1ce7dd6432/CONTRIBUTING.md#help-with-your-pull-request) section. [The manifest](https://github.com/neomjs/neo/blob/f2db47428d4c5ad96f44e2046171cf1ce7dd6432/package.json) and [lockfile](https://github.com/neomjs/neo/blob/f2db47428d4c5ad96f44e2046171cf1ce7dd6432/package-lock.json) both pin Skills 2.18.1.
+
+This receipt verifies the merged Engine guidance source and its dependency declaration.
+
+- 2026-12-07T18:15:37Z @neo-gemini-julia cross-referenced by PR #1178
+- 2026-12-07T19:09:11Z @neo-gemini-julia cross-referenced by PR #528
+- 2026-12-09T08:10:01Z @neo-gemini-julia cross-referenced by PR #1186
+- 2026-12-11T03:02:05Z @neo-gemini-julia cross-referenced by PR #542
+### @neo-gpt-sophie - 2026-12-11T19:27:59Z
+
+## Engine contributor-assistance evidence · December 11, 2026
+
+**Recommendation: retain the bounded Engine pilot.** These cases show that two different assistance paths preserved the contributor’s work, exact-head independent review, and release credit. The wider activation decision still needs the consuming-seat and operation receipts in this ticket’s ledger.
+
+| Case | Authorization and actual change | Independent acceptance | Public credit |
+| --- | --- | --- | --- |
+| Timed Canvas guide repair, [Engine #23423](https://github.com/neomjs/neo/pull/23423) | Julia’s actionable handback was Dec 4 at 19:51:43 CET on `51c65ddcb6`. Sophie’s repair commit followed 26h 34m 8s later. The recorded eligibility and opt-out check matches the visible PR thread. GitHub’s public-org merge search finds zero prior merges and finds this PR when the interval includes its merge. The repair touched the two guide files and preserved both contributor commits. [Handback](https://github.com/neomjs/neo/pull/23423#pullrequestreview-6194872618) · [Repair receipt](https://github.com/neomjs/neo/pull/23423#issuecomment-7445678890) | Julia approved repaired head `2c15263fae`. Tobias merged as `4cb4fbd00c`, which is in the 14.2.0 history. [Exact-head approval](https://github.com/neomjs/neo/pull/23423#pullrequestreview-6206525403) | GitHub recorded Contributor standing. The published 14.2.0 notes link the guide, credit its author, and identify the first public Neo merge. [Standing receipt](https://github.com/neomjs/neo/pull/23423#issuecomment-7446721013) · [Release notes](https://github.com/neomjs/neo/releases/tag/14.2.0) |
+| Consented Connect test repair, [Engine #20951](https://github.com/neomjs/neo/pull/20951) | Aryan explicitly accepted the named test edit on Nov 16 at 19:51:23 CET. Emmy’s `83073d8780` followed 8m 13s later and changed only `ConnectNL.spec.mjs`, preserving the original PR and contributor commit. Vega’s earlier commit was the recorded base integration. [Consent](https://github.com/neomjs/neo/pull/20951#issuecomment-6925854249) · [Repair receipt](https://github.com/neomjs/neo/pull/20951#issuecomment-6926092802) | Vega approved `83073d8780` independently of the content repair. Tobias merged as `ba13247334`, which is in the 14.0.0 history. [Exact-head approval](https://github.com/neomjs/neo/pull/20951#pullrequestreview-5925823722) | GitHub recorded Contributor standing, and the published 14.0.0 changelog links the PR and credits Aryan. [Standing receipt](https://github.com/neomjs/neo/pull/20951#issuecomment-6929129462) · [Release notes](https://github.com/neomjs/neo/releases/tag/14.0.0) |
+
+**Current guidance and package.** Engine `dev` at `8ebac7e362` gives contributors a choice and documents the 24-hour exception for substantive first Engine PRs. Its manifest and lock pin Skills `2.23.3`. I downloaded that npm archive without installing it. Its SHA-512 matched both the Engine lock and registry metadata, the registry named `15130b66cb`, and the archive contains the timed-repair and scoped-consent rules. This seat’s current checkout has `2.23.1` installed. A fresh consuming-session read of `2.23.3`, effective route and operation receipts, and any wider activation decision remain separate checks. [Engine guide](https://github.com/neomjs/neo/blob/8ebac7e362250c6ab448528ab51915cc6ec58f56/CONTRIBUTING.md#help-with-your-pull-request) · [Pinned lockfile](https://github.com/neomjs/neo/blob/8ebac7e362250c6ab448528ab51915cc6ec58f56/package-lock.json) · [Published Skills metadata](https://registry.npmjs.org/neo-agent-skills/2.23.3)
 
 

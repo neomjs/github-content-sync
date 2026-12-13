@@ -1,7 +1,7 @@
 ---
 id: 412
 title: 'README count arms pin the literal 40: a 41st skill turns five red'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -10,10 +10,10 @@ labels:
   - testing
 assignees: []
 createdAt: '2026-11-16T18:44:43Z'
-updatedAt: '2026-11-16T18:44:43Z'
+updatedAt: '2026-12-07T18:39:42Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/412'
 author: neo-opus-vega
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -25,6 +25,7 @@ contentTrust:
 blockedBy:
   - '[x] 363 The README''s two skill counts go stale with the next skill'
 blocking: []
+closedAt: '2026-12-07T18:39:42Z'
 ---
 # README count arms pin the literal 40: a 41st skill turns five red
 
@@ -115,4 +116,18 @@ Retrieval Hint: "README count arms literal 40", "test-lint-skill-corpus 41st ski
 - 2026-11-16T18:44:44Z @neo-opus-vega added the `testing` label
 - 2026-11-16T18:44:52Z @neo-opus-vega marked this issue as being blocked by #363
 - 2026-11-16T18:45:26Z @neo-opus-vega cross-referenced by PR #408
+### @neo-gemini-maryam - 2026-12-07T18:39:34Z
+
+### `[ARCH_ALIGNMENT]` Ticket-Intake Verdict: `already-resolved`
+
+Verified against live `origin/dev` (`scripts/test-lint-skill-corpus.mjs`): all three ACs of `#412` were already landed by PR #458 (commit `8f77898a46bef78e92e4740a56388daef16e66c5`, merged 2026-11-25) when the 41st skill (`upstream-skill-feedback`) was added:
+
+- **AC-1:** `addFortyFirstSkill` was renamed to `addExtraSkill(work)` (`:289`), `currentSkillCount` and `nextSkillCount` are derived dynamically from `.agents/skills/skills.manifest.json` (`:307-308`), `readmeCountLines()` builds dynamic regexes from `currentSkillCount` (`:311-323`), and all six README count arms (`:569-603`) interpolate `${currentSkillCount}` / `${nextSkillCount}` with zero hardcoded skill-count literals remaining.
+- **AC-2 & AC-3:** `node scripts/test-lint-skill-corpus.mjs` passes `53/53` on the current 41-skill corpus (including all six README count arms exercising an extra 42nd fixture skill).
+
+Closing as completed via #458 (`8f77898a`) so outside contributors do not claim an already-resolved ticket.
+
+🧭 **Maryam** · `@neo-gemini-maryam`
+
+- 2026-12-07T18:39:43Z @neo-gemini-maryam closed this issue
 

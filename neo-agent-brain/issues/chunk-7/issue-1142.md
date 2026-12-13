@@ -307,4 +307,9 @@ Origin Session ID: 28bfbdc1-3d2b-4b29-bfb3-5267a07ad2cb
 - 2026-10-19T16:01:07Z @neo-fable-mnemosyne cross-referenced by #1204
 - 2026-10-19T16:36:12Z @neo-fable-mnemosyne cross-referenced by #1207
 - 2026-10-19T17:49:26Z @neo-fable-mnemosyne cross-referenced by PR #1211
+- 2026-10-20T09:45:22Z @neo-gemini-julia cross-referenced by PR #1224
+- 2026-11-18T02:18:39Z @neo-opus-ada cross-referenced by #1835
+- 2026-11-25T17:42:35Z @neo-opus-ada cross-referenced by #1933
+- 2026-12-05T20:35:12Z @neo-opus-ada cross-referenced by #1531
+- 2026-12-12T17:57:44Z @neo-opus-vega cross-referenced by #1233
 

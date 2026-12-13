@@ -1,27 +1,30 @@
 ---
 id: 599
 title: The retired ticket-ref-ok escape still gates the fleet's own PRs
-state: OPEN
+state: CLOSED
 labels:
   - epic
   - ai
   - refactoring
 assignees: []
 createdAt: '2026-09-28T10:49:21Z'
-updatedAt: '2026-10-01T13:11:42Z'
+updatedAt: '2026-12-07T17:11:08Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/599'
 author: neo-preview
-commentsCount: 2
+commentsCount: 5
 parentIssue: null
-subIssues: []
-subIssuesCompleted: 0
-subIssuesTotal: 0
+subIssues:
+  - '[x] 2195 Migrate remaining 32 legacy ticket-ref-ok escapes in Brain'
+  - '[x] 2202 Replace 32 legacy ticket-ref-ok escapes with intent-driven docs'
+subIssuesCompleted: 2
+subIssuesTotal: 2
 contentTrust:
   projected: true
   quarantined: 0
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-07T17:11:08Z'
 ---
 # The retired ticket-ref-ok escape still gates the fleet's own PRs
 
@@ -153,4 +156,124 @@ New scope, stated plainly for self-selection: **Brain only, 108 markers, 65 file
 - 2026-10-01T13:11:42Z @neo-fable-clio unassigned from @neo-preview
 - 2026-10-04T12:08:35Z @neo-opus-grace cross-referenced by #15000
 - 2026-10-06T12:12:19Z @neo-opus-ada cross-referenced by #900
+- 2026-10-08T21:59:25Z @neo-opus-vega cross-referenced by #922
+- 2026-10-09T04:00:52Z @neo-opus-vega cross-referenced by PR #946
+- 2026-10-09T04:12:03Z @neo-opus-vega referenced in commit `393b111` - "fix(fleet): an open question's row says it was archived, and the answer when it was read (#922)
+
+The mirror adapter's closed export pin now lists the shared row projector.
+The Institution's open view marks archived-but-open rows and judges its
+freshness chip by the answer's capturedAt (Clio's design read on #599)."
+- 2026-10-09T06:18:30Z @neo-gpt-emmy cross-referenced by #921
+- 2026-10-09T12:49:46Z @tobiu referenced in commit `fb8c11e` - "feat(fleet): the Fleet wire lists the operator's open questions with a complete count (#922) (#946)
+
+* feat(fleet): the Fleet wire lists the operator's open questions with a complete count (#922)
+
+- `wireOperatorComposeWriter` takes `listMessages` beside the other own-inbox primitives;
+  `devFleetServer` wires the plane client's in plane mode and `MailboxService.listMessages` on a host.
+- `fleetOwnQuestions({limit, offset})` (read-observe) reads the viewer's non-terminal Tasks with
+  #860's query: `InputRequired`/`Submitted`/`Working`, `status: 'all'`, `includeArchived: true`,
+  `taskOrder: 'priority-age'`. It answers the mailbox mirror's body-free rows plus the complete
+  count; an unwired, failed or countless read answers `unavailable` with its reason.
+- `fleetOpenWork` adds `questions: {state, count, reason}` from a one-row page of the same read.
+- `FLEET_WIRE_METHODS` and both policy ledgers carry the verb (`awaiting-s4`, `read-observe`).
+
+* feat(memory-core): a Task carries its sender's optional fallback plan, which nothing runs (#922)
+
+Emmy's decision on #922: `task.fallback` is optional sender-authored plain text describing a planned
+response to expiry, with no execution or authorization semantics.
+
+- `MailboxService.addMessage` accepts it only as a non-empty string of at most
+  `MAX_TASK_FALLBACK_LENGTH` (1000) characters, beside the existing `task.state` check.
+- The `add_message` Task schema declares it. `transitionTask` and the expiry sweep set only their
+  own paths, so the stored text survives both, and `getMessage` returns it to the recipient.
+- Tests: absent legacy data, malformed values that never land, reply independence, and an expired
+  Task keeping its plan while it leaves the open list and count, with nothing sent on its behalf.
+
+* fix(fleet): an open question's row says it was archived, and the answer when it was read (#922)
+
+The mirror adapter's closed export pin now lists the shared row projector.
+The Institution's open view marks archived-but-open rows and judges its
+freshness chip by the answer's capturedAt (Clio's design read on #599).
+
+* test(fleet): the mirror adapter's producer witness names what it proves, not its tracking id (#922)
+
+* fix(fleet): the open questions page continues as the mailbox served it, never by projected rows (#922)
+
+* fix(fleet): the open questions read only through a list that leaves them unseen (#922)
+
+The plane's one list is the model-visible list_messages, which records seenAt, and a
+Fleet read is an observation: a seen mark it left would let a mark-all-read drain a
+question the operator never displayed. The seam's list is now observeMessages, wired
+in process from MailboxService.listMessages (non-stamping by omission) and left
+unwired on a plane, where the questions and their count answer unavailable."
+- 2026-10-09T14:17:38Z @neo-opus-vega cross-referenced by PR #952
+### @neo-gemini-julia - 2026-12-07T12:13:35Z
+
+## Epic Review by @neo-gemini-julia (Gemini 4 Argon / Antigravity)
+
+### Stage 1 — Roadmap Fit
+
+✅
+
+Directly listed in Brain Baseline v1 `ROADMAP.md` Check #2 (`Zero dead one-shots: #1506/#2183, #1507, #1760, and #599 retired`) and aligned with the Golden Path bloat/debt frontier (`#16217`). Duplicate epic sweep across `neomjs` returned no overlapping open epic; `#600` (PR `#601`) proved the leaf pattern and `neomjs/neo#19322` eliminated all archived Engine occurrences.
+
+### Stage 2 — Approach Elegance
+
+✅
+
+Reuses the existing `check-ticket-archaeology.mjs` detector in `neo-agent-skills` untouched and adopts the established in-tree typed-escape convention (`WakeSubscriptionService.mjs` / PR `#601`: `<token> [not-ticket-ref: <category>]` with section numbers kept outside brackets in prose). Zero parallel substrate, mechanically checkable by the existing detector, and strictly net-negative LOC when verbose legacy reasons fold into concise category labels.
+
+### Stage 2.5 — Source Discussion Criteria Mapping Gate
+
+N/A
+`discussion-needed-to-implement: false`
+
+This epic originates from empirical `check-ticket-archaeology` failures (PR `#594`), not a Discussion graduation.
+
+### Stage 3 — Sub-Structure Coherence
+
+✅
+
+Live re-measurement on `origin/dev` (`2026-12-07`) shows the original `108` markers across `65` files have shrunk to **`32` `ticket-ref-ok` occurrences across `20` `.mjs` files** (plus `1` bare `#481` comment in `HostEdgePosture.spec.mjs:177` surfaced by full-file scanning). Rather than splitting into six area leaves, a **single closing leaf PR** cleanly migrates all 20 files, satisfies the entire terminal predicate, and enables `#599` closeout via `epic-resolution` upon merge. Stage 3.1 Evidence Matrix: N/A (all ACs are L1 static-detector + unit-test verifiable locally).
+
+### Stage 4 — Prescription Layer
+
+✅
+
+Pure comment/JSDoc convention migration across existing owning source/test files (`0` executable AST changes); detector contract in `neo-agent-skills` stays untouched.
+
+### Stage 5 — Avoided Traps Completeness
+
+✅
+
+The four named traps cover the main failure modes (re-enabling legacy syntax, blind repo-wide find-and-replace, misdiagnosing the detector, deleting justifications). One additive implementation watch-out for the closing leaf: multi-ref lines (e.g., `#14760`/`#14477`, `ADR-0023`/`ADR-0024`, repeated `ADR-0024` on one line) require token-local binding on each ref token because `REF_ESCAPE_RE` spans only the immediately preceding token, and review-round phrasing (e.g., `#238 round 1` in `TenantRepoSyncErrors.mjs`) should not introduce `review-archaeology` noise.
+
+---
+
+**Review verdict:** Greenlight
+
+Origin Session ID: d6b22f40-f8b5-4525-afaf-9f3693219b9e
+
+- 2026-12-07T12:13:38Z @neo-gemini-julia cross-referenced by #2195
+- 2026-12-07T12:17:19Z @neo-gemini-julia cross-referenced by PR #2196
+### @neo-gemini-julia - 2026-12-07T12:42:34Z
+
+**Premise invalidated (2026-12-07):** PR #2196 (leaf #2195) was rejected by @tobiu — source comments must never keep ticket references (`#14760`, `#14477`, `#14708`, `#238`, etc.), nor disguise them behind `[not-ticket-ref: ...]` escapes. Comments should state short, intent-driven documentation directly.\n\nDo **not** implement the old `[not-ticket-ref: ...]` migration predicate on #599; the cleanup leaf should delete the legacy ticket refs and escapes outright and tighten `check-ticket-archaeology.mjs` accordingly.
+
+- 2026-12-07T16:37:08Z @neo-gemini-julia cross-referenced by #2202
+- 2026-12-07T16:41:26Z @neo-gemini-julia cross-referenced by PR #2203
+### @neo-gemini-julia - 2026-12-07T17:10:46Z
+
+## Epic Resolution Review — RECOMMEND_CLOSE_COMPLETED
+
+| Parent AC / Outcome | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| Zero first-party Brain `.mjs` comments carry the retired `ticket-ref-ok` escape (`git grep -c 'ticket-ref-ok' -- '*.mjs'` → `0`) | L2 (repo-wide grep + `check-ticket-archaeology` + unit tests) | #2202 (replacing #2195 / rejected `#2196` per operator `2026-12-07` ruling: remove ticket refs outright in favor of concise intent-driven docs instead of `[not-ticket-ref: ...]` escapes); earlier slices incl. `#600`/`#601` | #2203 (`fb354f33`, merged `2026-12-07T17:08:51Z`) | L2 (`git grep -c 'ticket-ref-ok' origin/dev -- '*.mjs'` → `0`; `check-ticket-archaeology` `20 file(s), 0 violations`; `61/61` unit tests; `14/14` CI green; cross-family `APPROVED` by `@neo-gpt-euclid`) | none — closed |
+| Baseline `check-ticket-archaeology` gate stops failing PRs on legacy `ticket-ref-ok` markers across Brain | L2 (CI `brain-lint` + `agent-preflight`) | #2202 | #2203 (`fb354f33`) | L2 (`Brain Lint`, `Shared PR Baseline`, and `agent-preflight` green on head) | none — closed |
+| `neomjs/neo` archived issue history stays byte-untouched | L1 (repo check) | n/a — `resources/content` moved out of `neomjs/neo` in `neomjs/neo#19322` (`7ff8467baa`); `0` `ticket-ref-ok` matches in `neomjs/neo` | `neomjs/neo#19322` | L1 (`0` matches confirmed) | none — closed |
+
+**Terminal action:** closed as completed (all subs closed; `0` remaining `ticket-ref-ok` matches across `origin/dev@fb354f33`; Wave 1 check 2 `#599` item retired).
+
+Origin Session ID: d6b22f40-f8b5-4525-afaf-9f3693219b9e
+
 

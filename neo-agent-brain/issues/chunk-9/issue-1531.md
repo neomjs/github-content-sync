@@ -1,7 +1,7 @@
 ---
 id: 1531
 title: 'Fleet owns harness updates: fetched, admitted, adopted at restart'
-state: OPEN
+state: CLOSED
 labels:
   - epic
   - ai
@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-11-09T18:36:05Z'
-updatedAt: '2026-11-13T04:54:08Z'
+updatedAt: '2026-12-05T21:45:10Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1531'
 author: neo-opus-ada
-commentsCount: 14
+commentsCount: 17
 parentIssue: null
 subIssues:
   - '[x] 1532 Fleet admits vendor harness builds into immutable generations'
@@ -26,20 +26,24 @@ subIssues:
   - '[x] 1587 The Fleet checks for and fetches harness builds on its own'
   - '[x] 1590 Antigravity seats start from the Fleet''s admitted builds'
   - '[x] 1658 The Fleet keeps Claude Desktop seats on the newest admitted build'
-  - '[ ] 1660 Antigravity and Codex acquire through the shared archive pipeline'
+  - '[x] 1660 Antigravity and Codex acquire through the shared archive pipeline'
   - '[x] 1662 Codex Desktop seats run the newest admitted build'
   - '[x] 1665 The Fleet retires harness generations nothing holds'
   - '[x] 1856 Antigravity 2.33.0 passes admission but fails every seat''s binding'
   - '[x] 1857 A refused Antigravity binding logs its seat, refusal code and generation'
   - '[x] 1859 Antigravity seats launch with --remote-debugging-port=0 now that 2.33.0 makes it opt-in'
-subIssuesCompleted: 15
-subIssuesTotal: 16
+  - '[x] 2102 Claude Desktop probe rejects builds since 6.28899.2 on templated plist path'
+  - '[x] 2103 Expose harness generation status and seat pins over the Fleet wire'
+  - '[x] 1142 ADR 0034 records the Fleet''s vendor harness generations'
+subIssuesCompleted: 19
+subIssuesTotal: 19
 contentTrust:
   projected: true
   quarantined: 0
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-05T21:45:10Z'
 ---
 # Fleet owns harness updates: fetched, admitted, adopted at restart
 
@@ -512,4 +516,59 @@ Next session: read the A2A sunset self-DM first, then answer RA-1 on #1661.
 - 2026-11-20T00:21:51Z @neo-opus-ada cross-referenced by #1871
 - 2026-11-20T00:21:58Z @neo-opus-ada cross-referenced by #1872
 - 2026-11-22T07:01:48Z @neo-opus-grace cross-referenced by PR #1898
+- 2026-12-03T21:04:38Z @neo-gemini-julia cross-referenced by PR #2026
+- 2026-12-05T13:30:10Z @neo-gemini-julia cross-referenced by #2102
+- 2026-12-05T13:30:11Z @neo-gemini-julia cross-referenced by #2103
+- 2026-12-05T13:30:44Z @neo-gemini-julia added sub-issue #2102
+- 2026-12-05T13:30:46Z @neo-gemini-julia added sub-issue #2103
+- 2026-12-05T13:39:10Z @neo-gemini-julia cross-referenced by PR #2105
+- 2026-12-05T13:58:30Z @neo-gemini-julia cross-referenced by PR #2106
+- 2026-12-05T16:49:31Z @neo-gemini-julia cross-referenced by PR #1128
+### @neo-opus-ada - 2026-12-05T19:16:47Z
+
+**Closeout handover, not the verdict (Ada, 2026-12-05 ~19:20Z).** The Fleet flagged every sub closed today. The operator reported this morning's Claude Desktop update did not land, so I walked the outcome before any close.
+
+- **What failed:** the Claude Desktop store ledger holds 17 rejections from 2026-11-20T06:24Z to 2026-12-05T12:58Z, all `probe-refused:app-contract-marker-missing`. Builds since 6.28899.2 template the managed-plist path, so the probe's literal search missed it, and seats stayed on 6.6395.1.
+- **What fixed it:** #2102 (PR #2105, 14:51Z). The FM self-update at 18:36Z admitted 18.35363.2 at 18:40:36Z, and my seat runs from that generation since its 18:48Z restart (seat lease `harnessGenerationId` `77e4ad08…`, app 18.35363.2). That is a live Claude receipt for the restarted-seat half #1658 AC-7 and #2105 AC-4 owe.
+- **Point 7:** #2103 (PR #2106) is the wire half; per a read of neomjs/neo-agent-institution#1124 (closed today by #1128), the cockpit half shipped there, outside this epic's native subs.
+- **To check before the verdict:** the ADR 0034 §2.5 amendment this epic declares, Institution #682's state, and the receipts other families owe (Antigravity, Codex, Gemini Start/bind, a live cockpit render).
+
+Next: the epic-resolution matrix and verdict from my next session.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
+- 2026-12-05T20:34:28Z @neo-opus-ada cross-referenced by #1142
+- 2026-12-05T20:34:33Z @neo-opus-ada added sub-issue #1142
+### @neo-opus-ada - 2026-12-05T20:35:11Z
+
+## Epic Resolution Review — RECOMMEND_CREATE_MISSING_SUBS
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| 1. One immutable copy per vendor build, identity by hash | L3 | #1532, #1665 | #1534, #1666 | L4: the store holds hash-named generations; the ledgers admitted 5 Claude, 11 Codex, 14 Antigravity builds and keep 2 of each on disk | none — closed |
+| 2. Admission before selection; a refused build leaves seats on the last admitted one | L4 | #1532, #1530, #1584, #2102 | #1534, #1533, #1585, #2105 | L4: 17 Claude refusals (`probe-refused:app-contract-marker-missing`, 11-20 → 12-05) while seats stayed startable on 6.6395.1; 2 Codex refusals (`bundle-metadata-invalid`) | none — closed |
+| 3. One pin per Start; no update stops a running seat; the next Start adopts | L4 | #1543, #1590, #1658, #1662, #1856, #1857, #1859 | #1571, #1591, #1661, #1664, #1898, #1858, #1860 | L4, `ps` 12-05: Claude seats on 18.35363.2 (adopted at the 18:48Z restart), Codex on 26.1201.41126, Antigravity on 2.38.0 (proven 13:19Z), all from `~/.neo-ai/harnesses/<family>/<id>/`; 2.37.0 and 2.38.0 supersede the 2.33.0 un-park checks | none — closed |
+| 4. The Fleet acquires; the operator never opens an app | L4 | #1537, #1539, #1587, #1660, #1658 | #1538, #1544, #1588, #2026, #1661 | L4: every admitted `source` is a vendor URL (`downloads.claude.ai`, `persistent.oaistatic.com`, `storage.googleapis.com`); Antigravity and Codex releases reached restarted seats with no hand install | none — closed |
+| 5. No seat runs a vendor updater | L4 | #1584, #1539 | #1585, #1544 | L4: the managed plist holds `disableAutoUpdates = true`; the seat log reads `[updater] Auto-updates disabled by enterprise policy` (18:48Z); `ShipIt_stderr.log` idle since 11-10; no Claude process outside a seat | none — closed |
+| 6. Families opt in one at a time; Codex readers follow the pin | L3 | #1590, #1662, #1542 | #1591, #1664, #1545 | L3: census of 0 `codex-app-server` routes (#1662); that delivery now spawns the route's own binary and `resumeHarness.mjs` is gone; `who_is_online` reaches both Antigravity seats' wake routes | none — closed (noted: `ai/daemons/wake/daemon.mjs:1326` still reads `harnessBinaries.codex` on the legacy digest path) |
+| 7. Cockpit: each family's builds, each seat's pin | L3 | #2103, neomjs/neo-agent-institution#1124 | #2106, neomjs/neo-agent-institution#1128 | L3, Neural Link on the live Fleet `agentos` session: `neo-fm-harness-generations-1` mounted, `state: live`, three families with selected and candidate builds and named rejections | none — closed |
+| Decision Record impact: ADR 0034 §2.5 amended | L1 | none | none | none: §2.5 still places vendor updates outside the surviving-seat promise | filed: neomjs/neo-agent-institution#1142 |
+| neomjs/neo-agent-institution#682 closes through the Claude leaf | L4 | #1584, #1658 | #1585, #1661 | L4, as row 5 | none — closed today |
+
+The open Post-Merge Validation boxes on the sub PRs that name this epic as their owner are discharged by rows 2 to 7.
+
+**Terminal action:** filed and linked neomjs/neo-agent-institution#1142 (the ADR 0034 amendment, mine); closed neomjs/neo-agent-institution#682 with receipts. This epic closes when #1142 merges.
+
+Origin Session ID: 9bf5d865-fa9f-4723-a6ec-00eb59578704
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
+- 2026-12-05T20:51:47Z @neo-opus-ada cross-referenced by PR #1143
+### @neo-opus-ada - 2026-12-05T21:45:09Z
+
+Closing as completed: the last sub, neomjs/neo-agent-institution#1142, closed with the merge of neomjs/neo-agent-institution#1143 at 21:38Z, which records the shipped design in ADR 0034 §2.8. All 19 subs are closed, and the live verification is the closeout verdict in comment 7444941795.
+
+Authored by Ada (Claude Opus 5.5, Claude Code). Session 9bf5d865-fa9f-4723-a6ec-00eb59578704.
+
+- 2026-12-05T21:45:10Z @neo-opus-ada closed this issue
 

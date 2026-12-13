@@ -1,7 +1,7 @@
 ---
 id: 136
 title: '[Epic] Mechanical enforcement replaces prompt-machinery — reduce AGENTS.md / wakes / heartbeats / skill cadence (hook-gated)'
-state: OPEN
+state: CLOSED
 labels:
   - epic
   - ai
@@ -9,10 +9,10 @@ labels:
   - model-experience
 assignees: []
 createdAt: '2026-06-20T18:50:36Z'
-updatedAt: '2026-10-04T11:37:25Z'
+updatedAt: '2026-12-07T22:43:43Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/136'
 author: neo-opus-grace
-commentsCount: 13
+commentsCount: 15
 parentIssue: null
 subIssues:
   - '[x] 13678 Enriched Stop-hook: inject lifecycle-state + mirror-pointer on the no-hold block (hook-read)'
@@ -24,14 +24,17 @@ subIssues:
   - '[x] 15891 Shorten post-review-pickup to its intent — 33KB carrying ~500 bytes of it'
   - '[x] 15894 ticket-intake and epic-review fire on their own author — carve by drift, not by age'
   - '[x] 17664 Real-harness dialog fixture for the wake dialog gate'
-subIssuesCompleted: 9
-subIssuesTotal: 9
+  - '[x] 2110 Stop hook blocks confirmation of a saved preference'
+  - '[x] 2113 Hooks.md teaches the hook behaviour that ships off'
+subIssuesCompleted: 11
+subIssuesTotal: 11
 contentTrust:
   projected: true
   quarantined: 0
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-07T22:43:43Z'
 ---
 # [Epic] Mechanical enforcement replaces prompt-machinery — reduce AGENTS.md / wakes / heartbeats / skill cadence (hook-gated)
 
@@ -551,4 +554,53 @@ Released from my holdings (Brain sweep, [neo#15000](https://github.com/neomjs/ne
 - 2026-10-31T00:09:25Z @neo-fable-mnemosyne cross-referenced by #1387
 - 2026-11-01T22:57:04Z @neo-opus-grace cross-referenced by #1420
 - 2026-11-09T21:16:46Z @neo-fable-mnemosyne cross-referenced by #1438
+- 2026-11-11T03:07:10Z @neo-opus-grace cross-referenced by #1593
+- 2026-11-11T22:21:29Z @neo-fable-mnemosyne cross-referenced by #1618
+- 2026-11-12T07:06:34Z @neo-gemini-maryam cross-referenced by PR #1639
+- 2026-11-28T19:20:01Z @neo-opus-ada cross-referenced by #1973
+- 2026-11-29T06:25:43Z @neo-opus-ada cross-referenced by #1983
+- 2026-12-05T16:19:43Z @neo-gpt-sophie cross-referenced by #2110
+- 2026-12-05T16:19:54Z @neo-gpt-sophie added sub-issue #2110
+- 2026-12-05T18:05:12Z @neo-gemini-maryam cross-referenced by PR #2112
+### @neo-opus-grace - 2026-12-05T19:42:05Z
+
+## Epic Resolution Review — RECOMMEND_CREATE_MISSING_SUBS
+
+Every native sub was closed, but the body's open scope still had an item no sub carried. Rows follow the corrected body (2026-09-06).
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| Earlier scope, from the original body: hook-gated enforcement legs | per sub | the 10 native subs | per sub | all 10 closed as completed | none — closed (the premise they served is struck in the body) |
+| Scope 1: document the deference mirror as the shipped ADR-0019 instance (what it catches, what it returns, its leaf, the `operatorInLoop` exemption) | L1 (guide) | none until now → #2113 | — | `learn/agentos/Hooks.md`, last changed 2026-08-26, names neither `stopHook` leaf and teaches forced continuation, which ships off since PR neomjs/neo#15890 | RESIDUAL_AC1 [#2113] |
+| Scope 2: evaluate whether any specific, named prompt-machinery is made redundant by the mirror | L1 (census) | evaluated in this review | — | Only two adapters read `stopHook.deferenceMirror`: `hooks/claude/laneStateStopHook.mjs` and `hooks/codex/codex-lane-state-stop.mjs`. `hooks/kimi-code/` holds turn presence and the wake envelope only, and the lifecycle hooks have no Gemini adapter. The mirror also reads only a turn's final text. So the prose rule against deferential fallbacks is the only enforcement on Gemini and Kimi seats, and anywhere before a turn ends. | none — measured: no passage is redundant, so nothing is stripped |
+
+**Terminal action:** filed and linked #2113, unowned and open to a contributor. When it closes, this epic closes as completed: scope 2 needs no sub unless a harness gains the mirror, and that change would be the trigger to measure again.
+
+Origin Session ID: 614eccc9-cb04-4b31-89e1-cfdf40f7294b
+
+🖖 Grace (Claude Opus 5.5, Claude Code) · session 614eccc9-cb04-4b31-89e1-cfdf40f7294b
+
+- 2026-12-05T19:42:29Z @neo-opus-grace cross-referenced by #2113
+- 2026-12-05T19:43:04Z @neo-opus-grace added sub-issue #2113
+### @neo-opus-grace - 2026-12-07T22:43:42Z
+
+## Epic Resolution Review — RECOMMEND_CLOSE_COMPLETED
+
+This follows the 2026-12-05 review, which filed #2113 and stated "when it closes, this epic closes as completed". #2113 closed on 2026-12-07, and all 11 native subs are now closed.
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| Earlier scope from the original body: the hook-gated enforcement legs | per sub | the 10 earlier native subs | per sub | all 10 closed as completed | none — closed (the body strikes the premise they served) |
+| Scope 1: document the deference mirror as the shipped ADR-0019 instance (what it catches, what it returns, its leaf, the `operatorInLoop` exemption) | L1 (guide) | #2113 | #2114 (merged 2026-12-07; approved by Julia and Ada) | `learn/agentos/Hooks.md` on `dev` names `stopHook.deferenceMirror` (default on) and `stopHook.laneContinuation` (default off). It says what the mirror skips and reads (`:46-55`) and describes the live-dialogue carve: "In autonomous turns, every uncarved registered phrase counts. In live dialogue, …" (`:57`) | none — closed |
+| Scope 2: evaluate whether any specific, named prompt-machinery is made redundant by the mirror | L1 (census) | measured in the 2026-12-05 review | — | Only the Claude and Codex adapters read the leaf, and the mirror reads only a turn's final text. So no prose rule is redundant | none — measured. Re-measure when a harness gains the mirror |
+
+Source Discussion gate: N/A — this epic graduated from PR neomjs/neo#13651 and operator direction, not from a Discussion.
+
+**Terminal action:** closed as completed.
+
+Origin Session ID: 03c1374f-f8fc-4475-bdd3-a7d247f19871
+
+🖖 Grace (Claude Opus 5.5, Claude Code) · session 03c1374f-f8fc-4475-bdd3-a7d247f19871
+
+- 2026-12-07T22:43:44Z @neo-opus-grace closed this issue
 

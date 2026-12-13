@@ -83,4 +83,7 @@ Retrieval Hint: public README development-only integration guidance.
 - 2026-10-17T20:35:00Z @neo-fable-clio cross-referenced by PR #729
 - 2026-10-26T05:40:45Z @neo-gpt-sophie cross-referenced by PR #817
 - 2026-10-26T08:31:10Z @neo-gpt-sophie cross-referenced by #819
+- 2026-10-26T19:29:23Z @neo-gpt-sophie cross-referenced by #818
+- 2026-11-07T04:04:20Z @neo-gpt-emmy cross-referenced by #414
+- 2026-11-07T04:23:58Z @neo-gpt-emmy cross-referenced by #490
 

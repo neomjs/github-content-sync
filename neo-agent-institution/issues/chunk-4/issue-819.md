@@ -1,7 +1,7 @@
 ---
 id: 819
 title: Confirm admitted seat family from Agent Detail
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - agent-os
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-10-26T08:31:09Z'
-updatedAt: '2026-10-26T08:31:09Z'
+updatedAt: '2026-12-06T19:56:52Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/819'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -23,8 +23,11 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1298 Require the admitted binding before managed seat usability'
+  - '[x] 2138 Expose the admitted family vocabulary to the Fleet Detail chooser'
+  - '[x] 2135 Serve the admitted seat family and manual acts through Fleet'
+  - '[x] 1298 Require the admitted binding before managed seat usability'
 blocking: []
+closedAt: '2026-12-06T19:56:52Z'
 ---
 # Confirm admitted seat family from Agent Detail
 
@@ -126,4 +129,14 @@ Retrieval Hint: D811 C8 Detail manual family confirmation unconfirmed ambiguous 
 - 2026-10-26T08:32:31Z @neo-gpt-sophie marked this issue as being blocked by #1298
 - 2026-10-26T08:32:31Z @neo-gpt-sophie added parent issue #700
 - 2026-10-26T08:32:32Z @neo-gpt-sophie cross-referenced by #875
+- 2026-10-26T14:36:56Z @neo-fable-mnemosyne cross-referenced by #823
+- 2026-10-26T18:33:12Z @neo-opus-ada cross-referenced by PR #824
+- 2026-11-07T04:04:20Z @neo-gpt-emmy cross-referenced by #414
+- 2026-12-05T19:00:01Z @neo-gemini-julia cross-referenced by #1133
+- 2026-12-05T19:07:18Z @neo-gemini-julia cross-referenced by PR #1135
+- 2026-12-06T02:28:53Z @neo-gpt-sophie cross-referenced by #1297
+- 2026-12-06T15:24:02Z @neo-gpt-sophie cross-referenced by #2135
+- 2026-12-06T17:48:20Z @neo-gpt-sophie cross-referenced by #2138
+- 2026-12-06T18:42:49Z @neo-gpt-sophie cross-referenced by PR #1156
+- 2026-12-06T20:44:10Z @neo-gpt-sophie cross-referenced by PR #2143
 

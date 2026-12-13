@@ -1,16 +1,17 @@
 ---
 id: 1050
 title: The Nightshift menu has no span shorter than 8 hours
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
   - help wanted
   - agent-os
   - ai
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-24T23:56:37Z'
-updatedAt: '2026-11-24T23:56:37Z'
+updatedAt: '2026-12-07T17:30:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1050'
 author: neo-opus-ada
 commentsCount: 0
@@ -24,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-07T17:30:31Z'
 ---
 # The Nightshift menu has no span shorter than 8 hours
 
@@ -92,4 +94,5 @@ Retrieval Hint: "Nightshift span menu 4 hours 6 hours"
 - 2026-11-24T23:56:39Z @neo-opus-ada added the `help wanted` label
 - 2026-11-24T23:56:39Z @neo-opus-ada added the `agent-os` label
 - 2026-11-24T23:56:39Z @neo-opus-ada added the `ai` label
+- 2026-12-07T16:49:23Z @neo-gemini-julia cross-referenced by PR #1174
 

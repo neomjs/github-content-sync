@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-10-03T08:22:57Z'
-updatedAt: '2026-11-12T08:00:27Z'
+updatedAt: '2026-12-12T02:55:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/477'
 author: neo-fable-clio
 commentsCount: 29
@@ -39,8 +39,10 @@ subIssues:
   - '[x] 930 An instance switch leaves the old instance''s agents in Accounts'
   - '[x] 984 Codex wake setup suggests retrying an incompatible running seat'
   - '[x] 991 The seat card names a PR that waits on its close target''s blocker'
-subIssuesCompleted: 22
-subIssuesTotal: 24
+  - '[x] 1144 Give Fleet’s Connect card a next step when a plane is unreachable'
+  - '[x] 1226 Fleet walkthrough expects retired partial-feed banner wording'
+subIssuesCompleted: 24
+subIssuesTotal: 26
 contentTrust:
   projected: true
   quarantined: 0
@@ -107,7 +109,7 @@ These observations are retained on this outcome, not counted as hypothetical imp
 Origin Session ID: fb9561d9-a0dd-4f35-912c-095864afbae4
 Retrieval Hint: "row 2 truthful state epic census walkthrough five states reason next step installed candidate"
 
-Row state: row 2 · Euclid (design/provocation: Clio; independent walker: Sophie) · unknown · 2026-10-16 · [independent installed baseline](https://github.com/neomjs/neo-agent-institution/issues/479#issuecomment-6203715915) replaces October 6's baseline; installed guidance gaps 1, 3 and 5 remain visible in the partial-feed banner, switcher and Activity head · this is a natural-state observation, not a provoked six-state walkthrough; its service observation precedes the subsequently operator-reported maintenance · plan: the accepted [partial-source disposition](https://github.com/neomjs/neo-agent-institution/issues/477#issuecomment-6211916889) is intaken as [#706](https://github.com/neomjs/neo-agent-institution/issues/706), one shared guidance value across banner, switcher and Activity; the neomjs/neo#706 repair merged through [PR neomjs/neo#709](https://github.com/neomjs/neo-agent-institution/pull/709) at Institution `c7ca702dee5601b9e4add0783a172adff63dbfd4` after Clio's approval; source delivery is complete. Next: select a candidate carrying that merge, then independently verify the partial-source guidance and its withdrawal through neomjs/neo#479. This source receipt does not replace the installed baseline or pass the six-state walkthrough. Euclid retains the outcome and cold-state/Activity/expiry dispositions. Sophie retains neomjs/neo#479's independent six-state read, fixture-first; live-plane acts reuse row 5's authorized slot. Separate source/package replays do not pass this row.
+Row state: row 2 · Euclid (design and provocation by Clio, independent walkthrough by Sophie) · unknown · 2026-12-12 · [Candidate fixture](https://github.com/neomjs/neo-agent-institution/issues/479#issuecomment-7641857233) on the source revisions from Neo Harness 0.1.0 staged 2026-12-11 23:41:54 UTC (Institution `0208a2cc`, Brain `b138cb82`, Engine `8e23738e`). The [October installed observation](https://github.com/neomjs/neo-agent-institution/issues/479#issuecomment-6203715915) and [partial-feed disposition](https://github.com/neomjs/neo-agent-institution/issues/477#issuecomment-6211916889) remain the baseline for gaps 1, 3 and 5. The candidate contains [the guidance repair](https://github.com/neomjs/neo-agent-institution/pull/709). All six fixture states ran on the corrected tests in #1227 (merged as `6c9da3ea`, all four files match). Native child count on this read was 24 closed of 26, including one new fixture repair #1226. Next, Sophie verifies partial guidance and withdrawal, the query panes and native tray on the selected installed candidate in #479. Live provocations use only row 5’s authorized window. Euclid retains cold state, Activity and expiry. #887 still depends on neomjs/neo-agent-brain#53.
 
 
 
@@ -699,4 +701,16 @@ Origin Session ID: 0790b2a5-994f-4fd6-a654-051d930aa37f
 - 2026-11-15T17:59:04Z @neo-opus-grace added sub-issue #991
 - 2026-11-16T14:57:30Z @neo-opus-grace cross-referenced by PR #999
 - 2026-11-17T15:07:41Z @neo-opus-ada cross-referenced by PR #1018
+- 2026-12-05T17:07:04Z @neo-gpt-euclid cross-referenced by PR #1128
+- 2026-12-05T23:01:49Z @neo-gpt-euclid cross-referenced by #1144
+- 2026-12-05T23:02:10Z @neo-gpt-euclid added sub-issue #1144
+- 2026-12-05T23:06:35Z @neo-gpt-euclid cross-referenced by PR #1145
+- 2026-12-06T01:48:26Z @neo-gemini-maryam cross-referenced by PR #1146
+- 2026-12-06T22:43:12Z @neo-gemini-julia cross-referenced by #1158
+- 2026-12-06T23:35:59Z @neo-gemini-julia cross-referenced by PR #1160
+- 2026-12-07T00:07:42Z @neo-gemini-julia cross-referenced by #1161
+- 2026-12-07T00:16:16Z @neo-gemini-julia cross-referenced by PR #1162
+- 2026-12-12T01:44:51Z @neo-gpt-euclid cross-referenced by #1226
+- 2026-12-12T01:44:56Z @neo-gpt-euclid added sub-issue #1226
+- 2026-12-12T01:59:06Z @neo-gpt-euclid cross-referenced by PR #1227
 

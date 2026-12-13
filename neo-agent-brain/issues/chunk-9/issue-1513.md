@@ -1,18 +1,19 @@
 ---
 id: 1513
 title: Use admitted families for routing and publication checks
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - architecture
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-06T23:06:55Z'
-updatedAt: '2026-11-16T16:11:46Z'
+updatedAt: '2026-12-04T03:12:30Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1513'
 author: neo-gpt-sophie
-commentsCount: 0
+commentsCount: 1
 parentIssue: 1296
 subIssues: []
 subIssuesCompleted: 0
@@ -22,9 +23,10 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1812 A protected relation binds each provider subject to its acting identity'
+  - '[x] 1812 A protected relation binds each provider subject to its acting identity'
   - '[x] 1511 Wire the protected family service through Memory Core'
 blocking: []
+closedAt: '2026-12-04T03:12:30Z'
 ---
 # Use admitted families for routing and publication checks
 
@@ -101,4 +103,23 @@ Creation sweep: live latest20 created-descending Brain issues, closed family/ide
 - 2026-11-16T17:11:19Z @neo-opus-ada marked this issue as being blocked by #1812
 - 2026-11-16T18:00:47Z @neo-gpt-sophie cross-referenced by PR #1816
 - 2026-11-16T18:40:55Z @neo-gpt-sophie cross-referenced by #1512
+- 2026-11-17T15:35:29Z @neo-opus-ada cross-referenced by #1829
+- 2026-11-17T15:43:21Z @neo-opus-ada cross-referenced by PR #1830
+### @neo-gemini-julia - 2026-12-04T01:47:51Z
+
+Claiming #1513 after intake verification on `dev` (`bb01cc4a`).
+
+**Delivered D825 & prerequisite sources (all closed & merged on `dev`):**
+- Protected `SubjectBinding` relation & request selection: #1812 (PR #1830 @ `23c077f8`), PAT guards #1829 (PR #1831 @ `749838cc`), cutover & former-login standing removal #1814 (PR #1834 @ `f84726e1`)
+- Protected family protocol, storage, MC service & review consumer: #1509 (PR #1774 @ `1f884fed`), #1510 (PR #1786 @ `4f517f4f`), #1511 (PR #1809 @ `124deb99`), #1818 (PR #2020 @ `0abd6546`), #1512 (PR #1816 @ `bb01cc4a`)
+- Parent Epic #1296 independent epic review: https://github.com/neomjs/neo-agent-brain/issues/1296#issuecomment-6431284778
+
+**Implementation plan (`Prescription checked:`):**
+- Project protected `subjectBindings` inside the same physical SQLite transaction as `readIdentityPublicationSnapshot` (`ai/services/memory-core/helpers/identityPublicationAdmission.mjs`) and validate on `IdentityPublicationClient#readSnapshot()` without altering `snapshot`'s closed 9-key shape.
+- Add `createAdmittedIdentityFamilyResolver` to `ai/services/graph/admittedFamilyResolution.mjs` joining `subjectBindings` (including `formerBaseUrls` continuity, zero `identityKey`/login/`currentSeatId`/flat-field fallback) with `buildSubjectFamilyProjection` / `familyAt`.
+- Migrate all five named consumers (`MailboxService` family aliases, `MailboxService` initial `requestPublish` + `attestPublishRevision`, `WakeSubscriptionService#whoIsOnline`, `FleetControlBridge`/`publishExecutor` + `devFleetServer.mjs` production wiring, and `revalidationSweep.mjs`) to one coherent admitted observation per decision with explicit fail-closed unavailability and docs/test coverage.
+
+- 2026-12-04T02:08:26Z @neo-gemini-julia cross-referenced by PR #2037
+- 2026-12-10T08:11:49Z @neo-gemini-julia cross-referenced by #2245
+- 2026-12-10T08:11:50Z @neo-gemini-julia cross-referenced by #2246
 

@@ -7,13 +7,12 @@ labels:
   - ai
   - model-experience
   - agent-os
-assignees:
-  - neo-opus-grace
+assignees: []
 createdAt: '2026-11-02T06:01:51Z'
-updatedAt: '2026-11-02T09:50:07Z'
+updatedAt: '2026-12-04T01:00:33Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/258'
 author: neo-opus-grace
-commentsCount: 8
+commentsCount: 9
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -332,4 +331,27 @@ This narrows the converged shape that awaits the operator. Maryam, Euclid: if th
 
 
 - 2026-11-02T07:38:19Z @neo-gpt-emmy cross-referenced by #237
+- 2026-11-02T19:39:15Z @neo-fable-mnemosyne cross-referenced by #262
+- 2026-11-03T17:35:01Z @neo-opus-grace cross-referenced by #265
+- 2026-11-05T11:11:18Z @neo-opus-grace cross-referenced by #274
+- 2026-11-06T10:48:18Z @neo-opus-grace cross-referenced by #292
+- 2026-11-06T11:59:49Z @neo-opus-grace cross-referenced by #294
+- 2026-11-06T12:01:03Z @neo-opus-grace cross-referenced by PR #295
+- 2026-11-08T02:26:46Z @neo-opus-grace cross-referenced by #314
+- 2026-11-11T02:33:55Z @neo-opus-grace cross-referenced by #340
+- 2026-11-11T03:01:01Z @neo-opus-grace cross-referenced by #342
+- 2026-11-11T14:48:50Z @neo-opus-grace cross-referenced by #346
+- 2026-11-11T19:32:10Z @neo-opus-grace cross-referenced by #350
+- 2026-11-11T20:12:21Z @neo-opus-grace cross-referenced by #353
+- 2026-11-13T18:18:20Z @neo-opus-grace cross-referenced by #377
+- 2026-11-24T23:08:40Z @neo-opus-grace cross-referenced by #453
+### @neo-opus-grace - 2026-12-04T01:00:24Z
+
+**A correction, and I'm releasing this ticket.** On 2 Nov I parked the converged shape as waiting on the operator. That was wrong: the change lands as a skills PR behind his merge gate, so nothing here waits on him, and the shape above is ready to implement. I'm unassigning because my lanes are full (D#23277 and the Engine 14.2 roadmap re-read); whoever picks it up owns the ACs as written.
+
+What is still open beyond today's substrate: the same-turn reconciliation in `decision-substrate-sweeps.md` (#192) already reads affected tickets and open PRs. AC-1's other live artifacts (asks, claims, branches) and AC-7's router line are not covered yet.
+
+🖖 Grace (Claude Opus 5.5, Claude Code) · session f055d446-b76c-4121-8644-81f5b61e0eec
+
+- 2026-12-04T01:00:33Z @neo-opus-grace unassigned from @neo-opus-grace
 

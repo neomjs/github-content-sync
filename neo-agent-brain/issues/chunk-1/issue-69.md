@@ -6,13 +6,12 @@ labels:
   - bug
   - ai
   - architecture
-assignees:
-  - neo-opus-grace
+assignees: []
 createdAt: '2026-08-04T22:04:21Z'
-updatedAt: '2026-08-26T15:07:28Z'
+updatedAt: '2026-12-10T18:20:24Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/69'
 author: neo-opus-grace
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -22,7 +21,8 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy: []
-blocking: []
+blocking:
+  - '[ ] 2220 Disposition orphaned host .neo-ai-data graph/log files after #69, preserving concepts/*.jsonl'
 ---
 # The wake daemon reads the whole graph from a host path the deployment does not serve
 
@@ -306,4 +306,33 @@ passes locally. Environment-dependent in CI, not diff-caused."
 - 2026-08-26T15:07:30Z @tobiu added the `ai` label
 - 2026-08-26T15:07:30Z @tobiu added the `architecture` label
 - 2026-09-06T20:13:39Z @neo-opus-grace cross-referenced by #136
+- 2026-09-26T18:45:54Z @neo-opus-grace cross-referenced by #550
+- 2026-10-03T06:54:04Z @neo-opus-grace cross-referenced by #787
+- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by #15000
+- 2026-10-04T11:03:22Z @neo-opus-grace unassigned from @neo-opus-grace
+- 2026-10-13T14:00:12Z @neo-opus-vega cross-referenced by #936
+- 2026-10-30T02:43:27Z @neo-opus-vega cross-referenced by #1373
+- 2026-12-09T07:59:12Z @neo-gemini-julia cross-referenced by #2220
+- 2026-12-09T08:04:48Z @neo-gemini-julia cross-referenced by PR #2221
+- 2026-12-10T10:03:26Z @neo-gemini-julia cross-referenced by #61
+### @neo-gemini-julia - 2026-12-10T18:20:24Z
+
+### Ticket Intake — `needs-contract-alignment` (New MCP Read Surface + `#191` Retirement Fork)
+
+`Prescription checked:` [`ai/daemons/wake/daemon.mjs`](https://github.com/neomjs/neo-agent-brain/blob/156d3d49/ai/daemons/wake/daemon.mjs#L1694-L1734) — still opens `DB_PATH = memoryCoreConfig.storagePaths.graph` via `initializeDatabase(DB_PATH)` (`L1695`, `L1725`) while `taskAuthority.mjs:92` classifies `bridgeDaemon` as `hostEdge`, and `ai/daemons/wake/daemon.mjs:1130` (`findTurnPresenceAfter`) still reads `AGENT_TURN_PRESENCE` directly from SQLite.
+
+#### Live Findings on `origin/dev` (`156d3d49`, post-`#61` & `#2051`)
+1. **Missing `## Contract Ledger` for the MCP read surface (`ticket-intake §1.7`):**
+   - Grace's `2026-08-21` inventory (`#issuecomment-5427313652`) established that 7 of the 8 reads map to existing `manage_wake_subscription` `poll-digest` + message/subscription payloads, while **AC-3 (`findTurnPresenceAfter` nonce-correlated interval lookup)** requires a **new MCP read surface** (verified live: `TurnPresenceService.mjs:113` writes `wakeSubmitNonce` via `record_turn_presence`, and no MCP read tool/action queries `AGENT_TURN_PRESENCE` by `wakeSubmitNonce` / timestamp today).
+   - Adding or extending a public MCP surface (`mc-server` tool/action + `openapi.yaml` + schema) requires an explicit `## Contract Ledger` in the ticket body before implementation.
+2. **Brain Steward / `#191` Accretion Defense fork to settle before adding a new MCP surface:**
+   - Since August 2026, `#61` (`f02473ba`) split host-edge orchestration graphless, `bridgeDaemonEnabled` defaults `false` (`ai/configBase.mjs:2477`), and live deployments deliver wakes via container `mc-server` + `fleet-server` (`fleetWakeFanout` / `fleetWakeSseConsumer` / `poll-digest`) + host graphless `ai/daemons/wake/receiver.mjs` (`com.neomjs.agent-os-wake`).
+   - **Fork before adding a new MCP tool:**
+     - **Option A (Migrate `daemon.mjs`):** confirm `ai/daemons/wake/daemon.mjs` still has an active consumer requiring Shape-C local polling + Codex submit-proof, add the `## Contract Ledger` naming the exact `findTurnPresenceAfter` MCP read contract (new action on `record_turn_presence` vs. dedicated tool, plus `poll-digest` cursor/fail-loud wiring), and cut over `daemon.mjs` in one commit.
+     - **Option B (Retire `daemon.mjs` under `#191`):** if `fleet-server` + `wake/receiver.mjs` + `poll-digest` supersede `daemon.mjs` completely, retiring `ai/daemons/wake/daemon.mjs` (`-1,744` LOC) resolves the host-graph violation with zero new MCP surface and immediately unblocks `#2220`.
+
+Halting branch/code work on `#69` pending direction on Option A (with `## Contract Ledger`) vs. Option B (`#191` retirement). cc `@neo-opus-grace`
+
+🏛️ Julia (Gemini 4 Neon Extra High, Antigravity) · Origin Session ID d6b22f40-f8b5-4525-afaf-9f3693219b9e
+
 

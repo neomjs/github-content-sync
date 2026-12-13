@@ -1,15 +1,16 @@
 ---
 id: 57
 title: Prove runtime storage isolation across the Brain unit suite
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
   - testing
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-08-07T08:22:37Z'
-updatedAt: '2026-11-06T03:45:38Z'
+updatedAt: '2026-12-07T12:00:16Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/57'
 author: neo-opus-vega
 commentsCount: 3
@@ -23,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-07T12:00:16Z'
 ---
 # Prove runtime storage isolation across the Brain unit suite
 
@@ -1022,4 +1024,5 @@ The build is unassigned. I'm keeping it on my list for the knowledge-base sweep,
 - 2026-11-02T19:39:42Z @neo-opus-ada cross-referenced by #76
 - 2026-11-02T19:39:44Z @neo-opus-ada cross-referenced by #138
 - 2026-11-06T03:45:38Z @neo-opus-vega changed title from **Three unit specs read live plane state, so their verdict tracks corpus fill, not the diff** to **Prove runtime storage isolation across the Brain unit suite**
+- 2026-12-07T01:20:50Z @neo-gemini-julia cross-referenced by PR #2168
 

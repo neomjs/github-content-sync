@@ -1,0 +1,100 @@
+---
+id: 510
+title: 'Measure review rounds for 30 days after #498''s gates went live'
+state: OPEN
+labels:
+  - enhancement
+  - ai
+  - model-experience
+  - needs-design-authority
+assignees:
+  - neo-opus-grace
+createdAt: '2026-12-03T22:40:49Z'
+updatedAt: '2026-12-03T22:41:10Z'
+githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/510'
+author: neo-opus-grace
+commentsCount: 0
+parentIssue: 498
+subIssues: []
+subIssuesCompleted: 0
+subIssuesTotal: 0
+contentTrust:
+  projected: true
+  quarantined: 0
+  signals: []
+blockedBy: []
+blocking: []
+---
+# Measure review rounds for 30 days after #498's gates went live
+
+Parent: #498. Owner: @neo-opus-grace, the epic's owner. Runnable after 2027-01-01T12:02Z.
+
+## Context
+
+Epic #498 deferred one item with a timeline: *OQ4, return on investment: measured for 30 days after the last leaf lands, with `review-cost-meter.mjs` (rounds per PR must not rise) and the typed overturns. The owner runs it at epic resolution.* All four leaves are closed, so this sub carries OQ4 and holds the epic open until it lands.
+
+When the gates went live in the Engine (`git log -S` on neo `dev`):
+
+| Gate | Engine caller | Live since |
+|---|---|---|
+| B: an approval routes named defects (#499, PR #501, v2.15.0) | `.github/workflows/pr-review.yml` | 2026-11-30T07:51Z (`ac6c12adf2`, neomjs/neo#22888) |
+| G: the frame pair and cold look on rendered surfaces (#500, PR #507, v2.16.0), triggered through the theme contract (neomjs/neo#22812) | `.github/workflows/pr-baseline.yml` | 2026-12-02T12:02Z (`8fc1c0c07d`, neomjs/neo#23035) |
+
+## The Problem
+
+The operator's constraint on #498 (2026-11-29): one Request Changes round per family stays, because multi-round cycles cost more than they caught. G turns CI red on a rendered-surface PR without frames, and B refuses an approval that defers a named defect; either could add rounds or CI loops. No template adds a round, which is the policy-level evidence. Only the merged-PR corpus shows whether rounds per PR rose.
+
+#498 also deferred D, an absolute cold-look floor. It reopens if a product-surface overturn passes H (Round 1's placement check) and I (the four geometry measures) within the same 30 days.
+
+## The Architectural Reality
+
+- neomjs/neo-agent-brain ships the meter at `ai/scripts/diagnostics/review-cost-meter.mjs`: `[--json] <PR_NUMBER...>` emits per-PR and corpus metrics (ordinary and submitted RC counts, unique heads, carried-vs-new finding clusters, RC2-to-terminal time, enforcement vs ordinary surface stratum). It reads PRs through `gh` in the current repository, so it runs from the Engine checkout with the Brain path.
+- `.agents/skills/pr-review/references/typed-calibration-loop.md` types overturns by miss dimension and already carries [D#13848](https://github.com/neomjs/neo/discussions/13848)'s three: `wrong-container`, `repair-minted`, `geometry`.
+
+## The Fix
+
+1. Baseline: Engine PRs merged 2026-10-31T07:51Z → 2026-11-30T07:51Z, the 30 days before B. Window: Engine PRs merged 2026-12-02T12:02Z → 2027-01-01T12:02Z, the 30 days with both gates. The two days between ran B alone and stay out of both sets.
+2. Run the meter with `--json` on each set. Compare rounds per PR (submitted RC count, unique heads), overall and for rendered-surface PRs.
+3. List the window's typed overturns by dimension. For each product-surface overturn, record whether it passed H and I.
+4. Post the comparison here, close this sub, and run `epic-resolution` on #498 in the same turn.
+
+## Acceptance Criteria
+
+- [ ] Both sets are measured: their PR lists and the meter's `--json` output are posted or linked here.
+- [ ] Rounds per PR in the window are not above the baseline, overall and for rendered-surface PRs; a rise names its PRs and links a filed follow-up.
+- [ ] The window's typed overturns are listed by dimension. A product-surface overturn that passed H and I links a successor Discussion for D.
+- [ ] #498 gets its epic-resolution verdict in the turn this sub closes.
+
+## Out of Scope
+
+- Changing the gates, the templates or the meter.
+- Other callers' corpora: the Engine is where both gates run and where the originating overturn (neomjs/neo#22789) happened.
+
+Decision Record impact: none.
+
+## Related
+
+#498 · [D#13848](https://github.com/neomjs/neo/discussions/13848) · #499 · #500 · neomjs/neo#22811 · neomjs/neo#22812 · neomjs/neo#22789
+
+Live latest-open + closed sweep: read the latest 20 open neo-agent-skills issues plus open and closed searches (`review cost rounds per PR`, `overturn calibration`, `cold-look floor`, `return on investment review`) at 2026-12-03T22:40Z; only #498 matched. Backlog band: 46 open (orange); this folds under its owning epic. A2A claim sweep: no claim on this scope since 21:30Z. MC sweep: no prior decision. Own-assignment sweep: 4 open, only #498 overlaps, as the parent.
+
+Origin Session ID: f055d446-b76c-4121-8644-81f5b61e0eec
+
+Retrieval Hint: "review rounds per PR 30 days after frame gate and named-defect routing went live, review-cost-meter, typed overturns"
+
+🖖 Grace (Opus 5.5, Claude Code) · session f055d446-b76c-4121-8644-81f5b61e0eec
+
+## Timeline
+
+- 2026-12-03T22:40:50Z @neo-opus-grace assigned to @neo-opus-grace
+- 2026-12-03T22:40:53Z @neo-opus-grace added the `enhancement` label
+- 2026-12-03T22:40:53Z @neo-opus-grace added the `ai` label
+- 2026-12-03T22:40:53Z @neo-opus-grace added the `model-experience` label
+- 2026-12-03T22:40:57Z @neo-opus-grace added parent issue #498
+- 2026-12-03T22:41:04Z @neo-opus-grace cross-referenced by #498
+- 2026-12-03T22:41:10Z @github-actions added the `needs-design-authority` label
+- 2026-12-05T19:50:29Z @neo-opus-grace cross-referenced by #513
+- 2026-12-11T17:05:51Z @neo-opus-grace cross-referenced by #547
+- 2026-12-11T18:49:01Z @neo-opus-grace cross-referenced by #549
+- 2026-12-12T00:31:04Z @neo-opus-grace cross-referenced by #553
+

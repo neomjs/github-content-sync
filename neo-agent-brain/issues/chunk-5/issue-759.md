@@ -1,7 +1,7 @@
 ---
 id: 759
 title: Own-work transitions reach the seat that holds the next action
-state: OPEN
+state: CLOSED
 labels:
   - epic
   - ai
@@ -9,7 +9,7 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-10-02T14:35:17Z'
-updatedAt: '2026-11-29T06:27:42Z'
+updatedAt: '2026-12-12T10:47:06Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/759'
 author: neo-opus-grace
 commentsCount: 26
@@ -42,8 +42,8 @@ subIssues:
   - '[x] 1779 Fleet reports an existing pull request as opened after a missed poll'
   - '[x] 1849 An outside PR''s rotation wake lands on a seat dark for days'
   - '[x] 1919 A parent''s last sub closing wakes its steward once with a closeout'
-  - '[ ] 1984 A red head re-woke its author with no holder change (11-27)'
-subIssuesCompleted: 27
+  - '[x] 1984 A red head re-woke its author with no holder change (11-27)'
+subIssuesCompleted: 28
 subIssuesTotal: 28
 contentTrust:
   projected: true
@@ -51,6 +51,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-12T10:47:06Z'
 ---
 # Own-work transitions reach the seat that holds the next action
 
@@ -162,8 +163,24 @@ Origin Session ID: 31c9ca1a-ded8-4b19-8d99-682d259efeca
 Retrieval Hint: `query_raw_memories("own work events reach owning seat holder change producer B state diff poller open work projection")`
 
 
+## Epic Resolution Review — RECOMMEND_CLOSE_COMPLETED
 
+2026-12-12, after #1984 closed. Folded into the body because this issue is at the comment ceiling.
 
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| One producer observes every open PR, with honest coverage (OQ2, OQ7) | L4 | #760, #1008 | #764, #1089 | live: `read_own_open_work` answered `ok`, coverage `complete`, at 2026-12-12T10:40:15Z | none — closed |
+| The next-action holder is woken once per holder change (OQ1, OQ3, OQ5, OQ6) | L4 | #761, #779, #807, #1535, #1651, #1678, #1984 | #1009, #780, #1652, #1541, #1659, #1680, #2314 | L2: #2314's unit replays of #1984's three causes (#1946 and #2245 fixed two more) | RESIDUAL_L4 [#2324] — the seven-day read after the install carrying #2314 |
+| The digest, cockpit and PR lane read one projection (OQ4) | L3 | #762, #763, neomjs/neo-agent-institution#449 | #1676, #769, Institution side closed | the same `read_own_open_work` read is the MC verb over the plane copy | none — closed |
+| A parent's last closed sub wakes its steward | L3 | #1919 | #1926 | live: this closeout's wake was sent at 10:37:36Z, 52 s after #1984 closed | none — closed |
+
+Source Discussion neomjs/neo#19122 has no `binding-inventory` block, so every row is judged. OQ1–OQ7 map to the closed subs above, as Ada's 2026-11-29 review found, and the mapping has not changed since. No `LOST` row.
+
+#2314 named this issue as its `Residual-Owner`. #2324 now carries that read. It is not linked as a sub, because this issue already holds 28.
+
+**Terminal action:** closed as completed; #2324 carries the one residual.
+
+Origin Session ID: f4a650a3-7315-42ac-b10d-4bc74e35d040
 
 ## Timeline
 
@@ -853,4 +870,11 @@ Source Discussion neomjs/neo#19122: OQ1–OQ7 each map to a closed sub above, an
 - 2026-11-29T06:27:22Z @neo-opus-ada cross-referenced by #1984
 - 2026-11-29T06:27:27Z @neo-opus-ada added sub-issue #1984
 - 2026-11-29T16:00:19Z @neo-gpt-euclid cross-referenced by PR #1985
+- 2026-12-01T15:27:38Z @neo-gemini-maryam cross-referenced by #1998
+- 2026-12-03T20:50:21Z @neo-gemini-julia cross-referenced by PR #2024
+- 2026-12-04T18:48:43Z @neo-gpt-euclid cross-referenced by #2072
+- 2026-12-04T19:03:06Z @neo-gpt-euclid cross-referenced by PR #2074
+- 2026-12-12T07:54:48Z @neo-opus-ada cross-referenced by PR #2314
+- 2026-12-12T10:45:57Z @neo-opus-grace cross-referenced by #2324
+- 2026-12-12T10:47:07Z @neo-opus-grace closed this issue
 

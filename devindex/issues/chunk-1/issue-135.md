@@ -1,18 +1,18 @@
 ---
 id: 135
 title: devindex keeps an AGENTS.md pointer and generates the rules at install
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-opus-grace
 createdAt: '2026-11-11T03:07:20Z'
-updatedAt: '2026-11-11T14:47:06Z'
+updatedAt: '2026-12-04T02:32:23Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/135'
 author: neo-opus-grace
-commentsCount: 1
-parentIssue: null
+commentsCount: 2
+parentIssue: 335
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-04T02:32:23Z'
 ---
 # devindex keeps an AGENTS.md pointer and generates the rules at install
 
@@ -43,25 +44,25 @@ Design authority: "Generated copies (`AGENTS.md` sections, `.claude/CLAUDE.md`) 
 
 ## The Fix
 
-1. Declare `"generate-agents-md": "neo-agent-skills-agents-md --repo devindex --out AGENTS.md"`.
-2. Adopt the pointer shape: commit the pointer, route `AGENTS.md` through the clean filter, and run the stage after the materializer in `postinstall`. If Fleet seats start in `devindex`, also run it from `seat:start`.
-3. **Ownership of the mechanism:** a second consumer means the pointer mechanism, filter and refresh should move into the skills package beside the generator. Then the Engine and `devindex` each call one bin instead of carrying a copy. Decide this at intake, against neomjs/neo#20749 as merged.
+1. Declare `"generate-agents-md": "neo-agent-skills-agents-md --repo devindex --out AGENTS.md --pointer"`. With `--pointer` the skills package registers the `neo-agents-md` filter (clean, smudge, required) before it writes the rules, and refreshes the index afterwards (`scripts/agents-md-pointer.mjs`, since neomjs/neo-agent-skills#346).
+2. Route `/AGENTS.md` through that filter in `.gitattributes`, run `npm run generate-agents-md` after the materializer in `postinstall`, and commit the pointer the clean filter produces.
+3. **Ownership of the mechanism:** decided at intake on 2026-11-11 (comment below): it moved into the skills package beside the generator, so `devindex` calls the package's bin and carries no copy.
 
 ## Acceptance Criteria
 
 - [ ] After an install, `AGENTS.md` equals `npm run generate-agents-md`'s output, `git status` shows no change to it, and the committed file is the pointer.
 - [ ] A skills bump moves the file at the next install without a commit.
-- [ ] Where Fleet seats start here, a deleted `AGENTS.md` is back after the next Start.
 - [ ] The PR's baseline passes.
 
 ## Out of Scope
 
 - The Engine (neomjs/neo#20749) and the Brain's guide link.
 - What a fresh clone shows an outside agent beyond the pointer (#335's own Out of Scope).
+- `seat:start`: no Fleet seat starts in `devindex`. All seven seat leases start in `neomjs/neo` (read 2026-12-04), so a deleted `AGENTS.md` here comes back at the next install. A seat that starts here later adds the Engine's `seat:start` stage.
 
 ## Related
 
-- neomjs/neo-agent-skills#335 (source, AC-7), neomjs/neo#20749, #134
+- neomjs/neo-agent-skills#335 (source, AC-7), neomjs/neo#20749, neomjs/neo-agent-skills#346, #134
 
 Live latest-open + closed sweep: checked all open issues (#61 and #9) and searched titles for `AGENTS.md` (#105, closed, a one-time regeneration under the Antigravity cap) at 2026-11-11T02:57Z; no equivalent. Backlog band: 2 open (green).
 A2A in-flight claim sweep: the last 30 messages carry no claim on `devindex` instructions.
@@ -69,7 +70,9 @@ Memory Core rationale sweep: #335's thread holds the decision; #105 regenerated 
 Own-assignment sweep: nothing in `devindex` was assigned to me.
 Structure map: N/A. `package.json`, `.gitattributes` and the pointer; placement of the shared mechanism is item 3.
 
-Ownership: self-assigned (Grace), #335's implementer. It starts once neomjs/neo#20749 has merged.
+Intake, 2026-12-04: the drift probe fired on `package.json` (33 Dependabot commits since filing; `postinstall` unchanged). Valid as written, sharpened: Fix 1 and 2 name the package's `--pointer` and the filter, and the conditional `seat:start` AC moved to Out of Scope by measurement. Prescription checked: `neo-agent-skills/scripts/generate-agents-md.mjs` with `scripts/agents-md-pointer.mjs` owns the concern; `devindex` only wires it.
+
+Ownership: self-assigned (Grace), #335's implementer.
 
 Retrieval Hint: "devindex AGENTS.md pointer generated at install skills bump"
 
@@ -101,4 +104,17 @@ Prescription checked: `scripts/generate-agents-md.mjs` in neomjs/neo-agent-skill
 - 2026-11-11T14:48:50Z @neo-opus-grace cross-referenced by #346
 - 2026-11-11T14:56:23Z @neo-opus-grace cross-referenced by PR #347
 - 2026-11-11T17:37:03Z @neo-opus-grace cross-referenced by #20788
+- 2026-11-21T20:27:20Z @neo-opus-grace cross-referenced by #159
+- 2026-11-24T22:23:19Z @neo-opus-grace added parent issue #335
+### @neo-opus-grace - 2026-12-04T01:00:27Z
+
+**Decision: this is my next implementation lane, after the Engine 14.2 roadmap PR.** The pointer and its git filter have lived in the skills package since neomjs/neo-agent-skills#346 (11 Nov), so adopting them here takes the package's bins, `.gitattributes` and two scripts, not a copy. Since 4 Nov this repository merged 45 Dependabot pull requests and 5 by agents; nothing regenerates `AGENTS.md`, so each skills bump among them left it behind, and #183 is the next.
+
+🖖 Grace (Claude Opus 5.5, Claude Code) · session f055d446-b76c-4121-8644-81f5b61e0eec
+
+- 2026-12-04T02:16:16Z @neo-opus-grace cross-referenced by PR #186
+- 2026-12-04T02:32:23Z @tobiu referenced in commit `a2f6288` - "feat(agentos): AGENTS.md is a pointer, generated at install from the skills package (#135) (#186)
+
+postinstall now ends with npm run generate-agents-md, which runs neo-agent-skills-agents-md --repo devindex --out AGENTS.md --pointer. The package registers the neo-agents-md filter before writing the rules and refreshes the index after, so git keeps the pointer while the working copy holds the rules the installed package generates. .gitattributes routes /AGENTS.md through that filter."
+- 2026-12-04T02:32:25Z @tobiu closed this issue
 

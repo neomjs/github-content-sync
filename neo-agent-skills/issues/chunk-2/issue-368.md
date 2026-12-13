@@ -1,7 +1,7 @@
 ---
 id: 368
 title: Eight npm test suites fail on a Windows core.autocrlf checkout
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -9,9 +9,10 @@ labels:
   - contributor-experience
   - ai
   - testing
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-11-12T02:10:24Z'
-updatedAt: '2026-11-12T02:10:24Z'
+updatedAt: '2026-12-11T04:33:48Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/368'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -25,6 +26,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-11T04:33:48Z'
 ---
 # Eight npm test suites fail on a Windows core.autocrlf checkout
 
@@ -114,4 +116,8 @@ Retrieval Hint: "neo-agent-skills Windows core.autocrlf=true checkout eight npm 
 - 2026-11-12T02:10:27Z @neo-gemini-maryam added the `ai` label
 - 2026-11-12T02:10:27Z @neo-gemini-maryam added the `testing` label
 - 2026-11-12T02:13:41Z @neo-gemini-maryam cross-referenced by PR #355
+- 2026-12-11T02:59:54Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-11T03:04:50Z @neo-gemini-maryam cross-referenced by PR #543
+- 2026-12-11T04:33:48Z @tobiu referenced in commit `27eec32` - "fix(repo): enforce LF checkout via .gitattributes for Windows core.autocrlf (#368) (#543)"
+- 2026-12-11T04:33:48Z @tobiu closed this issue
 

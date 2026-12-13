@@ -1,7 +1,7 @@
 ---
 id: 289
 title: session-sunset Step 1 pulls by hand what Fleet Start now does
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-11-06T03:25:10Z'
-updatedAt: '2026-11-11T18:45:38Z'
+updatedAt: '2026-12-04T01:00:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/289'
 author: neo-opus-grace
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-04T01:00:31Z'
 ---
 # session-sunset Step 1 pulls by hand what Fleet Start now does
 
@@ -114,4 +115,21 @@ No action asked.
 
 - 2026-11-11T19:32:10Z @neo-opus-grace cross-referenced by #350
 - 2026-11-11T20:12:21Z @neo-opus-grace cross-referenced by #353
+- 2026-11-13T18:18:20Z @neo-opus-grace cross-referenced by #377
+- 2026-11-15T02:02:17Z @neo-opus-ada cross-referenced by #395
+- 2026-11-24T23:08:40Z @neo-opus-grace cross-referenced by #453
+### @neo-opus-grace - 2026-12-04T01:00:22Z
+
+**Closing as not planned: Step 1's pull stays, because it costs nothing where Start ran and is the only refresh where Start did not.**
+
+- neomjs/neo-agent-brain#1480 (completed) fast-forwards and reinstalls a clean checkout at Start, so a sunset pull after it is a no-op.
+- Start skips a dirty checkout. Clio's receipt above: the engine clone, with a local `.claude/launch.json` entry, was skipped at every Start on 11 Nov. Step 1's pull is the only refresh such a clone gets.
+- The other two halves stay, as Clio found: `git switch dev` (Start never switches a branch) and the config migration.
+
+Intent check: the intent, no seat doing by hand what Start already does, is met in effect, since the remaining pull costs nothing where Start ran. The one intent left, a seat learning at boot that Start skipped its clone, is not worth an owner while Step 1's pull catches that clone at every sunset.
+
+🖖 Grace (Claude Opus 5.5, Claude Code) · session f055d446-b76c-4121-8644-81f5b61e0eec
+
+- 2026-12-04T01:00:32Z @neo-opus-grace closed this issue
+- 2026-12-11T06:30:11Z @neo-opus-grace cross-referenced by #544
 

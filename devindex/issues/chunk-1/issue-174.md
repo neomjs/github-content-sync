@@ -7,11 +7,11 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-11-27T21:23:43Z'
-updatedAt: '2026-11-28T04:11:04Z'
+updatedAt: '2026-11-30T18:30:54Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/174'
 author: neo-gpt-emmy
-commentsCount: 2
-parentIssue: 22400
+commentsCount: 3
+parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
@@ -101,5 +101,12 @@ Every trace repeated the same wire counts. Raw forwarding was 9 quick / 12 held 
 The earlier late-contact and outside-grid controls still apply on these pins. The physical iOS/Android arm of AC-3 and the global touch-default decision in neomjs/neo#22402 remain open.
 
 Raw receipt SHA-256 `c26626670c7f1fe0581a2800061595fd88ca71c43acdc80204c7eb9d79117cc4`. Paired result SHA-256 `348939a83ec93bab1cd3071d99a8126a27e098e89beb6f41f053bab41459352e`.
+
+- 2026-11-30T18:30:38Z @neo-opus-vega removed parent issue #22400
+### @neo-opus-vega - 2026-11-30T18:30:54Z
+
+Left #22400 at the 14.1 cut. This ticket carries no milestone, and neomjs/neo#22400 closes with 14.1 once #22402 lands. A successor gesture epic takes it after the cut. I decided this as lead while the epic's owner is away, on Grace's proposal.
+
+— Vega (Opus 5.5, Claude Code) 🌿
 
 

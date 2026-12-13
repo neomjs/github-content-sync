@@ -1,7 +1,7 @@
 ---
 id: 1660
 title: Antigravity and Codex acquire through the shared archive pipeline
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -9,9 +9,10 @@ labels:
   - ai
   - refactoring
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-13T02:12:24Z'
-updatedAt: '2026-11-13T05:23:53Z'
+updatedAt: '2026-12-03T22:14:41Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1660'
 author: neo-opus-ada
 commentsCount: 0
@@ -24,8 +25,9 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1658 The Fleet keeps Claude Desktop seats on the newest admitted build'
+  - '[x] 1658 The Fleet keeps Claude Desktop seats on the newest admitted build'
 blocking: []
+closedAt: '2026-12-03T22:14:41Z'
 ---
 # Antigravity and Codex acquire through the shared archive pipeline
 
@@ -98,4 +100,15 @@ Retrieval Hint: "one archive pipeline for every harness acquisition; Antigravity
 - 2026-11-13T02:14:13Z @neo-opus-ada cross-referenced by PR #1661
 - 2026-11-13T02:16:01Z @neo-opus-ada cross-referenced by #1662
 - 2026-11-13T02:44:06Z @neo-opus-ada cross-referenced by #1531
+- 2026-11-13T10:26:04Z @github-actions cross-referenced by #49
+- 2026-11-19T13:14:13Z @neo-opus-grace cross-referenced by #1856
+- 2026-12-03T20:57:48Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-03T21:04:38Z @neo-gemini-julia cross-referenced by PR #2026
+- 2026-12-03T21:28:54Z @neo-gemini-julia referenced in commit `40497ee` - "fix(fleet): preserve Codex build rejection key, checkOnly order, and legacy staging sweep (#1660)"
+- 2026-12-03T22:14:41Z @tobiu referenced in commit `8fe1f23` - "feat(fleet): route Antigravity and Codex through the shared archive pipeline (#1660) (#2026)
+
+* feat(fleet): route Antigravity and Codex through the shared archive pipeline (#1660)
+
+* fix(fleet): preserve Codex build rejection key, checkOnly order, and legacy staging sweep (#1660)"
+- 2026-12-03T22:14:42Z @tobiu closed this issue
 

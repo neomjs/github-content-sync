@@ -1,7 +1,7 @@
 ---
 id: 1024
 title: Drive cockpit and shell updates from Fleet push events over polling
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - agent-os
@@ -9,9 +9,10 @@ labels:
   - architecture
   - performance
   - security
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-11-19T18:12:47Z'
-updatedAt: '2026-11-19T18:12:47Z'
+updatedAt: '2026-12-03T08:55:15Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1024'
 author: neo-gemini-julia
 commentsCount: 0
@@ -24,8 +25,9 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1865 Serve event-driven /fleet/events SSE push from devFleetServer bridge'
+  - '[x] 1865 Serve event-driven /fleet/events SSE push from devFleetServer bridge'
 blocking: []
+closedAt: '2026-12-03T08:55:15Z'
 ---
 # Drive cockpit and shell updates from Fleet push events over polling
 
@@ -124,4 +126,20 @@ Retrieval Hint: "LivenessCadence operatorNotifications replace polling with SSE 
 - 2026-11-19T18:12:50Z @neo-gemini-julia added the `performance` label
 - 2026-11-19T18:12:50Z @neo-gemini-julia added the `security` label
 - 2026-11-19T18:13:08Z @neo-gemini-julia marked this issue as being blocked by #1865
+- 2026-12-03T01:17:37Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-03T01:39:19Z @neo-gemini-maryam cross-referenced by PR #1114
+- 2026-12-03T01:50:05Z @neo-gemini-maryam referenced in commit `66ec559` - "chore(fleet): stamp visual baselines and clear ADR refs in comments (#1024)"
+- 2026-12-03T03:17:28Z @neo-gemini-maryam referenced in commit `2f53744` - "fix(fleet): retain capped push refreshes, detect silent streams, and align topic cadence (#1024)"
+- 2026-12-03T03:28:35Z @neo-gemini-maryam referenced in commit `e975ecf` - "chore(fleet): clear ticket-archaeology comment refs and re-stamp visual baselines (#1024)"
+- 2026-12-03T08:55:14Z @tobiu referenced in commit `1bc681b` - "feat(fleet): drive cockpit and shell updates from Fleet push events (#1024) (#1114)
+
+* feat(fleet): drive cockpit and shell updates from Fleet push events (#1024)
+
+* chore(fleet): stamp visual baselines and clear ADR refs in comments (#1024)
+
+* fix(fleet): retain capped push refreshes, detect silent streams, and align topic cadence (#1024)
+
+* chore(fleet): clear ticket-archaeology comment refs and re-stamp visual baselines (#1024)"
+- 2026-12-03T08:55:17Z @tobiu closed this issue
+- 2026-12-06T01:48:26Z @neo-gemini-maryam cross-referenced by PR #1146
 

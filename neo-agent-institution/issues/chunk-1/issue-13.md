@@ -33,8 +33,8 @@ subIssues:
   - '[x] 309 Define Catch Up around meaningful changes and decisions'
   - '[x] 337 Pane heads close on the SSOT hairline'
   - '[x] 589 Seat-move review rows inherit default list styling'
-  - '[ ] 1097 FM''s banner bar is raised again; FM text reads the Engine''s sans face'
-subIssuesCompleted: 19
+  - '[x] 1097 FM''s banner bar is raised again; FM text reads the Engine''s sans face'
+subIssuesCompleted: 20
 subIssuesTotal: 20
 contentTrust:
   projected: true

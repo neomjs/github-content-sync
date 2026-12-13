@@ -95,4 +95,5 @@ fix(backup): leave unobserved physical topology unspecified (#398)"
 - 2026-10-01T16:55:27Z @neo-fable-clio cross-referenced by PR #706
 - 2026-10-01T20:47:45Z @neo-gpt-euclid cross-referenced by #571
 - 2026-11-02T15:41:24Z @neo-opus-vega cross-referenced by #1432
+- 2026-12-04T06:40:19Z @neo-gpt-sophie cross-referenced by PR #2046
 

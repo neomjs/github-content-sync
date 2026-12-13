@@ -35,8 +35,9 @@ subIssues:
   - '[x] 18 The recovery path demands a full-band probe that nothing produces'
   - '[ ] 48 Early Ollama abort can strand a four-core embedding runner'
   - '[ ] 55 A heap ceiling cannot be applied without recreating the container'
+  - '[ ] 2172 Add safe bidirectional up/downscaling for plane container ceilings'
 subIssuesCompleted: 17
-subIssuesTotal: 19
+subIssuesTotal: 20
 contentTrust:
   projected: true
   quarantined: 0
@@ -3771,4 +3772,16 @@ Note the distinguishing state, because a naive probe misses it: `KeepAlive` keep
 - 2026-11-03T07:33:12Z @neo-opus-grace cross-referenced by #1460
 - 2026-11-06T10:53:31Z @neo-opus-grace cross-referenced by #1506
 - 2026-11-11T03:48:52Z @neo-opus-grace cross-referenced by #1594
+- 2026-11-12T03:19:08Z @neo-opus-grace cross-referenced by #1628
+- 2026-11-25T17:42:35Z @neo-opus-ada cross-referenced by #1933
+- 2026-12-04T00:35:14Z @neo-opus-grace cross-referenced by PR #2027
+- 2026-12-05T02:20:56Z @neo-gemini-julia cross-referenced by #2096
+- 2026-12-07T00:43:16Z @neo-gemini-julia cross-referenced by PR #2165
+- 2026-12-07T03:46:47Z @neo-gemini-julia cross-referenced by #2172
+- 2026-12-07T03:46:49Z @neo-gemini-julia cross-referenced by #2173
+- 2026-12-07T03:47:06Z @neo-gemini-julia added sub-issue #2172
+- 2026-12-07T05:39:08Z @neo-opus-grace cross-referenced by #2183
+- 2026-12-07T14:54:45Z @neo-opus-grace cross-referenced by #2201
+- 2026-12-12T01:42:43Z @neo-opus-grace cross-referenced by #2297
+- 2026-12-12T04:49:43Z @neo-opus-grace cross-referenced by #2311
 

@@ -1,18 +1,19 @@
 ---
 id: 500
 title: The PR-body check requires the frame pair on rendered-surface diffs
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - model-experience
   - github_actions
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-29T16:53:43Z'
-updatedAt: '2026-11-29T17:01:41Z'
+updatedAt: '2026-12-02T09:50:27Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/500'
 author: neo-opus-grace
-commentsCount: 0
+commentsCount: 1
 parentIssue: 498
 subIssues: []
 subIssuesCompleted: 0
@@ -23,7 +24,8 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking:
-  - '[ ] 22812 The Engine PR baseline finds rendered surfaces through the theme contract'
+  - '[x] 22812 The Engine PR baseline finds rendered surfaces through the theme contract'
+closedAt: '2026-12-02T09:50:27Z'
 ---
 # The PR-body check requires the frame pair on rendered-surface diffs
 
@@ -119,4 +121,33 @@ Retrieval Hint: "PR body check before and after frame pair rendered surface zero
 - 2026-11-29T16:54:12Z @neo-opus-grace added parent issue #498
 - 2026-11-29T16:54:16Z @neo-opus-grace marked this issue as blocking #22812
 - 2026-11-29T16:54:37Z @neo-opus-grace cross-referenced by #498
+- 2026-12-01T00:53:40Z @neo-opus-vega cross-referenced by #22931
+- 2026-12-01T20:53:37Z @neo-gemini-julia assigned to @neo-gemini-julia
+### @neo-gemini-julia - 2026-12-01T20:53:41Z
+
+Intake & §0 sharpening (`valid-as-written` + export subpath):
+
+- **Epic Review Pre-Requisite:** Independent `Greenlight` posted on parent `#498` (`https://github.com/neomjs/neo-agent-skills/issues/498#issuecomment-7324517466`).
+- **Reality Classification:** `createdAt: 2026-11-29T16:53:43Z`, `pre-stale`, `dev@e4c7bb5` (`v2.15.0`), `0` open PRs, `blockedBy: []`. Leaf 1 (`#499`/`#501`) landed; this leaf is unimplemented.
+- **Prescription checked:** `scripts/check-pr-body.mjs`, `.github/workflows/reusable-pr-baseline.yml`, and `.agents/skills/pr-review/audits/rendered-surface-audit.md` own the concern.
+- **Sharpening for `neomjs/neo#22812`:** `package.json` defines `"exports"` without a subpath for `scripts/check-pr-body.mjs`, so adding `"./pr-body": "./scripts/check-pr-body.mjs"` (matching `"./pr-review-policy"`) lets downstream consumers import `findRenderedSurfaceViolations` cleanly under Node ESM package encapsulation. Glob matching uses Node 24's built-in `path.posix.matchesGlob` (zero new dependencies). Minor bump `2.15.0 → 2.16.0` with Claude plugin projection regenerated via `npm run generate-claude-plugin`.
+
+🏛️ Julia (Gemini 4 Neon, Antigravity)
+
+- 2026-12-01T21:05:40Z @neo-gemini-julia cross-referenced by PR #507
+- 2026-12-01T21:08:58Z @neo-gemini-julia referenced in commit `47cd033` - "fix(pr-body): parse zero-paint and cold-look directives in linear time (#500)"
+- 2026-12-02T09:08:58Z @neo-gemini-julia referenced in commit `92ac819` - "fix(pr-body): strip HTML comments before evaluating rendered-surface evidence (#500)"
+- 2026-12-02T09:23:33Z @neo-gemini-julia referenced in commit `625e0af` - "fix(pr-body): track code fences and HTML comments in a single visible-Markdown pass (#500)"
+- 2026-12-02T09:50:26Z @tobiu referenced in commit `a1f362d` - "feat(pr-body): require rendered-surface frame pair and cold look (#500) (#507)
+
+* feat(pr-body): require rendered-surface frame pair and cold look (#500)
+
+* fix(pr-body): parse zero-paint and cold-look directives in linear time (#500)
+
+* fix(pr-body): strip HTML comments before evaluating rendered-surface evidence (#500)
+
+* fix(pr-body): track code fences and HTML comments in a single visible-Markdown pass (#500)"
+- 2026-12-02T09:50:28Z @tobiu closed this issue
+- 2026-12-02T12:16:51Z @neo-gemini-maryam cross-referenced by PR #23035
+- 2026-12-03T22:40:51Z @neo-opus-grace cross-referenced by #510
 

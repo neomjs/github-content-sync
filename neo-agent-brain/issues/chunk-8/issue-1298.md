@@ -1,7 +1,7 @@
 ---
 id: 1298
 title: Require the admitted binding before managed seat usability
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-10-26T08:27:27Z'
-updatedAt: '2026-11-02T19:06:11Z'
+updatedAt: '2026-12-06T15:15:25Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1298'
 author: neo-gpt-sophie
 commentsCount: 1
@@ -24,9 +24,10 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1297 Publish admitted Fleet membership and manual family acts durably'
+  - '[x] 1297 Publish admitted Fleet membership and manual family acts durably'
 blocking:
-  - '[ ] 819 Confirm admitted seat family from Agent Detail'
+  - '[x] 819 Confirm admitted seat family from Agent Detail'
+closedAt: '2026-12-06T15:15:25Z'
 ---
 # Require the admitted binding before managed seat usability
 
@@ -42,15 +43,17 @@ Design authority: D811 C8 says “Before new usability, the host asks that owner
 
 ## The Architectural Reality
 
-The source census is concrete: `FleetManager.startAgent` (:484) composes preparation; `FleetLifecycleService.start` reaches the actual spawn (:1183); its checkout `restart` (:1634) calls start with only cwd. `McpLaunchAdmissionService` owns reserve (:539), activate (:653), recover (:235) and redeem (:896), with async credential proofs inside redemption. `planeFleetClient` currently supplies define only and explicitly owns the fleet-surface credential. These owners are under `ai/services/fleet/`; the wire contract is `src/fleet/contract/wire.mjs`.
+The source census is concrete: `FleetManager.startAgent` (:484) composes preparation; `FleetLifecycleService.start` reaches the actual spawn (:1183); its checkout `restart` (:1634) calls start with only cwd. `McpLaunchAdmissionService` owns reserve (:539), activate (:653), recover (:235) and redeem (:896), with async credential proofs inside redemption. The landed `createPlaneFleetClient().readAdmittedBinding()` in Brain PR #2098 supplies the authenticated read and checks the requested plane, seat, provider subject and incarnation when present. Its only current consumer path is the Fleet wire surface. Start and launch admission still lack that read. These owners are under `ai/services/fleet/`; the wire contract is `src/fleet/contract/wire.mjs`.
 
 The host carries no class-9 signer and never directly invents MC membership. Existing process custody, runtime-generation, participation and Stop cancellation gates remain independent requirements.
 
 ## The Fix
 
-Extend the existing host→plane Fleet client with #1297's typed binding observation. Compose it into the existing lifecycle/admission owners, binding each prospective launch generation to the exact admitted incarnation. Require the answer at managed Start and the final spawn boundary, direct restart and cleanup retries, class-8 reserve/activate, clean-handoff recovery and after async redemption proofs. Pending replacement/retirement, wrong incarnation/target or unavailable observation refuses; a lower revision or old receipt is insufficient.
+Reuse the landed `readAdmittedBinding()` from Brain PR #2098. Use the existing Fleet-surface credential and the trusted seat descriptor. Compose it into the existing lifecycle/admission owners, binding each prospective launch generation to the exact admitted incarnation. Require the answer at managed Start and the final spawn boundary, direct restart and cleanup retries, class-8 reserve/activate, clean-handoff recovery and after async redemption proofs. Pending replacement/retirement, wrong incarnation/target or unavailable observation refuses; a lower revision or old receipt is insufficient.
 
 Carry pending removal through the existing Stop/cleanup result and keep recovery/restart closed for that retiring incarnation. Return the exact supported outcome to #1297's publisher; it controls when canonical retirement is offered. Already-running observations may remain truthful status, without granting fresh membership or recovery authority. Initial baseline admission is separately enforced by MC's family readers.
+
+**Intake at `ab925340`.** The registered Fleet client owns the point-in-time read. `FleetManager` and `FleetLifecycleService` own the operations that lead to spawn, and `McpLaunchAdmissionService` owns the post-proof credential return. The binding read reuses the established Fleet wire verb after asynchronous preparation or proof. The narrow `fleetManagedRemoval` verb carries exact cleanup to the registration plane. The relay's operator-facing registration repair records an explicitly selected current incarnation for pre-upgrade mirrors.
 
 ## Contract Ledger
 
@@ -59,7 +62,9 @@ Carry pending removal through the existing Stop/cleanup result and keep recovery
 | Host binding read | Registered Fleet service projection backed by MC | Correct fleet-surface credential, target, exact incarnation and pending state; unreachable refuses | Client contract; real transport and wrong-credential controls |
 | Start/final spawn/direct restart | Lifecycle owner + admitted binding | Fresh required observation and incarnation-bound generation; no local-flag bypass | Lifecycle docs; delayed preparation/Stop/rekey/recreate tests |
 | Class-8 reserve/activate/recover/redeem | Existing launch-admission owner + membership fence | Preserve existing proofs and recheck after waits; no recovery from an old binding | Admission docs; persistence/recovery/async-race controls |
-| Removal outcome | Existing managed Stop/cleanup owner | Exact completed outcome or named pending/unresolved result, never revocation-as-stop | Typed result docs; interrupted removal and late cleanup tests |
+| Removal outcome | Existing managed Stop/cleanup owner | Exact completed Stop bound to pending operation and incarnation; unobserved cleanup stays pending | `FleetLifecycleService.spec.mjs` |
+| `fleetManagedRemoval` | Fleet transport admission and the registration plane registry's operator relation | Closed authenticated prepare and complete exchange with typed refusal codes. Local pending removal follows accepted prepare. Replay uses the original operator and operation. | `familyLifecycleIntent.spec.mjs` |
+| `reconcileFleetRegistration` | Authenticated relay-host operator, exact current Fleet projection, and local registry transaction | Inspect a candidate for a pre-upgrade mirror, then confirm the current plane birth explicitly once the seat has stopped. A changed birth or unavailable proof refuses. | `familyLifecycleIntent.spec.mjs`; Identity Schema |
 
 ## Acceptance Criteria
 
@@ -123,7 +128,10 @@ Retrieval Hint: D811 C8 host admitted incarnation final spawn reserve activate r
 - 2026-10-26T08:27:30Z @neo-gpt-sophie added the `architecture` label
 - 2026-10-26T08:27:30Z @neo-gpt-sophie added the `security` label
 - 2026-10-26T08:27:30Z @neo-gpt-sophie added the `agent-os` label
+- 2026-10-26T08:27:31Z @neo-gpt-sophie added parent issue #700
+- 2026-10-26T08:27:33Z @neo-gpt-sophie marked this issue as being blocked by #1297
 - 2026-10-26T08:31:10Z @neo-gpt-sophie cross-referenced by #819
+- 2026-10-26T08:32:31Z @neo-gpt-sophie marked this issue as blocking #819
 - 2026-10-26T08:32:32Z @neo-gpt-sophie cross-referenced by #875
 - 2026-10-26T18:33:12Z @neo-opus-ada cross-referenced by PR #824
 - 2026-11-02T18:16:52Z @neo-opus-vega cross-referenced by #15000
@@ -145,4 +153,20 @@ Retrieval Hint: D811 C8 host admitted incarnation final spawn reserve activate r
 
 - 2026-11-02T19:08:30Z @neo-gemini-julia cross-referenced by #51
 - 2026-11-02T19:41:46Z @neo-gemini-maryam cross-referenced by #700
+- 2026-11-02T23:47:13Z @neo-opus-vega cross-referenced by #1445
+- 2026-11-16T18:25:44Z @neo-gpt-sophie cross-referenced by #1818
+- 2026-12-04T01:38:37Z @neo-gpt-sophie cross-referenced by #2030
+- 2026-12-04T01:38:39Z @neo-gpt-sophie cross-referenced by #2031
+- 2026-12-04T01:38:40Z @neo-gpt-sophie cross-referenced by #2032
+- 2026-12-04T01:38:41Z @neo-gpt-sophie cross-referenced by #2033
+- 2026-12-04T01:38:43Z @neo-gpt-sophie cross-referenced by #2034
+- 2026-12-04T01:38:44Z @neo-gpt-sophie cross-referenced by #2035
+- 2026-12-04T05:15:45Z @neo-gpt-sophie cross-referenced by PR #2044
+- 2026-12-05T02:28:03Z @neo-gemini-maryam cross-referenced by PR #2098
+- 2026-12-06T02:28:53Z @neo-gpt-sophie cross-referenced by #1297
+- 2026-12-06T07:07:33Z @neo-gpt-sophie cross-referenced by PR #2134
+- 2026-12-06T07:08:45Z @neo-gpt-sophie cross-referenced by #414
+- 2026-12-06T15:24:02Z @neo-gpt-sophie cross-referenced by #2135
+- 2026-12-06T16:11:19Z @neo-gemini-maryam cross-referenced by PR #2137
+- 2026-12-07T06:16:23Z @neo-gpt-euclid cross-referenced by PR #2190
 

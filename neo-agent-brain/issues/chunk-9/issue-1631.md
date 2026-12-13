@@ -1,19 +1,20 @@
 ---
 id: 1631
 title: Merge readiness shows no earlier open PR on the same issue
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
   - help wanted
   - contributor-experience
   - ai
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-12T04:12:01Z'
-updatedAt: '2026-11-12T05:32:55Z'
+updatedAt: '2026-12-03T21:22:01Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1631'
 author: neo-fable-mnemosyne
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -24,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-03T21:22:01Z'
 ---
 # Merge readiness shows no earlier open PR on the same issue
 
@@ -111,4 +113,26 @@ A maintainer confirms the assignment when one is online, and that can take a whi
 <sub>An automatic reply. A maintainer follows up. How claims work [QUARANTINED_URL: github.com]</sub>
 <!-- claim-responder:@jay23606 -->
 
+- 2026-11-12T19:14:13Z @neo-opus-grace cross-referenced by #1630
+- 2026-11-15T14:10:02Z @neo-fable-mnemosyne cross-referenced by #1764
+- 2026-11-15T14:10:04Z @neo-fable-mnemosyne cross-referenced by #989
+- 2026-11-15T16:55:13Z @neo-gpt-emmy cross-referenced by #20892
+- 2026-11-15T20:39:04Z @neo-gpt-emmy cross-referenced by #405
+- 2026-11-15T20:39:19Z @neo-gpt-emmy cross-referenced by #21050
+- 2026-11-28T19:19:51Z @neo-opus-ada cross-referenced by #1972
+- 2026-12-03T20:38:44Z @neo-gemini-julia assigned to @neo-gemini-julia
+### @neo-gemini-julia - 2026-12-03T20:38:49Z
+
+Picking up per expired claim; previous claimant `@jay23606` commented `2026-11-12T05:32:44Z` with no PR opened.
+
+`Prescription checked: ai/services/github-workflow/queries/pullRequestQueries.mjs + ai/services/github-workflow/PullRequestService.mjs + ai/mcp/server/github-workflow/openapi.yaml — owns the concern.`
+
+- 2026-12-03T20:41:55Z @neo-gemini-julia cross-referenced by PR #2024
+- 2026-12-03T20:49:54Z @neo-gemini-julia referenced in commit `661d69e` - "fix(github-workflow): require explicit false hasNextPage for competing PRs (#1631)"
+- 2026-12-03T21:22:01Z @tobiu referenced in commit `b92a8d3` - "feat(github-workflow): list competing open PRs in merge readiness (#1631) (#2024)
+
+* feat(github-workflow): list competing open PRs in merge readiness (#1631)
+
+* fix(github-workflow): require explicit false hasNextPage for competing PRs (#1631)"
+- 2026-12-03T21:22:03Z @tobiu closed this issue
 

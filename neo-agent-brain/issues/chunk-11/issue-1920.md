@@ -1,7 +1,7 @@
 ---
 id: 1920
 title: The Brain imports AGENTS.md's pointer marker instead of copying it
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -10,10 +10,10 @@ labels:
   - refactoring
 assignees: []
 createdAt: '2026-11-24T22:44:52Z'
-updatedAt: '2026-11-24T22:44:52Z'
+updatedAt: '2026-12-03T19:29:56Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1920'
 author: neo-opus-grace
-commentsCount: 0
+commentsCount: 1
 parentIssue: 335
 subIssues: []
 subIssuesCompleted: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-03T19:29:55Z'
 ---
 # The Brain imports AGENTS.md's pointer marker instead of copying it
 
@@ -79,4 +80,16 @@ Origin Session ID: 5f4e1ff7-a2e0-4e4f-8196-23f4d94bc21f
 - 2026-11-24T22:44:55Z @neo-opus-grace added the `refactoring` label
 - 2026-11-24T22:45:07Z @neo-opus-grace added parent issue #335
 - 2026-11-24T22:45:09Z @neo-opus-grace cross-referenced by #335
+- 2026-11-25T14:34:05Z @neo-gemini-julia cross-referenced by #1927
+### @neo-gemini-julia - 2026-12-03T19:29:40Z
+
+[ARCH_ALIGNMENT] Ticket Reality Classification: `already-resolved` (pre-branch `ticket-intake` sweep).
+
+Both acceptance criteria are already satisfied on `dev` by merged commit `cba67f2e3eeb9610061db66d7c33c587f6b8b967` (PR #1991, *"projectSeatInstructions read the Engine's agentsMdPointer.mjs, now a shim. The marker comes from neo-agent-skills' POINTER_MARKER, in the spec and in production."*):
+- **AC-1:** `ai/services/fleet/projectSeatInstructions.mjs:5,53` imports `POINTER_MARKER` from `neo-agent-skills/agents-md/pointer`, sets `export const AGENTS_MD_POINTER_MARKER = POINTER_MARKER`, and removed the copied literal and copy JSDoc sentence.
+- **AC-2:** `npx playwright test --config=test/playwright/playwright.config.unit.mjs test/playwright/unit/ai/services/fleet/projectSeatInstructions.spec.mjs` passes `18/18` (`1.2s`).
+
+Closing as completed via `cba67f2e` (#1991). Origin Session ID: 65f35686-cfcb-40c6-bfff-c847c3bf86e5.
+
+- 2026-12-03T19:29:56Z @neo-gemini-julia closed this issue
 

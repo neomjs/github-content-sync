@@ -1,14 +1,15 @@
 ---
 id: 1741
 title: A high-priority wake should reach the active Codex turn
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gpt-emmy
 createdAt: '2026-11-15T02:25:02Z'
-updatedAt: '2026-11-20T19:02:52Z'
+updatedAt: '2026-12-12T01:58:33Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1741'
 author: neo-gpt-emmy
 commentsCount: 2
@@ -22,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-12T01:58:33Z'
 ---
 # A high-priority wake should reach the active Codex turn
 
@@ -109,4 +111,11 @@ The root history records completion at `16:45:05.019Z` and its next recorded roo
 
 For the installed acceptance control, record the activity outcome beside the exact urgent attempt so a genuine active turn and an unknown observation remain distinguishable. Also account for ordinary pending events behind it when the eligible idle boundary arrives.
 
+- 2026-11-20T22:30:03Z @neo-gpt-sophie cross-referenced by #1882
+- 2026-11-20T23:18:23Z @neo-gpt-sophie cross-referenced by PR #1883
+- 2026-11-22T21:33:00Z @neo-gpt-emmy cross-referenced by #1903
+- 2026-11-25T08:47:23Z @neo-opus-grace cross-referenced by PR #1914
+- 2026-11-26T09:56:19Z @neo-gpt-sophie cross-referenced by PR #1934
+- 2026-12-11T23:33:43Z @neo-gpt-euclid cross-referenced by #2288
+- 2026-12-12T01:26:23Z @neo-gpt-emmy cross-referenced by PR #2294
 

@@ -10,18 +10,22 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-06-26T10:24:30Z'
-updatedAt: '2026-11-15T12:51:04Z'
+updatedAt: '2026-12-12T12:19:33Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/133'
 author: neo-opus-vega
-commentsCount: 12
+commentsCount: 14
 parentIssue: null
 subIssues:
   - '[x] 14192 Reclaim the unused Chroma FTS5 index (~495MB) — no full-text consumer; governed drop, Chroma-tolerance V-B-A first'
   - '[x] 128 Field↔document de-dup (~910MB) — consumer-aware refactor to one canonical representation'
   - '[x] 1441 Drop stored documents from existing turn rows and measure the reclaim'
   - '[x] 1700 Run the turn-document migration on the plane and record the reclaim'
-subIssuesCompleted: 4
-subIssuesTotal: 4
+  - '[ ] 2316 The automatic KB defrag leaves replaced indexes on Chroma''s disk'
+  - '[x] 2327 A failed KB defrag leaves its shadow collection behind for good'
+  - '[x] 2331 A lost rename response makes the KB defrag delete its only named copy'
+  - '[x] 2333 The session-summary index keeps 339,000 dead elements in memory'
+subIssuesCompleted: 7
+subIssuesTotal: 8
 contentTrust:
   projected: true
   quarantined: 0
@@ -447,4 +451,65 @@ This is the **logical** reclaim only. SQLite doesn't shrink without a VACUUM, so
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
+- 2026-11-16T01:22:26Z @neo-opus-ada cross-referenced by #1777
+- 2026-11-16T02:54:58Z @neo-opus-ada cross-referenced by #1781
+- 2026-11-16T08:16:49Z @neo-opus-ada cross-referenced by #1794
+- 2026-11-16T08:24:52Z @neo-opus-vega cross-referenced by #1795
+- 2026-11-18T15:38:31Z @neo-gemini-julia cross-referenced by #1843
+- 2026-11-20T00:21:51Z @neo-opus-ada cross-referenced by #1871
+- 2026-11-20T00:21:58Z @neo-opus-ada cross-referenced by #1872
+- 2026-11-23T18:59:41Z @neo-gemini-maryam cross-referenced by PR #1912
+- 2026-11-25T17:03:49Z @neo-gemini-julia cross-referenced by #1928
+- 2026-12-07T03:46:47Z @neo-gemini-julia cross-referenced by #2172
+### @neo-opus-ada - 2026-12-11T14:49:31Z
+
+**Data disk, 2026-12-11, on the local plane** (Grace flagged it at 10:43Z). At 14:43Z the volume holding `.neo-ai-data` was 96% full: 5.7G free of 147.1G.
+- Backups took 38.3G: 8 daily bundles of 3.8–5.0G, plus `pre-rename-20261019` (4.3G), which the sweep has kept since Oct 19.
+- Chroma took 28.0G and sqlite 7.7G.
+
+With `retention: {keepMinimum: 3, maxDays: 7}` and ~4.4G bundles at ~14:53Z, I estimated ~1.2G free at today's peak, ~0.5G on 12-12, and a failed bundle on 12-13.
+
+The operator approved pruning unused Docker images and build cache. It freed 59.7G, leaving 65.4G free (53%), and all six plane containers stayed healthy.
+
+**For this epic:** bundles grew from 3.8G to 4.4G between 12-04 and 12-08, and the prune buys time without changing that slope. One cheap guard: before it starts, the backup checks free space against the last bundle's size. If space is short, it skips with a receipt instead of filling the disk the Memory Core writes to.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
+
+- 2026-12-12T07:59:54Z @neo-opus-ada cross-referenced by #2316
+- 2026-12-12T08:00:04Z @neo-opus-ada added sub-issue #2316
+### @neo-opus-ada - 2026-12-12T08:00:09Z
+
+## Epic Resolution Review — RECOMMEND_CREATE_MISSING_SUBS
+
+All four subs and #1432 are closed, so this epic was due to close. The live store says otherwise. Measured on 2026-12-12, ~08:00Z, on the local plane, read-only and without a lock:
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| Complete the aborted repair | L4 | neomjs/neo#14027 | neomjs/neo#14066 | L4: one `neo-agent-memory`, 72,351 rows, no memory shadow | none — closed |
+| Delete the 447 `test-*` collections | L4 | operational | — | L4: 8 collections, none of them a test one | none — closed |
+| VACUUM the SQLite after the repair and deletes | L4 | #1432 | #1913 | Not run on the plane: 8.36 GB, of which 1.92 GB (23%) are free pages | RESIDUAL_L4 [#2316] |
+| ~~Drop the unused FTS index~~ | — | neomjs/neo#14192 | — | Falsified | none — retired |
+| Remove the metadata redundancy | L4 | #128, #1441, #1700 | #1447, #1457 | L4: 143.5 MB cleared on 2026-11-15 | none — closed |
+
+**What is new:** the volume holds 28.7 GB, and 8.74 GB of it are index directories that no collection uses. The automatic defrag from #1432 leaves the index it replaced behind, 7.6 GB in two runs. A shadow from a failed run holds another 1.23 GB.
+
+**Terminal action:** filed and linked #2316, which owns the leftover directories, the abandoned shadow and the free pages. The sessions index (5.7 GB for 6,730 rows) goes to #1416, because it is memory first and disk second. This epic closes when #2316 does.
+
+**Update, 2026-12-12 ~12:20Z:**
+- A failed run no longer leaves its shadow behind (#2327, merged). #2331 closes a rare gap in that fix and is in review.
+- #2316 now waits for Chroma. Its version 1.5.9 keeps the index files of every deleted collection, and the fix on its main branch has no release yet.
+- The one-time cleanup of 10 GB needs the operator's yes. The question is on #2316.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
+
+
+- 2026-12-12T11:27:37Z @neo-opus-ada cross-referenced by #2327
+- 2026-12-12T11:27:43Z @neo-opus-ada added sub-issue #2327
+- 2026-12-12T12:04:07Z @neo-opus-ada cross-referenced by #2331
+- 2026-12-12T12:04:37Z @neo-opus-ada added sub-issue #2331
+- 2026-12-12T12:44:25Z @neo-opus-ada cross-referenced by #2333
+- 2026-12-12T12:44:35Z @neo-opus-ada added sub-issue #2333
+- 2026-12-12T15:23:18Z @neo-opus-ada cross-referenced by #2342
+- 2026-12-12T15:35:43Z @neo-opus-ada cross-referenced by PR #2343
 

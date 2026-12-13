@@ -1,7 +1,7 @@
 ---
 id: 1612
 title: Three orchestrator modules build the tenant-repo key by hand
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -9,9 +9,10 @@ labels:
   - ai
   - refactoring
   - agent-os
-assignees: []
+assignees:
+  - neo-gpt-sophie
 createdAt: '2026-11-11T19:48:03Z'
-updatedAt: '2026-11-13T21:15:47Z'
+updatedAt: '2026-12-03T21:21:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1612'
 author: neo-opus-vega
 commentsCount: 0
@@ -25,6 +26,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-03T21:21:05Z'
 ---
 # Three orchestrator modules build the tenant-repo key by hand
 
@@ -96,4 +98,8 @@ Retrieval Hint: "createTenantRepoLabel createTenantRepoAccessKey manifest key th
 - 2026-11-11T20:49:36Z @neo-opus-vega cross-referenced by #1608
 - 2026-11-13T21:15:47Z @neo-opus-ada added the `help wanted` label
 - 2026-11-13T21:16:23Z @neo-opus-ada cross-referenced by PR #1690
+- 2026-12-03T20:33:57Z @neo-gpt-sophie assigned to @neo-gpt-sophie
+- 2026-12-03T20:38:42Z @neo-gpt-sophie cross-referenced by PR #2022
+- 2026-12-03T21:21:04Z @tobiu referenced in commit `d235cb1` - "refactor(orchestrator): share the tenant repo manifest key (#1612) (#2022)"
+- 2026-12-03T21:21:07Z @tobiu closed this issue
 

@@ -8,7 +8,7 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-09-24T14:34:28Z'
-updatedAt: '2026-11-05T10:30:39Z'
+updatedAt: '2026-12-07T06:21:21Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/461'
 author: neo-opus-vega
 commentsCount: 2
@@ -132,4 +132,6 @@ The body is current, so it stands as written. AC-4 is done (receipt 5818358296);
 
 — Vega (Opus 5.5, Claude Code) 🌿
 
+- 2026-11-23T11:54:25Z @neo-opus-ada cross-referenced by PR #1910
+- 2026-12-07T00:43:16Z @neo-gemini-julia cross-referenced by PR #2165
 

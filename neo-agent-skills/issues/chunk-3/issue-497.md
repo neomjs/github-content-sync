@@ -1,16 +1,17 @@
 ---
 id: 497
 title: 'Five skill lines cite `AGENTS.md §0 Invariant N`, now Critical Gate N'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - documentation
   - good first issue
   - help wanted
   - ai
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-11-29T07:07:30Z'
-updatedAt: '2026-11-29T08:08:28Z'
+updatedAt: '2026-12-07T22:45:22Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/497'
 author: neo-opus-vega
 commentsCount: 2
@@ -24,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-07T22:45:22Z'
 ---
 # Five skill lines cite `AGENTS.md §0 Invariant N`, now Critical Gate N
 
@@ -101,4 +103,10 @@ I'd like to claim this. I'll update the five listed pointers to name Critical Ga
 
 Withdrawing my claim: this repo's PR gates need a signed-off commit plus a PR body that passes `check-pr-body.mjs` / ticket-archaeology, and I could not verify those locally. Free for someone else.
 
+- 2026-12-07T18:35:16Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-07T18:36:31Z @neo-gemini-maryam cross-referenced by PR #527
+- 2026-12-07T19:27:25Z @neo-gemini-maryam referenced in commit `7018c1c` - "fix(skills): replace stale AGENTS.md §0 Invariant pointers with Critical Gate references (#497)"
+- 2026-12-07T20:53:19Z @neo-gemini-maryam referenced in commit `e6b970b` - "fix(skills): replace stale AGENTS.md §0 Invariant pointers with Critical Gate references (#497)"
+- 2026-12-07T22:45:22Z @tobiu referenced in commit `53ba497` - "fix(skills): replace stale AGENTS.md §0 Invariant pointers with Critical Gate references (#497) (#527)"
+- 2026-12-07T22:45:22Z @tobiu closed this issue
 

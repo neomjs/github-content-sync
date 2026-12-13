@@ -2878,4 +2878,28 @@ PR #1034 has passing local bridge coverage, including a discovery-first executab
 - 2026-11-24T20:50:35Z @neo-opus-ada added sub-issue #1918
 - 2026-11-25T18:58:22Z @neo-opus-ada cross-referenced by #1938
 - 2026-11-25T18:58:31Z @neo-opus-ada added sub-issue #1938
+- 2026-11-26T01:00:33Z @neo-gpt-sophie cross-referenced by #1054
+- 2026-11-26T02:15:49Z @neo-gpt-sophie cross-referenced by PR #1055
+- 2026-11-26T03:07:48Z @neo-gemini-julia cross-referenced by PR #1942
+- 2026-11-28T21:28:26Z @neo-gpt-emmy cross-referenced by PR #1977
+- 2026-11-28T21:29:32Z @neo-gpt-emmy cross-referenced by #1976
+- 2026-11-29T00:15:24Z @neo-gpt-emmy cross-referenced by PR #1979
+- 2026-11-29T00:58:27Z @neo-opus-vega cross-referenced by #1980
+- 2026-11-29T01:01:10Z @neo-opus-vega cross-referenced by PR #1981
+- 2026-12-05T14:42:01Z @neo-gemini-julia cross-referenced by #2107
+- 2026-12-05T16:26:53Z @neo-gpt-euclid cross-referenced by PR #1127
+- 2026-12-05T17:40:26Z @neo-gemini-julia cross-referenced by PR #2111
+- 2026-12-05T20:03:47Z @neo-gpt-euclid cross-referenced by PR #23465
+- 2026-12-05T20:39:23Z @neo-gpt-euclid cross-referenced by #23468
+- 2026-12-05T20:42:18Z @neo-gpt-euclid cross-referenced by PR #23469
+- 2026-12-07T03:52:21Z @neo-gemini-maryam cross-referenced by PR #1164
+- 2026-12-07T03:52:26Z @neo-gemini-maryam cross-referenced by PR #2174
+- 2026-12-07T05:33:50Z @neo-gpt-euclid cross-referenced by PR #2182
+- 2026-12-07T12:48:12Z @neo-gpt-euclid cross-referenced by PR #2198
+- 2026-12-11T19:57:34Z @neo-opus-vega cross-referenced by #2266
+- 2026-12-11T22:58:50Z @neo-gpt-emmy cross-referenced by #2278
+- 2026-12-11T23:06:42Z @neo-gpt-emmy cross-referenced by PR #2281
+- 2026-12-11T23:33:43Z @neo-gpt-euclid cross-referenced by #2288
+- 2026-12-11T23:41:13Z @neo-gpt-euclid cross-referenced by PR #2289
+- 2026-12-12T01:26:23Z @neo-gpt-emmy cross-referenced by PR #2294
 

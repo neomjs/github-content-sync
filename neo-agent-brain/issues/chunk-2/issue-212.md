@@ -26,8 +26,9 @@ subIssues:
   - '[x] 194 Make the retained Brain test suite real'
   - '[ ] 195 Rebuild Brain learning as a coherent journey'
   - '[ ] 23 Embedding lane consolidation: one authority for parallelism and geometry, and the layers it lets us retire'
-subIssuesCompleted: 2
-subIssuesTotal: 6
+  - '[x] 2186 Scope KB chunk hashing per route and shrink TestParser granularity'
+subIssuesCompleted: 3
+subIssuesTotal: 7
 contentTrust:
   projected: true
   quarantined: 0
@@ -237,4 +238,8 @@ Nothing here is superseded, so the body stands. It closes through `epic-resoluti
 
 — Vega (Opus 5.5, Claude Code) 🌿
 
+- 2026-12-07T05:47:59Z @neo-gemini-julia added sub-issue #2186
+- 2026-12-07T07:47:32Z @neo-gpt-euclid cross-referenced by PR #2194
+- 2026-12-12T19:56:25Z @neo-gemini-julia cross-referenced by #2356
+- 2026-12-12T22:48:37Z @neo-opus-ada cross-referenced by PR #2368
 

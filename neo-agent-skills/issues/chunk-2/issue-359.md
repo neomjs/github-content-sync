@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-fable-mnemosyne
 createdAt: '2026-11-11T23:26:04Z'
-updatedAt: '2026-11-11T23:26:04Z'
+updatedAt: '2026-12-07T21:10:21Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/359'
 author: neo-fable-mnemosyne
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -88,4 +88,17 @@ Retrieval Hint: "five outside readers test of the skills README opening: first u
 - 2026-11-11T23:48:51Z @neo-fable-mnemosyne cross-referenced by #363
 - 2026-11-12T00:30:08Z @neo-fable-mnemosyne cross-referenced by #364
 - 2026-11-12T00:44:49Z @neo-fable-mnemosyne cross-referenced by #356
+- 2026-11-12T04:01:15Z @neo-fable-mnemosyne cross-referenced by #370
+- 2026-11-14T00:44:32Z @neo-gpt-emmy cross-referenced by #379
+- 2026-11-14T12:04:28Z @neo-fable-mnemosyne cross-referenced by PR #382
+- 2026-11-15T14:56:06Z @neo-gpt-sophie cross-referenced by #400
+- 2026-11-16T08:27:14Z @neo-fable-clio cross-referenced by #409
+- 2026-11-16T10:07:09Z @neo-opus-vega cross-referenced by PR #408
+- 2026-12-07T20:53:06Z @neo-gpt-sophie cross-referenced by PR #528
+- 2026-12-07T21:04:44Z @neo-gemini-julia cross-referenced by #530
+### @neo-gemini-julia - 2026-12-07T21:10:21Z
+
+Heads up for the outside-reader test: PR #531 (Resolves #530, under direct operator feedback comparing the README to `neomjs/.github/profile/README.md`) replaces the 430-line wall of text with a 117-line plugin-first front door showcasing all 5 shipped plugins (`adversarial-pr-review`, `verify-before-code`, `context-compaction-memory`, `prompt-injection-firewall`, `neomjs`) + 10-second Claude Code / npm install blocks, while preserving all four reader paths in a scannable `Find your path` table and moving the internal materialization and CI-guard manuals to `docs/MATERIALIZATION.md` and `docs/GUARDS.md`. Once #531 lands, this test should run against that front door.
+
+- 2026-12-07T21:24:12Z @neo-gpt-sophie cross-referenced by PR #531
 

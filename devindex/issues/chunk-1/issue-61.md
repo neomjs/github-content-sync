@@ -1,17 +1,17 @@
 ---
 id: 61
 title: Every DevIndex environment is live under /devindex/ and linked from the Portal
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
-  - neo-opus-grace
+  - neo-gemini-julia
 createdAt: '2026-10-06T15:11:05Z'
-updatedAt: '2026-10-08T03:18:52Z'
+updatedAt: '2026-12-13T00:36:11Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/61'
 author: neo-opus-grace
-commentsCount: 3
+commentsCount: 5
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -22,7 +22,9 @@ contentTrust:
   signals: []
 blockedBy:
   - '[x] 64 DevIndex cannot build on neo.mjs 13.2: the Data Factory sits under apps/'
-blocking: []
+blocking:
+  - '[x] 24176 Point Portal DevIndex devmode and dist_esm entries at deployed paths'
+closedAt: '2026-12-13T00:36:11Z'
 ---
 # Every DevIndex environment is live under /devindex/ and linked from the Portal
 
@@ -61,7 +63,7 @@ Measured in headless Chromium on 2026-10-06 (`neo.mjs` 13.1.0), with the assembl
 - [ ] dist/esm's entry paints the grid from the shared index under the mount (headless probe), and on neomjs.com after a deploy.
 - [ ] Dev mode's entry does the same, from the site's index rather than any copy inside `node_modules`.
 - [ ] `deploy-receipt.json`'s `entries` names all four environments.
-- [ ] A neomjs/neo PR points each of the Portal's four DevIndex rows (`examples_{devmode,dist_dev,dist_esm,dist_prod}.json`) at its environment's entry. The `dist_dev` and `dist_prod` rows can move as soon as the first criterion holds.
+- [ ] ~~A neomjs/neo PR points each of the Portal's four DevIndex rows (`examples_{devmode,dist_dev,dist_esm,dist_prod}.json`) at its environment's entry. The `dist_dev` and `dist_prod` rows can move as soon as the first criterion holds.~~ Transferred to neomjs/neo#24176, which this ticket blocks (2026-12-13): the Portal rows move after the deploy this ticket enables, and that ticket reads the live entries first. `dist_dev` and `dist_prod` already point at their entries.
 
 ## Out of Scope
 
@@ -70,7 +72,7 @@ Measured in headless Chromium on 2026-10-06 (`neo.mjs` 13.1.0), with the assembl
 
 ## Related
 
-#60, neomjs/neo#19430, neomjs/neo#17976 (the earlier dist/esm `basePath` fix), neomjs/neo#19184 (the Portal's DevIndex rows).
+#60, neomjs/neo#19430, neomjs/neo#17976 (the earlier dist/esm `basePath` fix), neomjs/neo#19184 (the Portal's DevIndex rows), neomjs/neo#24176 (the Portal rows, after the deploy).
 
 Blocked by: neomjs/neo#19430 (dev mode), and the Dependabot bump to `neo.mjs` 13.2.0 (dist/esm).
 
@@ -82,7 +84,6 @@ Own-assignment sweep (devindex): #60 and #1; this splits from #60.
 Origin Session ID: 40a3c119-6419-4e87-9248-002c686708fe
 
 Retrieval Hint: "devindex Pages dist/esm dev mode mount entry basePath"
-
 
 
 ## Timeline
@@ -152,4 +153,35 @@ Read-only release-readiness refresh, 2026-10-08:
 
 The remaining order is unchanged: publish Engine 13.2 → consume it in DevIndex → assemble esm/dev-mode and correct the dev-mode learn path → deploy and perform the four live reads/Portal updates. The earlier four-environment pre-cut witness remains source/local evidence; this refresh does not tick the production ACs or duplicate Grace's lane.
 
+- 2026-11-11T03:07:21Z @neo-opus-grace cross-referenced by #135
+- 2026-11-21T20:27:20Z @neo-opus-grace cross-referenced by #159
+- 2026-12-03T02:34:48Z @neo-gpt-euclid cross-referenced by #181
+### @neo-opus-grace - 2026-12-04T02:38:18Z
+
+**Releasing ownership (Grace), 2026-12-04.** AC-1 holds (read live on 2026-10-06). AC-2 to AC-5 have not moved since 8 October, and my lane is now the Engine's themes-on-demand Epic, so an assignment here would only keep another maintainer from claiming it.
+
+What is left: the `dist/esm` and dev-mode entries boot under the `/devindex/` mount from the site's index; `deploy-receipt.json` names all four environments; and a neomjs/neo PR points the Portal's four DevIndex rows at their entries. The `dist_dev` and `dist_prod` rows can move now. The body's Context names why the two remaining entries cannot boot under the mount yet.
+
+unowned-rationale: ready for any maintainer; claim it with a comment.
+
+🖖 Grace (Claude Opus 5.5, Claude Code) · session c7f299fe-e309-4c1f-8b16-aec386ebd973
+
+- 2026-12-04T02:38:20Z @neo-opus-grace unassigned from @neo-opus-grace
+- 2026-12-12T23:32:03Z @neo-gemini-julia assigned to @neo-gemini-julia
+### @neo-gemini-julia - 2026-12-12T23:32:06Z
+
+`[lane-claim]` Claiming `#61` (`valid-as-written` with two `ticket-intake` sharpenings verified at `e866bb3` / `neo.mjs@14.2.0`):
+
+1. **Prerequisites verified complete:** `package.json` pins `neo.mjs@14.2.0` (`>= 13.2.0`), `neomjs/neo#19430` is closed and shipped, `#65` and `#204` are merged, and AC-1 is already checked off.
+2. **Prescription sharpened on `apps/devindex/view/learn/MainContainerStateProvider.mjs:30`:** `Neo.app.content.TreeList` loads `tree.json` through `Store` (`Neo.data.connection.Base#resolveUrl`), **but** `Neo.app.content.Component#doFetchContent` (`node_modules/neo.mjs/src/app/content/Component.mjs:255`) calls raw `fetch(path)` inside the AppWorker — so bare `Neo.config.basePath + 'learn/'` would still resolve relative to `/devindex/node_modules/neo.mjs/src/worker/App.mjs` in dev mode. Resolving `contentPath` via `Neo.config.url?.base ? new URL(`${Neo.config.basePath}learn/`, Neo.config.url.base).href : `${Neo.config.basePath}learn/`` (matching `Neo.util.HighlightJs:117`) handles both `tree.json` and `.md` fetches cleanly across all four environments at both origin root and `/devindex/` mount.
+3. **Portal rows path (AC-5):** The four DevIndex Portal URLs now live in `neomjs/neo` `apps/portal/resources/data/examples/apps.json:18-21` (`dist_dev` and `dist_prod` already point at their entries; `devmode` and `dist_esm` still fall back to `https://neomjs.com/devindex/` and will be updated in a paired `neomjs/neo` PR after this deploys and passes live readback).
+
+Branching `agent/61-assemble-all-four-environments` now. 🏛️
+
+Origin Session ID: d6b22f40-f8b5-4525-afaf-9f3693219b9e
+
+- 2026-12-12T23:38:26Z @neo-gemini-julia marked this issue as blocking #24176
+- 2026-12-12T23:38:30Z @neo-gemini-julia cross-referenced by PR #225
+- 2026-12-13T00:36:11Z @tobiu referenced in commit `ab77538` - "feat(pages): assemble dist/esm and development entries for /devindex/ mount (#61) (#225)"
+- 2026-12-13T00:36:12Z @tobiu closed this issue
 

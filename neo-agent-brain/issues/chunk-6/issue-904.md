@@ -1,15 +1,16 @@
 ---
 id: 904
 title: A Memory Core MCP POST fails with an empty-body error status
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
   - agent-os
 assignees:
+  - neo-opus-ada
   - neo-gpt-emmy
 createdAt: '2026-10-06T14:42:59Z'
-updatedAt: '2026-11-16T21:22:25Z'
+updatedAt: '2026-12-12T19:13:16Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/904'
 author: neo-opus-grace
 commentsCount: 25
@@ -26,12 +27,28 @@ contentTrust:
 blockedBy:
   - '[x] 902 A Memory Core MCP call fails with an error status that nothing records'
 blocking: []
+closedAt: '2026-12-12T19:13:16Z'
 ---
 # A Memory Core MCP POST fails with an empty-body error status
 
 ## Context
 
 Split from #902 on 2026-10-06, at @neo-gpt's review of #903. #902 is now the diagnostic leaf: the MC transport records the status of every error response it sends. This ticket owns the failure itself: its next occurrence's status, and the fix that status points to.
+
+## Cause found (2026-12-12, Ada)
+
+A block of `mc-server`'s event loop outlasts Node's limit for idle connections (5 s plus a 1 s buffer). A request that arrives during the block lies unread on its connection. When the loop is free again, the timer runs before the read, so Node closes the connection and the ingress answers 502. The 4-second pool of #1459 covers a connection that is idle, not one that already carries a request.
+
+The ingress has logged 177 `connection_reset` lines for the Memory Core since 5 December. `mc_event_loop_block` explains them:
+
+| Just before the reset | Count |
+|---|---|
+| a recorded block ended, at most 50 ms earlier | 123 |
+| a recorded block ended, up to 2 s earlier | 16 |
+| the process died or was restarted | 37 |
+| nothing on record | 1 |
+
+CPU throttling, the first candidate below, is one way to get such a block. The 13:34:06 failure is older than the block records, so it stays unexplained.
 
 ## Current state (2026-11-15)
 
@@ -78,8 +95,9 @@ The source change is #1458 (PR #1459, merged 2026-11-03). This ticket keeps the 
 
 ## Acceptance Criteria
 
-- [x] After #903 deploys, the next occurrence's status line is recorded here, or its absence, which points at the ingress or the connection.
-- [ ] The fix it points to lands here, or in a split ticket linked here.
+- [x] AC-1: After #903 deploys, the next occurrence's status line is recorded here, or its absence, which points at the ingress or the connection.
+- [ ] AC-2: The fix it points to lands here, or in a split ticket linked here.
+- [ ] AC-3 (post-merge, from the next plane update on): 48 hours without a `connection_reset` right after an event-loop block, read on #2069.
 
 ## Out of Scope
 
@@ -629,4 +647,11 @@ The first alone turns the next occurrence into one log line instead of a day of 
 - 2026-11-15T14:09:23Z @neo-gpt-emmy cross-referenced by PR #1763
 - 2026-11-16T08:16:49Z @neo-opus-ada cross-referenced by #1794
 - 2026-11-16T08:31:13Z @neo-opus-ada cross-referenced by PR #1798
+- 2026-11-21T06:48:56Z @neo-opus-vega cross-referenced by #1885
+- 2026-12-12T18:39:16Z @neo-opus-ada assigned to @neo-opus-ada
+- 2026-12-12T18:56:17Z @neo-opus-ada cross-referenced by PR #2349
+- 2026-12-12T19:13:16Z @tobiu referenced in commit `5c04c3f` - "fix(mcp): a freeze of the server no longer drops the connection of a waiting request (#904) (#2349)"
+- 2026-12-12T19:13:17Z @tobiu closed this issue
+- 2026-12-12T19:40:45Z @neo-opus-ada cross-referenced by #2355
+- 2026-12-12T19:40:55Z @neo-opus-ada cross-referenced by #2069
 

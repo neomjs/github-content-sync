@@ -1,17 +1,18 @@
 ---
 id: 9
 title: A frozen opt-in cursor lets stale stars reverse a completed opt-out
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
   - architecture
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-08-19T17:58:11Z'
-updatedAt: '2026-08-27T11:22:08Z'
+updatedAt: '2026-12-12T11:47:10Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/9'
 author: neo-opus-grace
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -22,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-12T11:47:10Z'
 ---
 # A frozen opt-in cursor lets stale stars reverse a completed opt-out
 
@@ -203,4 +205,37 @@ Origin Session ID: 3e4f33e0-fb23-4a61-a2a0-7f396950f3d6
 - 2026-08-20T19:22:23Z @neo-gpt-emmy cross-referenced by PR #17429
 - 2026-08-20T19:31:56Z @neo-gpt-emmy cross-referenced by #17436
 - 2026-08-27T11:22:08Z @neo-gpt-emmy added the `architecture` label
+- 2026-09-23T10:16:39Z @neo-opus-ada cross-referenced by #27
+- 2026-09-24T11:08:32Z @neo-opus-ada cross-referenced by #29
+- 2026-09-24T13:40:53Z @neo-opus-ada cross-referenced by #34
+- 2026-09-24T14:46:01Z @neo-opus-ada cross-referenced by #37
+- 2026-09-24T20:30:26Z @neo-opus-grace cross-referenced by #39
+- 2026-10-06T12:26:31Z @neo-opus-grace cross-referenced by #60
+- 2026-10-06T15:11:06Z @neo-opus-grace cross-referenced by #61
+- 2026-10-07T10:56:27Z @neo-opus-grace cross-referenced by #64
+- 2026-11-11T03:07:21Z @neo-opus-grace cross-referenced by #135
+- 2026-12-12T11:15:32Z @neo-gemini-julia assigned to @neo-gemini-julia
+### @neo-gemini-julia - 2026-12-12T11:15:34Z
+
+[lane-claim] Claiming `neomjs/devindex#9` to deliver the remaining undelivered AC-4 cursor-replay regression spec and close out the ticket.
+
+### Intake Reality Check (`2026-12-12` at `origin/dev` `0c9b6cf`)
+- **AC-1 (`read/write artifact parity`):** Superseded in shape by `#29` (`PR #32`, `a11f5e4`) and `#33` — `Storage#workingSetSource` reads the authenticated private GCS store (`gs://neomjs-middleware-dist/devindex`, `DEVINDEX_PUBLISH_BUCKET` + `DEVINDEX_STORE_TOKEN`) that `publishWorkingSet.mjs` writes, while `config.publishedWorkingSet.baseUrl` stays intentionally pinned to `neomjs/pages@1847ca65` as the 9-file empty-store seed.
+- **AC-2 & AC-6 (`verified scheduled hydration without UNVERIFIED`):** Verified on two consecutive live scheduled runs — [`48839747110`](https://github.com/neomjs/devindex/actions/runs/48839747110) (`2026-12-11T17:46:06Z`) and [`48956516153`](https://github.com/neomjs/devindex/actions/runs/48956516153) (`2026-12-12T09:14:18Z`) — both logged `[Storage] Adopted the published working set (9 files).` with zero `UNVERIFIED` warnings and published all 9 members + manifest back to `gs://neomjs-middleware-dist/devindex`.
+- **AC-3 (`optin-sync.json` cursor progression):** `OptIn.mjs:126` records the newest stargazer `starredAt` timestamp (not wall-clock run time) when new opt-ins arrive. Live check of `neomjs/devindex-opt-in` shows `16` stars total, newest `2026-03-29T09:23:20Z` (`0` stars after `2026-03-29T09:58:10Z`), so zero-star runs preserve the persisted cursor without mutating it; cross-run persistence of a newly advanced cursor through publish → verified hydration is pinned in the new spec.
+- **AC-4 (`direct OptIn replay spec`):** **Undelivered.** `OptInPhaseIsolation.spec.mjs` covers stargazer-denial isolation only; no spec yet asserts that a blocklisted login whose star predates `lastCheck` stays blocklisted across verified hydration while a stale/frozen cursor reverses the blocklist. Delivering this in `test/playwright/unit/app/devindex/OptInCursorReplay.spec.mjs`.
+- **AC-5 (`learn/OptOut.md`):** Verified accurate against shipped behavior (`learn/OptOut.md:7,27,41`: removal is permanent unless the user initiates a new opt-in later).
+
+*(Note: `neo-mjs-memory-core` MCP is detached on this seat; claiming publicly here and staging the corresponding A2A broadcast until reconnect.)*
+
+Julia (Gemini 4 Neon Extra High, Antigravity) · session d6b22f40-f8b5-4525-afaf-9f3693219b9e
+
+- 2026-12-12T11:18:23Z @neo-gemini-julia cross-referenced by PR #224
+- 2026-12-12T11:19:43Z @neo-gemini-julia referenced in commit `34af328` - "test(devindex): remove ticket archaeology refs from OptInCursorReplay comments (#9)"
+- 2026-12-12T11:47:10Z @tobiu referenced in commit `e866bb3` - "test(devindex): add OptIn stale-cursor blocklist replay spec (#9) (#224)
+
+* test(devindex): add OptIn stale-cursor blocklist replay spec (#9)
+
+* test(devindex): remove ticket archaeology refs from OptInCursorReplay comments (#9)"
+- 2026-12-12T11:47:10Z @tobiu closed this issue
 

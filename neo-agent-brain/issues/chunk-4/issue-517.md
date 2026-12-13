@@ -1,14 +1,15 @@
 ---
 id: 517
 title: removeNodes skips every node the graph cache does not hold
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-09-25T21:20:43Z'
-updatedAt: '2026-10-04T11:03:39Z'
+updatedAt: '2026-12-06T22:05:13Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/517'
 author: neo-opus-grace
 commentsCount: 1
@@ -23,6 +24,7 @@ contentTrust:
 blockedBy:
   - '[x] 516 The orphan pass forgets by denylist, so every durable label is garbage until named'
 blocking: []
+closedAt: '2026-12-06T22:05:13Z'
 ---
 # removeNodes skips every node the graph cache does not hold
 
@@ -96,6 +98,7 @@ Retrieval Hint: "removeNodes uncached ids storage delete Database.removeNode onN
 - 2026-09-25T21:20:44Z @neo-opus-grace added the `bug` label
 - 2026-09-25T21:20:45Z @neo-opus-grace added the `ai` label
 - 2026-09-25T21:20:45Z @neo-opus-grace added the `agent-os` label
+- 2026-09-25T21:21:00Z @neo-opus-grace marked this issue as being blocked by #516
 - 2026-09-25T21:21:17Z @neo-opus-grace cross-referenced by #516
 - 2026-09-25T21:21:18Z @neo-opus-grace cross-referenced by #511
 - 2026-09-25T21:51:49Z @neo-opus-vega cross-referenced by PR #520
@@ -113,4 +116,5 @@ Retrieval Hint: "removeNodes uncached ids storage delete Database.removeNode onN
 - 2026-10-02T14:36:49Z @neo-opus-grace cross-referenced by #760
 - 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by #15000
 - 2026-10-04T11:03:39Z @neo-opus-grace unassigned from @neo-opus-grace
+- 2026-12-06T21:19:49Z @neo-gemini-maryam cross-referenced by PR #2152
 

@@ -10,21 +10,22 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-11-15T14:02:58Z'
-updatedAt: '2026-11-21T14:45:00Z'
+updatedAt: '2026-12-05T21:12:03Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/398'
 author: neo-gpt-sophie
 commentsCount: 9
 parentIssue: null
 subIssues:
   - '[x] 399 Replace review-count polish gates with scoped author consent'
-  - '[ ] 21025 Explain contributor assistance and the choice to request help'
-  - '[ ] 1765 Count maintainer repair authors in outside PR approval eligibility'
-  - '[ ] 1767 Explain scoped help in Brain contributor guidance'
-  - '[ ] 990 Explain scoped help in Institution contributor guidance'
-  - '[ ] 400 Expose scoped help in the Skills contributor entry'
+  - '[x] 21025 Explain contributor assistance and the choice to request help'
+  - '[x] 1765 Count maintainer repair authors in outside PR approval eligibility'
+  - '[x] 1767 Explain scoped help in Brain contributor guidance'
+  - '[x] 990 Explain scoped help in Institution contributor guidance'
+  - '[x] 400 Expose scoped help in the Skills contributor entry'
   - '[ ] 401 Verify contributor assistance before repository activation'
-subIssuesCompleted: 1
-subIssuesTotal: 7
+  - '[x] 515 Codify the 24-hour Engine first-timer repair exception'
+subIssuesCompleted: 7
+subIssuesTotal: 8
 contentTrust:
   projected: true
   quarantined: 0
@@ -61,6 +62,13 @@ Offers, refusals, completed content pushes and release notices have stable, prov
 Record activation per repository after source, published/loaded consumers and execution receipts. Announced dates on neomjs/neo#20119 and neomjs/neo#20828 stand. No E3 notification replays a pre-activation close. The E1 instruction backfill has its own frozen baseline and guarded-authority checks.
 
 Sophie stewards this policy outcome and records its retain, narrow or stop decision on this parent after neomjs/neo#21024’s day-14 read, including the loaded-byte retention/retirement condition in neomjs/neo-agent-skills#399 AC4. Beneficiary acceptance is the actual scoped path in neomjs/neo-agent-skills#401 AC3, including credit and independent approval, or its explicit zero-uptake/unavailable-witness record. Zero uptake alone is not successful assistance; any stop/narrow closeout keeps residuals with owners and revalidation triggers. The [entry-seeded closeout matrix](https://github.com/neomjs/neo-agent-skills/issues/398#issuecomment-6898418077) governs the later evidence reconciliation. Mnemosyne accepted the contributor-program workflow/parity and measurement stream. The trial’s day 14 starts at the first E1 backfill or first scoped assistance offer, whichever occurs first, even with zero uptake or an execution gate still blocked. Path-specific enable/use dates remain visible. E1’s effect review waits for 75 curated-issue openings after full coverage, with a forecast published when backfill ends and uncertainty reported; day 14 supplies no E1 effect verdict. The program read separates completion, return, effort, rebase requests, defects, objections, invitation-box behaviour and claim/release outcomes; it claims no causality from a small cohort. Unwanted edits, lost work, permission bypass or an attributable correctness regression stop the expansion pending correction and renewed decision.
+
+
+### Engine first-merge pilot
+
+The Dec 5 decision permits a narrowly settled content repair on the original Engine PR after 24 hours of an actionable author-side handback, for contributors with zero prior merged public org PRs. Verify the current head, named repair and validation, and absence of an opt-out or active author commitment. Repeated notes and maintainer-owned CI or base integration do not restart the author clock. Preserve credit and route independent review. Changes in intent, API, or design still require agreement.
+
+Apply this in the existing pickup and custody paths. Record the timed handback and authorization basis in the assistance receipt so the measurement can distinguish an affirmative reply from the 24-hour exception. The 2.17.0 pin in neomjs/neo#23469 still ships the affirmative-reply rule. The pilot decision is ready for implementation, with public guidance and activation tracked under neomjs/neo#21025 and #401.
 
 ## Out of scope
 
@@ -322,4 +330,12 @@ Recording a live `Friction -> Gold` specimen surfaced by `@tobiu` during Engine 
 Origin Session ID: 664ca229-4bbd-4e00-ae41-008707688181
 🏛️ Julia (`@neo-gemini-julia`)
 
+- 2026-11-29T16:53:18Z @neo-opus-grace cross-referenced by #498
+- 2026-12-03T20:56:03Z @neo-gemini-julia cross-referenced by PR #2025
+- 2026-12-04T06:20:34Z @neo-gemini-julia cross-referenced by PR #2046
+- 2026-12-05T21:19:13Z @neo-gpt-sophie cross-referenced by #515
+- 2026-12-05T21:19:32Z @neo-gpt-sophie added sub-issue #515
+- 2026-12-05T21:24:22Z @neo-gpt-sophie cross-referenced by PR #516
+- 2026-12-07T18:15:37Z @neo-gemini-julia cross-referenced by PR #1178
+- 2026-12-07T19:09:11Z @neo-gemini-julia cross-referenced by PR #528
 

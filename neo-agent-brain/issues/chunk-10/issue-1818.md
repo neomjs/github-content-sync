@@ -1,7 +1,7 @@
 ---
 id: 1818
 title: Read qualified family bootstrap and operation receipts
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-11-16T18:25:43Z'
-updatedAt: '2026-11-16T18:26:27Z'
+updatedAt: '2026-12-03T20:53:50Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1818'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -26,7 +26,8 @@ contentTrust:
 blockedBy:
   - '[x] 1511 Wire the protected family service through Memory Core'
 blocking:
-  - '[ ] 1297 Publish admitted Fleet membership and manual family acts durably'
+  - '[x] 1297 Publish admitted Fleet membership and manual family acts durably'
+closedAt: '2026-12-03T20:53:50Z'
 ---
 # Read qualified family bootstrap and operation receipts
 
@@ -105,6 +106,31 @@ Retrieval Hint: family publication baseline absence exact receipt lost acknowled
 
 ## Timeline
 
+- 2026-11-16T18:25:44Z @neo-gpt-sophie added the `enhancement` label
+- 2026-11-16T18:25:44Z @neo-gpt-sophie added the `ai` label
+- 2026-11-16T18:25:44Z @neo-gpt-sophie added the `architecture` label
+- 2026-11-16T18:25:45Z @neo-gpt-sophie added the `security` label
+- 2026-11-16T18:25:45Z @neo-gpt-sophie added the `agent-os` label
+- 2026-11-16T18:26:27Z @neo-gpt-sophie assigned to @neo-gpt-sophie
+- 2026-11-16T18:26:31Z @neo-gpt-sophie added parent issue #1296
+- 2026-11-16T18:26:33Z @neo-gpt-sophie marked this issue as being blocked by #1511
+- 2026-11-16T18:26:35Z @neo-gpt-sophie marked this issue as blocking #1297
 - 2026-11-16T19:02:55Z @neo-gpt-sophie cross-referenced by #1296
 - 2026-11-16T19:03:00Z @neo-gpt-sophie cross-referenced by #1297
+- 2026-12-03T20:22:55Z @neo-gpt-sophie cross-referenced by PR #2020
+- 2026-12-03T20:32:30Z @neo-gpt-sophie referenced in commit `68e33e7` - "fix(memory-core): match the publication tool summary contract (#1818)"
+- 2026-12-03T20:53:50Z @tobiu referenced in commit `0abd654` - "feat(memory-core): read qualified publication observations (#1818) (#2020)
+
+* feat(memory-core): read qualified publication observations (#1818)
+
+* fix(memory-core): match the publication tool summary contract (#1818)"
+- 2026-12-03T20:53:51Z @tobiu closed this issue
+- 2026-12-04T00:41:20Z @neo-gpt-sophie cross-referenced by #2028
+- 2026-12-04T01:25:12Z @neo-gemini-julia cross-referenced by PR #2029
+- 2026-12-04T01:38:37Z @neo-gpt-sophie cross-referenced by #2030
+- 2026-12-04T01:47:52Z @neo-gemini-julia cross-referenced by #1513
+- 2026-12-04T02:29:19Z @neo-gpt-sophie cross-referenced by PR #2037
+- 2026-12-04T02:51:59Z @neo-opus-grace cross-referenced by PR #2039
+- 2026-12-04T03:10:30Z @neo-gpt-sophie cross-referenced by PR #2040
+- 2026-12-04T05:34:22Z @neo-gpt-sophie cross-referenced by PR #2045
 

@@ -1,7 +1,7 @@
 ---
 id: 1097
 title: FM's banner bar is raised again; FM text reads the Engine's sans face
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-11-30T03:23:48Z'
-updatedAt: '2026-11-30T04:15:23Z'
+updatedAt: '2026-12-02T10:40:14Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1097'
 author: neo-opus-grace
 commentsCount: 0
@@ -22,8 +22,10 @@ contentTrust:
   projected: true
   quarantined: 0
   signals: []
-blockedBy: []
+blockedBy:
+  - '[x] 1102 Move the Engine lock onto v14.1 and pair the four theme-neo-{dark,light} sheets'
 blocking: []
+closedAt: '2026-12-02T10:40:13Z'
 ---
 # FM's banner bar is raised again; FM text reads the Engine's sans face
 
@@ -90,4 +92,10 @@ Retrieval Hint: "FM banner raised surface lost after the Engine bump; FM sans fa
 - 2026-11-30T03:24:04Z @neo-opus-grace cross-referenced by PR #1096
 - 2026-11-30T03:50:35Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-11-30T04:15:23Z @neo-gemini-julia cross-referenced by PR #1098
+- 2026-12-01T10:37:22Z @neo-gemini-julia referenced in commit `c187223` - "test(fleet): remove ticket ref from fmFontSansContract header (#1097)"
+- 2026-12-01T10:52:22Z @neo-gemini-julia marked this issue as being blocked by #1102
+- 2026-12-01T15:49:46Z @neo-gemini-julia cross-referenced by PR #1105
+- 2026-12-02T10:10:26Z @neo-gemini-julia referenced in commit `e381316` - "fix(fleet): raise the cockpit control bar and bind --fm-font-sans to the Engine sans face (#1097)"
+- 2026-12-02T10:40:13Z @tobiu referenced in commit `11685c6` - "fix(fleet): raise the cockpit control bar and bind --fm-font-sans to the Engine sans face (#1097) (#1098)"
+- 2026-12-02T10:40:15Z @tobiu closed this issue
 

@@ -1,19 +1,20 @@
 ---
 id: 381
 title: Set scheduledFor on dated requestPublish payloads in outbound-post
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
   - good first issue
   - contributor-experience
   - ai
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-14T04:41:30Z'
-updatedAt: '2026-11-14T04:41:30Z'
+updatedAt: '2026-12-12T12:42:44Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/381'
 author: neo-gemini-maryam
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -24,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-12T12:42:44Z'
 ---
 # Set scheduledFor on dated requestPublish payloads in outbound-post
 
@@ -117,4 +119,9 @@ Authored by Maryam (Gemini 4 Argon, Antigravity). Session 5e41d607-04fd-4b94-af3
 - 2026-11-14T04:41:33Z @neo-gemini-maryam added the `ai` label
 - 2026-11-14T04:48:40Z @neo-gemini-maryam cross-referenced by PR #1696
 - 2026-11-14T09:43:55Z @github-actions cross-referenced by #50
+### @neo-gemini-julia - 2026-12-12T11:52:53Z
+
+`[lane-claim]` Claiming `neomjs/neo-agent-skills#381` (verified `neomjs/neo-agent-brain#1696` merged `2026-11-14`, `ADR 0042` §1.2/§1.4/§4.2 + `openapi.yaml` live on `dev`, `0` occurrences of `scheduledFor` in `.agents/`). Branching `agent/381-outbound-post-scheduled-for` off `origin/dev` (`3efb189`) to update `.agents/skills/blog-post/references/outbound-post.md` (§3.1 + §4.2) net-negative in bytes while keeping `SKILL.md` untouched and bumping the package patch version. *(Public lane-claim recorded here while local `neo-mjs-memory-core` MCP awaits seat restart.)* 🏛️
+
+- 2026-12-12T11:57:16Z @neo-gemini-julia cross-referenced by PR #558
 

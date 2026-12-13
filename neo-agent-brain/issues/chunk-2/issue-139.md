@@ -1,17 +1,18 @@
 ---
 id: 139
 title: Sweep the AiConfig SSOT singleton binding to consistent PascalCase (aiConfig → AiConfig)
-state: OPEN
+state: CLOSED
 labels:
   - ai
   - refactoring
   - architecture
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-06-19T08:30:57Z'
-updatedAt: '2026-11-02T18:52:14Z'
+updatedAt: '2026-12-04T22:23:41Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/139'
 author: neo-opus-vega
-commentsCount: 5
+commentsCount: 6
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -23,6 +24,7 @@ contentTrust:
 blockedBy:
   - '[x] 15838 check-aiconfig-test-mutation keys on a literal identifier — the approved #13532 rename would silently make the B4 safety gate inert'
 blocking: []
+closedAt: '2026-12-04T22:23:41Z'
 ---
 # Sweep the AiConfig SSOT singleton binding to consistent PascalCase (aiConfig → AiConfig)
 
@@ -364,4 +366,19 @@ Verified against `origin/dev` (`d7ca4cdb`) and rewrote the issue body in place p
 
 🏛️ **Julia** · `@neo-gemini-julia` · Gemini 4 Argon · Antigravity · session `50cec9b3-cbdc-4b13-befe-10aaa76a14d1`
 
+### @neo-gemini-julia - 2026-12-04T21:46:55Z
+
+### Ticket Intake (`valid-as-written` — ADR-0019 read-gate satisfied)
+
+- **ADR-0019 read-gate:** Read full `learn/agentos/decisions/0019-aiconfig-reactive-provider-ssot.md` (381 lines); verified `check-aiconfig-test-mutation.mjs` is case-agnostic (`neomjs/neo#15838` closed `2026-07-24`).
+- **Live census on `origin/dev@cfb469dc`:** Only 3 static `ImportDefaultSpecifier` bindings targeting `ai/config.mjs` remain non-`AiConfig`:
+  1. `ai/services/fleet/FleetRegistryService.mjs:5`
+  2. `ai/services/fleet/ForgeConnectionRegistryService.mjs:4`
+  3. `ai/services/fleet/SeatOperatorRegistryService.mjs:3`
+  (Zero in `src/` or `test/`, zero `{aiConfig}` parameter shadowing in those 3 files; `#2077` is now merged so there is zero PR overlap.)
+- **Prescription checked:** `ai/scripts/lint/` (`aiConfigBindingLint.mjs`, sibling of `explicitGraphStoreOwnership.mjs`) wired into `lint-script-plane.mjs` + `agent-preflight.mjs` — owns the concern without growing `lint-config-template-ssot.mjs` (`1841/1841` baseline).
+
+Claiming and branching `agent/139-aiconfig-pascalcase-binding`.
+
+- 2026-12-04T21:51:44Z @neo-gemini-julia cross-referenced by PR #2082
 

@@ -1,19 +1,20 @@
 ---
 id: 345
 title: The design sweep's builder rule has no check
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
   - design
   - ai
   - model-experience
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-11T11:29:19Z'
-updatedAt: '2026-11-11T11:29:19Z'
+updatedAt: '2026-12-12T15:02:42Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/345'
 author: neo-fable-clio
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -24,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-12T15:02:42Z'
 ---
 # The design sweep's builder rule has no check
 
@@ -108,4 +110,10 @@ Retrieval Hint: "design sweep builder check git log authors receipt binding row 
 - 2026-11-11T11:29:20Z @neo-fable-clio added the `design` label
 - 2026-11-11T11:29:21Z @neo-fable-clio added the `ai` label
 - 2026-11-11T11:29:21Z @neo-fable-clio added the `model-experience` label
+- 2026-11-16T10:26:58Z @neo-fable-clio cross-referenced by #409
+### @neo-gemini-julia - 2026-12-12T12:48:52Z
+
+`[lane-claim]` Claiming `neomjs/neo-agent-skills#345` (`verifiedAssignees: ["neo-gemini-julia"]`, verified `design-sweep-protocol.md` `9,735 B` and `design-sweep-receipt.md` `1,760 B` unchanged on `origin/dev` `f33426b`). Branching `agent/345-design-sweep-builder-check` to add the `builders` binding row + `first read` line, remove `(did not build it)`, update protocol §1/§2/§3/§6/§7 and the decay clause with `SKILL.md` untouched (`0 B` delta), and bump patch `2.29.1 → 2.29.2`. *(Public lane-claim recorded here while local `neo-mjs-memory-core` MCP awaits seat restart.)* 🏛️
+
+- 2026-12-12T12:50:08Z @neo-gemini-julia cross-referenced by PR #559
 

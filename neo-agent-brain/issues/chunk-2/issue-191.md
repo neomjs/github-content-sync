@@ -22,8 +22,23 @@ subIssues:
   - '[x] 229 Delete the orphaned review-cost meter'
   - '[x] 292 Retire the twelve Engine-owned src/ai unit specs the split left in Brain'
   - '[ ] 1506 One-shot scripts leave the Brain once their run is done or impossible'
-subIssuesCompleted: 4
-subIssuesTotal: 5
+  - '[x] 2094 Retire superseded lint copies and wire four passing Brain lints into CI'
+  - '[x] 2096 Retire uncalled electionGatedPromote wrapper and its dedicated spec'
+  - '[x] 2179 Consolidate Codex hook policy and trust modules and drop dead layer'
+  - '[x] 2212 Migrate remaining seven hand-rolled atomic writes to atomicFileWrite'
+  - '[x] 2235 Retire priorityBackfill, LazyEdgeDrainer, and dead lazy-edges queue'
+  - '[x] 2300 Stream KB conversation chunks through one archive reader'
+  - '[x] 2302 Keep prior KB chunks through an interrupted profile change and scan yielded paths once'
+  - '[x] 2304 Keep replayed KB chunks current when tenant config advances'
+  - '[x] 2306 Renew current KB rows when config changes at the same Git head'
+  - '[x] 2351 Retire four completed diagnostic and benchmark one-shot groups (-3,090 LOC, #191)'
+  - '[x] 2356 Retire four dead maintenance scripts and census reader (-1,782 LOC)'
+  - '[x] 2375 Retire eight superseded orchestrator, config, and accepted-loss helpers'
+  - '[x] 2379 Retire completed concept-spine alias audit and six dead scratch scripts'
+  - '[x] 2382 Retire orphaned Brain scripts and unwired diagnosis helper (Slice C)'
+  - '[ ] 2389 Retire pilot-plane WAL diagnostics, runbook, and dialogGateRig'
+subIssuesCompleted: 18
+subIssuesTotal: 20
 contentTrust:
   projected: true
   quarantined: 0
@@ -196,4 +211,98 @@ The close-out call and the cross-family agreement are on #201 ([6511135887](http
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
+- 2026-12-05T01:54:34Z @neo-gemini-julia cross-referenced by #2094
+- 2026-12-05T01:54:52Z @neo-gemini-julia added sub-issue #2094
+- 2026-12-05T01:56:30Z @neo-gemini-julia cross-referenced by PR #2095
+- 2026-12-05T02:20:56Z @neo-gemini-julia cross-referenced by #2096
+- 2026-12-05T02:21:08Z @neo-gemini-julia added sub-issue #2096
+- 2026-12-05T02:22:06Z @neo-gemini-julia cross-referenced by PR #2097
+- 2026-12-07T05:09:03Z @neo-gemini-julia added sub-issue #2179
+- 2026-12-07T05:39:08Z @neo-opus-grace cross-referenced by #2183
+- 2026-12-07T05:56:35Z @neo-opus-grace cross-referenced by PR #2184
+- 2026-12-07T06:39:20Z @neo-gemini-maryam cross-referenced by PR #2192
+- 2026-12-07T14:54:09Z @neo-opus-grace cross-referenced by #2200
+- 2026-12-07T14:54:45Z @neo-opus-grace cross-referenced by #2201
+- 2026-12-07T22:17:15Z @neo-gemini-julia cross-referenced by #2212
+- 2026-12-07T22:17:32Z @neo-gemini-julia added sub-issue #2212
+- 2026-12-07T22:19:56Z @neo-gemini-julia cross-referenced by PR #2213
+- 2026-12-07T22:27:02Z @neo-gemini-julia cross-referenced by #2214
+- 2026-12-07T22:29:33Z @neo-gemini-julia cross-referenced by PR #2215
+- 2026-12-09T18:42:45Z @neo-gemini-julia cross-referenced by #2235
+- 2026-12-09T18:43:13Z @neo-gemini-julia added sub-issue #2235
+- 2026-12-09T18:46:30Z @neo-gemini-julia cross-referenced by PR #2238
+- 2026-12-09T19:08:47Z @neo-gemini-julia cross-referenced by PR #2239
+- 2026-12-12T02:23:19Z @neo-gpt-emmy cross-referenced by #2300
+- 2026-12-12T02:23:59Z @neo-gpt-emmy added sub-issue #2300
+- 2026-12-12T02:51:44Z @neo-gpt-emmy cross-referenced by #2302
+- 2026-12-12T02:52:02Z @neo-gpt-emmy added sub-issue #2302
+- 2026-12-12T03:15:34Z @neo-gpt-emmy cross-referenced by #2304
+- 2026-12-12T03:16:15Z @neo-gpt-emmy added sub-issue #2304
+- 2026-12-12T04:05:59Z @neo-gpt-emmy cross-referenced by #2306
+- 2026-12-12T04:06:14Z @neo-gpt-emmy added sub-issue #2306
+- 2026-12-12T04:37:09Z @neo-gemini-julia cross-referenced by PR #2307
+- 2026-12-12T19:17:30Z @neo-gemini-julia cross-referenced by #2351
+- 2026-12-12T19:17:45Z @neo-gemini-julia added sub-issue #2351
+- 2026-12-12T19:23:02Z @neo-gemini-julia cross-referenced by PR #2352
+- 2026-12-12T19:56:25Z @neo-gemini-julia cross-referenced by #2356
+- 2026-12-12T19:56:42Z @neo-gemini-julia added sub-issue #2356
+- 2026-12-12T19:57:56Z @neo-gemini-julia cross-referenced by PR #2357
+- 2026-12-12T20:11:40Z @tobiu referenced in commit `0e251dd` - "chore(scripts): retire four completed diagnostic and benchmark one-shot groups (#2351) (#2352)
+
+* chore(scripts): retire four completed diagnostic and benchmark one-shot groups (#2351)
+
+Retires 10 verified discharged/pre-extraction files (-3,090 raw .mjs LOC) under #191 (Brain Baseline v1 Criterion 2) and updates two stale sibling JSDoc mentions in lmStudioEmbeddingInstances.mjs and seatCostReport.mjs.
+
+spec-retired: test/playwright/unit/ai/scripts/benchmark/TargetSetMeasurementCore.spec.mjs retires with its subjects ai/scripts/benchmark/restore-empty-target-meter.mjs and ai/scripts/benchmark/helpers/targetSetMeasurementCore.mjs after neomjs/neo#15695 closed 2026-07-24 confirming the 5k/20k restore measurement gate is discharged.
+
+spec-retired: test/playwright/unit/ai/scripts/benchmark/restoreEmptyTargetJsonl.spec.mjs retires with its subject ai/scripts/benchmark/restore-empty-target-meter.mjs after neomjs/neo#15695 closed 2026-07-24.
+
+spec-retired: test/playwright/unit/ai/scripts/diagnostics/geminiIncidentCostLedger.spec.mjs retires with its subject ai/scripts/diagnostics/gemini-incident-cost-ledger.mjs after neomjs/neo#12743 closed 2026-07-06 concluding the June 2026 incident spend reconciliation.
+
+spec-retired: test/playwright/unit/ai/scripts/diagnostics/consumerRelevanceCensus.spec.mjs retires with its subjects ai/scripts/diagnostics/consumerRelevanceCensus.mjs and ai/scripts/diagnostics/consumerRelevanceMap.mjs (pre-extraction monorepo census for neomjs/neo#15879, closed 2026-07-25).
+
+* fix(diagnostics): align lmStudioEmbeddingInstances sibling JSDoc pointer (#2351)"
+- 2026-12-12T21:01:05Z @tobiu referenced in commit `f88dd43` - "chore(scripts): retire four dead maintenance scripts and census reader (#2356) (#2357)
+
+Retires 7 verified dead/disconnected maintenance and census files (-1,784 net LOC across 8 files) under #191 (Brain Baseline v1 Criterion 2) and trims the stale defragSQLiteDB.mjs docblock note in ai/scripts/maintenance/backup.mjs.
+
+spec-retired: test/playwright/unit/ai/scripts/maintenance/auditGraphIntegrity.spec.mjs retires with its subject ai/scripts/maintenance/auditGraphIntegrity.mjs after neomjs/neo#10462 closed 2026-05-28 and its ai:audit-integrity CLI entrypoint was removed.
+
+spec-retired: test/playwright/unit/ai/scripts/maintenance/exportMemoryQuarantine.spec.mjs retires with its subject ai/scripts/maintenance/exportMemoryQuarantine.mjs after the neomjs/neo#13093 rollback export closed 2026-06-13 with zero callers.
+
+spec-retired: test/playwright/unit/ai/services/github-workflow/openWorkCensusReader.spec.mjs retires with its subject ai/services/github-workflow/openWorkCensusReader.mjs after neomjs/neo#17285 (closed 2026-08-18) and #1281 replaced container Memory Core GitHub census reads with makeRefusingCensusPageReader."
+- 2026-12-12T23:40:31Z @neo-gemini-julia cross-referenced by #2375
+- 2026-12-12T23:40:47Z @neo-gemini-julia added sub-issue #2375
+- 2026-12-12T23:43:46Z @neo-gemini-julia cross-referenced by #2379
+- 2026-12-12T23:44:04Z @neo-gemini-julia added sub-issue #2379
+- 2026-12-13T00:19:13Z @tobiu referenced in commit `2650e86` - "chore(ai): retire eight superseded orchestrator, config, and accepted-loss helpers (#2375) (#2378)
+
+Retires 8 verified superseded/unwired helper modules and their 8 paired unit specs (-1,949 net LOC across 16 files, +0 additions) under #191 (Brain Baseline v1 Criterion 2).
+
+spec-retired: test/playwright/unit/ai/daemons/orchestrator/services/sqliteIntegrityDiagnosis.spec.mjs retires with its subject ai/daemons/orchestrator/services/sqliteIntegrityDiagnosis.mjs, superseded by dataIntegrityEvidenceAssembler.mjs (sqliteIntegrityOk) and DataIntegrityDiagnosisService.mjs with zero callers across org repos.
+
+spec-retired: test/playwright/unit/ai/daemons/orchestrator/services/storeBloatDiagnosis.spec.mjs retires with its subject ai/daemons/orchestrator/services/storeBloatDiagnosis.mjs, superseded by dataIntegrityEvidenceAssembler.mjs (sizeAnomaly) and DataIntegrityDiagnosisService.mjs with zero callers across org repos.
+
+spec-retired: test/playwright/unit/ai/daemons/orchestrator/services/CadenceEngine.spec.mjs retires with its subject ai/daemons/orchestrator/services/CadenceEngine.mjs after orchestrator scheduling moved to registry descriptors with zero code callers.
+
+spec-retired: test/playwright/unit/ai/daemons/orchestrator/services/miniSummaryStarvationDiagnosis.spec.mjs retires with its subject ai/daemons/orchestrator/services/miniSummaryStarvationDiagnosis.mjs, which was never wired into Orchestrator.mjs or scheduling/summary.mjs and has zero callers across org repos.
+
+spec-retired: test/playwright/unit/ai/daemons/orchestrator/services/leaseMonitor.spec.mjs retires with its subject ai/daemons/orchestrator/services/leaseMonitor.mjs, never wired into Orchestrator.mjs while live heavy-lease starvation runs via heavyMaintenanceStarvationWatchdog.mjs.
+
+spec-retired: test/playwright/unit/ai/daemons/orchestrator/services/leaseWatchdog.spec.mjs retires with its subject ai/daemons/orchestrator/services/leaseWatchdog.mjs, whose only importer was the unwired leaseMonitor.mjs retired in the same commit.
+
+spec-retired: test/playwright/unit/ai/mcp/server/shared/helpers/deploymentConfig.spec.mjs retires with its subject ai/mcp/server/shared/helpers/deploymentConfig.mjs, superseded by ai/configBase.mjs and the ADR-0019 aiConfig reactive SSOT with zero callers.
+
+spec-retired: test/playwright/unit/ai/services/memory-core/helpers/acceptedLossAck.spec.mjs retires with its subject ai/services/memory-core/helpers/acceptedLossAck.mjs, explicitly superseded by acceptedLossSettlement.mjs autonomous self-heal with zero callers."
+- 2026-12-13T00:19:36Z @tobiu referenced in commit `cda2005` - "chore(scripts): retire completed concept-spine alias audit and six dead scratch scripts (#2379) (#2380)
+
+Retires the completed 2026-07-02 concept-spine alias audit one-shot (plus its paired unit spec) and six broken or ad-hoc scratch scripts under ai/examples/ and ai/mcp/server/neural-link/ (-962 net LOC across 8 files, +0 additions) under #191 (Brain Baseline v1 Criterion 2).
+
+spec-retired: test/playwright/unit/ai/scripts/maintenance/auditConceptSpineAliases.spec.mjs retires with its subject ai/scripts/maintenance/auditConceptSpineAliases.mjs after the 2026-07-02 audit report landed in learn/agentos/measurements/concept-spine-alias-clusters-2026-07-02.md and canonicalization moved live into conceptSpineCanonicalization.mjs with zero callers."
+- 2026-12-13T00:37:49Z @neo-gemini-julia cross-referenced by #2382
+- 2026-12-13T00:38:02Z @neo-gemini-julia added sub-issue #2382
+- 2026-12-13T00:39:06Z @neo-gemini-julia cross-referenced by PR #2383
+- 2026-12-13T01:18:49Z @neo-gemini-julia cross-referenced by #2389
+- 2026-12-13T01:20:37Z @neo-gemini-julia added sub-issue #2389
+- 2026-12-13T01:22:41Z @neo-gemini-julia cross-referenced by PR #2390
 

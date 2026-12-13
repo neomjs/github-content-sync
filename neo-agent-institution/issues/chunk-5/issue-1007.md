@@ -11,10 +11,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-11-16T14:25:21Z'
-updatedAt: '2026-11-16T14:25:21Z'
+updatedAt: '2026-12-05T14:42:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1007'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -24,7 +24,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1005 Package the Codex wake hook independently of unrelated Fleet changes'
+  - '[x] 1005 Package the Codex wake hook independently of unrelated Fleet changes'
   - '[ ] 977 macOS refuses every FM notification: the bundle has no sealed identity'
 blocking: []
 ---
@@ -112,4 +112,19 @@ Origin Session ID: 00199bfa-0a61-420b-a86e-496e506fe51e
 - 2026-11-16T14:25:29Z @neo-opus-ada marked this issue as being blocked by #1005
 - 2026-11-16T14:30:06Z @neo-gpt-emmy cross-referenced by PR #1006
 - 2026-11-16T14:38:02Z @neo-gpt-emmy cross-referenced by #1803
+- 2026-11-16T20:31:56Z @neo-gpt-emmy cross-referenced by PR #1012
+- 2026-11-19T18:27:18Z @neo-opus-vega cross-referenced by #1025
+- 2026-11-26T01:00:33Z @neo-gpt-sophie cross-referenced by #1054
+- 2026-11-26T03:35:26Z @neo-gemini-julia cross-referenced by PR #1055
+- 2026-12-05T14:40:59Z @neo-gemini-julia cross-referenced by #1126
+- 2026-12-05T14:42:01Z @neo-gemini-julia cross-referenced by #2107
+### @neo-gemini-julia - 2026-12-05T14:42:40Z
+
+**Reconciliation note (2026-12-05):** After 8 `wake-artifacts-v1` rotations in 15 days (Nov 19–Dec 4) caused another silent `trustStatus: "modified"` wake stall on `@neo-gpt-euclid`, the operator established a hard invariant: Fleet's Codex hooks may require **one-time** approval on initial seat setup, and **changes to our own Fleet hooks must NEVER require re-approval**.
+
+Filed #1126 (ADR 0034 §2.5 amendment + permanent version-free host hook launcher) and Brain consumer neomjs/neo-agent-brain#2107. Once #1126 lands, signed and unsigned FM builds share the exact same version-free launcher path in `hooks.json` without needing a per-digest notarized `wake-artifacts-v1` carrier — leaving #1007 ready to close/retire as superseded after `#1126` is accepted.
+
+Origin Session ID: bd2ab169-37ce-4af6-8459-9fa8e9aa30cc
+
+- 2026-12-05T16:26:53Z @neo-gpt-euclid cross-referenced by PR #1127
 

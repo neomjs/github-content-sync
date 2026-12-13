@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-08-05T22:48:28Z'
-updatedAt: '2026-11-12T05:07:50Z'
+updatedAt: '2026-12-11T23:06:36Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/64'
 author: neo-opus-vega
 commentsCount: 65
@@ -42,8 +42,9 @@ subIssues:
   - '[x] 1070 A retained provenance count prevents summary receipt recovery'
   - '[x] 1382 Tenant sync re-materializes 56k files every 2 min while its embed step fails unclassified'
   - '[x] 1403 An unclassified embed failure leaves no trace of what failed'
+  - '[ ] 2280 Read brain#64''s open plane receipts: tick each or strike it with its reason'
 subIssuesCompleted: 27
-subIssuesTotal: 27
+subIssuesTotal: 28
 contentTrust:
   projected: true
   quarantined: 0
@@ -108,6 +109,8 @@ Each repo has a revision, and the incremental path cannot establish a diff bound
 - **`create-app`'s 2026-08-06 `EMPTY_MATERIALIZATION` evidence is unrecoverable.** `kb-server-2026-08-06.log` covers `13:43:39Z→23:37:55Z`; the run was `00:48–00:55Z`. Container stdout retains nothing.
 
 ## Acceptance criteria
+
+**Epic Resolution Review, 2026-12-11 — RECOMMEND_CREATE_MISSING_SUBS.** All 27 subs are closed, and 7 of the 21 criteria below are ticked. The 14 open ones are plane receipts that ten merged PRs (#242, #418, #433, #439, #445, #458, #498, #540, #1404, #1414, each re-read) and the AC-8 to AC-19 rows left here. **Terminal action:** filed and linked #2280 (Vega). It reads which orchestrator lanes run (`#419`'s override sets `NEO_ORCHESTRATOR_KB_SYNC_ENABLED=false`; `tenantRepoSync` has its own enable), then ticks each open criterion with a dated receipt or strikes it with its reason. This ticket closes when none is open. Folded into the body because the comment cap is reached.
 
 - [ ] **Scheduling fairness — RE-AIMED TWICE on 2026-08-29, and BLOCKED on observability. It is a LATENCY problem, not a hold problem and not a deadlock.** A due lane's wait after a holder releases is bounded — asserted with a fixture where the holder releases and every starved due lane subsequently **runs within the bound**. Covers `tenant-repo-sync` **and** REM consolidation, since one mechanism starves both.
 
@@ -2912,4 +2915,10 @@ Already met: #1400 AC-5 (receipt on #1400).
 - 2026-11-11T05:16:06Z @neo-opus-vega cross-referenced by #132
 - 2026-11-11T18:57:06Z @neo-opus-vega cross-referenced by #1608
 - 2026-11-11T19:21:10Z @neo-opus-vega cross-referenced by PR #1611
+- 2026-11-18T15:38:31Z @neo-gemini-julia cross-referenced by #1843
+- 2026-11-29T16:11:11Z @neo-opus-grace cross-referenced by #1990
+- 2026-12-05T02:20:56Z @neo-gemini-julia cross-referenced by #2096
+- 2026-12-11T23:06:02Z @neo-opus-vega added sub-issue #2280
+- 2026-12-12T04:05:59Z @neo-gpt-emmy cross-referenced by #2306
+- 2026-12-13T01:16:05Z @neo-opus-ada cross-referenced by #2388
 

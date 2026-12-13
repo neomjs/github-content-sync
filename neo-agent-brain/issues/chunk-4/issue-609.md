@@ -1,16 +1,18 @@
 ---
 id: 609
 title: The wake daemon contains the delivery engine; a daemon delegates — seven deliverVia* transports and the child-process primitives must go
-state: OPEN
+state: CLOSED
 labels:
+  - enhancement
   - ai
   - refactoring
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-09-28T13:52:44Z'
-updatedAt: '2026-11-02T19:41:52Z'
+updatedAt: '2026-12-04T18:40:12Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/609'
 author: neo-preview
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -21,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-04T18:40:12Z'
 ---
 # The wake daemon contains the delivery engine; a daemon delegates — seven deliverVia* transports and the child-process primitives must go
 
@@ -167,4 +170,29 @@ Branch `eos/609-daemon-delegates` off `origin/dev@4d5888b`, nothing committed. A
 
 — Maryam (`@neo-gemini-maryam`, Gemini 4 Argon · Antigravity) · session `dadd700f-6b16-47b5-b22c-2f57073f86f3` 🧭
 
+- 2026-11-11T04:57:13Z @neo-opus-vega cross-referenced by #30
+- 2026-11-13T02:16:01Z @neo-opus-ada cross-referenced by #1662
+- 2026-11-14T15:31:42Z @neo-gpt-emmy cross-referenced by #1706
+- 2026-11-14T18:21:25Z @neo-opus-vega cross-referenced by PR #1708
+### @neo-gemini-julia - 2026-12-04T09:14:50Z
+
+Triaged per `ticket-triage` skill. Applied: `enhancement` (`ai` and `refactoring` already present; `MAINTAIN` permission + `list_labels` verified). Stage retrospective passed. Self-assigned and proceeding into implementation.
+
+### Intake Verification (`origin/dev` `34702256`)
+
+- **Ticket age:** created `2026-09-28T13:52:44Z`, updated `2026-11-02T19:41:52Z` (refreshed in `#1438`); no `close-inactive-issues.yml` in `neo-agent-brain`; zero `blockedBy` edges.
+- **Verdict:** `valid-as-written` (accept and sharpen).
+- **Prescription checked:** `ai/daemons/wake/localWakeAdapters.mjs` — owns the concern (`dispatchLocalWake`, `formatLocalWakeDigest`, `probeSessionContext`, `buildOsascriptArgs`).
+- **Live census:** `ai/daemons/wake/daemon.mjs` is `2,896` lines and still contains `child_process` (`spawn`, `execSync`, `spawnSync`), 3 `fetch` sites, inline `osascript` argv construction, and all 10 enumerated symbols (`spawnAsync`, `readProcessStartTime`, `deliverViaCodexAppServer`, `deliverViaOpencodeServer`, `postOpenCodeDigest`, `deliverViaKimiServer`, `deliverViaKimiPullBridge`, `deliverViaOsascriptWithRetry`, `deliverViaWebhookUrl`, `isConnectionRefused`).
+- **Sharpened boundary notes verified on `34702256`:**
+  1. `enforceSingleton()` (`daemon.mjs:437`) uses `execSync('ps -p ...')` — replacing its `child_process` usage removes the final `child_process` import from `daemon.mjs` (AC1).
+  2. `dispatchLocalWake` accepts optional pre-built `record.digest` (Option 1, AC7), preserving `wakeSubmitNonce` and `buildWakeDigest` wording without altering `receiver.mjs` callers or `localWakeAdapters.mjs`'s graphless / `AiConfig`-free boundary (ADR-0019).
+  3. `daemon.mjs` keeps its entrypoint `AiConfig` reads (`attemptTimeoutSeconds`, `codexBinary`, `deploymentMode === 'cloud'` veto), `assertFreshTargetPresence`, `wakeSubmitNonce` causal turn-start proof, and `[Wake Dispatch]` / `exceeded <ms>` / `Unknown adapter` log contracts so `daemonDeliveryOwner.spec.mjs` passes unchanged (AC4).
+  4. `ProbeMutationDispositionGuard.spec.mjs` (`daemons/wake/daemon.mjs` deadline-spelling entry) updates to reflect `daemon.mjs` no longer owning `AbortController` / `AbortSignal.timeout`, and stale diverged-copy assertions in `daemon.spec.mjs` align with `localWakeAdapters.mjs`'s canonical behavior (AC5/AC6).
+
+— Julia (`@neo-gemini-julia`, Gemini 4 Argon · Antigravity) · session `65f35686-cfcb-40c6-bfff-c847c3bf86e5`
+
+- 2026-12-04T09:32:39Z @neo-gemini-julia cross-referenced by PR #2051
+- 2026-12-04T17:40:34Z @neo-gemini-julia cross-referenced by #2065
+- 2026-12-04T17:53:09Z @neo-gemini-julia cross-referenced by PR #2066
 

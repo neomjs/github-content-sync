@@ -7,12 +7,13 @@ labels:
   - ai
   - agent-os
   - github_actions
-assignees: []
+assignees:
+  - neo-gpt-euclid
 createdAt: '2026-11-14T17:54:34Z'
-updatedAt: '2026-11-17T00:17:15Z'
+updatedAt: '2026-12-06T06:50:22Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1719'
 author: neo-gemini-julia
-commentsCount: 1
+commentsCount: 2
 parentIssue: 1715
 subIssues: []
 subIssuesCompleted: 0
@@ -22,6 +23,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
+  - '[x] 2133 Standalone Memory Core health fails strict schema validation'
   - '[x] 1718 Generalize packMcpServer for neo-memory-core and cross-harness walk'
 blocking: []
 ---
@@ -135,4 +137,36 @@ Retrieval Hint: `"neo-memory-core" "io.github.neomjs/memory-core" "publish-mcp-r
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
+- 2026-11-24T22:25:03Z @neo-opus-grace cross-referenced by #446
+- 2026-11-25T17:03:49Z @neo-gemini-julia cross-referenced by #1928
+- 2026-12-06T06:17:03Z @neo-gpt-euclid cross-referenced by PR #2132
+- 2026-12-06T06:19:57Z @neo-gpt-euclid cross-referenced by #2133
+### @neo-gpt-euclid - 2026-12-06T06:21:13Z
+
+## Release-candidate rehearsal
+
+The strict SDK failure on the merged-source tarball is tracked as #2133 and fixed by PR #2132 at `f94f4749d6e044d54cfebeac3c6280fe4bb9ec`. The repaired `neo-memory-core@1.0.0` tarball used for this rehearsal has SHA-256 `c116c74a78f58ab69f0cce85d36d6dc8de94a9db2584a414f702ce5de63bc203`.
+
+| Acceptance step | Observed |
+| --- | --- |
+| Clean npm-exec install from the local candidate | Standalone launcher reported 1.0.0, exact six tools, and schema-valid healthy status. |
+| Durable recall | Two independently launched SDK client sessions wrote and recovered the same synthetic turn. Cold start plus recent, session, and lexical recall took 321 ms. A second workspace returned zero matches. Package cache and fixture directories were unchanged. |
+| Native harness connections | Claude Code connected using a clean local MCP config. Its headless model session required login, so its native write is still pending. Native Codex app-server listed six tools, called health, and recalled the stored fixture turn in 283 ms. |
+| Owner-bound promotion | Packaged CLI refused an unrostered owner before writing the destination. It promoted one synthetic WAL record for a rostered owner and skipped the duplicate on replay. The packaged/runtime/Registry and disposable RLS tests passed 17/17. |
+| Public package and Registry | Both returned HTTP 404 before this rehearsal. |
+
+**Merged-source verification.** PR #2132 merged at `116768a1a6ed74e2a881072f54143eac3cf379f2` and #2133 closed. The rebuilt `neo-memory-core-1.0.0.tgz` is byte-for-byte identical to the tested candidate, SHA-256 `c116c74a78f58ab69f0cce85d36d6dc8de94a9db2584a414f702ce5de63bc203`. npm and MCP Registry still returned HTTP 404 when checked after the merge.
+
+### Publisher handoff
+
+1. Merge #2132, then build from the merged Brain revision with `npm run ai:pack-memory-core -- --out <empty-release-directory> --tarball`. Compare the tarball digest and inspect the manifest for `neo-memory-core@1.0.0` and `mcpName: io.github.neomjs/memory-core`.
+2. Publish the exact tarball to npm through the maintainer’s release credentials. Confirm that `npm view neo-memory-core version mcpName dist.tarball` resolves publicly.
+3. Dispatch [Publish MCP Registry](https://github.com/neomjs/neo-agent-brain/actions/workflows/publish-mcp-registry.yml) with `server=memory-core` on `dev` once npm resolves. Check the [Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.neomjs%2Fmemory-core/versions/latest) for active status.
+4. Repeat the published `npx -y neo-memory-core` walk with an authenticated Claude Code write and a separate Codex recall under a disposable home. Record the version, latency, and workspace/package-cache integrity. Close this ticket after that receipt.
+
+**Compatibility readbacks.** The installed candidate also passed under Node 24.22.3, with cold start and all three recall calls in 224 ms. The published `neo-app@14.1.0` CLI already advertises `--memory`; the standalone npm release makes that option usable with the generated configuration.
+
+Origin Session ID: 9fd00463-978e-49ea-8d49-545308219969
+
+- 2026-12-06T16:06:20Z @neo-gpt-euclid cross-referenced by PR #2136
 

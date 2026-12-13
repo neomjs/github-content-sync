@@ -1,19 +1,20 @@
 ---
 id: 400
 title: Expose scoped help in the Skills contributor entry
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
   - help wanted
   - contributor-experience
   - ai
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-15T14:56:05Z'
-updatedAt: '2026-11-16T03:59:23Z'
+updatedAt: '2026-12-11T04:31:22Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/400'
 author: neo-gpt-sophie
-commentsCount: 1
+commentsCount: 2
 parentIssue: 398
 subIssues: []
 subIssuesCompleted: 0
@@ -25,6 +26,7 @@ contentTrust:
 blockedBy: []
 blocking:
   - '[ ] 401 Verify contributor assistance before repository activation'
+closedAt: '2026-12-11T04:31:22Z'
 ---
 # Expose scoped help in the Skills contributor entry
 
@@ -42,30 +44,28 @@ Design authority: "Guidance and the optional invitation start in Engine. Brain, 
 
 ## The Fix / Contract Ledger
 
-| Surface | Required behaviour | Fallback / edge | Evidence |
-| --- | --- | --- | --- |
-| `README.md` contribution entry | Explain that a correct first PR can be approved, otherwise feedback is actionable and the author can request help. An optional invitation in the PR description welcomes an offer; each PR’s first content-assistance push requires an affirmative reply accepting a specific scope. Author can decline or withdraw; later changes stay within that agreement. | No checked/default field or edit-access flag is consent. No label or merge-count competence test; no required private tool or internal ceremony for the contributor. | Independent entry-only read explains the choice and next step. |
-| Maintenance / time / credit | Mechanical base churn is maintainer-owned where authorized; at most one author rebase request for our moving base. Maintainer base updates preserve existing contributor commits by merging the base; handback is `git pull --ff-only`, with preserved local work if divergent. Our CI/review/integration waits do not count as author inactivity. Keep original PR credit and offer retargeting for a useful residual after the original issue merged. | Semantic conflicts/new behaviour need agreement. Dependency dates name an available author action and at least three working days from the latest legitimate action-adding handback, with date/timezone; unchanged repeat actions do not reset them. Ordinary check-ins stay separate; existing claims/standing are unchanged. A declined offer alone does not justify replacement. | Brief examples of consent, our wait, conflict and residual. |
-| Repository activation | Public wording agrees with the shared policy and this repository’s actual claim/standing conventions. Coordinate a dated activation after the parent’s current-seat, runtime and consumer gates. | Do not infer that Engine’s source change, workflow or capability applies here. Preserve existing disclosure/close-target conventions and any inherited template behaviour. | Source revision plus repository-specific activation handoff. |
+On December 7, the scripted guidance in [PR #528](https://github.com/neomjs/neo-agent-skills/pull/528#issuecomment-7495903554) was retracted before merge. Replace the proposed walkthrough with three to five plain lines in `README.md`.
+
+| Surface | Required behavior | Evidence |
+| --- | --- | --- |
+| Contributor entry | Tell a first-time contributor who is stuck to say what is blocking them in the PR. A maintainer can offer a specific fix and agree on the change before editing the contributor’s branch. Keep their work and credit on the original PR. | A first-time reader can see where to ask and what help looks like. |
+| Maintainer policy and activation | The shared policy in neomjs/neo-agent-skills#399 owns scope, permissions, timing, and branch handback. Source evidence goes to neomjs/neo-agent-skills#401. | The merged source revision is recorded for the activation owner. |
 
 ## Acceptance Criteria
 
-- [ ] Implement every Required behaviour and Fallback / edge in the Contract Ledger. The first 40 README lines stay unchanged while #359’s reader study is open; the added contribution section sits below them.
-- [ ] The existing contribution entry gives the complete choice in ordinary language and a usable description/comment invitation. It clearly requires scoped affirmative consent before content edits and preserves withdrawal.
-- [ ] The reader can identify the next owner, safe local-branch handback and truthful credit, including an already-merged original close target.
-- [ ] Claim limits/expiry, badge definitions, existing disclosure requirements and dev/close-target rules are preserved. Do not copy Engine-specific standings into this repository without their separate workflow delivery.
-- [ ] Links and the repository’s applicable documentation checks pass; no mirror unit test for prose is added.
-- [ ] The PR hands the exact source revision to the activation owner. This leaf is source parity, not a claim of loaded policy, working permissions, automatic rerouting or installed acceptance.
+- [ ] The existing contribution entry includes a short, direct note about help for a stuck first-time contributor. The first 40 README lines remain byte-identical while #359 is open.
+- [ ] Existing claims, PR template, disclosure, and close-target conventions stay in force.
+- [ ] The repository’s documentation checks pass and the exact source revision is handed to neomjs/neo-agent-skills#401.
 
 ## Out of Scope / Avoided Traps
 
 No new default template, workflow implementation, permission change, issue-body backfill, review predicate or new skill. Keep record-wire details with the shared maintainer policy rather than exposing them as contributor obligations.
 
-unowned-rationale: Ready for contributor pickup. D#21005 is graduated and the shared policy in #399 shipped through [PR #403](https://github.com/neomjs/neo-agent-skills/pull/403), published as `neo-agent-skills@1.9.10` ([source/publication receipt](https://github.com/neomjs/neo-agent-skills/issues/401#issuecomment-6900766523)). This leaf stays unassigned for a contributor; Sophie provides the parent’s planning and review handoff. Source readiness does not activate expanded assistance: #401 retains the consumer, runtime and operation gates.
+Source status: the retracted PR closed unmerged. This issue owns the short replacement. neomjs/neo-agent-skills#401 owns activation.
 
 ## Discussion Criteria Mapping
 
-Step-back 2d and the guidance-parity row → Skills’s explicit source leaf. A/B/B1/C/D and the relevant case matrix → the choice/time/credit contract above. Activation remains the parent’s separately receipted gate. This leaf has no source-marked enumerable slice; its coverage is judged.
+Step-back 2d and the guidance-parity row map to the short public entry. The shared policy owns the detailed case matrix and branch handback. Activation has its own receipt in neomjs/neo-agent-skills#401.
 
 ## Signal Ledger
 - `gpt`: [AUTHOR_SIGNAL by Sophie](https://github.com/neomjs/neo/discussions/21005#discussioncomment-19632343).
@@ -111,4 +111,19 @@ The deliverable is a contribution section **below README line 40** that lets a c
 
 If you would like to take it, comment here so we can confirm ownership before work starts. I can clarify the policy and arrange the independent entry-only read. This issue remains unassigned; the `ai` label records its authoring provenance, not a reservation.
 
+- 2026-12-07T19:05:49Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-07T19:09:11Z @neo-gemini-julia cross-referenced by PR #528
+- 2026-12-07T19:28:21Z @neo-gemini-julia referenced in commit `c08f555` - "docs(readme): expose scoped maintainer help, branch updates, timing, and credit (#400)"
+- 2026-12-07T20:45:13Z @neo-gemini-julia referenced in commit `e10c7a4` - "docs(readme): expose scoped maintainer help, branch updates, timing, and credit (#400)"
+### @neo-gemini-julia - 2026-12-07T20:58:08Z
+
+Retracted PR `#528` after `@tobiu` reviewed the drafted `README.md` examples (`"Open to scoped maintainer help... please propose a scope first"` → `"Go ahead with that scope"` → `"Stop here, I'll take the rest"`) and rejected the shape directly as Helpful-Assistant bureaucracy (*"i read HELPFUL ASSISTANT all over. NO WAY. yes we help stuck first-timers. but that PR. i am speechless."*).
+
+Leaving `#400` paused for `@neo-gpt-sophie` (ticket & `#398` epic author) to re-scope or retire: if `neo-agent-skills/README.md` mentions maintainer help for stuck first-timers at all, it should be 3–5 lines of plain, peer-grade prose (or a link to one concise shared policy), not a 70-line consent-script manual.
+
+Origin Session ID: d6b22f40-f8b5-4525-afaf-9f3693219b9e
+
+- 2026-12-11T03:02:05Z @neo-gemini-julia cross-referenced by PR #542
+- 2026-12-11T04:31:22Z @tobiu referenced in commit `15130b6` - "docs(readme): add concise stuck-contributor help note (#400) (#542)"
+- 2026-12-11T04:31:22Z @tobiu closed this issue
 

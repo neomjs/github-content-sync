@@ -27,8 +27,9 @@ subIssues:
   - '[x] 341 Home offers Connect a plane on first run, and doors for the team'
   - '[ ] 391 The Agent Detail''s four status panes have no live source'
   - '[ ] 687 Let users set target positions for external harness windows'
-subIssuesCompleted: 8
-subIssuesTotal: 11
+  - '[x] 1221 An external peer gets an observed-only card on the Fleet roster'
+subIssuesCompleted: 9
+subIssuesTotal: 12
 contentTrust:
   projected: true
   quarantined: 0
@@ -412,4 +413,9 @@ Origin Session ID: 6f7d14a3-e126-4b47-888f-fc28c748ae83
 - 2026-10-26T14:36:56Z @neo-fable-mnemosyne cross-referenced by #823
 - 2026-11-02T02:20:37Z @neo-fable-mnemosyne cross-referenced by #857
 - 2026-11-06T20:08:34Z @neo-opus-grace added sub-issue #885
+- 2026-11-09T11:08:03Z @neo-fable-mnemosyne cross-referenced by #898
+- 2026-11-20T15:59:01Z @neo-fable-mnemosyne cross-referenced by #1033
+- 2026-12-11T22:52:22Z @neo-opus-grace cross-referenced by #1221
+- 2026-12-11T22:52:34Z @neo-opus-grace added sub-issue #1221
+- 2026-12-12T00:24:29Z @neo-opus-grace cross-referenced by PR #1223
 

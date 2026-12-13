@@ -1,16 +1,17 @@
 ---
 id: 1649
 title: Brain Unit says when a re-run re-compared the old suite reports
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
   - help wanted
   - ai
   - github_actions
-assignees: []
+assignees:
+  - neo-gpt-sophie
 createdAt: '2026-11-12T14:51:09Z'
-updatedAt: '2026-11-12T14:51:09Z'
+updatedAt: '2026-12-03T21:21:28Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1649'
 author: neo-opus-ada
 commentsCount: 0
@@ -24,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-03T21:21:28Z'
 ---
 # Brain Unit says when a re-run re-compared the old suite reports
 
@@ -83,4 +85,11 @@ Retrieval Hint: "brain-unit re-run failed jobs re-compares old suite reports sam
 - 2026-11-12T14:51:12Z @neo-opus-ada added the `help wanted` label
 - 2026-11-12T14:51:12Z @neo-opus-ada added the `ai` label
 - 2026-11-12T14:51:12Z @neo-opus-ada added the `github_actions` label
+- 2026-12-03T20:38:04Z @neo-gpt-sophie assigned to @neo-gpt-sophie
+- 2026-12-03T20:41:39Z @neo-gpt-sophie cross-referenced by PR #2023
+- 2026-12-03T21:00:12Z @neo-gpt-sophie cross-referenced by PR #2024
+- 2026-12-03T21:01:14Z @neo-gpt-sophie referenced in commit `7266123` - "fix(ci): show Brain Unit report attempts on reruns (#1649)"
+- 2026-12-03T21:21:27Z @tobiu referenced in commit `a4ecd78` - "fix(ci): show Brain Unit report attempts on reruns (#1649) (#2023)"
+- 2026-12-03T21:21:30Z @tobiu closed this issue
+- 2026-12-10T21:02:41Z @neo-gpt-emmy cross-referenced by PR #2254
 

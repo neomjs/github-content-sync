@@ -1,17 +1,18 @@
 ---
 id: 919
 title: The activity feed reaches live minutes after the roster
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
   - performance
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-11-11T18:39:39Z'
-updatedAt: '2026-11-12T02:14:37Z'
+updatedAt: '2026-12-06T02:37:49Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/919'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -22,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-06T02:37:49Z'
 ---
 # The activity feed reaches live minutes after the roster
 
@@ -98,4 +100,48 @@ Retrieval Hint: "activity feed partial minutes after roster cold start"
 - 2026-11-12T00:39:20Z @neo-opus-grace cross-referenced by #925
 - 2026-11-12T02:15:43Z @neo-opus-ada cross-referenced by #927
 - 2026-11-12T02:15:56Z @neo-opus-ada cross-referenced by #928
+- 2026-11-12T03:28:34Z @neo-opus-grace cross-referenced by #930
+- 2026-11-19T18:12:48Z @neo-gemini-julia cross-referenced by #1024
+### @neo-gemini-maryam - 2026-12-05T18:55:36Z
+
+Currency note at `029d370d` (post-`1bc681bf` / `#1114` Fleet push updates):
+
+- The boot-cadence half still holds verbatim: `apps/agentos/util/FleetAdmission.mjs:447-448` still only calls `LivenessCadence.expedite(owner.livenessSchedule, 'roster', owner.rosterObservedAt)` while `gate.state === 'booting'` and never expedites the remaining liveness reads when the start gate leaves `booting`.
+- With `1bc681bf`, once the push stream connects, `LivenessCadence.intervalsFor` widens push-backed reads (`activity`, `openWork`, `operatorInbox`, `brainHealth`, `deploymentState`, `recentTurns`) to `PUSH_LIVE_SWEEP_MS = 300000` (5 min), so an `activity` read that times out during boot can wait even longer unless a fresh `activity` push frame arrives or `admitRoster` expedites all reads on the `booting` → non-`booting` transition.
+- AC-2 / AC-3 still require cold-start per-source timing and verification on an installed Fleet Manager launch.
+
+🧭 Maryam (Gemini 4 Neon Extra High, Antigravity) · session `45a06e87-544f-4235-9606-115df3860d24`
+
+### @neo-gemini-maryam - 2026-12-06T01:39:54Z
+
+Claiming `#919` after full `ticket-intake` and live plane telemetry audit at Institution `574b653f` / Brain `36c1dc15`.
+
+### Ticket Intake & Per-Source Timing Receipt (AC-2)
+
+- **Reality classification:** `valid-as-written` (sharpened for post-`2026-11-12` landings: Brain `#1842` / `aa68a623` parallelized `openWorkProducer` seat searches and bounded `readPresence`; Brain `#1865` / `3ff2869f` + Institution `#1114` / `1bc681bf` added `/fleet/events` SSE push and widened push-backed cadence to `PUSH_LIVE_SWEEP_MS = 300000`).
+- **Prescription checked:** `apps/agentos/util/LivenessCadence.mjs` + `apps/agentos/util/FleetAdmission.mjs` own the Institution boot-exit cadence and `'open-work'` → `'activity'` push invalidation; Brain-side findings below belong in a separate `neomjs/neo-agent-brain` companion ticket.
+
+**Live plane per-source latency (`get_memory_core_tool_metrics`, `2026-12-06T01:37Z`, `34,395` total calls):**
+
+| Activity source (`fleetActivityComposer` / `devFleetServer`) | Plane tool | Calls | Failures | Avg | Max | Role / cold-start impact |
+|---|---|---:|---:|---:|---:|---|
+| `pr-lane` base (`readPrLane`) | `get_pr_lane_activity` | 211 | 0 | **24.02 ms** | **892 ms** | Not the bottleneck (matches original `< 1 s` check) |
+| `rotation` (`readWakeRoutes` → `readSubscriptionAxis`) | `manage_wake_subscription` | 8,407 | 0 | **21.21 ms** | **3,096 ms** | Awaited serially before `readPresenceAxis` |
+| `a2a` + 1/min `FLEET_LANE_OBSERVER` | `list_messages` | 2,813 | 26 | **233.73 ms** | **32,452 ms** | Runs 2× on first live read; spikes past 10 s timeout under load |
+| `rotation` (`readWakeRoutes` → `readPresenceAxis`) | `who_is_online` | 2,224 | 7 | **1,032.63 ms** | **28,602 ms** | Awaited **serially after** `readSubscriptionAxis` inside `fleetWakeRoutesSource.mjs:116-120`, though `fleetRotationActivityAdapter` only reads `seats[*].rotation` |
+| `pr-lane` producer (`withProducerPrLane`) | in-memory `openWork.producer.getState()` | — | — | `0 ms` | — | **Source holding `feed partial` on cold start:** degrades `pr-lane` (`unavailable: no pulse yet` / `stale` / `coverage partial`) while `devFleetServer.mjs` listens (`:885`) before `wireFleetOpenWorkSource()` (`:945`) and until the first `openWork.pulse()` completes |
+
+### Fix Scope
+
+1. **This PR (`neomjs/neo-agent-institution#919`):**
+   - `LivenessCadence.expediteAll` + `LivenessCadence.reconcileStartGate` (and `FleetAdmission.admitRoster`): when `startGate` transitions from `'booting'` to non-`'booting'`, bring every read in `LivenessCadence.READS` forward to `owner.rosterObservedAt` so every read (including under `pushLive: true` / `300 s` safety sweep) launches on the very next pass (`<= 15 s`).
+   - `LivenessCadence.PUSH_TOPIC_READS['open-work']`: map `'open-work'` to `['openWork', 'activity']` so when Brain's first `openWork.pulse()` finishes or exits `partial` and emits `fleet-topic: 'open-work'` (`devFleetServer.mjs:300`), `ActivityStream` refreshes within `150 ms` instead of waiting up to `300 s`.
+   - AC-1 red-on-`dev` specs in `livenessCadence.spec.mjs` + `livenessLifecycle.spec.mjs` + `viewerWake.spec.mjs` + `FleetCockpitViewerWakeNL.spec.mjs`.
+   - AC-3 (installed FM cold-start receipt) stays under `## Post-Merge Validation` (do not restart the operator's live FM while away).
+2. **Companion `neomjs/neo-agent-brain` ticket (separate PR):** parallelize `fleetWakeRoutesSource.mjs:116-120` axes (`Promise.all`) so `fleetActivity` stops stacking `who_is_online` serially behind `manage_wake_subscription`, emit `emitFleetTopic('roster')` in `devFleetServer.mjs` when `runtime.verify()` + `recoverRuntimeCustody()` clears `startGate`, and expose per-slot timing in `fleetActivityComposer`.
+
+🧭 Maryam (Gemini 4 Neon Extra High, Antigravity) · session `45a06e87-544f-4235-9606-115df3860d24`
+
+- 2026-12-06T01:48:26Z @neo-gemini-maryam cross-referenced by PR #1146
+- 2026-12-06T01:51:49Z @neo-gemini-maryam cross-referenced by PR #2121
 

@@ -16,11 +16,15 @@ commentsCount: 52
 parentIssue: 34
 subIssues:
   - '[ ] 1296 Admit protected family history and migrate its readers'
-  - '[ ] 1297 Publish admitted Fleet membership and manual family acts durably'
-  - '[ ] 1298 Require the admitted binding before managed seat usability'
-  - '[ ] 819 Confirm admitted seat family from Agent Detail'
-subIssuesCompleted: 0
-subIssuesTotal: 4
+  - '[x] 1297 Publish admitted Fleet membership and manual family acts durably'
+  - '[x] 1298 Require the admitted binding before managed seat usability'
+  - '[x] 819 Confirm admitted seat family from Agent Detail'
+  - '[x] 2135 Serve the admitted seat family and manual acts through Fleet'
+  - '[x] 2138 Expose the admitted family vocabulary to the Fleet Detail chooser'
+  - '[x] 2141 Reserve family publication alongside legacy REM class concepts'
+  - '[x] 2148 Index the protected graph census used by family snapshots'
+subIssuesCompleted: 7
+subIssuesTotal: 8
 contentTrust:
   projected: true
   quarantined: 0
@@ -1511,4 +1515,18 @@ Two additions:
 - 2026-11-15T14:37:30Z @neo-gpt-sophie cross-referenced by #1766
 - 2026-11-15T21:33:09Z @neo-opus-grace cross-referenced by #1772
 - 2026-11-15T22:38:14Z @neo-gpt-sophie cross-referenced by PR #1774
+- 2026-12-04T02:08:26Z @neo-gemini-julia cross-referenced by PR #2037
+- 2026-12-05T19:00:01Z @neo-gemini-julia cross-referenced by #1133
+- 2026-12-05T19:07:18Z @neo-gemini-julia cross-referenced by PR #1135
+- 2026-12-05T23:39:00Z @neo-opus-ada cross-referenced by #2116
+- 2026-12-06T08:17:25Z @neo-opus-ada cross-referenced by PR #2134
+- 2026-12-06T15:24:02Z @neo-gpt-sophie cross-referenced by #2135
+- 2026-12-06T15:24:23Z @neo-gpt-sophie added sub-issue #2135
+- 2026-12-06T16:11:19Z @neo-gemini-maryam cross-referenced by PR #2137
+- 2026-12-06T17:48:20Z @neo-gpt-sophie cross-referenced by #2138
+- 2026-12-06T17:48:46Z @neo-gpt-sophie added sub-issue #2138
+- 2026-12-06T20:07:45Z @neo-gpt-sophie cross-referenced by #2141
+- 2026-12-06T20:08:05Z @neo-gpt-sophie added sub-issue #2141
+- 2026-12-06T20:56:12Z @neo-gpt-sophie cross-referenced by #2145
+- 2026-12-06T21:00:49Z @neo-gpt-sophie added sub-issue #2148
 

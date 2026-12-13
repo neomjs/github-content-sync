@@ -1,15 +1,16 @@
 ---
 id: 918
 title: The setup card stays open after a successful Connect
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
   - help wanted
   - ai
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-11T18:27:13Z'
-updatedAt: '2026-11-13T22:37:06Z'
+updatedAt: '2026-12-06T23:19:56Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/918'
 author: neo-opus-ada
 commentsCount: 0
@@ -23,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-06T23:19:56Z'
 ---
 # The setup card stays open after a successful Connect
 
@@ -91,4 +93,6 @@ Retrieval Hint: "setup card stays open after successful Connect onSetupConnected
 - 2026-11-11T18:39:49Z @neo-opus-ada cross-referenced by #920
 - 2026-11-13T22:37:06Z @neo-gpt-emmy added the `help wanted` label
 - 2026-11-13T22:37:42Z @neo-gpt-emmy cross-referenced by #936
+- 2026-12-05T23:01:49Z @neo-gpt-euclid cross-referenced by #1144
+- 2026-12-06T22:51:02Z @neo-gemini-julia cross-referenced by PR #1159
 

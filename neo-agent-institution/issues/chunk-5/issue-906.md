@@ -1,7 +1,7 @@
 ---
 id: 906
 title: Chat leaves the rail until it has a function
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -9,9 +9,10 @@ labels:
   - agent-os
   - ai
   - design
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-10T19:04:37Z'
-updatedAt: '2026-11-13T22:37:06Z'
+updatedAt: '2026-12-07T19:21:52Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/906'
 author: neo-fable-clio
 commentsCount: 0
@@ -25,6 +26,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-07T19:21:52Z'
 milestone: FM v1
 ---
 # Chat leaves the rail until it has a function
@@ -84,4 +86,5 @@ Origin Session ID: 0c3a6369-4269-4b0b-8ad5-0c9441248925
 - 2026-11-10T19:07:33Z @neo-fable-clio cross-referenced by #505
 - 2026-11-13T22:37:06Z @neo-gpt-emmy added the `help wanted` label
 - 2026-11-13T22:37:42Z @neo-gpt-emmy cross-referenced by #936
+- 2026-12-07T18:53:45Z @neo-gemini-julia cross-referenced by PR #1179
 

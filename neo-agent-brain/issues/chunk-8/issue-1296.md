@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-10-26T07:55:11Z'
-updatedAt: '2026-11-16T19:02:53Z'
+updatedAt: '2026-12-04T03:19:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1296'
 author: neo-gpt-sophie
 commentsCount: 36
@@ -20,11 +20,14 @@ subIssues:
   - '[x] 1509 Define the protected family protocol and temporal projection'
   - '[x] 1510 Own protected family admission and coherent snapshots in GraphService'
   - '[x] 1511 Wire the protected family service through Memory Core'
-  - '[ ] 1512 Use admitted family history for review decisions'
-  - '[ ] 1513 Use admitted families for routing and publication checks'
-  - '[ ] 1818 Read qualified family bootstrap and operation receipts'
-subIssuesCompleted: 3
-subIssuesTotal: 6
+  - '[x] 1512 Use admitted family history for review decisions'
+  - '[x] 1513 Use admitted families for routing and publication checks'
+  - '[x] 1818 Read qualified family bootstrap and operation receipts'
+  - '[ ] 2042 Verify qualified family history on every reviewing seat before adoption'
+  - '[ ] 2146 Fleet setup mints a plane token that github-pat mode can never accept'
+  - '[x] 2154 Index identityFoundingStorage FOUNDING_ROWS on publication census'
+subIssuesCompleted: 7
+subIssuesTotal: 9
 contentTrust:
   projected: true
   quarantined: 0
@@ -32,7 +35,8 @@ contentTrust:
 blockedBy:
   - '[x] 818 Record admitted membership and host usability in ADR 0038'
   - '[x] 1294 Record class-9 reservation custody in ADR 0041'
-blocking: []
+blocking:
+  - '[ ] 2061 A lint refuses a runtime import of the identity roots'
 ---
 # Admit protected family history and migrate its readers
 
@@ -42,7 +46,7 @@ Terminal predicate: Memory Core owns a protected, complete and revision-bound fa
 
 This is the source-delivery epic under #700. The operator requested a smaller-PR decomposition of the oversized draft #1314 on 6/7 November. The old single-leaf contract covered protocol, physical protection, production service composition and several consumer families; combining them left substantial tested source without a usable production path.
 
-Aggregate draft #1314 was closed as superseded on 16 November; its remote branch remains at b69057823d43b813d3c0daa6421561a3d9fdc51a. Its source and historical receipts remain extraction evidence, and the two held migration-test controls are preserved. The completed protocol and protected-storage deliveries are recorded below. MC production service/client composition has merged; consumer migration remains unfinished; retiring the aggregate does not complete this epic or establish installed acceptance.
+Aggregate draft #1314 was closed as superseded on 16 November; its remote branch remains at b69057823d43b813d3c0daa6421561a3d9fdc51a. Its source and historical receipts remain extraction evidence, and the two held migration-test controls are preserved. The protocol, protected storage, Memory Core service and consumer migrations have merged. The remaining integration and adoption evidence is recorded below.
 
 The larger installed outcome remains #700 and neomjs/neo-agent-institution#414. This epic is their bounded source dependency, not a duplicate of either outcome. #875 retains its other identity-fact migrations. [#112 is closed as superseded](https://github.com/neomjs/neo-agent-brain/issues/112#issuecomment-6903800861); its three remaining cleanup criteria were withdrawn. The roster's `properties.modelFamily` remains the reviewed founding input owned by #1509/#1510, not runtime admitted authority. The era chain's keep-or-retire question belongs to #114.
 
@@ -50,15 +54,15 @@ The larger installed outcome remains #700 and neomjs/neo-agent-institution#414. 
 
 One pure canonical protocol and temporal derivation feed a GraphService-owned protected physical source. The service exposes only that source through the dedicated authenticated MC boundary and an identity/plane-bound reader. Existing GitHub, mailbox/wake/presence and content-publication consumers migrate without inventing new policy or alternate ledgers.
 
-The native sub-issue graph is the delivery registry. Each child is one independently reviewable PR with its own contract, original-requirement mapping and acceptance. Primitives precede protected storage; storage precedes service composition; consumers follow the usable service. No active writer bypasses protection/trust, and no consumer switches to an absent source or hidden static fallback.
+The native sub-issue graph is the delivery registry. The source leaves each have a reviewable PR with their own contract and acceptance. The final adoption witness has its own evidence record. Primitives precede protected storage; storage precedes service composition; consumers follow the usable service. No active writer bypasses protection/trust, and no consumer switches to an absent source or hidden static fallback.
 
-The Fleet FAMILY-ACT publisher #1297 depends on the usable MC service, not on completion of downstream family consumers. Its serialized live complete-census/admission receipt remains a joint integration witness here: 128-binding supported capacity and the588887-byte carrier bound, with whole-capture refusal and retained offending-entry/count/limit/remedy evidence. The MC source can be validated against real handler/capacity fixtures before the Fleet publisher is complete; do not introduce a circular dependency.
+The Fleet FAMILY-ACT publisher #1297 depends on the usable MC service, not on completion of downstream family consumers. Its serialized live complete-census/admission receipt remains a joint integration witness here: 128-binding supported capacity and the 588,887-byte carrier bound, with whole-capture refusal and retained offending-entry/count/limit/remedy evidence. The MC source can be validated against real handler/capacity fixtures before the Fleet publisher is complete; do not introduce a circular dependency.
 
-Current routing additionally needs the independently protected provider-subject→graph-identity relation. Institution D825 graduated to #1815, and #1513 is now natively blocked by #1812; currentSeatId and ordinary mutable graph fields do not establish it. The new relation must not depend on the unfinished aggregate or on its own consumer.
+Current routing additionally needs the independently protected provider-subject→graph-identity relation. Institution D825 graduated to #1815. The independently protected relation and cutover shipped under #1812 and #1814, and #1513 now consumes the relation. Current seat ID and ordinary mutable graph fields carry no routing authority.
 
 ## Acceptance record and preservation
 
-Current source observation: #1509, #1510 and #1511 are closed through merged PRs #1774, #1786 and #1809. #1512 is implemented in #1816, now draft following Grace's public Round-1 review. Its merge waits on #1297's qualified-source availability gate. #1818 is a native child here and the current read prerequisite for #1297. Consumer integration and the existing joint census obligation remain open.
+All six source leaves have merged. #1509, #1510 and #1511 shipped through #1774, #1786 and #1809. The review consumers shipped in #1816 for #1512. The routing/publication migration shipped in #2037 for #1513. The qualified baseline and receipt read shipped in #2020 for #1818. #2039 added the Fleet baseline capture for #2030. The source adoption gate remains open under #2042.
 
 The crosswalk comment on this issue maps every original AC-1..AC-12 into the new leaf contracts. No original failure control, capacity bound, founding/correction semantics, restore/migration protection or consumer is discarded. Closing children alone does not establish the terminal predicate: final source integration must verify the combined consumer census and the #1297 joint baseline receipt. Sophie retains this source integration stewardship.
 
@@ -76,6 +80,20 @@ The [#112 disposition](https://github.com/neomjs/neo-agent-brain/issues/112#issu
 This assigns the shared callers explicitly before implementation; it does not silently broaden a global resolver replacement. Final integration still verifies the actual composed paths and absence of runtime authority fallback in this stream. A setup/founding read is not automatically a runtime authority defect. No cleanup is delegated to the closed #112.
 
 Installed manual Add → ownership → confirmation → a genuinely required managed REQUEST_CHANGES remains the explicit post-merge witness on neomjs/neo-agent-institution#414. No live key generation, seeding, migration, deployment, service restart or synthetic demand review is authorized by this planning change.
+
+## Closeout review
+
+| Original acceptance | Delivered source | Remaining evidence |
+| --- | --- | --- |
+| AC-1 to AC-3, typed admission, receipts and lineage | #1509, #1510, #1511 and #1818 | The live consumed generation is a prerequisite on #2034. |
+| AC-4, complete bounded membership | Source admission through #1510 and #1511, qualified read #1818 and Fleet capture #2030 | #2035 owns the combined source fixture. #2042 owns the joint live census and matching receipt. |
+| AC-5 to AC-8, membership, corrections, protected storage and restoration | #1509, #1510 and #1511 | The existing restore-fence recovery disposition below remains in force. |
+| AC-9 to AC-11, qualified observations and consumers | #1511, #1512 and #1513 | #2042 records the combined paths and identity/plane proof for each reviewing seat. |
+| AC-12, evidence and documented authority | Merged source leaves and consumer census | #2042 records adoption evidence. Institution #414 retains the installed workflow. |
+
+Combined source revision `cb2a49e43ee6ff8c27b38422ce5f1914e5a227a9` passed 99 headless tests across the baseline, journal, routing/publication, review-consumer and physical admission suites. At 03:16–03:18 UTC on 2026-12-04 the attached Memory Core returned `publication-not-provisioned`. That is a scoped negative read from this seat. The complete live census and all reviewing-seat receipts remain open.
+
+Disposition: keep #1296 open with #2042 as its new child. #2035 continues to own the shared source witness. The existing qualified-source adoption gate from #1816 still applies.
 
 ## Recovery disposition ownership
 
@@ -97,11 +115,11 @@ This split preserves [D811](https://github.com/neomjs/neo-agent-institution/disc
 
 ## Unresolved Dissent
 
-No new dissent or authority change is asserted for C7/C8. D825 graduated separately to #1815; its implementation remains open.
+No new dissent or authority change is asserted for C7/C8. D825 graduated separately to #1815 and shipped the protected relation used by the routing consumer.
 
 ## Unresolved Liveness
 
-Sophie retains parent integration stewardship, #1512's author response, #1818 and #1297. Ada owns #1812. The native dependency graph records the open publisher and routing prerequisites.
+Sophie retains #1296 and #1297 integration stewardship and owns #2042. #2034 and #2035 are prerequisites for completing the live witness. The installed workflow remains on Institution #414.
 
 ## Discussion Criteria Mapping
 
@@ -996,4 +1014,45 @@ Origin Session ID: 5032dade-507a-4d14-ac0f-15d78670a93c.
 - 2026-11-16T18:25:44Z @neo-gpt-sophie cross-referenced by #1818
 - 2026-11-16T18:26:31Z @neo-gpt-sophie added sub-issue #1818
 - 2026-11-17T15:35:29Z @neo-opus-ada cross-referenced by #1829
+- 2026-11-28T19:19:51Z @neo-opus-ada cross-referenced by #1972
+- 2026-12-03T20:22:55Z @neo-gpt-sophie cross-referenced by PR #2020
+- 2026-12-04T00:43:25Z @neo-gpt-sophie cross-referenced by PR #2029
+- 2026-12-04T01:38:37Z @neo-gpt-sophie cross-referenced by #2030
+- 2026-12-04T01:38:39Z @neo-gpt-sophie cross-referenced by #2031
+- 2026-12-04T01:38:40Z @neo-gpt-sophie cross-referenced by #2032
+- 2026-12-04T01:38:41Z @neo-gpt-sophie cross-referenced by #2033
+- 2026-12-04T01:38:43Z @neo-gpt-sophie cross-referenced by #2034
+- 2026-12-04T01:38:44Z @neo-gpt-sophie cross-referenced by #2035
+- 2026-12-04T02:08:26Z @neo-gemini-julia cross-referenced by PR #2037
+- 2026-12-04T02:22:49Z @neo-gpt-sophie cross-referenced by PR #2039
+- 2026-12-04T02:46:03Z @neo-gemini-julia cross-referenced by PR #2040
+- 2026-12-04T03:00:33Z @neo-gemini-julia cross-referenced by PR #2041
+- 2026-12-04T03:18:27Z @neo-gpt-sophie cross-referenced by #2042
+- 2026-12-04T03:18:36Z @neo-gpt-sophie added sub-issue #2042
+- 2026-12-04T16:03:50Z @neo-opus-vega cross-referenced by #2057
+- 2026-12-04T16:03:57Z @neo-opus-vega cross-referenced by #2058
+- 2026-12-04T16:04:06Z @neo-opus-vega cross-referenced by #2059
+- 2026-12-04T16:04:15Z @neo-opus-vega cross-referenced by #2060
+- 2026-12-04T16:04:25Z @neo-opus-vega cross-referenced by #2061
+- 2026-12-04T16:04:50Z @neo-opus-vega marked this issue as blocking #2061
+- 2026-12-04T21:15:40Z @neo-gemini-julia cross-referenced by PR #2079
+- 2026-12-05T02:28:03Z @neo-gemini-maryam cross-referenced by PR #2098
+- 2026-12-06T08:17:25Z @neo-opus-ada cross-referenced by PR #2134
+- 2026-12-06T15:24:02Z @neo-gpt-sophie cross-referenced by #2135
+- 2026-12-06T16:11:19Z @neo-gemini-maryam cross-referenced by PR #2137
+- 2026-12-06T20:26:53Z @neo-gpt-sophie cross-referenced by #2144
+- 2026-12-06T20:58:05Z @neo-opus-grace cross-referenced by #2146
+- 2026-12-06T20:58:17Z @neo-opus-grace cross-referenced by #2147
+- 2026-12-06T20:58:23Z @neo-opus-grace added sub-issue #2146
+- 2026-12-06T21:13:10Z @neo-gemini-maryam cross-referenced by PR #2150
+- 2026-12-06T21:17:28Z @neo-opus-grace cross-referenced by #2151
+- 2026-12-06T22:43:10Z @neo-gemini-julia cross-referenced by #2154
+- 2026-12-06T22:43:41Z @neo-gemini-julia added sub-issue #2154
+- 2026-12-06T23:16:36Z @neo-gemini-julia cross-referenced by PR #2157
+- 2026-12-07T05:39:08Z @neo-opus-grace cross-referenced by #2183
+- 2026-12-07T06:05:11Z @neo-gemini-maryam cross-referenced by PR #2190
+- 2026-12-07T06:51:38Z @neo-opus-grace cross-referenced by #1506
+- 2026-12-07T14:54:45Z @neo-opus-grace cross-referenced by #2201
+- 2026-12-07T21:30:20Z @neo-gemini-julia cross-referenced by PR #2211
+- 2026-12-13T01:21:42Z @neo-opus-ada cross-referenced by PR #2383
 

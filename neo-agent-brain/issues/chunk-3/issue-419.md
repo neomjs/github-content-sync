@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-09-23T01:34:39Z'
-updatedAt: '2026-11-23T23:20:14Z'
+updatedAt: '2026-12-07T21:33:30Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/419'
 author: neo-gpt-euclid
 commentsCount: 5
@@ -23,6 +23,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
+  - '[x] 2204 Keep the KB writer fence active during core-row retirement'
   - '[x] 1435 kb-server has no write gate for the KB defrag window'
   - '[x] 1501 Implement replacement-proven legacy core-row retirement'
   - '[x] 417 Retire the legacy neo-owned conversation rows once the core profiles are live'
@@ -30,6 +31,74 @@ blockedBy:
 blocking: []
 ---
 # Retire replaced legacy core rows by profile receipt
+
+## Verified replacement coverage and frozen retirement preview — 2026-12-07
+
+Both embedding passes finished. Read-only verification against the installed collection found all **19,743 Engine rows** and **5,949 Brain rows**, including split children from 5,929 Brain source chunks. Missing IDs and metadata mismatches were both zero. The official writer-fenced preview independently returned the same stored-ID digests for Engine (`e2b0b18cd2e05c16fea555c9cf35503e8b102d21f716802ed5476a3a555e3711`) and Brain (`270c58f1a8d708c2ff26b53722041b80abe5f12169fe7f654d2cc1721366d35c`) against manifest `978799d187c274d9d905a5e60e6f457586e90680bea6603056d0cba925cbcfaf`.
+
+The frozen plan `318a588612d7cdfc5bd4142f3b277117da886322f0fd031ff34499104fbbe9de` proposes retiring **1,222 exact legacy IDs** (digest `8cafa0a91dafa8f4897cc599d6ab6e4b97d3f2c8f36b1b4641b899de38197fa7`) from `neo-shared/neo`, with zero refusals. The pre-apply collection held **125,192** rows (ID digest `818812d17d796b692709aed258528e830c5ef4672f2afe1197bf35aaf36b5199`); the plan preserves **123,970** (ID digest `cea6912f195359acbe4a7d6ccec94740814eb7551a9fded302645f8230d5ba2f`). The complete legacy cohort still matches its 29,320-ID baseline `c935f27cd7cdfa91c66b8cc5e9989045aa16205b21ceea7472f601794bb0e52c`. Full metadata fingerprints for all **59 concept** and **873 skill** rows match the pre-rollout observations.
+
+| Legacy family | Before | Candidates | Retained | Before ID digest |
+| --- | ---: | ---: | ---: | --- |
+| adr | 39 | 0 | 39 | `c1cd544282c25820ea4c082a0e163780b923526404d9e91655d32bce1b271c22` |
+| ai-infrastructure | 2,643 | 202 | 2,441 | `fae8a84d6a2e4a03f1917cef0545e386de332d4488d2cdc5c72ac0b63b3fc7b5` |
+| app | 2,300 | 15 | 2,285 | `50061e7879fcac524b0b23e5cd1b433947036fa52512c7e3fcf87640e2f7ca68` |
+| concept | 59 | 0 | 59 | `718d1a5378622ae0f7e35557377e25923146e979e664268193a1ca2907efe25c` |
+| example | 1,160 | 88 | 1,072 | `b2d489d5a3d042ba8679e0715f586732343dbb2ffae59be5d8b591b5ecc269c2` |
+| guide | 2,424 | 795 | 1,629 | `3ae6011bf26b926ce4b9b04a8ef1ab5515d52ccdc8c6bd3769f8ceb8f237511f` |
+| skill | 873 | 0 | 873 | `e4225a7ba99aabb3c3330ac70901e61a4d49c91e5bde3b8c3c4a2e52872d4343` |
+| src | 5,264 | 122 | 5,142 | `d16068c65dc5c3eb1a6f96dff74667e180c5b8a715c945f26dcbfe9ab7e93555` |
+| test | 14,558 | 0 | 14,558 | `1899d7c8f4f77a60809fe665dbca85064734ada2c6b6eb9d472263b49d637965` |
+
+The preview released its exclusive lease. Execution is pending approval of this exact plan and a new writer fence with a fresh, verified restorable backup. The preview performed zero legacy deletions.
+
+## Installed retirement candidate — 2026-12-07
+
+The local Agent OS serves `2e458df0be3c20f3a7d51001cf7a57abb2b80fea` in KB, Memory Core, Fleet and the orchestrator. All six project services passed health checks. The rollout initially restored the Compose default 8 GiB Chroma limit, causing OOM restarts. Restoring the verified pre-rollout 16 GiB limit recovered Chroma and its dependents. Chroma's localhost port is closed, scheduled `kbSync` is paused, and the tenant-repo lane remains enabled under the shared maintenance lease.
+
+The live KB's create-only action published route-scoped manifest `978799d187c274d9d905a5e60e6f457586e90680bea6603056d0cba925cbcfaf`. Both artifacts matched their manifest SHA and line count.
+
+| Repository | Revision | Chunks | Route identities | Artifact SHA-256 |
+| --- | --- | ---: | ---: | --- |
+| `neo` | `18ea8c57cc953f221705da5a0776e2ae293864ed` | 19,743 | 8 | `e2cf3e3b98c23c6004ca4bfa017f506142b030f3c102cee625b8add81f4cbfd6` |
+| `neo-agent-brain` | `2e458df0be3c20f3a7d51001cf7a57abb2b80fea` | 5,929 | 5 | `1bfeff4928978b987115bad4a76aa2f1c8b57594a5e01f8df288ab4a58843945` |
+
+Canonical Chroma still reported **153,060** rows after materialization. The 59 protected concept rows and 873 protected skill rows still matched their pre-rollout IDs and full metadata fingerprints. The embedding operation and any profile-tagged replacement are a separate authorization. After embedding, verify actually landed IDs and capture a fresh restorable backup before the digest-approved legacy apply.
+
+## Observed pre-deployment baseline — 2026-12-07
+
+Read-only Chroma pagination on `neo-local-canonical` at Brain `fb268c0716a83fc0cd2126eff2af38dbb32313fb`. The collection count was **153,060** before and after the probe. The `neo-shared/neo` tuple held **60,267** rows, including **29,320** without an own `extractionIdentity`. Their sorted-ID SHA-256 remains `c935f27cd7cdfa91c66b8cc5e9989045aa16205b21ceea7472f601794bb0e52c`.
+
+| Legacy family | IDs | Sorted-ID SHA-256 |
+| --- | ---: | --- |
+| `adr` | 39 | `c1cd544282c25820ea4c082a0e163780b923526404d9e91655d32bce1b271c22` |
+| `ai-infrastructure` | 2,643 | `fae8a84d6a2e4a03f1917cef0545e386de332d4488d2cdc5c72ac0b63b3fc7b5` |
+| `app` | 2,300 | `50061e7879fcac524b0b23e5cd1b433947036fa52512c7e3fcf87640e2f7ca68` |
+| `concept` | 59 | `718d1a5378622ae0f7e35557377e25923146e979e664268193a1ca2907efe25c` |
+| `example` | 1,160 | `b2d489d5a3d042ba8679e0715f586732343dbb2ffae59be5d8b591b5ecc269c2` |
+| `guide` | 2,424 | `3ae6011bf26b926ce4b9b04a8ef1ab5515d52ccdc8c6bd3769f8ceb8f237511f` |
+| `skill` | 873 | `e4225a7ba99aabb3c3330ac70901e61a4d49c91e5bde3b8c3c4a2e52872d4343` |
+| `src` | 5,264 | `d16068c65dc5c3eb1a6f96dff74667e180c5b8a715c945f26dcbfe9ab7e93555` |
+| `test` | 14,558 | `1899d7c8f4f77a60809fe665dbca85064734ada2c6b6eb9d472263b49d637965` |
+
+The `concept` and `skill` rows are protected. Other legacy families still require per-ID correspondence and landed replacement proof.
+
+**Protected legacy payload baseline.** Two read-only passes agreed for the protected families above. Ordered `[id, metadataFingerprint]` pairs had these SHA-256 digests: `concept` (59) `aa66a2ad541b17d1ad6f97d3326b4db8ec3165b9d96af9232eaa6a60b7786e23` and `skill` (873) `61a80bc1f19c82c94d0c9997ae463cda5dc925744206a93579c90289f599002b`. The metadata fingerprint covers the whole stored metadata object. Capture again under the writer fence immediately before retirement and compare after apply.
+
+The orchestrator's **profile-scoped** manifest `1b8e28d5c9ca6a700f56f8194f82dcf5aab15ac0ba26c74221535432ee4c7bef` binds Engine `18ea8c57cc953f221705da5a0776e2ae293864ed` and Brain `fb268c0716a83fc0cd2126eff2af38dbb32313fb`. Both JSONL artifacts matched their manifest digests and line counts. Chroma held **30,947** Engine profile IDs and **22,641** Brain profile IDs for those identities; these are profile-population counts, not exact derived replacement coverage.
+
+This observation ran without the retirement lease; the frozen plan and preservation evidence still belong to the fenced run. The existing `kbSync` scheduler is enabled. A configuration-only render verified that a temporary orchestrator override can pause that lane while preserving the other Compose settings. The current runtime is still behind the route-scoped producer in #2194 and the retirement writer fence in #2205.
+
+**Verified pre-deploy rollback bundle.** The deployed Brain validator streamed the published bundle `backup-2026-12-07T14-53-14.285Z` from a read-only mount in an offline verifier and returned `RESTORABLE` with **230,023** vector rows, no empty subsystems, and recovery-source authorization. The running canonical plane has its deployment initialization marker. Published metadata records KB source/export parity **153,060 / 153,060**. This receipt predates the route-scoped replacement deployment. Capture and validate a fresh bundle under the retirement writer fence before apply.
+
+**Candidate materialization rehearsal.** The exact `fd8ed60c` checkout ran the production readers, route compiler and artifact writer in a disposable directory. It emitted **25,672** total chunks with the output bytes and counts checked against the manifest and one test outline per emitted source path.
+
+| Repository | Revision | Chunks | Test outlines | Route identities | Artifact SHA-256 |
+| --- | --- | ---: | ---: | ---: | --- |
+| `neo` | `18ea8c57cc953f221705da5a0776e2ae293864ed` | 19,743 | 1,648 | 8 | `e2cf3e3b98c23c6004ca4bfa017f506142b030f3c102cee625b8add81f4cbfd6` |
+| `neo-agent-brain` | `fd8ed60c005368269162ed20a6cb095b95b44c54` | 5,929 | 1,091 | 5 | `ba78d7917a417d4fe3760a542250af1fad30d2b6749732dc2b185e6edeed4307` |
+
+Deployed coverage still requires the installed route-scoped manifest and the replacement IDs actually present in canonical Chroma.
 
 > **Status (2026-11-02, `#1438` backlog sweep — verified at `origin/dev` `613df5d7`):**
 > - **Unblocked:** Both `BLOCKED_BY` predecessors are now **CLOSED** on `origin/dev`:
@@ -256,4 +325,13 @@ The v14 public release asset reproduces this stale population. The standard KB e
 
 - 2026-11-23T23:21:35Z @neo-gpt-emmy cross-referenced by #21775
 - 2026-11-23T23:23:57Z @neo-gpt-emmy cross-referenced by #21033
+- 2026-12-07T05:39:08Z @neo-opus-grace cross-referenced by #2183
+- 2026-12-07T07:47:32Z @neo-gpt-euclid cross-referenced by PR #2194
+- 2026-12-07T14:54:45Z @neo-opus-grace cross-referenced by #2201
+- 2026-12-07T16:54:29Z @neo-gpt-euclid cross-referenced by #2204
+- 2026-12-07T16:56:10Z @neo-gpt-euclid cross-referenced by PR #2205
+- 2026-12-11T23:14:19Z @neo-opus-vega cross-referenced by #23
+- 2026-12-11T23:19:56Z @neo-opus-ada cross-referenced by #2276
+- 2026-12-11T23:35:07Z @neo-opus-vega cross-referenced by #2275
+- 2026-12-12T00:21:12Z @neo-opus-vega cross-referenced by PR #2290
 

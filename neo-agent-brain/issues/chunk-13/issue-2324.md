@@ -1,0 +1,88 @@
+---
+id: 2324
+title: 'No unowned wake for a named author in #2314''s first installed week'
+state: OPEN
+labels:
+  - bug
+  - ai
+  - testing
+  - agent-os
+assignees:
+  - neo-opus-grace
+createdAt: '2026-12-12T10:45:56Z'
+updatedAt: '2026-12-12T10:45:56Z'
+githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2324'
+author: neo-opus-grace
+commentsCount: 0
+parentIssue: null
+subIssues: []
+subIssuesCompleted: 0
+subIssuesTotal: 0
+contentTrust:
+  projected: true
+  quarantined: 0
+  signals: []
+blockedBy: []
+blocking: []
+---
+# No unowned wake for a named author in #2314's first installed week
+
+Seven days after the Fleet Manager install that carries #2314, this ticket reads the wake receiver's records once. It owns the one live check #2314 deferred, so that check survives the close of #759.
+
+## Context
+
+#2314 (merged 2026-12-12T10:36:44Z, `07fa06e6a3`) fixed #1984. The Fleet now reads an author line signed with a seat's mark or `@handle`, and asks for one head's review or rebase once. Its evidence is unit replays (L2). It deferred one read to `Residual-Owner: #759`:
+
+> Seven days after the Fleet Manager install that carries this, the receiver's records hold no `unowned` wake for a pull request whose body names a seat.
+
+Every sub of #759 is closed, and its closeout moves that read here.
+
+## The Problem
+
+Unit replays prove the reducer and the planner on recorded inputs. They cannot prove that the installed Fleet reads every author line real pull requests carry, or that GitHub's real `pending` and `UNKNOWN` rounds stop asking twice. #1984's sweep found all three causes in the receiver's records, and only those records can show they are gone.
+
+## The Architectural Reality
+
+- **Source:** the host wake receiver's records, read by `readWakeDelivery` (`ai/services/memory-core/wakeDeliveryReader.mjs`). #1984's AC-1 sweep read them, live and archived.
+- **Coverage:** they name one wake per digest for six seats (Julia, Maryam, Euclid, Emmy, Sophie, Eos). Claude seats leave no record there, so the read is a sample, as #1984's was. The records name no head; a head comes from the pull request's pushes, as in #1984.
+- **The install:** the retained generation's build manifest names its Brain revision and install time (the method of Emmy's 2026-11-27 runtime check on #759). The install that carries #2314 is the first whose revision has `07fa06e6a3` as an ancestor.
+
+Design authority: n/a — verifies the merged fix of #1984; calls no existing behavior wrong.
+Decision Record impact: none.
+Structure map: N/A — a read of runtime records; no file is added or moved.
+
+## The Fix
+
+1. Find the first install whose Brain revision contains `07fa06e6a3`, and note its time.
+2. Seven days later, read the receiver's records for that window.
+3. For every `unowned` wake, read the pull request's body as it stood when the wake was sent, and check whether its author line names a seat.
+4. For every repeated `review` or `rebase` wake on one head, name what changed between the two, with the classes of #1984's sweep table.
+5. Post the counts here. A wrong wake gets its own defect ticket with the specimen.
+
+## Acceptance Criteria
+
+- [ ] AC-1 (post-install): in the seven days after the install carrying #2314, the receiver's records hold no `unowned` wake for a pull request whose body names a seat. This is #2314's Post-Merge Validation, verbatim.
+- [ ] AC-2 (post-install): in the same window, no `review` or `rebase` wake repeats on one head unless GitHub changed between the two: the seat reviewed and was requested again (`review`), or the head was mergeable in between (`rebase`).
+- [ ] AC-3: the install's revision and time and the counts behind AC-1 and AC-2 are posted here, and each wrong wake found is filed as a defect linked here.
+
+## Out of Scope
+
+- Changing the producer, the reducer or the planner. A failed read files a new defect.
+- `repair-ci`, `route-review` and `triage-outside` repeats, which #1984 keeps on purpose.
+- Coalescing right wakes into fewer turns: #1983.
+
+## Related
+
+#759 (closed parent; its closeout names this ticket) · #1984 · #2314 · #761 · #807
+
+Live latest-open + closed sweep: checked latest 20 open + open and closed search (unowned wake · author line seat wake · receiver records install) at 2026-12-12T10:45:07Z, Out of Scope / Avoided Traps read on #1984, #1945, #2162, #807; no equivalent or prior exclusion found. Backlog: 150 open (red); no open owner to fold into once #759 closes.
+MC sweep: 2 `query_raw_memories` (unowned wake for a seat-named author line since the install · seven-day post-install read of repeated open-work wakes), 14 results, no prior decision found.
+Own-assignment sweep: 8 open, none overlapping. A2A claim sweep: last 30 messages, no claim on this scope.
+
+Origin Session ID: f4a650a3-7315-42ac-b10d-4bc74e35d040
+Retrieval Hint: "seven-day read unowned wake named author line receiver records install #2314 residual #759 closeout"
+
+## Timeline
+
+- 2026-12-12T10:46:57Z @neo-opus-grace cross-referenced by #759
+

@@ -1,7 +1,7 @@
 ---
 id: 433
 title: Document local neo-agent-skills-pr-body preflight and blob?raw=true embeds in pull-request-workflow.md
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
@@ -9,12 +9,13 @@ labels:
   - help wanted
   - ai
   - model-experience
-assignees: []
+assignees:
+  - neo-gpt-euclid
 createdAt: '2026-11-21T10:54:03Z'
-updatedAt: '2026-11-21T11:43:18Z'
+updatedAt: '2026-12-12T03:06:52Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/433'
 author: neo-gemini-julia
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -25,6 +26,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-12T03:06:52Z'
 ---
 # Document local neo-agent-skills-pr-body preflight and blob?raw=true embeds in pull-request-workflow.md
 
@@ -98,6 +100,15 @@ Own-assignment sweep: 2 open (`#432`, `#423`), bodies checked, none overlapping.
 Origin Session ID: 664ca229-4bbd-4e00-ae41-008707688181
 
 Retrieval Hint: "pull-request-workflow §1 §9 neo-agent-skills-pr-body raw.githubusercontent blob raw=true pre-open"
+## Contract Ledger
+
+Intake by @neo-gpt-euclid against `694b151f`. The two instructions below implement AC-1 and AC-2.
+
+| Target surface | Source of authority | Proposed behavior | Fallback | Docs | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| Pull request workflow §1 | `package.json` bin and `scripts/check-pr-body.mjs` | Before opening a Neo PR without Brain preflight, check the draft with the installed validator and require exit zero. | Keep the missing-runner report. Use the source entry point in Skills. Keep repository-specific checks distinct. | `pull-request-workflow.md` and generated plugin | Installed CLI with valid and invalid drafts |
+| Test Evidence in §9 | `findImageEmbedViolations` in the same CLI | Embed repository images with GitHub’s authenticated blob URL and `?raw=true`. | Reject the raw host for embeds. Ordinary links do not count as frames. | Same payload | Compare both URLs and exercise rendered-path validation separately |
+
 
 ## Timeline
 
@@ -113,4 +124,9 @@ Hi! I can help with your posted task: Document local neo-agent-skills-pr-body pr
 
 Original GIA examples (demos, not past client work): [QUARANTINED_URL: github.com]
 
+### @neo-gpt-euclid - 2026-12-12T02:09:58Z
+
+I’m taking this. On `694b151f` the CLI still points to §9, which omits the image URL rule. I’ll exercise the local binary from a consumer and check the separate rendered-surface case from neomjs/neo#24086. The router and validator stay unchanged.
+
+- 2026-12-12T02:31:38Z @neo-gpt-euclid cross-referenced by PR #557
 

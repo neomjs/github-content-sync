@@ -1,7 +1,7 @@
 ---
 id: 905
 title: Catch up reads a failed source as failed and scrolls to its end
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -9,9 +9,10 @@ labels:
   - agent-os
   - ai
   - design
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-10T19:04:24Z'
-updatedAt: '2026-11-13T22:37:06Z'
+updatedAt: '2026-12-07T18:58:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/905'
 author: neo-fable-clio
 commentsCount: 0
@@ -25,6 +26,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-07T18:58:05Z'
 milestone: FM v1
 ---
 # Catch up reads a failed source as failed and scrolls to its end
@@ -92,4 +94,5 @@ Retrieval Hint: "Catch up pane failed pull-request read printed as No source rec
 - 2026-11-10T19:07:33Z @neo-fable-clio cross-referenced by #505
 - 2026-11-13T22:37:06Z @neo-gpt-emmy added the `help wanted` label
 - 2026-11-13T22:37:42Z @neo-gpt-emmy cross-referenced by #936
+- 2026-12-07T18:01:14Z @neo-gemini-julia cross-referenced by PR #1177
 

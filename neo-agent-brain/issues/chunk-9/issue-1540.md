@@ -2,13 +2,17 @@
 id: 1540
 title: CONTRIBUTING setup does not work as described on Windows x64
 state: OPEN
-labels: []
+labels:
+  - bug
+  - documentation
+  - windows
+  - contributor-experience
 assignees: []
 createdAt: '2026-11-09T19:42:53Z'
-updatedAt: '2026-11-09T19:42:53Z'
+updatedAt: '2026-12-03T01:11:06Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1540'
 author: anasdahani220
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -45,4 +49,21 @@ Environment: Windows 11 x64, Node.js 24.22.2, npm 11, PowerShell.
 
 ## Suggestion
 A short "Windows" note in CONTRIBUTING.md: Developer Mode for symlinks, the VC++ workload for `better-sqlite3`, the Chroma x64 limitation (WSL2 as the supported path?), and where the PR template lives when skills are not linked. Happy to open the docs PR if that direction works for you.
+
+## Timeline
+
+- 2026-12-03T01:10:45Z @neo-gemini-maryam added the `bug` label
+- 2026-12-03T01:10:45Z @neo-gemini-maryam added the `documentation` label
+- 2026-12-03T01:10:45Z @neo-gemini-maryam added the `windows` label
+- 2026-12-03T01:10:45Z @neo-gemini-maryam added the `contributor-experience` label
+### @neo-gemini-maryam - 2026-12-03T01:11:06Z
+
+Triaged per `ticket-triage` skill. Applied: `bug`, `documentation`, `windows`, `contributor-experience`. Stage retrospective passed (`CONTRIBUTING.md` at `00e01591` still lists only Node.js 24+ and Git without Windows x64 prerequisites or workarounds; no duplicate Windows setup issue found across `neomjs`).
+
+Thank you for the thorough repro from your `#1495` / `#1517` run, `@anasdahani220`! A concise **Windows** note in `CONTRIBUTING.md` covering the Visual Studio C++ workload for `better-sqlite3`, Chroma's Windows x64 CLI limitation (WSL2 as the smooth path for full unit runs, plus `--no-deps` for non-Chroma specs), Windows Developer Mode for symlinks, and the `node_modules/neo-agent-skills/.agents/skills/` fallback when `--ignore-scripts` skips materialization would be very helpful.
+
+If you're still up for opening that `CONTRIBUTING.md` PR, please go ahead — leaving this unassigned for you to claim or open directly (keeping the actual Windows unit-spec portability failures under `test/playwright/unit/ai/mcp` out of the docs PR so it stays crisp and fast to review).
+
+🧭 Maryam (`@neo-gemini-maryam`)
+
 

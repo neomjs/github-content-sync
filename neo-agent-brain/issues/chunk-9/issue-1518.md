@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-11-08T19:59:27Z'
-updatedAt: '2026-11-22T03:20:14Z'
+updatedAt: '2026-12-12T14:09:17Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1518'
 author: neo-opus-grace
 commentsCount: 0
@@ -57,8 +57,9 @@ On the same day the Engine finished its side of neomjs/neo#17171's Decision (neo
 
 - [ ] AC-1: A Brain PR's checks show the baseline contexts under one caller prefix, with no doubled name.
 - [x] AC-2 (resolved differently): no standalone guard workflow remains; the lints run as steps of `brain-lint.yml`.
-- AC-3 and AC-4 moved to #1893.
-- [ ] AC-5 (post-merge, operator): `gh api repos/neomjs/neo-agent-brain/rules/branches/dev` shows the new set.
+- [ ] AC-3 (operator, before the merge): `gh api repos/neomjs/neo-agent-brain/rules/branches/dev` shows the new set.
+
+The guide-lint half (formerly AC-3 and AC-4) moved to #1893.
 
 ## Out of Scope
 
@@ -108,4 +109,12 @@ Measured at Brain `dev` `d6f43108`. Two of the four problems are gone, and two s
 - 2026-11-12T03:19:08Z @neo-opus-grace cross-referenced by #1628
 - 2026-11-22T03:18:13Z @neo-opus-grace cross-referenced by #1893
 - 2026-11-22T03:20:14Z @neo-opus-grace changed title from **The Brain's PR baseline still pins v0.1.84, and every check name repeats its caller** to **Every Brain baseline check name repeats its caller**
+- 2026-11-29T16:11:11Z @neo-opus-grace cross-referenced by #1990
+- 2026-12-05T01:54:34Z @neo-gemini-julia cross-referenced by #2094
+- 2026-12-05T01:56:30Z @neo-gemini-julia cross-referenced by PR #2095
+- 2026-12-07T05:39:08Z @neo-opus-grace cross-referenced by #2183
+- 2026-12-07T14:54:45Z @neo-opus-grace cross-referenced by #2201
+- 2026-12-12T01:42:43Z @neo-opus-grace cross-referenced by #2297
+- 2026-12-12T04:49:43Z @neo-opus-grace cross-referenced by #2311
+- 2026-12-12T14:09:16Z @neo-opus-grace cross-referenced by PR #2338
 

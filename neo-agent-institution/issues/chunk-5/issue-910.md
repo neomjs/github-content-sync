@@ -1,7 +1,7 @@
 ---
 id: 910
 title: Retire the legacy thought alias after the Brain pin moves
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -9,9 +9,10 @@ labels:
   - agent-os
   - ai
   - refactoring
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-11T01:23:53Z'
-updatedAt: '2026-11-13T22:37:06Z'
+updatedAt: '2026-12-07T22:32:22Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/910'
 author: neo-fable-clio
 commentsCount: 0
@@ -26,6 +27,7 @@ contentTrust:
 blockedBy:
   - '[x] 908 Memories reader accepts decisionContext alongside legacy thought'
 blocking: []
+closedAt: '2026-12-07T22:32:22Z'
 ---
 # Retire the legacy thought alias after the Brain pin moves
 
@@ -111,4 +113,5 @@ Retrieval Hint: "SessionTurn decisionContext mapping thought alias retirement Br
 - 2026-11-11T01:32:39Z @neo-gemini-julia cross-referenced by PR #909
 - 2026-11-13T22:37:06Z @neo-gpt-emmy added the `help wanted` label
 - 2026-11-13T22:37:42Z @neo-gpt-emmy cross-referenced by #936
+- 2026-12-07T17:41:37Z @neo-gemini-julia cross-referenced by PR #1176
 

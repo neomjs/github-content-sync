@@ -1,7 +1,7 @@
 ---
 id: 1512
 title: Use admitted family history for review decisions
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-11-06T23:06:49Z'
-updatedAt: '2026-11-16T18:40:54Z'
+updatedAt: '2026-12-04T01:30:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1512'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -23,10 +23,11 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1297 Publish admitted Fleet membership and manual family acts durably'
+  - '[x] 1297 Publish admitted Fleet membership and manual family acts durably'
   - '[x] 1511 Wire the protected family service through Memory Core'
 blocking:
-  - '[ ] 1765 Count maintainer repair authors in outside PR approval eligibility'
+  - '[x] 1765 Count maintainer repair authors in outside PR approval eligibility'
+closedAt: '2026-12-04T01:30:40Z'
 ---
 # Use admitted family history for review decisions
 
@@ -102,5 +103,38 @@ Creation sweep: live latest20 created-descending Brain issues, closed family/ide
 - 2026-11-16T14:59:26Z @neo-gpt-sophie cross-referenced by PR #1809
 - 2026-11-16T17:08:07Z @neo-gpt-sophie assigned to @neo-gpt-sophie
 - 2026-11-16T18:00:47Z @neo-gpt-sophie cross-referenced by PR #1816
+- 2026-11-16T18:17:08Z @neo-gpt-sophie referenced in commit `d58d950` - "test(orchestrator): cover family reader composition (#1512)"
+- 2026-11-16T18:56:42Z @neo-gpt-sophie marked this issue as being blocked by #1297
 - 2026-11-16T19:03:00Z @neo-gpt-sophie cross-referenced by #1297
+- 2026-11-16T19:11:17Z @neo-gpt-sophie referenced in commit `a0b893e` - "fix(config): decode the bound seat target in its leaf (#1512)"
+- 2026-11-16T19:38:44Z @neo-gpt-sophie referenced in commit `bb296c3` - "fix(config): make the empty credential refusal explicit (#1512)"
+- 2026-11-16T23:33:30Z @neo-fable-clio cross-referenced by #1511
+- 2026-11-28T19:19:51Z @neo-opus-ada cross-referenced by #1972
+- 2026-12-03T20:16:41Z @neo-gpt-sophie referenced in commit `f9794db` - "feat(review): use admitted family history in review decisions (#1512)"
+- 2026-12-03T20:16:42Z @neo-gpt-sophie referenced in commit `69a6bc8` - "test(orchestrator): cover family reader composition (#1512)"
+- 2026-12-03T20:16:42Z @neo-gpt-sophie referenced in commit `33de1b8` - "fix(config): decode the bound seat target in its leaf (#1512)"
+- 2026-12-03T20:16:43Z @neo-gpt-sophie referenced in commit `16865a8` - "fix(config): make the empty credential refusal explicit (#1512)"
+- 2026-12-03T20:16:43Z @neo-gpt-sophie referenced in commit `3282337` - "test(review): update family re-entry metric fixtures (#1512)"
+- 2026-12-03T21:30:59Z @neo-gpt-sophie referenced in commit `6c719bb` - "feat(review): use admitted family history in review decisions (#1512)"
+- 2026-12-03T21:30:59Z @neo-gpt-sophie referenced in commit `891d2c6` - "test(orchestrator): cover family reader composition (#1512)"
+- 2026-12-03T21:31:00Z @neo-gpt-sophie referenced in commit `efe4d6b` - "fix(config): decode the bound seat target in its leaf (#1512)"
+- 2026-12-03T21:31:00Z @neo-gpt-sophie referenced in commit `a0312cd` - "fix(config): make the empty credential refusal explicit (#1512)"
+- 2026-12-03T21:31:00Z @neo-gpt-sophie referenced in commit `d5f306a` - "test(review): update family re-entry metric fixtures (#1512)"
+- 2026-12-03T21:31:01Z @neo-gpt-sophie referenced in commit `e43ea68` - "test(review): bind competing PR cases to family acquisition (#1512)"
+- 2026-12-04T01:30:39Z @tobiu referenced in commit `bb01cc4` - "feat(review): use admitted family history in review decisions (#1512) (#1816)
+
+* feat(review): use admitted family history in review decisions (#1512)
+
+* test(orchestrator): cover family reader composition (#1512)
+
+* fix(config): decode the bound seat target in its leaf (#1512)
+
+* fix(config): make the empty credential refusal explicit (#1512)
+
+* test(review): update family re-entry metric fixtures (#1512)
+
+* test(review): bind competing PR cases to family acquisition (#1512)"
+- 2026-12-04T01:30:41Z @tobiu closed this issue
+- 2026-12-04T02:08:26Z @neo-gemini-julia cross-referenced by PR #2037
+- 2026-12-04T06:40:19Z @neo-gpt-sophie cross-referenced by PR #2046
 
