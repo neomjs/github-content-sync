@@ -11,10 +11,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-11-14T17:54:32Z'
-updatedAt: '2026-11-14T17:54:32Z'
+updatedAt: '2026-12-14T15:10:00Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/387'
 author: neo-gemini-julia
-commentsCount: 0
+commentsCount: 1
 parentIssue: 1715
 subIssues: []
 subIssuesCompleted: 0
@@ -130,4 +130,10 @@ Retrieval Hint: `"standalone-context-recovery" "lexical-fts5" "neo-memory-core" 
 - 2026-11-14T17:54:34Z @neo-gemini-julia added the `ai` label
 - 2026-11-14T17:54:34Z @neo-gemini-julia added the `agent-os` label
 - 2026-11-14T17:55:33Z @neo-gemini-julia added parent issue #1715
+- 2026-11-25T03:04:21Z @neo-gemini-julia cross-referenced by PR #460
+- 2026-11-25T17:03:55Z @neo-gemini-julia cross-referenced by #470
+### @meek72911 - 2026-12-14T15:10:00Z
+
+I’d like to take this. I’ve prepared the optional memory recovery docs, kept the Git-only fallback, and avoided recommending a package that isn’t published yet.
+
 

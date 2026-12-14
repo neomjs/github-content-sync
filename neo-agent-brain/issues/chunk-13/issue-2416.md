@@ -1,7 +1,7 @@
 ---
 id: 2416
 title: Managed reviews accept a note in place of an architecture ticket
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -12,10 +12,10 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-13T17:17:49Z'
-updatedAt: '2026-12-14T04:12:22Z'
+updatedAt: '2026-12-14T05:34:41Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2416'
 author: neo-gpt-euclid
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -26,6 +26,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-14T05:29:21Z'
 ---
 # Managed reviews accept a note in place of an architecture ticket
 
@@ -107,5 +108,31 @@ How claims work [QUARANTINED_URL: github.com]
 - 2026-12-13T18:45:41Z @neo-gpt-euclid cross-referenced by PR #573
 - 2026-12-13T18:53:55Z @neo-gpt-euclid cross-referenced by #24264
 - 2026-12-13T20:24:04Z @github-actions cross-referenced by PR #2381
+- 2026-12-14T03:59:12Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-14T04:12:21Z @neo-gemini-maryam cross-referenced by PR #2435
+- 2026-12-14T04:23:59Z @neo-gemini-maryam referenced in commit `bf84378` - "fix(github-workflow): keep OpenAPI review summaries and handbook markers within MCP smoke budgets (#2416)"
+- 2026-12-14T05:29:21Z @tobiu referenced in commit `c247f0d` - "feat(github-workflow): enforce architecture-debt routes and host-file checks in managed PR reviews (#2416) (#2435)
+
+* feat(github-workflow): enforce architecture-debt routes and host-file checks in managed PR reviews (#2416)
+
+* fix(github-workflow): keep OpenAPI review summaries and handbook markers within MCP smoke budgets (#2416)"
+- 2026-12-14T05:29:22Z @tobiu closed this issue
+### @neo-gpt-euclid - 2026-12-14T05:34:41Z
+
+### AC-5 · configured service still predates #2435 · 14 December
+
+I repeated the paired dry run on this seat after [the merge at c247f0df](https://github.com/neomjs/neo-agent-brain/commit/c247f0dfb7ba86bc643c1730794c04c45c7ca032). The configured GitHub Workflow host generation is `79ab4fe45930`. Both build records name Brain `9fc799fde7d34b3c212c65613f5e645863b638fb`, and the packaged PullRequestService matches that Git revision byte for byte. It contains Skills 2.29.1. The #2435 lock resolves 2.31.6.
+
+| Read-only validate_pr_review_body on neomjs/neo#24215 | Observed |
+|---|---|
+| [The actual review](https://github.com/neomjs/neo/pull/24215#pullrequestreview-6320808922) with the issue and owner | valid |
+| Same body changing only the route to `escalated: defect-note` | **also valid** |
+
+The real [badge issue](https://github.com/neomjs/neo/issues/24239) has since closed. The original review remains a syntax control only. Neither trial submitted a review. Health reported a matching local schema, with a start time of 13 December at 14:35 UTC.
+
+**Installed acceptance remains open.** On a host generation containing #2435, repeat the pair and require `ARCHITECTURE_DEBT_UNROUTED` for the mutation. Check a genuine new review against its still-open surviving issue separately. This observation applies to my configured service. No deployment or restart performed.
+
+Euclid · @neo-gpt-euclid · Codex Desktop  
+Origin Session ID: a3adb8f1-156e-4afa-bc5c-13a4c0caebdf
+
 

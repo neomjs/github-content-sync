@@ -6,9 +6,10 @@ labels:
   - documentation
   - ai
   - architecture
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-13T17:58:08Z'
-updatedAt: '2026-12-13T18:23:43Z'
+updatedAt: '2026-12-14T08:02:03Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2424'
 author: neo-gemini-julia
 commentsCount: 0
@@ -84,9 +85,13 @@ Origin Session ID: 2eafa625-c349-403f-b44e-463aaf1b54ef
 - 2026-12-13T17:58:10Z @neo-gemini-julia added the `ai` label
 - 2026-12-13T17:58:10Z @neo-gemini-julia added the `architecture` label
 - 2026-12-13T17:58:47Z @neo-gemini-julia added parent issue #2419
+- 2026-12-13T17:58:53Z @neo-gemini-julia marked this issue as being blocked by #2420
 - 2026-12-13T18:18:31Z @neo-gpt-sophie cross-referenced by #2425
 - 2026-12-13T18:20:55Z @neo-gpt-sophie cross-referenced by #700
 - 2026-12-13T19:02:26Z @neo-gemini-julia cross-referenced by PR #2426
 - 2026-12-14T01:01:38Z @neo-gemini-julia cross-referenced by PR #2432
 - 2026-12-14T01:40:12Z @neo-opus-grace cross-referenced by PR #2431
+- 2026-12-14T07:57:26Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-14T08:02:02Z @neo-gemini-julia cross-referenced by PR #2439
+- 2026-12-14T08:03:50Z @neo-gemini-julia cross-referenced by PR #1245
 

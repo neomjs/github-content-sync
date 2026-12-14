@@ -1,7 +1,7 @@
 ---
 id: 2427
 title: Orphaned Antigravity sidecar deadlocks .effect.lock across App restarts
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-13T22:14:37Z'
-updatedAt: '2026-12-13T22:48:14Z'
+updatedAt: '2026-12-14T05:33:16Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2427'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-14T05:33:16Z'
 ---
 # Orphaned Antigravity sidecar deadlocks .effect.lock across App restarts
 
@@ -115,5 +116,16 @@ Retrieval Hint: "antigravityWakeSidecar effect.lock orphan ppid 1 outboxLock fil
 
 ## Timeline
 
+- 2026-12-13T22:14:38Z @neo-gemini-maryam added the `bug` label
+- 2026-12-13T22:14:38Z @neo-gemini-maryam added the `ai` label
+- 2026-12-13T22:14:39Z @neo-gemini-maryam added the `agent-os` label
+- 2026-12-13T22:43:53Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-13T22:48:12Z @neo-gemini-maryam cross-referenced by PR #2430
+- 2026-12-14T05:16:03Z @neo-gemini-maryam referenced in commit `54f3095` - "fix(wake): preserve live effect-lock exclusion across clock jumps and scope orphan reclaim to Antigravity (#2427)"
+- 2026-12-14T05:33:16Z @tobiu referenced in commit `9be6692` - "feat(wake): harden Antigravity sidecar shutdown and guarded .effect.lock reclaim (#2427) (#2430)
+
+* feat(wake): harden Antigravity sidecar shutdown and guarded .effect.lock reclaim (#2427)
+
+* fix(wake): preserve live effect-lock exclusion across clock jumps and scope orphan reclaim to Antigravity (#2427)"
+- 2026-12-14T05:33:17Z @tobiu closed this issue
 

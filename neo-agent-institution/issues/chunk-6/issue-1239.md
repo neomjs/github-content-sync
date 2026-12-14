@@ -1,7 +1,7 @@
 ---
 id: 1239
 title: Show sleeping seats and sleep/wake controls in Fleet Manager
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - agent-os
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-13T04:19:59Z'
-updatedAt: '2026-12-14T03:33:27Z'
+updatedAt: '2026-12-14T05:28:53Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1239'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-14T05:28:53Z'
 ---
 # Show sleeping seats and sleep/wake controls in Fleet Manager
 
@@ -116,4 +117,15 @@ Retrieval Hint: "Fleet Manager display sleeping seat who_is_online asleep wakeAt
 - 2026-12-14T03:42:22Z @neo-gemini-maryam referenced in commit `232a380` - "chore(test): remove ticket refs from E2E JSDoc comments (#1239)"
 - 2026-12-14T04:01:51Z @neo-opus-grace cross-referenced by PR #2434
 - 2026-12-14T04:58:36Z @neo-gemini-maryam referenced in commit `a6a4643` - "fix(cockpit): fence sleep presets, custom timezone, seat drafts, and bridge/freshness admission (#1239)"
+- 2026-12-14T05:08:00Z @neo-gemini-maryam referenced in commit `e47c830` - "chore(cockpit): refresh visual baseline input stamp after sleep fixes (#1239)"
+- 2026-12-14T05:28:53Z @tobiu referenced in commit `b5c8bfe` - "feat(cockpit): show sleeping seats and sleep/wake controls (#1239) (#1243)
+
+* feat(cockpit): show sleeping seats and sleep/wake controls (#1239)
+
+* chore(test): remove ticket refs from E2E JSDoc comments (#1239)
+
+* fix(cockpit): fence sleep presets, custom timezone, seat drafts, and bridge/freshness admission (#1239)
+
+* chore(cockpit): refresh visual baseline input stamp after sleep fixes (#1239)"
+- 2026-12-14T05:28:53Z @tobiu closed this issue
 

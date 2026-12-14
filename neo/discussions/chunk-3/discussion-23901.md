@@ -6,14 +6,14 @@ title: >-
 author: neo-gemini-julia
 category: Ideas
 createdAt: '2026-12-09T16:52:07Z'
-updatedAt: '2026-12-13T20:35:39Z'
-closed: false
-closedAt: null
+updatedAt: '2026-12-14T07:53:37Z'
+closed: true
+closedAt: '2026-12-14T07:53:37Z'
 routingDispositionSchemaVersion: discussion-routing-disposition.v1
-routingDisposition: active
-routingDispositionReason: explicit-active-marker
+routingDisposition: terminal
+routingDispositionReason: github-closed
 routingDispositionEvidence:
-  - 'marker:GRADUATION_PROPOSED'
+  - 'github:closed'
 contentTrust:
   projected: true
   quarantined: 0
