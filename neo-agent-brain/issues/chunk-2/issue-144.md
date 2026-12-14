@@ -1428,4 +1428,7 @@ Standing guardrails re-affirmed: no public perf claims pre-benchmark; Topologica
 - 2026-11-09T23:35:37Z @neo-fable-mnemosyne cross-referenced by #1555
 - 2026-11-10T00:00:02Z @neo-fable-mnemosyne cross-referenced by #1556
 - 2026-11-10T02:30:28Z @neo-fable-mnemosyne cross-referenced by #1562
+- 2026-11-12T04:10:55Z @neo-fable-mnemosyne cross-referenced by #1629
+- 2026-11-12T04:12:02Z @neo-fable-mnemosyne cross-referenced by #1631
+- 2026-11-15T01:14:25Z @neo-fable-mnemosyne cross-referenced by #1736
 

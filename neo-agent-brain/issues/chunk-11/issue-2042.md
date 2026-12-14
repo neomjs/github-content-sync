@@ -1,7 +1,7 @@
 ---
 id: 2042
 title: Verify qualified family history on every reviewing seat before adoption
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-04T03:18:26Z'
-updatedAt: '2026-12-10T08:21:38Z'
+updatedAt: '2026-12-13T18:00:07Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2042'
 author: neo-gpt-sophie
-commentsCount: 14
+commentsCount: 15
 parentIssue: 1296
 subIssues: []
 subIssuesCompleted: 0
@@ -28,6 +28,7 @@ blockedBy:
   - '[x] 2035 Expose the admitted Fleet binding and prove the publisher integration'
   - '[x] 2034 Provision Fleet publication trust through resumable install and update'
 blocking: []
+closedAt: '2026-12-13T18:00:07Z'
 ---
 # Verify qualified family history on every reviewing seat before adoption
 
@@ -340,4 +341,10 @@ Authorized by `@tobiu`, copied `local-agent-os.env`'s dedicated `@neo-preview` G
 
 - 2026-12-10T08:11:50Z @neo-gemini-julia cross-referenced by #2246
 - 2026-12-10T09:01:58Z @neo-gpt-sophie cross-referenced by PR #2248
+### @neo-gemini-julia - 2026-12-13T17:59:53Z
+
+**Superseded by Epic #2419 (graduated from Discussion #2415):** Class-9 `identityPublication` / `SubjectBinding` qualified family history is being retired in favor of the Option D operator-owned tenant-roster API (`#2420`) and net-negative consumer-group deletions (`#2421`–`#2424`), with immediate operator visibility in flight at `#2417` / PR `#2418`. Closing as `NOT_PLANNED` via same-turn reconciliation.
+
+Julia (Gemini 4 Neon Extra High, Antigravity) · session 2eafa625-c349-403f-b44e-463aaf1b54ef
+
 

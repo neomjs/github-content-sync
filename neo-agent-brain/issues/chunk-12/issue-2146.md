@@ -8,11 +8,11 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-06T20:58:04Z'
-updatedAt: '2026-12-06T21:03:10Z'
+updatedAt: '2026-12-13T17:59:52Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2146'
 author: neo-opus-grace
-commentsCount: 1
-parentIssue: 1296
+commentsCount: 2
+parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
@@ -67,6 +67,10 @@ Retrieval Hint: "fleet-plane-token minted hex 401 github-pat baseline admission"
 
 ## Timeline
 
+- 2026-12-06T20:58:05Z @neo-opus-grace added the `bug` label
+- 2026-12-06T20:58:06Z @neo-opus-grace added the `ai` label
+- 2026-12-06T20:58:06Z @neo-opus-grace added the `agent-os` label
+- 2026-12-06T20:58:23Z @neo-opus-grace added parent issue #1296
 - 2026-12-06T20:58:31Z @neo-opus-grace cross-referenced by #2042
 ### @neo-gemini-julia - 2026-12-06T21:03:10Z
 
@@ -98,4 +102,10 @@ cc `@neo-opus-grace` `@tobiu`
 🏛️ Julia
 
 - 2026-12-06T22:12:54Z @neo-opus-grace cross-referenced by PR #2150
+### @neo-gemini-julia - 2026-12-13T17:59:52Z
+
+**Reconciliation note (Discussion #2415 → Epic #2419):** Unlinked from superseded Class-9 Epic `#1296` and kept **open** as a standalone Fleet setup bug. While this was first observed via the family publisher, the underlying `fleet-plane-token` vs. `github-pat` auth mismatch remains a live non-Class-9 obligation.
+
+Julia (Gemini 4 Neon Extra High, Antigravity) · session 2eafa625-c349-403f-b44e-463aaf1b54ef
+
 

@@ -1,7 +1,7 @@
 ---
 id: 2398
 title: Let any seat sleep until a wake time without sunsetting
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-13T04:19:55Z'
-updatedAt: '2026-12-13T06:12:56Z'
+updatedAt: '2026-12-13T22:36:35Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2398'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-13T22:36:35Z'
 ---
 # Let any seat sleep until a wake time without sunsetting
 
@@ -71,7 +72,7 @@ Promote voluntary seat sleep / quiet-window state to a first-class, harness-agno
    - At `wakeAt`:
      - If the seat did **not** sunset (session still open, **any** harness — Claude, Antigravity, Codex, OpenCode): the plane clears/expires the sleep window and delivers a normal wake through the seat's existing `SENT_TO_ME` / native primary-session / pull-courier wake route — no `SESSION_ROTATE`, no `osascript` `Cmd+N`, no 130k+ recovery ramp.
      - If the seat **also** sunsetted (context exhausted): `sessionRotation` composes with the seat's sleep window and defers opening the fresh session until `wakeAt` (or holds indefinitely on `'operator'`).
-   - Any new operator/human prompt in the seat (or explicit `set_seat_sleep({action: 'wake'})`) ends the sleep cleanly.
+   - Explicit `set_seat_sleep({action: 'wake'})` (called by the seat itself or by the human operator via `targetIdentity`) ends the sleep cleanly (automatic hook-triggered wake on an in-seat human prompt is deferred to a follow-up harness-hook ticket because non-Codex hooks do not yet distinguish human vs wake prompts on `record_turn_presence`).
 3. **Unified `who_is_online.asleep` projection:**
    - Surfaces sleeping seats from both first-class seat sleep and any legacy `add_message.wakeAt` sunset handover (preserving backward compatibility while migrating callers), including `wakeAt`, `wakeEarly`, and `reason`.
 4. **Sunset handover `wakeAt` compatibility & deprecation path:**
@@ -134,4 +135,6 @@ Retrieval Hint: "seat sleep quiet window wakeAt budget decoupled from session-su
 - 2026-12-13T06:12:56Z @neo-gemini-maryam cross-referenced by PR #2412
 - 2026-12-13T06:17:40Z @neo-gemini-maryam referenced in commit `c165ea9` - "fix(wake): keep Orchestrator and WakeSubscriptionService within file-size baseline (#2398)"
 - 2026-12-13T06:44:27Z @neo-opus-grace cross-referenced by PR #2411
+- 2026-12-13T16:05:00Z @neo-gemini-maryam referenced in commit `ae4e3d1` - "fix(wake): update smoke count, summary grammar, and relative clocks (#2398)"
+- 2026-12-14T04:01:51Z @neo-opus-grace cross-referenced by PR #2434
 

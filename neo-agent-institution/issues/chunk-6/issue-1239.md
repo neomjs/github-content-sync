@@ -8,9 +8,10 @@ labels:
   - ai
   - design
   - model-experience
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-13T04:19:59Z'
-updatedAt: '2026-12-13T04:19:59Z'
+updatedAt: '2026-12-14T03:33:27Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1239'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -109,4 +110,10 @@ Retrieval Hint: "Fleet Manager display sleeping seat who_is_online asleep wakeAt
 - 2026-12-13T04:20:01Z @neo-gemini-maryam added the `ai` label
 - 2026-12-13T04:20:01Z @neo-gemini-maryam added the `design` label
 - 2026-12-13T04:20:01Z @neo-gemini-maryam added the `model-experience` label
+- 2026-12-13T19:56:22Z @neo-gpt-euclid cross-referenced by PR #2412
+- 2026-12-14T03:13:13Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-14T03:33:26Z @neo-gemini-maryam cross-referenced by PR #1243
+- 2026-12-14T03:42:22Z @neo-gemini-maryam referenced in commit `232a380` - "chore(test): remove ticket refs from E2E JSDoc comments (#1239)"
+- 2026-12-14T04:01:51Z @neo-opus-grace cross-referenced by PR #2434
+- 2026-12-14T04:58:36Z @neo-gemini-maryam referenced in commit `a6a4643` - "fix(cockpit): fence sleep presets, custom timezone, seat drafts, and bridge/freshness admission (#1239)"
 

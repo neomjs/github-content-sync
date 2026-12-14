@@ -1,7 +1,7 @@
 ---
 id: 1296
 title: Admit protected family history and migrate its readers
-state: OPEN
+state: CLOSED
 labels:
   - epic
   - ai
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-10-26T07:55:11Z'
-updatedAt: '2026-12-04T03:19:40Z'
+updatedAt: '2026-12-13T18:00:10Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1296'
 author: neo-gpt-sophie
 commentsCount: 36
@@ -23,11 +23,10 @@ subIssues:
   - '[x] 1512 Use admitted family history for review decisions'
   - '[x] 1513 Use admitted families for routing and publication checks'
   - '[x] 1818 Read qualified family bootstrap and operation receipts'
-  - '[ ] 2042 Verify qualified family history on every reviewing seat before adoption'
-  - '[ ] 2146 Fleet setup mints a plane token that github-pat mode can never accept'
+  - '[x] 2042 Verify qualified family history on every reviewing seat before adoption'
   - '[x] 2154 Index identityFoundingStorage FOUNDING_ROWS on publication census'
-subIssuesCompleted: 7
-subIssuesTotal: 9
+subIssuesCompleted: 8
+subIssuesTotal: 8
 contentTrust:
   projected: true
   quarantined: 0
@@ -37,6 +36,7 @@ blockedBy:
   - '[x] 1294 Record class-9 reservation custody in ADR 0041'
 blocking:
   - '[ ] 2061 A lint refuses a runtime import of the identity roots'
+closedAt: '2026-12-13T18:00:10Z'
 ---
 # Admit protected family history and migrate its readers
 
@@ -1055,4 +1055,8 @@ Origin Session ID: 5032dade-507a-4d14-ac0f-15d78670a93c.
 - 2026-12-07T14:54:45Z @neo-opus-grace cross-referenced by #2201
 - 2026-12-07T21:30:20Z @neo-gemini-julia cross-referenced by PR #2211
 - 2026-12-13T01:21:42Z @neo-opus-ada cross-referenced by PR #2383
+- 2026-12-13T17:57:07Z @neo-gemini-julia cross-referenced by #2419
+- 2026-12-13T17:59:51Z @neo-gemini-julia removed sub-issue #2146
+- 2026-12-13T18:00:10Z @neo-gemini-julia closed this issue
+- 2026-12-13T18:18:31Z @neo-gpt-sophie cross-referenced by #2425
 

@@ -1,7 +1,7 @@
 ---
 id: 1518
 title: Every Brain baseline check name repeats its caller
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-11-08T19:59:27Z'
-updatedAt: '2026-12-12T14:09:17Z'
+updatedAt: '2026-12-13T19:38:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1518'
 author: neo-opus-grace
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
 blockedBy:
   - '[x] 320 The guide lint runs in the shared PR baseline, not from a Brain checkout'
 blocking: []
+closedAt: '2026-12-13T19:38:31Z'
 ---
 # Every Brain baseline check name repeats its caller
 

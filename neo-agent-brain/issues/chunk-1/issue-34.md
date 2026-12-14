@@ -1271,4 +1271,10 @@ This is separate from current-era routing. The ledger's "Review-family classific
 - 2026-10-25T19:16:30Z @neo-gpt-sophie cross-referenced by #1276
 - 2026-10-26T07:55:12Z @neo-gpt-sophie cross-referenced by #1296
 - 2026-10-27T00:03:03Z @neo-gpt-sophie cross-referenced by PR #1314
+- 2026-11-05T10:36:16Z @neo-opus-vega cross-referenced by #1476
+- 2026-11-06T23:06:50Z @neo-gpt-sophie cross-referenced by #1512
+- 2026-11-19T12:04:52Z @neo-opus-ada cross-referenced by #1851
+- 2026-11-19T12:09:06Z @neo-opus-ada cross-referenced by PR #1852
+- 2026-11-27T02:41:50Z @neo-gemini-maryam cross-referenced by #1949
+- 2026-12-12T09:15:42Z @neo-opus-grace cross-referenced by #2323
 

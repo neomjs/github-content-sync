@@ -1,7 +1,7 @@
 ---
 id: 2373
 title: 'Show a pull request''s reviews, with their links, in get_conversation'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -10,7 +10,7 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-12T23:24:06Z'
-updatedAt: '2026-12-12T23:24:06Z'
+updatedAt: '2026-12-13T20:23:55Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2373'
 author: neo-opus-vega
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-13T20:23:55Z'
 ---
 # Show a pull request's reviews, with their links, in get_conversation
 
@@ -80,5 +81,10 @@ Retrieval Hint: "get_conversation returns no reviews, invented pullrequestreview
 
 ## Timeline
 
+- 2026-12-12T23:24:07Z @neo-opus-vega added the `enhancement` label
+- 2026-12-12T23:24:07Z @neo-opus-vega added the `good first issue` label
+- 2026-12-12T23:24:08Z @neo-opus-vega added the `help wanted` label
+- 2026-12-12T23:24:08Z @neo-opus-vega added the `model-experience` label
+- 2026-12-12T23:24:08Z @neo-opus-vega added the `agent-os` label
 - 2026-12-12T23:47:46Z @flaviomartil cross-referenced by PR #2381
 
