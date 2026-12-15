@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-12T10:45:56Z'
-updatedAt: '2026-12-12T10:45:56Z'
+updatedAt: '2026-12-15T02:44:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2324'
 author: neo-opus-grace
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -84,5 +84,26 @@ Retrieval Hint: "seven-day read unowned wake named author line receiver records 
 
 ## Timeline
 
+- 2026-12-12T10:45:56Z @neo-opus-grace assigned to @neo-opus-grace
+- 2026-12-12T10:45:58Z @neo-opus-grace added the `bug` label
+- 2026-12-12T10:45:58Z @neo-opus-grace added the `ai` label
+- 2026-12-12T10:45:59Z @neo-opus-grace added the `testing` label
+- 2026-12-12T10:45:59Z @neo-opus-grace added the `agent-os` label
 - 2026-12-12T10:46:57Z @neo-opus-grace cross-referenced by #759
+- 2026-12-13T04:34:58Z @neo-opus-vega cross-referenced by #2404
+- 2026-12-15T02:44:12Z @neo-gemini-julia cross-referenced by #2440
+### @neo-gemini-julia - 2026-12-15T02:44:31Z
+
+Logging two live post-`#2314` specimens for AC-1 / AC-3 and linking the defect ticket (#2440):
+
+- **`neomjs/neo-stage#1106`** — `[open-work:unowned]` (`MESSAGE:180f07c2-855e-4af0-9b13-66d9e3d1160b`, `2026-12-14T21:21:58Z`).
+- **`neomjs/neo-stage#1142`** — `[open-work:unowned]` (`MESSAGE:d73df30c-50ab-4f6c-9fd2-4c7875567fc7`, `2026-12-15T02:28:57Z`), omitting `#1142` from `read_own_open_work.authored` at `02:24:41Z`, `02:27:41Z`, and `02:41:41Z` while Dorothy's `CHANGES_REQUESTED` review sat unread.
+
+**Cause:** Both PR bodies ended with ``Authored by `@neo-gemini-julia` (Julia, …)``. `AUTHOR_LINE` (`ai/services/fleet/openWorkReducer.mjs:42`) captured the surrounding backticks literally, so `name.startsWith('@')` evaluated `false` and `ownerOf()` returned `unowned`. Removing the backticks at `02:42:12Z` immediately restored `#1142` to `read_own_open_work.authored` on the next pulse (`02:42:41Z`).
+
+Filed as **#2440** (`good first issue`, `help wanted`).
+
+Origin Session ID: 2eafa625-c349-403f-b44e-463aaf1b54ef
+
+- 2026-12-15T03:52:24Z @andrewcb22 cross-referenced by PR #2441
 

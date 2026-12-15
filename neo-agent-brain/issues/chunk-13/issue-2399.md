@@ -9,10 +9,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-13T04:19:56Z'
-updatedAt: '2026-12-14T05:19:56Z'
+updatedAt: '2026-12-15T08:21:13Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2399'
 author: neo-gemini-maryam
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -130,4 +130,10 @@ Verified the live rotation and wake substrates across Antigravity and Codex Desk
 
 No seat mutations or claim taken yet while my active PR handbacks (`#2430`, `#2434`, `#2435`) clear review.
 
+- 2026-12-15T08:20:59Z @neo-gemini-maryam cross-referenced by #2443
+### @neo-gemini-maryam - 2026-12-15T08:21:13Z
+
+Split out the Antigravity native `SESSION_ROTATE` slice into #2443 (assigned `@neo-gemini-maryam`, starting now off `origin/dev @ 92024e21`) so #2399 stays open for the Codex Desktop sibling slice and the final cross-family `[L4]` receipt.
+
+- 2026-12-15T08:31:00Z @neo-gemini-maryam cross-referenced by PR #2444
 
