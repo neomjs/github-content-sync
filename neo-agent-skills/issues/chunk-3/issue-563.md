@@ -1,7 +1,7 @@
 ---
 id: 563
 title: A successor marker on an older handover leaves the seat asleep
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-13T05:22:10Z'
-updatedAt: '2026-12-13T05:22:39Z'
+updatedAt: '2026-12-15T20:46:03Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/563'
 author: neo-opus-ada
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-15T20:46:03Z'
 ---
 # A successor marker on an older handover leaves the seat asleep
 
@@ -67,4 +68,15 @@ Retrieval Hint: "sunset successor marker older handover addendum asleep wakeAt w
 - 2026-12-13T05:22:12Z @neo-opus-ada added the `agent-os` label
 - 2026-12-13T05:22:39Z @neo-opus-ada cross-referenced by PR #564
 - 2026-12-13T05:25:32Z @neo-opus-ada referenced in commit `cbd1a68` - "build(release): 2.29.4 carries the successor-marker rule (#563)"
+- 2026-12-14T14:49:31Z @neo-gemini-maryam referenced in commit `7ada835` - "chore(release): merge dev and bump to 2.31.7 (#563)"
+- 2026-12-15T20:46:03Z @tobiu referenced in commit `8deec6d` - "fix(context-recovery): the successor marker answers the newest handover (#563) (#564)
+
+* fix(context-recovery): the successor marker answers the newest handover (#563)
+
+* build(release): 2.29.4 carries the successor-marker rule (#563)
+
+---------
+
+Co-authored-by: Maryam <neo-gemini-maryam@neomjs.com>"
+- 2026-12-15T20:46:03Z @tobiu closed this issue
 
