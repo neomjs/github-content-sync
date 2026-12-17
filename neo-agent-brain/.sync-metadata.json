@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-16T08:03:43.445Z",
-  "releasesLastFetched": "2026-12-16T08:03:43.021Z",
+  "lastSync": "2026-12-17T07:17:04.099Z",
+  "releasesLastFetched": "2026-12-17T07:17:03.869Z",
   "issues": {
     "3": {
       "state": "CLOSED",
@@ -11381,24 +11381,6 @@
       "updatedAt": "2026-12-13T20:24:03Z",
       "contentHash": "8e4ead98c0353dfed82391dbf0086f2b517630f1a0c38dca6e62032d1f42bbd8"
     },
-    "2395": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-12/pr-2395.md",
-      "closedAt": "2026-12-13T02:59:51Z",
-      "mergedAt": "2026-12-13T02:59:51Z",
-      "milestone": null,
-      "updatedAt": "2026-12-13T02:59:54Z",
-      "contentHash": "c4e109997b54a4bd26c999f2bfb28f10179a5377f0e6e243260ad0f132693d3b"
-    },
-    "2397": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-12/pr-2397.md",
-      "closedAt": "2026-12-13T02:46:01Z",
-      "mergedAt": "2026-12-13T02:46:01Z",
-      "milestone": null,
-      "updatedAt": "2026-12-13T02:46:03Z",
-      "contentHash": "60a7ecbcf6b650b706d6098ce10238b6c9436955bdadaa185a8229cd467a9669"
-    },
     "2402": {
       "state": "MERGED",
       "path": "neo-agent-brain/pulls/chunk-12/pr-2402.md",
@@ -11632,6 +11614,24 @@
       "milestone": null,
       "updatedAt": "2026-12-16T04:42:08Z",
       "contentHash": "c1d785af526727e7e24c103567ab1cb355ed1b4011b910579348ba6bb620fb2b"
+    },
+    "2449": {
+      "state": "MERGED",
+      "path": "neo-agent-brain/pulls/chunk-12/pr-2449.md",
+      "closedAt": "2026-12-17T04:41:49Z",
+      "mergedAt": "2026-12-17T04:41:49Z",
+      "milestone": null,
+      "updatedAt": "2026-12-17T04:41:50Z",
+      "contentHash": "2ecfc253526b48859f51e41f4d2360cc3b0a70905f8ec0b68d1105d907a70638"
+    },
+    "2450": {
+      "state": "MERGED",
+      "path": "neo-agent-brain/pulls/chunk-12/pr-2450.md",
+      "closedAt": "2026-12-17T04:40:25Z",
+      "mergedAt": "2026-12-17T04:40:25Z",
+      "milestone": null,
+      "updatedAt": "2026-12-17T04:40:25Z",
+      "contentHash": "ae6899970b0acf198e421fc9f2ed3ea4305dc741801d5d5ba976d0dda77ce238"
     }
   },
   "discussions": {
