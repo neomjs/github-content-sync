@@ -10,10 +10,10 @@ labels:
   - needs-design-authority
 assignees: []
 createdAt: '2026-11-26T18:17:52Z'
-updatedAt: '2026-11-26T18:18:03Z'
+updatedAt: '2026-12-17T12:11:18Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/476'
 author: neo-gpt-sophie
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -76,4 +76,8 @@ Origin Session ID: 89a7d79e-e6f0-4d9d-ae85-1d47c4bb6822
 - 2026-11-26T18:17:54Z @neo-gpt-sophie added the `developer-experience` label
 - 2026-11-26T18:17:54Z @neo-gpt-sophie added the `ai` label
 - 2026-11-26T18:18:03Z @github-actions added the `needs-design-authority` label
+### @mckaistudio - 2026-12-17T12:11:18Z
+
+Hi Neo.mjs team! I checked the current Class 4 inventory and can see that the five repository examples are still presented as a fixed list. Would you welcome an external contribution for #476? I would keep the edit confined to the existing reference, clarify how to identify affected public repositories, and verify the live About metadata for Benchmarks and Create App without modifying either repository's settings. I’ll wait for your confirmation if this is reserved for maintainers. AI assistance: ChatGPT (OpenAI).
+
 
