@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-17T14:25:54.400Z",
-  "releasesLastFetched": "2026-12-17T14:25:53.999Z",
+  "lastSync": "2026-12-17T19:45:02.225Z",
+  "releasesLastFetched": "2026-12-17T19:45:01.798Z",
   "issues": {
     "5": {
       "state": "OPEN",
@@ -2638,19 +2638,19 @@
       "contentHash": "5b87f6593dab45d628876acabc550266ea3cef4c7a4f4bfaa84881a36ed5b0d2",
       "milestone": null,
       "commentsTotal": 0
+    },
+    "585": {
+      "state": "CLOSED",
+      "path": "neo-agent-skills/issues/chunk-3/issue-585.md",
+      "closedAt": "2026-12-17T18:42:10Z",
+      "updatedAt": "2026-12-17T18:42:10Z",
+      "contentHash": "2c1d162e29ccc8a68e3c31e0d18694acccf8230c88dfa997e33aec716f871f31",
+      "milestone": null,
+      "commentsTotal": 0
     }
   },
   "releases": {},
   "pulls": {
-    "538": {
-      "state": "MERGED",
-      "path": "neo-agent-skills/pulls/chunk-3/pr-538.md",
-      "closedAt": "2026-12-10T10:19:30Z",
-      "mergedAt": "2026-12-10T10:19:30Z",
-      "milestone": null,
-      "updatedAt": "2026-12-10T10:19:33Z",
-      "contentHash": "ae9c54a1637d7d3dc60d447c76c6b0626fc18ad625c3a1fd942b17b2ec63a771"
-    },
     "541": {
       "state": "MERGED",
       "path": "neo-agent-skills/pulls/chunk-3/pr-541.md",
@@ -2911,6 +2911,15 @@
       "milestone": null,
       "updatedAt": "2026-12-17T08:55:31Z",
       "contentHash": "09d64a4cc65da3d8bf0a11d597a7adb3991e595fdc582ddcb8e8a1472d7061a2"
+    },
+    "586": {
+      "state": "MERGED",
+      "path": "neo-agent-skills/pulls/chunk-3/pr-586.md",
+      "closedAt": "2026-12-17T18:42:08Z",
+      "mergedAt": "2026-12-17T18:42:08Z",
+      "milestone": null,
+      "updatedAt": "2026-12-17T18:42:11Z",
+      "contentHash": "53b93124fc27aeb62d90a8249dad3fdfecf06d1ca79a2e4ec0dfd2560759454e"
     }
   },
   "discussions": {}
