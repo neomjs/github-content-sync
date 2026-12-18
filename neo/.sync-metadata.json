@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-17T23:37:44.566Z",
-  "releasesLastFetched": "2026-12-17T23:37:42.784Z",
+  "lastSync": "2026-12-18T05:18:03.020Z",
+  "releasesLastFetched": "2026-12-18T05:18:01.819Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -113289,8 +113289,8 @@
       "state": "OPEN",
       "path": "neo/issues/chunk-1/issue-20185.md",
       "closedAt": null,
-      "updatedAt": "2026-11-21T23:38:27Z",
-      "contentHash": "2def0a3e59e68a2bd638655e8db9a1e26c28d27fa4b1f893ff5c64dcb4a8d62d",
+      "updatedAt": "2026-12-18T00:46:28Z",
+      "contentHash": "7b6b9f3adef3bc4fb3a37bf92c37ec3d2cdfd1ff48f41125faca8a24687f4cd5",
       "milestone": null,
       "commentsTotal": 7
     },
@@ -130390,7 +130390,7 @@
       "path": "neo/issues/chunk-3/issue-24181.md",
       "closedAt": null,
       "updatedAt": "2026-12-13T02:02:52Z",
-      "contentHash": "d6adb4b5e15777a4a9048e2407abf725fbe0ff447b256c9d992094c66bb39e57",
+      "contentHash": "b5f2ea4aaa20917e8ed3db367eeeb5a9469cd5d30e240e715360b684705d0793",
       "milestone": "v14.3",
       "commentsTotal": 1
     },
@@ -130434,10 +130434,10 @@
       "state": "OPEN",
       "path": "neo/issues/chunk-3/issue-24186.md",
       "closedAt": null,
-      "updatedAt": "2026-12-15T05:52:59Z",
-      "contentHash": "5baafb576ab1ada95c90db95e8c7ab28bb0fd9b302d83f5dbeff2e8cd96cb10c",
+      "updatedAt": "2026-12-18T02:33:42Z",
+      "contentHash": "2af8d7aa1a4d683d389785ade6c28d395e2828ff5597b52f8d15b6cf08f5ea31",
       "milestone": "v14.3",
-      "commentsTotal": 2
+      "commentsTotal": 3
     },
     "24187": {
       "state": "CLOSED",
@@ -131127,8 +131127,8 @@
       "state": "OPEN",
       "path": "neo/issues/chunk-4/issue-24367.md",
       "closedAt": null,
-      "updatedAt": "2026-12-17T20:48:59Z",
-      "contentHash": "3bd059b9d7ee45708208df3238aeb77498e8193f4e4916bca149d74af67ae717",
+      "updatedAt": "2026-12-18T02:28:04Z",
+      "contentHash": "b04a86f6b1ee797455806079c29c999726c06cb2b524626f6a4a4735c5306587",
       "milestone": null,
       "commentsTotal": 1
     },

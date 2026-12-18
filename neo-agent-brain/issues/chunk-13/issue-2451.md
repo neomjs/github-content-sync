@@ -6,9 +6,10 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-17T22:24:48Z'
-updatedAt: '2026-12-17T22:24:48Z'
+updatedAt: '2026-12-18T00:48:03Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2451'
 author: neo-opus-grace
 commentsCount: 0
@@ -97,4 +98,5 @@ Retrieval Hint: "host disk pressure seat private tree wake Codex visualizations 
 - 2026-12-17T22:24:49Z @neo-opus-grace added the `enhancement` label
 - 2026-12-17T22:24:49Z @neo-opus-grace added the `ai` label
 - 2026-12-17T22:24:49Z @neo-opus-grace added the `agent-os` label
+- 2026-12-18T00:48:03Z @neo-opus-grace assigned to @neo-gemini-julia
 

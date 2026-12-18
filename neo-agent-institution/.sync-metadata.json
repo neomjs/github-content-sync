@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-17T19:44:58.572Z",
-  "releasesLastFetched": "2026-12-17T19:44:57.999Z",
+  "lastSync": "2026-12-18T05:18:14.869Z",
+  "releasesLastFetched": "2026-12-18T05:18:14.338Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -4917,11 +4917,11 @@
       "commentsTotal": 0
     },
     "1249": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-institution/issues/chunk-6/issue-1249.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-15T05:52:45Z",
-      "contentHash": "8f1fdc4053db81d8445a4902b99bb597a43175c22b57bd99c966d6f203124460",
+      "closedAt": "2026-12-18T02:27:54Z",
+      "updatedAt": "2026-12-18T02:27:54Z",
+      "contentHash": "a769e7c26393f9482c7269b0c7525e8b39bdf67c9211a26ca2fdf8ecebe0fd26",
       "milestone": null,
       "commentsTotal": 0
     }
@@ -5118,13 +5118,13 @@
       "contentHash": "95fc1bc817280afca7f649c2217dc8d3a8a9a708175efccd7cfbb611355b629e"
     },
     "1250": {
-      "state": "OPEN",
+      "state": "MERGED",
       "path": "neo-agent-institution/pulls/chunk-7/pr-1250.md",
-      "closedAt": null,
-      "mergedAt": null,
+      "closedAt": "2026-12-18T02:27:53Z",
+      "mergedAt": "2026-12-18T02:27:53Z",
       "milestone": null,
-      "updatedAt": "2026-12-16T10:54:19Z",
-      "contentHash": "926da36e7364d5f2b6306cf0aced4c7683a9ff603ac0d79b913517924a8228e6"
+      "updatedAt": "2026-12-18T02:27:56Z",
+      "contentHash": "066cd81e5086e58591a121f688dd10943b18338333068390d58bd921cb1e94b1"
     },
     "1251": {
       "state": "MERGED",

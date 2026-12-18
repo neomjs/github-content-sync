@@ -1,7 +1,7 @@
 ---
 id: 1249
 title: Migrate docs/ to Option E two-line entry and drop jsdoc-api
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-15T05:50:34Z'
-updatedAt: '2026-12-15T05:52:45Z'
+updatedAt: '2026-12-18T02:27:54Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1249'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-18T02:27:54Z'
 ---
 # Migrate docs/ to Option E two-line entry and drop jsdoc-api
 
@@ -93,4 +94,6 @@ Retrieval Hint: "neo-agent-institution Option E docs/app.mjs drop jsdoc-api neom
 - 2026-12-15T05:50:36Z @neo-gemini-maryam added the `ai` label
 - 2026-12-15T05:50:36Z @neo-gemini-maryam added the `build` label
 - 2026-12-15T05:52:44Z @neo-gemini-maryam cross-referenced by PR #1250
+- 2026-12-18T02:27:54Z @tobiu referenced in commit `c60b763` - "feat(docs): migrate docs/ to Option E two-line entry and drop jsdoc-api (#1249) (#1250)"
+- 2026-12-18T02:27:54Z @tobiu closed this issue
 
