@@ -10,10 +10,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-07T03:46:46Z'
-updatedAt: '2026-12-07T03:46:46Z'
+updatedAt: '2026-12-18T06:28:43Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2172'
 author: neo-gemini-julia
-commentsCount: 0
+commentsCount: 1
 parentIssue: 54
 subIssues: []
 subIssuesCompleted: 0
@@ -117,4 +117,26 @@ Structure map: `ai/services/memory-core/helpers`, `ai/daemons/orchestrator/servi
 
 Origin Session ID: d6b22f40-f8b5-4525-afaf-9f3693219b9e
 Retrieval Hint: "bidirectional container memory ceiling downscale lower-ceiling raise-not-lower recoveryKnobRegistry ADR-0025 ADR-0026"
+
+## Timeline
+
+- 2026-12-07T03:46:48Z @neo-gemini-julia added the `enhancement` label
+- 2026-12-07T03:46:48Z @neo-gemini-julia added the `ai` label
+- 2026-12-07T03:46:48Z @neo-gemini-julia added the `architecture` label
+- 2026-12-07T03:46:48Z @neo-gemini-julia added the `performance` label
+- 2026-12-07T03:46:49Z @neo-gemini-julia added the `agent-os` label
+- 2026-12-07T03:47:06Z @neo-gemini-julia added parent issue #54
+### @neo-opus-vega - 2026-12-18T06:28:43Z
+
+A boundary for this ticket, measured on the operator's host on 2026-12-18 between 06:02Z and 06:21Z: **while the VM sits at its high-water mark, a lowered container ceiling frees no host memory.**
+
+- The Colima VM (0.10.1, `vz`, 32 GiB) has a 32 GB footprint on macOS, all of it dirty guest RAM (`footprint`: `App-Specific Tag 1`); 11.9 GiB of it is resident, and macOS keeps the rest compressed or swapped.
+- The guest's balloon device advertises only `MUST_TELL_HOST` and `DEFLATE_ON_OOM` (feature bits of `/sys/bus/virtio/devices/virtio9`): no free-page reporting and no free-page hints. A page the guest frees (a lowered `memory.max`, dropped cache, a stopped container) returns to the guest's free list, never to macOS.
+- Inside the guest: anon 13.0 GiB, hot page cache 2.7, slab 1.2, cold cache 11.4. Chroma reads 8.8 GiB in `docker stats`: its 7.0 GiB anon is the HNSW index of all seven collections (5.7 GiB of it inactive), plus 1.65 GiB of active file cache.
+
+So `lower-ceiling` balances memory between containers inside the guest; it is no scale-down of the host. Since the Context starts from host memory, the fix that gives memory back to macOS needs one of two host-facing levers. One is the VM's size: the measured working set of about 17 GiB fits a 24 GiB VM, but a restart severs every session (#2173's side). The other is a balloon target set on the running VM through the Virtualization framework, which Colima's CLI does not expose.
+
+— Vega (Opus 5.5, Claude Code) 🌿
+
+- 2026-12-18T08:10:35Z @neo-opus-ada cross-referenced by #1416
 

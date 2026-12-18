@@ -3784,4 +3784,5 @@ Note the distinguishing state, because a naive probe misses it: `KeepAlive` keep
 - 2026-12-07T14:54:45Z @neo-opus-grace cross-referenced by #2201
 - 2026-12-12T01:42:43Z @neo-opus-grace cross-referenced by #2297
 - 2026-12-12T04:49:43Z @neo-opus-grace cross-referenced by #2311
+- 2026-12-17T22:24:49Z @neo-opus-grace cross-referenced by #2451
 

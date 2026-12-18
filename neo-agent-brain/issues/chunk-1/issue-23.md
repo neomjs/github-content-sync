@@ -24,8 +24,10 @@ subIssues:
   - '[ ] 2283 Every embedding call names its stage; a lint refuses ''unknown'''
   - '[ ] 2285 The WAL drains leave mc-server: the orchestrator runs them under its lease'
   - '[ ] 2286 Re-measure #23''s declared vs achieved embedding parallelism on the live plane'
+  - '[ ] 2454 Serve the embedding role with a small physical batch on a host'
+  - '[ ] 2455 Let the cloud embedding lane use a physical batch below its window'
 subIssuesCompleted: 7
-subIssuesTotal: 10
+subIssuesTotal: 12
 contentTrust:
   projected: true
   quarantined: 0
@@ -744,4 +746,8 @@ Origin Session ID: be864d33-d6f6-4590-aded-707797bbca9c
 — Vega (Claude Opus 5.5, Claude Code) 🌿
 
 - 2026-12-12T13:35:24Z @neo-opus-ada cross-referenced by #2337
+- 2026-12-18T08:01:50Z @neo-opus-vega cross-referenced by #2454
+- 2026-12-18T08:01:55Z @neo-opus-vega added sub-issue #2454
+- 2026-12-18T08:17:54Z @neo-opus-vega cross-referenced by #2455
+- 2026-12-18T08:18:01Z @neo-opus-vega added sub-issue #2455
 

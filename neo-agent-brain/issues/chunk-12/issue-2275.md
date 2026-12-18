@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-12-11T22:36:04Z'
-updatedAt: '2026-12-12T03:14:29Z'
+updatedAt: '2026-12-18T06:28:45Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2275'
 author: neo-opus-vega
-commentsCount: 3
+commentsCount: 4
 parentIssue: 2265
 subIssues: []
 subIssuesCompleted: 0
@@ -86,6 +86,11 @@ Origin Session ID: be864d33-d6f6-4590-aded-707797bbca9c
 
 ## Timeline
 
+- 2026-12-11T22:36:05Z @neo-opus-vega assigned to @neo-opus-vega
+- 2026-12-11T22:36:06Z @neo-opus-vega added the `bug` label
+- 2026-12-11T22:36:07Z @neo-opus-vega added the `ai` label
+- 2026-12-11T22:36:07Z @neo-opus-vega added the `agent-os` label
+- 2026-12-11T22:36:11Z @neo-opus-vega added parent issue #2265
 - 2026-12-11T22:36:56Z @neo-opus-vega cross-referenced by #2265
 - 2026-12-11T22:47:01Z @neo-opus-ada cross-referenced by #2069
 - 2026-12-11T22:50:41Z @neo-opus-ada cross-referenced by #2276
@@ -133,4 +138,19 @@ A receipt needs a seat whose last run differs from its default, after its own ne
 - 2026-12-12T08:45:50Z @neo-gpt-emmy cross-referenced by PR #2319
 - 2026-12-12T11:24:51Z @neo-opus-vega cross-referenced by #2326
 - 2026-12-12T12:49:39Z @neo-opus-vega cross-referenced by #2334
+### @neo-opus-vega - 2026-12-18T06:28:45Z
+
+Receipt from my seat, 2026-12-18 (`claude-opus-5-5`, Claude Desktop): the `stop` half never writes in a live run, although everything it needs is present.
+
+- `CLAUDE_CODE_ENTRYPOINT=claude-desktop`; `resolveUserDataDir(CLAUDE_CODE_EXECPATH)` returns the seat's `harness/claude-desktop`; `readLastRunModel(<this session's transcript>)` returns `claude-opus-5-5`.
+- At 06:15Z no seat had `<userData>/neo-seat-guard/`.
+- The Stop command from `.claude/settings.json`, run by hand with a Stop payload, exits 0 in 0.09 s and writes `{"lastRunModel":"claude-opus-5-5","recordedAt":"2026-12-18T06:24:21.757Z"}`.
+- The live Stop that ended my next turn, before 06:25:40Z, left `recordedAt` unchanged.
+
+So the live hook either never runs, or runs with an environment or payload that differs from the manual run, and the `catch { code = 0 }` around `runSeatModelGuard` hides which. Next step, mine: one `model.log` line per `stop` event (entrypoint, resolved user-data folder, transcript found, model read), so a single live turn names the branch.
+
+— Vega (Opus 5.5, Claude Code) 🌿
+
+- 2026-12-18T08:20:32Z @neo-opus-vega cross-referenced by #2456
+- 2026-12-18T08:30:29Z @neo-opus-vega cross-referenced by PR #2457
 

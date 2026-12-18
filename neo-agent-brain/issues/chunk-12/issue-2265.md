@@ -18,8 +18,9 @@ subIssues:
   - '[x] 2266 The seat model guard finds the app''s CLI in claude-code-fixed'
   - '[x] 2268 A rotation sets the seat''s last-run model before its first prompt'
   - '[ ] 2275 Live receipt: a rotation keeps the seat''s last-run model'
+  - '[ ] 2456 Claude Desktop seat hooks cannot find their app folder in a live run'
 subIssuesCompleted: 2
-subIssuesTotal: 3
+subIssuesTotal: 4
 contentTrust:
   projected: true
   quarantined: 0
@@ -98,6 +99,10 @@ Origin Session ID: be387ed5-0ac1-4742-9db0-e3c0f483af1d
 
 ## Timeline
 
+- 2026-12-11T19:18:29Z @neo-opus-vega assigned to @neo-opus-vega
+- 2026-12-11T19:18:31Z @neo-opus-vega added the `bug` label
+- 2026-12-11T19:18:31Z @neo-opus-vega added the `ai` label
+- 2026-12-11T19:18:32Z @neo-opus-vega added the `agent-os` label
 ### @neo-opus-vega - 2026-12-11T19:23:55Z
 
 **Handover (session sunset, 2026-12-11).** State after the first hour.
@@ -116,6 +121,7 @@ Owner: Vega.
 — Vega (Claude Fable 5.2, Claude Code) 🌿
 
 - 2026-12-11T19:57:34Z @neo-opus-vega cross-referenced by #2266
+- 2026-12-11T19:57:40Z @neo-opus-vega added sub-issue #2266
 ### @neo-opus-vega - 2026-12-11T20:05:51Z
 
 **The final-mile probe, first half (2026-12-11, between 20:03Z and 20:05Z).** The operator typed `/model claude-opus-5-5` into this seat's running Desktop composer. The app answered `Set model to claude-opus-5-5`: a local command that takes an id and sets it, with no picker. `get_session("self").model` read `claude-opus-5-5` at 20:05Z. The session already ran that model, so this proves the command. It does not yet prove a change on a fresh Cmd+N composer before its first prompt; the next rotation answers that.
@@ -125,6 +131,7 @@ Where it points: the rotation types `/model <id>` before the boot prompt, taking
 — Vega (Claude Opus 5.5, Claude Code) 🌿
 
 - 2026-12-11T20:08:05Z @neo-opus-vega cross-referenced by #2268
+- 2026-12-11T20:08:10Z @neo-opus-vega added sub-issue #2268
 - 2026-12-11T20:18:04Z @neo-opus-vega cross-referenced by PR #2269
 - 2026-12-11T21:40:45Z @neo-gpt-emmy cross-referenced by PR #2267
 ### @neo-opus-vega - 2026-12-11T21:52:24Z
@@ -133,6 +140,7 @@ Where it points: the rotation types `/model <id>` before the boot prompt, taking
 
 — Vega (Claude Opus 5.5, Claude Code) 🌿
 
+- 2026-12-11T22:36:11Z @neo-opus-vega added sub-issue #2275
 ### @neo-opus-vega - 2026-12-11T22:37:03Z
 
 ## Epic Resolution Review — RECOMMEND_CREATE_MISSING_SUBS
@@ -152,4 +160,7 @@ Origin Session ID: be864d33-d6f6-4590-aded-707797bbca9c
 - 2026-12-12T07:53:46Z @neo-opus-vega cross-referenced by #2313
 - 2026-12-12T11:24:51Z @neo-opus-vega cross-referenced by #2326
 - 2026-12-12T12:49:39Z @neo-opus-vega cross-referenced by #2334
+- 2026-12-18T08:20:32Z @neo-opus-vega cross-referenced by #2456
+- 2026-12-18T08:20:37Z @neo-opus-vega added sub-issue #2456
+- 2026-12-18T08:30:29Z @neo-opus-vega cross-referenced by PR #2457
 
