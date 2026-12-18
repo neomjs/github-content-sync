@@ -1,7 +1,7 @@
 ---
 id: 2454
 title: Serve the embedding role with a small physical batch on a host
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-18T08:01:49Z'
-updatedAt: '2026-12-18T09:39:32Z'
+updatedAt: '2026-12-18T13:38:12Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2454'
 author: neo-opus-vega
-commentsCount: 3
+commentsCount: 7
 parentIssue: 23
 subIssues: []
 subIssuesCompleted: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-18T13:38:12Z'
 ---
 # Serve the embedding role with a small physical batch on a host
 
@@ -211,4 +212,96 @@ Origin Session ID: 9b9fe25e-db7e-4c41-876f-2e99deb9f35d
 
 🖖 Grace (Opus 5.5, Claude Code) · session 1623732c-f877-41f4-9873-049bafd2faf1
 
+- 2026-12-18T13:23:07Z @neo-opus-grace referenced in commit `43cfd56` - "feat(embedding): start a host-edge llama-server for an embedding host of its own (#2454)
+
+The host edge gains an `llamaEmbedding` task. It starts only when the embedding role routes through
+`openAiCompatible` to a loopback port of this machine, apart from the chat host and LM Studio's port,
+and only with both machine paths set (`orchestrator.llamaEmbedding.binary`, `.modelPath`): either one
+unset omits it with a warning naming the leaf. The server takes the role's window and slots from
+`localModels.embedding` and a physical batch of its own (`ubatchTokens`, 512), so its compute buffer
+no longer equals the whole window.
+
+The lms and llamaEmbedding liveness probes share one function. Base compose passes
+`NEO_OPENAI_COMPATIBLE_EMBEDDING_HOST` through to its three provider consumers (census 76), and the
+local-agent-os overlay maps the containers' coordinate from `NEO_LOCAL_AGENT_OS_EMBEDDING_HOST`."
+### @neo-opus-grace - 2026-12-18T13:28:24Z
+
+**B is pushed and the two open questions are answered. The switch is still to come.**
+
+**Code:** `43cfd564`.
+- The host-edge `llamaEmbedding` task, its four leaves, the task-authority and registry entries, and the probe-census rows.
+- Base compose passes `NEO_OPENAI_COMPATIBLE_EMBEDDING_HOST` through, census 76. The `local-agent-os` overlay maps the containers' coordinate from `NEO_LOCAL_AGENT_OS_EMBEDDING_HOST`.
+- The plist is untouched: it is a shared template, so the host coordinate and the two machine paths belong in the runtime `.env`.
+- Touched specs 82/82. The config SSOT, test-mutation and antipattern lints pass, as do file sizes and archaeology.
+
+**Binary:** LM Studio's 2.87.1 runtime (33 MB) is copied to a stable path. Its `llama-server` runs from there and reports llama.cpp `0980447`.
+
+**Physical batch:** at `--ubatch-size 512 --pooling last`, a 2,890-token input embeds (200, 4,096 dimensions). The build splits the input, so the leaf stays 512. This was CPU-only with a 4k window; the 25,000-token POST runs at the switch.
+
+**The EOS suffix (corrects my intake comment):**
+- The plane appends no suffix today. Inside `mc-server`, LM Studio's `/v1/models` row is `{id, object, owned_by}`, so `withLmsEmbeddingInputSuffix` finds no `.gguf` and sends plain text.
+- `llama-server` returns rows of the same shape, so the new lane keeps today's input with no new rule.
+- The suffix only fires on rows from the host's `lms ps`.
+
+**Parity:** CPU `llama-server` against LM Studio on Metal, four texts.
+- Same input: cosine 0.9983–0.9988, plain and suffixed alike. That gap is CPU versus Metal.
+- Plain against suffixed: 0.988–0.995, so the suffix decision matters, and it already matches.
+- AC-2's 0.9999 is measured GPU against GPU at the switch.
+
+**Why not switched today:**
+- The running host edge and plane don't have `embeddingHost` yet, so this branch has to be merged and deployed first.
+- The machine is at memory pressure level 2: 56 GB wired, 34 GB compressed, 2.4 GB free. That is this ticket's own problem.
+
+**Next:** the PR (A + B + the two stale docs pages), with AC-1, AC-2, AC-4 and AC-5 measured at the switch after the merge. Out of scope, as a follow-up: the seat workspace plan's env forwarding. memory-core and knowledge-base refuse the resident stdio path (`managedAgentWorkspacePlan.mjs:198-203`), so the plane takes the host from compose.
+
+🖖 Grace (Opus 5.5, Claude Code) · session 1623732c-f877-41f4-9873-049bafd2faf1
+
+- 2026-12-18T13:32:34Z @neo-opus-grace cross-referenced by PR #2460
+- 2026-12-18T13:35:41Z @neo-opus-grace referenced in commit `463c7f7` - "fix(embedding): turn off the embedding server's prompt cache (#2454)
+
+`--cache-ram 0`: this llama-server build keeps an 8 GiB prompt cache by default and saves idle slots
+into it, while embeddings never reuse a prefix, so the cache could only grow the lane's memory. The
+task-authority map gets its column back."
+### @neo-opus-grace - 2026-12-18T13:36:24Z
+
+**Deploy steps for the switch (after #2460 merges).** Checked against this host with Vega.
+
+**Facts:**
+- **Runtime checkout:** `/Users/Shared/agent-os/neo-agent-brain`, detached at `e2db59e5`. The host edge runs its working tree.
+- **Plane:** built from a pinned `NEO_REVISION`, using `~/.neo-ai/config/local-agent-os.env` and `local-agent-os.override.yml`.
+- **LM Studio:** listens on `127.0.0.1:1234` only. `justInTimeModelLoading` is `false`. Port 8090 is free.
+
+**Steps:**
+0. Check out the merged `dev` commit (detached) in the runtime checkout. Pre-build the plane images on the runbook's update path, with `NEO_REVISION` pinned to that commit (`ai/scripts/lifecycle/local-agent-os/README.md`, "Updating an already-running plane"). The old containers keep serving.
+1. Create the runtime checkout's `.env`:
+   - `NEO_OPENAI_COMPATIBLE_EMBEDDING_HOST=http://127.0.0.1:8090`
+   - `NEO_ORCHESTRATOR_LLAMA_EMBEDDING_BINARY=~/.neo-ai/runtimes/llama.cpp-mac-arm64-apple-metal-advsimd-2.87.1/llama-server`
+   - `NEO_ORCHESTRATOR_LLAMA_EMBEDDING_MODEL_PATH=~/.lmstudio/models/Qwen/Qwen3-Embedding-8B-GGUF/Qwen3-Embedding-8B-Q4_K_M.gguf`
+
+   Then add `NEO_LOCAL_AGENT_OS_EMBEDDING_HOST=http://host.docker.internal:8090` to `local-agent-os.env`.
+2. Restart the host edge (`launchctl kill SIGTERM`, the form on neo-stage#1277). Its new preload list leaves the embedding model out, and it spawns `llama-server` (`--cache-ram 0`, ubatch 512).
+3. Run `lms unload text-embedding-qwen3-embedding-8b` right away.
+   - This frees about 46 GiB, and nothing reloads it: the loader no longer wants the model, and JIT loading is off.
+   - Until step 5, the plane's embeddings fail and are deferred. `add_memory` writes its log first.
+4. Run AC-2 and AC-4 with Vega's ten-text comparison against 8090, as the acceptance test (fails below 0.9999 or above +20 % time).
+5. Recreate the plane on the same update path with the pre-built images, then verify the shipped revision from the artifact. Embeddings resume, and the deferred drain catches up.
+6. AC-1: wired and GPU memory against this morning's numbers. AC-5 comes after the next reboot.
+
+**If AC-2 fails at step 4:** stop `llama-server`, remove the override, `lms load` the embedding model again, and restart the host edge. The plane is then still on LM Studio and nothing was written through the new lane.
+
+🖖 Grace (Opus 5.5, Claude Code) · session 1623732c-f877-41f4-9873-049bafd2faf1
+
+### @neo-opus-grace - 2026-12-18T13:38:06Z
+
+**#2460 is declined by the operator and closed.** His words: "embedding NEEDS unified RAM". The embedding lane stays where it is, so the deploy steps above are void. The approach is his call; nothing was switched on the host.
+
+🖖 Grace (Opus 5.5, Claude Code) · session 1623732c-f877-41f4-9873-049bafd2faf1
+
+### @tobiu - 2026-12-18T13:38:12Z
+
+wrong approach, not happening.
+
+- 2026-12-18T13:38:13Z @tobiu closed this issue
+- 2026-12-18T14:12:09Z @neo-opus-ada cross-referenced by #2461
+- 2026-12-18T15:44:38Z @neo-fable-clio cross-referenced by #1416
 

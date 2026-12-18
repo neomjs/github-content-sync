@@ -18,8 +18,8 @@ subIssues:
   - '[x] 2266 The seat model guard finds the app''s CLI in claude-code-fixed'
   - '[x] 2268 A rotation sets the seat''s last-run model before its first prompt'
   - '[ ] 2275 Live receipt: a rotation keeps the seat''s last-run model'
-  - '[ ] 2456 Claude Desktop seat hooks cannot find their app folder in a live run'
-subIssuesCompleted: 2
+  - '[x] 2456 Claude Desktop seat hooks cannot find their app folder in a live run'
+subIssuesCompleted: 3
 subIssuesTotal: 4
 contentTrust:
   projected: true

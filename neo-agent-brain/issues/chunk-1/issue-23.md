@@ -24,9 +24,9 @@ subIssues:
   - '[ ] 2283 Every embedding call names its stage; a lint refuses ''unknown'''
   - '[ ] 2285 The WAL drains leave mc-server: the orchestrator runs them under its lease'
   - '[ ] 2286 Re-measure #23''s declared vs achieved embedding parallelism on the live plane'
-  - '[ ] 2454 Serve the embedding role with a small physical batch on a host'
+  - '[x] 2454 Serve the embedding role with a small physical batch on a host'
   - '[ ] 2455 Let the cloud embedding lane use a physical batch below its window'
-subIssuesCompleted: 7
+subIssuesCompleted: 8
 subIssuesTotal: 12
 contentTrust:
   projected: true

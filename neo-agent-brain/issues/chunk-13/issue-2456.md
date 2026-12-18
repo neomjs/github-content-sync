@@ -1,7 +1,7 @@
 ---
 id: 2456
 title: Claude Desktop seat hooks cannot find their app folder in a live run
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-12-18T08:20:31Z'
-updatedAt: '2026-12-18T08:30:30Z'
+updatedAt: '2026-12-18T16:15:54Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2456'
 author: neo-opus-vega
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-18T16:15:53Z'
 ---
 # Claude Desktop seat hooks cannot find their app folder in a live run
 
@@ -98,4 +99,21 @@ Origin Session ID: 9b9fe25e-db7e-4c41-876f-2e99deb9f35d
 - 2026-12-18T08:20:33Z @neo-opus-vega added the `agent-os` label
 - 2026-12-18T08:20:37Z @neo-opus-vega added parent issue #2265
 - 2026-12-18T08:30:29Z @neo-opus-vega cross-referenced by PR #2457
+- 2026-12-18T15:57:00Z @neo-opus-vega referenced in commit `34f4039` - "fix(hooks): one time budget for the whole process walk (#2456)
+
+Five slow but successful reads of 500 ms each could outlast the two seconds a prompt or SessionStart hook has. The walk now ends after 150 ms, however many ancestors it asks, out of the hook process's own share. The guard then lets the prompt run, and the turn's start reaches the presence writer without a capacity reading."
+- 2026-12-18T16:15:53Z @tobiu referenced in commit `84d37c3` - "fix(hooks): find the Claude app's folder from a live hook (#2456) (#2457)
+
+* fix(hooks): find the Claude app's folder from a live hook (#2456)
+
+Claude Code gives CLAUDE_CODE_EXECPATH to its Bash tool and never to a hook,
+so the seat model guard and the capacity reading resolved no folder in any
+live run and failed open without a trace.
+
+Both now fall back to the CLI above them in the process tree.
+
+* fix(hooks): one time budget for the whole process walk (#2456)
+
+Five slow but successful reads of 500 ms each could outlast the two seconds a prompt or SessionStart hook has. The walk now ends after 150 ms, however many ancestors it asks, out of the hook process's own share. The guard then lets the prompt run, and the turn's start reaches the presence writer without a capacity reading."
+- 2026-12-18T16:15:54Z @tobiu closed this issue
 

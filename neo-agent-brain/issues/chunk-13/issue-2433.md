@@ -1,7 +1,7 @@
 ---
 id: 2433
 title: Expose per-seat sleep state and setSeatSleep on Fleet wire
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-14T03:02:30Z'
-updatedAt: '2026-12-14T03:09:24Z'
+updatedAt: '2026-12-18T15:53:33Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2433'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-18T15:53:33Z'
 ---
 # Expose per-seat sleep state and setSeatSleep on Fleet wire
 
@@ -112,6 +113,20 @@ Retrieval Hint: "Fleet wire setSeatSleep fleetPresenceStateAdapter sleepOf fleet
 
 ## Timeline
 
+- 2026-12-14T03:02:32Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-14T03:02:32Z @neo-gemini-maryam added the `ai` label
+- 2026-12-14T03:02:32Z @neo-gemini-maryam added the `agent-os` label
+- 2026-12-14T03:02:50Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-14T03:09:24Z @neo-gemini-maryam cross-referenced by PR #2434
+- 2026-12-14T03:14:41Z @neo-gemini-maryam referenced in commit `84a0102` - "test(fleet): avoid literal token prefix in sleepOf redaction test (#2433)"
 - 2026-12-14T03:33:26Z @neo-gemini-maryam cross-referenced by PR #1243
+- 2026-12-14T04:18:12Z @neo-gemini-maryam referenced in commit `c2f3704` - "fix(fleet): match parseWakeAt refusals, extract seatSleepControl, and add manager snapshot clear (#2433)"
+- 2026-12-18T15:53:33Z @tobiu referenced in commit `e17b1bb` - "feat(fleet): expose per-seat sleep state and setSeatSleep on Fleet wire (#2433) (#2434)
+
+* feat(fleet): expose per-seat sleep state and setSeatSleep on Fleet wire (#2433)
+
+* test(fleet): avoid literal token prefix in sleepOf redaction test (#2433)
+
+* fix(fleet): match parseWakeAt refusals, extract seatSleepControl, and add manager snapshot clear (#2433)"
+- 2026-12-18T15:53:33Z @tobiu closed this issue
 
