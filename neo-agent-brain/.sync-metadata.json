@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-19T06:18:19.101Z",
-  "releasesLastFetched": "2026-12-19T06:18:18.411Z",
+  "lastSync": "2026-12-19T13:14:13.731Z",
+  "releasesLastFetched": "2026-12-19T13:14:13.159Z",
   "issues": {
     "3": {
       "state": "CLOSED",
@@ -5334,10 +5334,10 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-6/issue-1005.md",
       "closedAt": null,
-      "updatedAt": "2026-11-02T18:37:07Z",
-      "contentHash": "ba50d94e08c25867eec181e3f406718ea54df3ff7f3443e1aad68468b6afe8db",
+      "updatedAt": "2026-12-19T11:04:57Z",
+      "contentHash": "d12de839802c4914d0c01768b99fba08f46a729812a55c0923e0c293dd803403",
       "milestone": null,
-      "commentsTotal": 9
+      "commentsTotal": 10
     },
     "1006": {
       "state": "CLOSED",

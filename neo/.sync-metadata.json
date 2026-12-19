@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-19T06:18:12.658Z",
-  "releasesLastFetched": "2026-12-19T06:18:12.044Z",
+  "lastSync": "2026-12-19T13:14:06.983Z",
+  "releasesLastFetched": "2026-12-19T13:14:06.076Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -131136,10 +131136,10 @@
       "state": "OPEN",
       "path": "neo/issues/chunk-4/issue-24371.md",
       "closedAt": null,
-      "updatedAt": "2026-12-17T21:42:18Z",
-      "contentHash": "647d79474b1d93507eadce0ab7f4c35618dd2658ccb1c2d014c8ddce5e0a1702",
+      "updatedAt": "2026-12-19T10:52:52Z",
+      "contentHash": "499d25efc10e36a71d3bd657915a731d37b7c4d7aadc3c1124f627931c6e1ffa",
       "milestone": null,
-      "commentsTotal": 0
+      "commentsTotal": 1
     },
     "24372": {
       "state": "OPEN",
@@ -131217,10 +131217,10 @@
       "state": "OPEN",
       "path": "neo/issues/chunk-4/issue-24390.md",
       "closedAt": null,
-      "updatedAt": "2026-12-18T17:43:55Z",
-      "contentHash": "cc9e2b4788b885636fec2dd7eadfc9f0b40a183cf8fce267ffba39a23ea1b2d0",
+      "updatedAt": "2026-12-19T12:48:23Z",
+      "contentHash": "ba6e4e554cf6f77dc013a62ac2b868a1ff5869ffbaac72e9a78ad34005c3c57f",
       "milestone": null,
-      "commentsTotal": 0
+      "commentsTotal": 2
     }
   },
   "releases": {
@@ -138623,8 +138623,8 @@
       "path": "neo/discussions/chunk-2/discussion-24392.md",
       "closed": false,
       "closedAt": null,
-      "contentHash": "cac4af9f9340cfe1d32f6b9f0ca2c4d4578f3cca2ed3d39244b2fc1f320e0ba1",
-      "updatedAt": "2026-12-19T06:05:23Z"
+      "contentHash": "58edde1127a082434c726f234ece829bce65978a8ade130303284897fa37fa19",
+      "updatedAt": "2026-12-19T06:44:59Z"
     }
   }
 }
