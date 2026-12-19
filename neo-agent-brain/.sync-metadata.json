@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-18T18:06:31.614Z",
-  "releasesLastFetched": "2026-12-18T18:06:30.455Z",
+  "lastSync": "2026-12-19T06:18:19.101Z",
+  "releasesLastFetched": "2026-12-19T06:18:18.411Z",
   "issues": {
     "3": {
       "state": "CLOSED",
@@ -1095,10 +1095,10 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-2/issue-132.md",
       "closedAt": null,
-      "updatedAt": "2026-12-12T13:13:27Z",
-      "contentHash": "40eda16176fc9f17d820749f612e3b2ade94a718a57eba38a09ec378477ad6a9",
+      "updatedAt": "2026-12-19T03:39:15Z",
+      "contentHash": "b41c21778763bddd193bec71729e103b1935959429429c60ab7088839f3618f5",
       "milestone": null,
-      "commentsTotal": 16
+      "commentsTotal": 17
     },
     "133": {
       "state": "OPEN",
