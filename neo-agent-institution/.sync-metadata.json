@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-18T18:06:42.486Z",
-  "releasesLastFetched": "2026-12-18T18:06:41.941Z",
+  "lastSync": "2026-12-19T17:38:34.841Z",
+  "releasesLastFetched": "2026-12-19T17:38:34.642Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -4937,24 +4937,6 @@
   },
   "releases": {},
   "pulls": {
-    "1223": {
-      "state": "MERGED",
-      "path": "neo-agent-institution/pulls/chunk-7/pr-1223.md",
-      "closedAt": "2026-12-12T01:57:11Z",
-      "mergedAt": "2026-12-12T01:57:11Z",
-      "milestone": null,
-      "updatedAt": "2026-12-12T01:57:13Z",
-      "contentHash": "3388128c13470d69ac48a0f8367f6c023ecf4c7f5937659c8480601c04e0aaed"
-    },
-    "1225": {
-      "state": "MERGED",
-      "path": "neo-agent-institution/pulls/chunk-7/pr-1225.md",
-      "closedAt": "2026-12-12T01:57:35Z",
-      "mergedAt": "2026-12-12T01:57:35Z",
-      "milestone": null,
-      "updatedAt": "2026-12-12T01:57:38Z",
-      "contentHash": "e962f4b218590d9216e6a127ee96533696338a952a3f92ca0db985ed97778f37"
-    },
     "1227": {
       "state": "MERGED",
       "path": "neo-agent-institution/pulls/chunk-7/pr-1227.md",
@@ -5206,6 +5188,24 @@
       "milestone": null,
       "updatedAt": "2026-12-18T13:38:50Z",
       "contentHash": "b9d41d9327a49f18a16506e50e2744c427a23d0aaaf1fdee9a5a0c8c7160387c"
+    },
+    "1263": {
+      "state": "MERGED",
+      "path": "neo-agent-institution/pulls/chunk-8/pr-1263.md",
+      "closedAt": "2026-12-19T13:36:29Z",
+      "mergedAt": "2026-12-19T13:36:29Z",
+      "milestone": null,
+      "updatedAt": "2026-12-19T13:36:29Z",
+      "contentHash": "58a7551feeecb3c3181e02670bf1059f1071d99437ac2cccb81fdd27f8a2df88"
+    },
+    "1264": {
+      "state": "MERGED",
+      "path": "neo-agent-institution/pulls/chunk-8/pr-1264.md",
+      "closedAt": "2026-12-19T13:38:01Z",
+      "mergedAt": "2026-12-19T13:38:01Z",
+      "milestone": null,
+      "updatedAt": "2026-12-19T13:38:01Z",
+      "contentHash": "6d7a26f67086c08d7673d6f13d51dd17ad0be31ca4ba54b1d106d0157bb96687"
     }
   },
   "discussions": {
