@@ -1,7 +1,7 @@
 ---
 id: 1265
 title: Place the tenant family roster beneath the packaged plane root
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - agent-os
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-20T03:35:00Z'
-updatedAt: '2026-12-20T04:16:51Z'
+updatedAt: '2026-12-20T10:10:07Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1265'
 author: neo-opus-grace
 commentsCount: 1
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-20T10:10:07Z'
 ---
 # Place the tenant family roster beneath the packaged plane root
 
@@ -101,4 +102,25 @@ The pinned Brain no longer pulls @huggingface/transformers or onnxruntime-node
 nothing and the shared overrides guard fails them as redundant. The .npmrc CUDA-skip
 key meets its own retirement condition: no dependency pulls onnxruntime-node any more,
 in this lock or in the Brain's own."
+- 2026-12-20T10:10:07Z @tobiu referenced in commit `b19a30f` - "fix(harness): place the tenant family roster beneath the packaged plane root (#1265) (#1266)
+
+* fix(harness): place the tenant family roster beneath the packaged plane root (#1265)
+
+Brain neomjs/neo-agent-brain#2465 makes auth.tenantFamilyRosterPath a Tier-1 plane member. The packaged profile relocates the plane and places every member explicitly, so it now places the roster at <dataRoot>/tenant-family-roster.json; without it the Brain's boot coherence check fails the relocated plane. The neo-agent-brain pin bump to #2465's merge commit follows in this branch.
+
+* build(deps): pin neo-agent-brain to a475750f for the roster plane member (#1265)
+
+Brain #2465 (a475750f) makes auth.tenantFamilyRosterPath a plane member under the
+data root. The previous commit places that member beneath the packaged plane root;
+this one moves the pin onto the Brain that claims it. Either half alone fails boot
+closed. The lockfile shrinks because the Brain dropped @chroma-core/default-embed.
+
+* build(deps): retire the transformers overrides and the onnxruntime npmrc key (#1265)
+
+The pinned Brain no longer pulls @huggingface/transformers or onnxruntime-node
+(Brain #2361 dropped Chroma's default embedder), so the three override rules match
+nothing and the shared overrides guard fails them as redundant. The .npmrc CUDA-skip
+key meets its own retirement condition: no dependency pulls onnxruntime-node any more,
+in this lock or in the Brain's own."
+- 2026-12-20T10:10:07Z @tobiu closed this issue
 
