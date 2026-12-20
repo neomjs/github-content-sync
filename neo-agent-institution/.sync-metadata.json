@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-20T10:48:51.632Z",
-  "releasesLastFetched": "2026-12-20T10:48:51.133Z",
+  "lastSync": "2026-12-20T16:08:27.541Z",
+  "releasesLastFetched": "2026-12-20T16:08:27.341Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -4955,24 +4955,6 @@
       "updatedAt": "2026-12-12T13:39:00Z",
       "contentHash": "2ee6e0bf460f9d53459a420bab3b3f78b46e73cf051bb8ddacddfd5666fd33e0"
     },
-    "1229": {
-      "state": "MERGED",
-      "path": "neo-agent-institution/pulls/chunk-7/pr-1229.md",
-      "closedAt": "2026-12-12T13:37:38Z",
-      "mergedAt": "2026-12-12T13:37:38Z",
-      "milestone": null,
-      "updatedAt": "2026-12-12T13:37:39Z",
-      "contentHash": "39e03cb84c62fb989bbe1151ab098bcfd7a65ef311ed8eb6a79a7e6999d9055a"
-    },
-    "1230": {
-      "state": "MERGED",
-      "path": "neo-agent-institution/pulls/chunk-7/pr-1230.md",
-      "closedAt": "2026-12-12T13:38:26Z",
-      "mergedAt": "2026-12-12T13:38:26Z",
-      "milestone": null,
-      "updatedAt": "2026-12-12T13:38:35Z",
-      "contentHash": "bef22cec4f8bf04749c4f96f10245d274c31fe611776ebb24f0b9da700f1f24b"
-    },
     "1232": {
       "state": "MERGED",
       "path": "neo-agent-institution/pulls/chunk-7/pr-1232.md",
@@ -5215,6 +5197,24 @@
       "milestone": null,
       "updatedAt": "2026-12-20T10:10:08Z",
       "contentHash": "44729630bc4c31488bf50cac16442eae16b5bdebb51ec604cfc4410f0ed40aa7"
+    },
+    "1268": {
+      "state": "MERGED",
+      "path": "neo-agent-institution/pulls/chunk-8/pr-1268.md",
+      "closedAt": "2026-12-20T13:37:23Z",
+      "mergedAt": "2026-12-20T13:37:23Z",
+      "milestone": null,
+      "updatedAt": "2026-12-20T13:37:32Z",
+      "contentHash": "36a402f754fb62f8c291acb15c1e217f38450494eb4b41a97bd776bb61816ee3"
+    },
+    "1269": {
+      "state": "OPEN",
+      "path": "neo-agent-institution/pulls/chunk-8/pr-1269.md",
+      "closedAt": null,
+      "mergedAt": null,
+      "milestone": null,
+      "updatedAt": "2026-12-20T13:32:44Z",
+      "contentHash": "14eff6f7ea21d171b91f6e9f64270ffcac21c8b722b2e81852042eb899aa454f"
     }
   },
   "discussions": {

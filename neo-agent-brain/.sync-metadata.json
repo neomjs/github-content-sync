@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-20T04:56:38.098Z",
-  "releasesLastFetched": "2026-12-20T04:56:37.472Z",
+  "lastSync": "2026-12-20T16:08:23.825Z",
+  "releasesLastFetched": "2026-12-20T16:08:22.969Z",
   "issues": {
     "3": {
       "state": "CLOSED",
@@ -1095,10 +1095,10 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-2/issue-132.md",
       "closedAt": null,
-      "updatedAt": "2026-12-19T03:39:15Z",
-      "contentHash": "b41c21778763bddd193bec71729e103b1935959429429c60ab7088839f3618f5",
+      "updatedAt": "2026-12-20T16:04:16Z",
+      "contentHash": "022a2139f40c49afbdfd8b6b7a87cbf5dd5ffb9a1af9a09513a601ad486cba3e",
       "milestone": null,
-      "commentsTotal": 17
+      "commentsTotal": 18
     },
     "133": {
       "state": "OPEN",
@@ -8898,10 +8898,10 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-10/issue-1843.md",
       "closedAt": null,
-      "updatedAt": "2026-12-13T03:53:52Z",
-      "contentHash": "5aa728547945111463f5e09a784de74594413fa4d83a7b4e4780c59eff8b4905",
+      "updatedAt": "2026-12-20T15:47:55Z",
+      "contentHash": "322eec38884f4589d821df08ee132133ce0e234a54144b98aba68eb956ca45c7",
       "milestone": null,
-      "commentsTotal": 19
+      "commentsTotal": 20
     },
     "1846": {
       "state": "CLOSED",
