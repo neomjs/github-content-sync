@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-19T06:18:26.800Z",
-  "releasesLastFetched": "2026-12-19T06:18:26.642Z",
+  "lastSync": "2026-12-20T04:56:46.366Z",
+  "releasesLastFetched": "2026-12-20T04:56:46.126Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -338,24 +338,6 @@
       "updatedAt": "2026-12-12T03:30:41Z",
       "contentHash": "5f8c814d8dbe59260036a545a4905f4f34888d6095c8a6a9d8161f1c50d3a811"
     },
-    "208": {
-      "state": "CLOSED",
-      "path": "devindex/pulls/chunk-2/pr-208.md",
-      "closedAt": "2026-12-11T05:02:29Z",
-      "mergedAt": null,
-      "milestone": null,
-      "updatedAt": "2026-12-11T07:58:44Z",
-      "contentHash": "23b840eccd9dc6df5a26c9b2894fb06c247a9826dd44ebdb1e19178196c0c3c5"
-    },
-    "213": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-2/pr-213.md",
-      "closedAt": "2026-12-11T02:06:41Z",
-      "mergedAt": "2026-12-11T02:06:41Z",
-      "milestone": null,
-      "updatedAt": "2026-12-11T02:06:41Z",
-      "contentHash": "89892115ade9a308f1b6813f7df8674045d37152267e1ca2bce07ac0c2cc5092"
-    },
     "217": {
       "state": "MERGED",
       "path": "devindex/pulls/chunk-2/pr-217.md",
@@ -598,6 +580,24 @@
       "milestone": null,
       "updatedAt": "2026-12-19T02:05:08Z",
       "contentHash": "c0bda8b155696846150509418b8d2310414e9d033ed1663e065ae959eed2acdf"
+    },
+    "245": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-245.md",
+      "closedAt": "2026-12-20T02:13:32Z",
+      "mergedAt": "2026-12-20T02:13:32Z",
+      "milestone": null,
+      "updatedAt": "2026-12-20T02:13:40Z",
+      "contentHash": "8412f201bc8091c21c84a03f586ffc93ad3572c3cdba31b78900e75d878e21be"
+    },
+    "246": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-246.md",
+      "closedAt": "2026-12-20T02:13:25Z",
+      "mergedAt": "2026-12-20T02:13:25Z",
+      "milestone": null,
+      "updatedAt": "2026-12-20T02:13:25Z",
+      "contentHash": "7efe83382dc1dac0c0d0e6c772d9b71f14c02ea697970b0b84d995efe3c156cc"
     }
   },
   "discussions": {}

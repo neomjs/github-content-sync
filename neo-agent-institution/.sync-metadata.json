@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-19T17:38:34.841Z",
-  "releasesLastFetched": "2026-12-19T17:38:34.642Z",
+  "lastSync": "2026-12-20T04:56:41.205Z",
+  "releasesLastFetched": "2026-12-20T04:56:40.872Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -4933,19 +4933,19 @@
       "contentHash": "6698dfaf032fb536319b46b9fff66d57a0f5b2a8cbfd6f656221bf4477a75fce",
       "milestone": null,
       "commentsTotal": 0
+    },
+    "1265": {
+      "state": "OPEN",
+      "path": "neo-agent-institution/issues/chunk-6/issue-1265.md",
+      "closedAt": null,
+      "updatedAt": "2026-12-20T04:16:51Z",
+      "contentHash": "b49b8f9c5ab7f69bc3aac3661514381c5041cda8edab7dfa1ffac56ee0dd8b6d",
+      "milestone": null,
+      "commentsTotal": 1
     }
   },
   "releases": {},
   "pulls": {
-    "1227": {
-      "state": "MERGED",
-      "path": "neo-agent-institution/pulls/chunk-7/pr-1227.md",
-      "closedAt": "2026-12-12T02:26:30Z",
-      "mergedAt": "2026-12-12T02:26:30Z",
-      "milestone": null,
-      "updatedAt": "2026-12-12T02:26:32Z",
-      "contentHash": "3bfcaab29ddf07fa7b902ca9dffbe640a53cd8685aa36b6beb1d04804fa0aa08"
-    },
     "1228": {
       "state": "MERGED",
       "path": "neo-agent-institution/pulls/chunk-7/pr-1228.md",
@@ -5206,6 +5206,15 @@
       "milestone": null,
       "updatedAt": "2026-12-19T13:38:01Z",
       "contentHash": "6d7a26f67086c08d7673d6f13d51dd17ad0be31ca4ba54b1d106d0157bb96687"
+    },
+    "1266": {
+      "state": "OPEN",
+      "path": "neo-agent-institution/pulls/chunk-8/pr-1266.md",
+      "closedAt": null,
+      "mergedAt": null,
+      "milestone": null,
+      "updatedAt": "2026-12-20T04:29:20Z",
+      "contentHash": "62e0cf15ab7c38c3bbee53daf0e69477c4bbce565ebed060778f378f7001a6ad"
     }
   },
   "discussions": {
@@ -5240,6 +5249,14 @@
       "closedAt": "2026-12-06T02:37:19Z",
       "contentHash": "e9d2c2e1a78afc24e2fc37cb207840f10d385721d2e64aa3c86b09bb60e4d539",
       "updatedAt": "2026-12-06T05:25:25Z"
+    },
+    "1267": {
+      "number": 1267,
+      "path": "neo-agent-institution/discussions/chunk-1/discussion-1267.md",
+      "closed": false,
+      "closedAt": null,
+      "contentHash": "770ec9678d74f26e9d5b4075686d68440b82d4c9e9c2e47798ba2f3b03f5a55d",
+      "updatedAt": "2026-12-20T04:27:58Z"
     }
   }
 }
