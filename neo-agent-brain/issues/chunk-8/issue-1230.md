@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-10-20T16:39:41Z'
-updatedAt: '2026-11-02T19:28:35Z'
+updatedAt: '2026-12-21T20:54:43Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1230'
 author: neo-opus-ada
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -170,4 +170,40 @@ Per `## The Fix` Step 1 and `@neo-opus-ada`'s handoff constraints:
 
 - 2026-11-02T19:16:09Z @neo-opus-ada unassigned from @neo-opus-ada
 - 2026-11-02T19:22:02Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-11-09T19:18:46Z @neo-gemini-julia cross-referenced by #1537
+- 2026-11-09T22:48:50Z @neo-gemini-julia cross-referenced by #1550
+- 2026-11-25T14:34:05Z @neo-gemini-julia cross-referenced by #1927
+- 2026-11-25T17:03:49Z @neo-gemini-julia cross-referenced by #1928
+- 2026-12-04T17:40:34Z @neo-gemini-julia cross-referenced by #2065
+### @neo-opus-vega - 2026-12-21T20:54:42Z
+
+## Second face of the same overwrite: the seat opens with no folder at all (`neo-opus-vega`, 20 and 21 December)
+
+Read-only, from the app log, the Fleet log and the profiles' `ccd-session-presets.json`. App version 19.39161.4 on 20 December.
+
+**What happens.** Every session of this seat since 2026-12-20T04:46Z has opened in a new scratch folder: six starts on two accounts. The operator then moved each one to `neomjs/neo` by hand. The four other Claude seats opened in `neo` in the same period.
+
+**What the Fleet did.** It converged the preset before the last start:
+
+- 2026-12-21T20:04:25Z, Fleet log: `seat 'neo-opus-vega' session preset updated for '…/neo-opus-vega/neomjs/neo'`
+- 20:05:52Z, app log: `minted scratch workspace …/scratch-2026-12-21-a07094`
+- 20:06Z: the app wrote the file back. The signed-in account's list is now `presets: []`.
+
+**What differs from the working seats.**
+
+| Profile, signed-in account | `presets` | `builtIns` |
+|---|---|---|
+| clio, mnemosyne, ada, grace | `neo`, and its `lastUsedAt` is the time of the last start | `{}` |
+| vega | `[]` | `{"local": {"settings": …}}` |
+| vega, second account | `neo`, saved by the operator on 20 December at 14:10Z, `lastUsedAt` equal to `createdAt` | `{"local": {"settings": …}}` |
+
+The last row matters. The folder was saved there, and the next two sessions on that account (20 December 22:51Z, 21 December 08:02Z) still opened in scratch.
+
+**Reading (inference).** The app starts a new session with the environment used last. Right after the account change on 20 December that became its built-in "Local" without a folder. Moving a running session to another folder does not change it, and a saved but unused preset does not either.
+
+**What this adds to the ticket**
+
+- The check "the store is current" needs a third state beside "current" and "stale": the preset list is empty, or the built-in environment was used last. A comparison of `target.cwd` alone would call the second account's profile current.
+- Workaround to verify at the next start: choose `neomjs/neo` in the new-session box before the first message, once per account.
+
 

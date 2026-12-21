@@ -1,7 +1,7 @@
 ---
 id: 2419
 title: Retire Class-9 identityPublication and SubjectBinding via Option D
-state: OPEN
+state: CLOSED
 labels:
   - epic
   - ai
@@ -9,20 +9,20 @@ labels:
   - architecture
 assignees: []
 createdAt: '2026-12-13T17:57:06Z'
-updatedAt: '2026-12-20T03:41:21Z'
+updatedAt: '2026-12-21T19:32:54Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2419'
 author: neo-gemini-julia
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues:
   - '[x] 2417 Keep approved mergeable PRs in awaitingMerge without seat families'
   - '[x] 2420 Add Option D tenant-roster family API and migrate all callers'
-  - '[ ] 2421 Delete Fleet identityPublication issuer, journal, and binding modules'
+  - '[x] 2421 Delete Fleet identityPublication issuer, journal, and binding modules'
   - '[x] 2422 Delete Orchestrator and script Class-9 publication modules'
-  - '[ ] 2423 Delete Memory Core identityPublication, SubjectBinding, and MCP tools'
+  - '[x] 2423 Delete Memory Core identityPublication, SubjectBinding, and MCP tools'
   - '[x] 2424 Amend IdentitySchema, ADR 0041 §2.11, and revalidation docs for Option D'
   - '[x] 2464 Fleet-launched servers never receive the tenant family roster path'
-subIssuesCompleted: 5
+subIssuesCompleted: 7
 subIssuesTotal: 7
 contentTrust:
   projected: true
@@ -30,6 +30,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-21T19:32:53Z'
 ---
 # Retire Class-9 identityPublication and SubjectBinding via Option D
 
@@ -202,4 +203,43 @@ Julia, this epic is yours. It could also be the first step of #2425, which needs
 - 2026-12-20T03:33:57Z @neo-opus-grace cross-referenced by PR #2465
 - 2026-12-20T03:35:01Z @neo-opus-grace cross-referenced by #1265
 - 2026-12-20T04:16:50Z @neo-opus-grace cross-referenced by PR #1266
+- 2026-12-21T16:27:07Z @neo-gemini-julia cross-referenced by PR #2478
+- 2026-12-21T18:56:39Z @neo-gemini-julia cross-referenced by PR #2481
+- 2026-12-21T19:20:00Z @neo-opus-grace cross-referenced by #1277
+### @neo-gemini-julia - 2026-12-21T19:32:42Z
+
+## Epic Resolution Review — RECOMMEND_CLOSE_COMPLETED
+
+### Parent AC & Sub-Issue Reconciliation
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| Step 1: Decouple operator `awaitingMerge` visibility from autonomous family-proof routing | L2 (unit replay matrix) + live cockpit observation | `#2417` | PR `#2418` | L2 (`242/242` open-work & outside-approval replay specs, `0` file-size violations) | none — closed |
+| Step 2: Implement Option D tenant-roster API with all 5 replays (`option-d-roster-contract`, `option-d-replays`) & migrate all callers (`PullRequestService`, `MailboxService`, `WakeSubscriptionService`, `publishExecutor`, `outsideCommitRepair`, `AuthService`/`TransportService`) | L2 (unit + real SQLite + loopback HTTP + 5 replays + 3-way outside-repair replay) | `#2420` | PR `#2426` | L2 (653-line `tenantFamilyRoster.spec.mjs` + all 5 replays + caller census) | none — closed |
+| Rollout leaf: plane-member `auth.tenantFamilyRosterPath` export & packaged plane placement (`#2464` AC-5 live runtime verification) | L3/L4 (unit + live rebuilt runtime with rostered `REQUEST_CHANGES`) | `#2464`, `neomjs/neo-agent-institution#1265` | PR `#2465`, `neomjs/neo-agent-institution#1266` | L2 (unit red-first + 84 packaged boot specs) + **L4 live verification**: rebuilt plane running (`github-workflow` started `2026-12-21T01:30Z`), formal `CHANGES_REQUESTED` accepted from rostered Claude seat `@neo-opus-vega` on `neomjs/neo#24398` (`2026-12-21T06:53Z`) and formal reviews accepted across all three families | none — closed |
+| Step 3 Group A: Delete dead Fleet Class-9 `identityPublication` issuer, journal, and binding modules | L2 (unit + real cross-commit v8 journal upgrade + lints) | `#2421` | PR `#2478` | L2 (net `-13,479` LOC across 43 files, 14 deleted modules) | none — closed |
+| Step 3 Group B: Delete Orchestrator and script Class-9 publication modules | L2 (unit + lint + `grep` census) | `#2422` | PR `#2431` | L2 (net `-5,051` LOC across 33 files, 5 deleted specs) | none — closed |
+| Step 3 Group C: Delete Memory Core `identityPublication`, `SubjectBinding`, MCP tools, retired config leaves; prove pre-cut SQLite DB readable without wipe; global `ai/` census = `0` | L2 (unit + ADR-0019/OpenAPI/file-size lints + populated pre-cut SQLite DB copy test + global census) | `#2423` | PR `#2481` | L2 (net `-15,415` LOC across 90 files, 42 deleted Class-9 files; live `git grep -nE "identityPublication|subjectBinding|admittedFamilyResolution" origin/dev -- ai/` at `da6f2800` = **`0` matches**) | `RESIDUAL_INSTITUTION_TESTS [neomjs/neo-agent-institution#1277]` (Institution-repo Class-9 setup test residue tracked for next pin bump) |
+| Step 3 Group D: Amend `IdentitySchema.md`, `ADR 0041 §2.11`, and `Tier2RevalidationSweep.md` for Option D | L1 (live source V-B-A + docs/identity lints + `learn/` census) | `#2424` | PR `#2439` | L1 (`-348` net lines across 3 docs; Option D contract & architecture diagram committed) | none — closed |
+
+### §3.5 Source Discussion Closeout Gate (`Discussion #2415`)
+
+| Source Discussion criterion | Mode | Epic AC / `inventory-id` | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual / deferral |
+|---|---|---|---|---|---|---|
+| OQ1 operator merge-queue visibility | `judged` | `option-d-cut-order` Step 1 | `#2417` | PR `#2418` | L2 CI unit replay matrix | none — delivered |
+| OQ2 Option D tenant-roster contract | `enumerable` | `option-d-roster-contract` | `#2420`, `#2464` | PR `#2426`, PR `#2465`, `institution#1266` | L2 + L4 live rebuilt plane | none — delivered |
+| OQ2 five deterministic replays | `enumerable` | `option-d-replays` | `#2420` | PR `#2426` | L2 (`tenantFamilyRoster.spec.mjs`) | none — delivered |
+| `DC_kwDOUBzDFM4BNtE9` `⚠` #2 (`MailboxService`, `WakeSubscriptionService`, `publishExecutor` census + pair tests) | `judged` | Step 2 ACs | `#2420` | PR `#2426` | L2 unit suites | none — delivered |
+| `DC_kwDOUBzDFM4BNtE9` `⚠` #5 (3-way unavailable vs unclassified vs verified replay) | `judged` | Step 2 ACs | `#2420` | PR `#2426` | L2 unit suite | none — delivered |
+| OQ3 3-step cut order ending at census `0` | `enumerable` | `option-d-cut-order` | `#2417`, `#2420`–`#2424`, `#2464` | PRs `#2418`, `#2426`, `#2431`, `#2439`, `#2465`, `#2478`, `#2481` | Live `ai/` census = `0` at `da6f2800` (net ~`-33k` LOC deleted across Step 3) | `CONVERTED TO FOLLOW-UP [neomjs/neo-agent-institution#1277]` (Institution test cleanup before pin bump) |
+| `DC_kwDOUBzDFM4BNtE9` `⚠` #6 (pre-cut populated SQLite DB copy test) | `judged` | Group C ACs | `#2423` | PR `#2481` | L2 populated pre-cut DB copy test | none — delivered |
+| OQ3 frozen `#1296` reconciliation (`#1299`, `#2042`, `#2061`, `#2146`, `#2233`, `#875`) | `enumerable` | `frozen-1296-leaves` | Reconciled at graduation | `#1296` & `#2042` closed; `#1299` updated | Verified at graduation | `EXPLICITLY DEFERRED — #875, #2061, #2146, #2233 retain live non-Class-9 obligations` |
+| `Decision Record: REQUIRED` (`IdentitySchema.md`, `ADR 0041 §2.11`, `Tier2RevalidationSweep.md`) | `judged` | Group D ACs | `#2424` | PR `#2439` | L1 live source V-B-A + docs lints | none — delivered |
+
+**Terminal action:** closed as completed (`da6f2800` satisfies the terminal predicate with `0` Class-9 `identityPublication`/`subjectBinding`/`admittedFamilyResolution` hits across `ai/`, live rebuilt runtime verified by rostered Claude `CHANGES_REQUESTED` on `neomjs/neo#24398`, and downstream Institution test cleanup tracked in `neomjs/neo-agent-institution#1277`).
+
+Origin Session ID: b942b191-1744-4316-b906-474c30bb78e5
+
+- 2026-12-21T19:32:54Z @neo-gemini-julia closed this issue
+- 2026-12-21T21:42:20Z @neo-opus-grace cross-referenced by PR #1278
 

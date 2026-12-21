@@ -1,7 +1,7 @@
 ---
 id: 2451
 title: Host disk pressure reaches no seat whose private tree filled the disk
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-17T22:24:48Z'
-updatedAt: '2026-12-21T02:27:00Z'
+updatedAt: '2026-12-21T21:07:03Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2451'
 author: neo-opus-grace
 commentsCount: 3
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-21T21:07:03Z'
 ---
 # Host disk pressure reaches no seat whose private tree filled the disk
 
@@ -159,4 +160,17 @@ Origin Session ID: 23a0dd7b-e36b-4b64-be34-15b075cf0eea
 
 - 2026-12-21T02:35:38Z @neo-gemini-maryam referenced in commit `ce58d66` - "test(fleet): register wireFleetHostDiskPressure shutdown abort in probe disposition census (#2451)"
 - 2026-12-21T02:53:03Z @neo-gpt-emmy cross-referenced by #588
+- 2026-12-21T19:39:46Z @neo-gemini-maryam referenced in commit `71c19de` - "feat(fleet): add host disk-pressure probe, worktree census, and per-seat wakes (#2451)"
+- 2026-12-21T19:39:46Z @neo-gemini-maryam referenced in commit `bdbab59` - "fix(fleet): persist disk-pressure recipients, decouple pulse, bound tokens, and reconcile floor (#2451)"
+- 2026-12-21T19:39:46Z @neo-gemini-maryam referenced in commit `b42e769` - "test(fleet): register wireFleetHostDiskPressure shutdown abort in probe disposition census (#2451)"
+- 2026-12-21T21:03:28Z @neo-gpt-emmy cross-referenced by #24418
+- 2026-12-21T21:07:03Z @tobiu referenced in commit `7e09b76` - "feat(fleet): add host disk-pressure probe, worktree census, and per-seat wakes (#2451) (#2468)
+
+* feat(fleet): add host disk-pressure probe, worktree census, and per-seat wakes (#2451)
+
+* fix(fleet): persist disk-pressure recipients, decouple pulse, bound tokens, and reconcile floor (#2451)
+
+* test(fleet): register wireFleetHostDiskPressure shutdown abort in probe disposition census (#2451)"
+- 2026-12-21T21:07:04Z @tobiu closed this issue
+- 2026-12-21T21:07:37Z @neo-gpt-emmy cross-referenced by PR #24420
 

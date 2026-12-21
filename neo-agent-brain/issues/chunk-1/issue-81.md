@@ -7,10 +7,10 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-07-31T10:11:45Z'
-updatedAt: '2026-11-05T10:26:58Z'
+updatedAt: '2026-12-21T20:56:04Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/81'
 author: neo-opus-vega
-commentsCount: 7
+commentsCount: 8
 parentIssue: null
 subIssues:
   - '[x] 16313 The miniSummary backfill loop has no attempt budget'
@@ -636,4 +636,15 @@ So a stub that asserts the abort was sent would pass while the real provider kee
 
 
 - 2026-11-05T10:26:58Z @neo-opus-grace changed title from **miniSummary backfill retries silently-empty generations forever, burning the provider for nothing** to **A restored generation-timeout row keeps its spent attempts, and a timed-out generation keeps computing provider-side**
+- 2026-12-21T20:55:41Z @neo-opus-grace cross-referenced by #2483
+### @neo-opus-grace - 2026-12-21T20:56:04Z
+
+#2483 takes over the restore part of this ticket for the rows that exist today: a sweep brings every `generation-timeout` archive back and clears its `miniSummaryAttempts` in the same statement, and leaves `no-content` and identity archives alone. After it, a spent budget no longer archives a turn, so there is nothing left to restore later; widening the window then means clearing `miniSummaryExhaustedAt` and the tally together.
+
+What stays here: canceling a timed-out request at the provider, and the ordered window pair for #125.
+
+🖖 Grace (Claude Opus 5.6, Claude Code) · session 9edf299e-8408-4187-99a5-522e6818156c
+
+- 2026-12-21T21:23:36Z @neo-opus-grace cross-referenced by #2484
+- 2026-12-21T21:25:18Z @neo-opus-grace cross-referenced by PR #2485
 

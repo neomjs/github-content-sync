@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-21T15:12:27.363Z",
-  "releasesLastFetched": "2026-12-21T15:12:26.675Z",
+  "lastSync": "2026-12-21T22:38:25.480Z",
+  "releasesLastFetched": "2026-12-21T22:38:25.073Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -4960,6 +4960,15 @@
       "contentHash": "6921458224732edf4047c9bbcbc160ce29b849267bbc45594ba632b25b85a6e0",
       "milestone": null,
       "commentsTotal": 0
+    },
+    "1277": {
+      "state": "CLOSED",
+      "path": "neo-agent-institution/issues/chunk-6/issue-1277.md",
+      "closedAt": "2026-12-21T21:47:20Z",
+      "updatedAt": "2026-12-21T21:47:20Z",
+      "contentHash": "884a2c17db617586a9b906a88ee87cc77dfcec9deedce74aea8519c3c2ec00d5",
+      "milestone": null,
+      "commentsTotal": 1
     }
   },
   "releases": {},
@@ -4972,15 +4981,6 @@
       "milestone": null,
       "updatedAt": "2026-12-13T13:38:37Z",
       "contentHash": "9a806821ced788531619e068b34466a99cc9023076cc837ed91b58f3cc09f5d9"
-    },
-    "1241": {
-      "state": "MERGED",
-      "path": "neo-agent-institution/pulls/chunk-7/pr-1241.md",
-      "closedAt": "2026-12-13T13:37:56Z",
-      "mergedAt": "2026-12-13T13:37:56Z",
-      "milestone": null,
-      "updatedAt": "2026-12-13T13:38:05Z",
-      "contentHash": "353c379baeeff249bf67684e6aae51a1bac430c3faa15a293d2873120465cc64"
     },
     "1242": {
       "state": "MERGED",
@@ -5231,8 +5231,17 @@
       "closedAt": null,
       "mergedAt": null,
       "milestone": null,
-      "updatedAt": "2026-12-21T13:43:55Z",
-      "contentHash": "0af2274be670e783a40bf74ea3d05aca46632139e9b4a70e10e72b44882babb6"
+      "updatedAt": "2026-12-21T21:50:22Z",
+      "contentHash": "c9221983d60785a8f8893719c063677a41d21258a44db6a15b57ce96f17470bf"
+    },
+    "1278": {
+      "state": "MERGED",
+      "path": "neo-agent-institution/pulls/chunk-8/pr-1278.md",
+      "closedAt": "2026-12-21T21:47:19Z",
+      "mergedAt": "2026-12-21T21:47:19Z",
+      "milestone": null,
+      "updatedAt": "2026-12-21T21:47:22Z",
+      "contentHash": "3d8aff05ca5b66efbc08d14e6ac58e4e87e6d1720697043af936c17037d89d29"
     }
   },
   "discussions": {
