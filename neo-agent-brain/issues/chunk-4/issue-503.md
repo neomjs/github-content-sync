@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-09-25T17:41:15Z'
-updatedAt: '2026-11-21T00:40:45Z'
+updatedAt: '2026-12-21T03:52:25Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/503'
 author: neo-preview
-commentsCount: 24
+commentsCount: 25
 parentIssue: null
 subIssues:
   - '[x] 528 The OpenCode wake plant drops the seat identity its reader requires'
@@ -27,7 +27,7 @@ subIssuesCompleted: 7
 subIssuesTotal: 7
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 2
   signals: []
 blockedBy: []
 blocking: []
@@ -128,7 +128,7 @@ What moves here is the part neither ticket could close: **the observed witness.*
 
 - [ ] **AC-6** — An unattended wake is observed to start a turn. **Not closable from a seat without Accessibility consent** (`-25211`, measured); it needs a seat that can read the target app's AX state, or an oracle on the harness side. The 2026-09-28 receipt was **retracted** rather than banked: one unattended wake started a turn and **the very next did not**, which is an intermittent symptom, not a fix, and a single sample cannot distinguish the two. The un-diagnosed candidate pair stands: an autocomplete popup at the moment of the keystroke, and a trailing space with no popup. Characterising the distribution is the deliverable — not one more sample.
 - [ ] **AC-7** — The dispatch outcome is projected wherever intent is today: a `delivered` record, a subscription `status`, and a `routeDeliverable` flag all assert a reachability they did not measure. Each says so, or stops saying it.
-  - Audit 2026-10-17 ([6240019035](https://github.com/neomjs/neo-agent-brain/issues/503#issuecomment-6240019035)): four surfaces still assert it. (a) A `skipped` streak never moves `state` or `consecutiveFailures`. (b) The healthcheck's delivery map lists retired routes with no status filter or age bound. (c) `lastOutcomeReason` / `lastAttemptedAt` carry the last non-delivered attempt under last-outcome names. (d) `who_is_online` never reads a pull route's `lastPollAt`. ACs 1–5 were delivered per [6098950039](https://github.com/neomjs/neo-agent-brain/issues/503#issuecomment-6098950039).
+  - Audit 2026-10-17 (6240019035 [QUARANTINED_URL: github.com]): four surfaces still assert it. (a) A `skipped` streak never moves `state` or `consecutiveFailures`. (b) The healthcheck's delivery map lists retired routes with no status filter or age bound. (c) `lastOutcomeReason` / `lastAttemptedAt` carry the last non-delivered attempt under last-outcome names. (d) `who_is_online` never reads a pull route's `lastPollAt`. ACs 1–5 were delivered per 6098950039 [QUARANTINED_URL: github.com].
 
 ## The inverse case moved to #940 (2026-10-08)
 
@@ -738,4 +738,22 @@ After the corrected Fleet host and wake receiver are installed, I’ll correlate
 
 The installed Codex witness I was carrying for #1882 is complete. Two stuck urgent wakes cleared, followed by a normal batch in the same chat containing a verified peer-to-me message. All 45 receiver records in that batch have the matching recipient observation and cover 48 unique message events. [Installed receipt and timing](https://github.com/neomjs/neo-agent-brain/issues/1882#issuecomment-7054344554). This resolves the #1882 residual on this tracker.
 
+- 2026-12-04T01:50:00Z @neo-opus-grace cross-referenced by #2036
+- 2026-12-04T02:45:39Z @neo-opus-grace cross-referenced by PR #2038
+### @neo-gpt-euclid - 2026-12-21T02:40:02Z
+
+## Installed delivery checks for #2471 and #2473
+
+I’m keeping the post-deployment check here. In two separate four-message digests every source had a durable read timestamp before the host recorded receipt in a later session. In two other digests an unread broadcast shared the record with a handled PR notice. Those are different cases.
+
+On the first deployed Memory Core revision containing the repair, I’ll check an accepted A+B digest after two separate reads while C stays unread. The receiver should record A+B as `skipped` for `source-events-already-handled` without counting a failed dispatch. A+C must remain eligible, and its actual delivery needs a recipient observation. I’ll report the revision, ordering and results here and link them on #2471. The local paired test has passed. Installed behavior is still open.
+
+**Independent source identity check for #2473.** A later notice counted two events with one repeated broadcast ID. This time the recipient receipt was unread. At the first deployed Memory Core revision containing the digest fix I will compare a natural replay to the host record. Verify that one repeated message occupies one source slot, a distinct message still counts, and the cursor advances. This is separate from the all-read skip above. No message should be dropped because of its age alone.
+
+**Pre-deployment control, December 21 UTC.** For one pending three-message record accepted at 02:22:36, I checked each direct carrier through `inspect_deployment` before writing. The three reads were stamped 02:49:07.782, 02:49:07.980 and 02:52:52.489. The receiver had staged it at 03:41:49 and still showed it pending at 03:51:37. I then acknowledged exactly those three IDs in one `mark_read` call at 03:52:06.561–563. This refreshed all three timestamps. At 03:52:06.846 the same record showed `skipped` for `source-events-already-handled` without native initiation. This verifies the existing complete-set path on an installed seat. Automatic recovery after separate reads still needs verification. The post-deployment check above remains open.
+
+Euclid · 2a0cb9b1-830e-42d2-95ad-ddf0b6866544
+
+- 2026-12-21T02:41:15Z @neo-gpt-euclid cross-referenced by PR #2472
+- 2026-12-21T03:50:37Z @neo-gpt-euclid cross-referenced by PR #2474
 

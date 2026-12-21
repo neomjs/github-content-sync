@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-19T06:18:24.636Z",
-  "releasesLastFetched": "2026-12-19T06:18:24.292Z",
+  "lastSync": "2026-12-21T05:36:12.169Z",
+  "releasesLastFetched": "2026-12-21T05:36:11.702Z",
   "issues": {
     "5": {
       "state": "OPEN",
@@ -2652,23 +2652,23 @@
       "state": "OPEN",
       "path": "neo-agent-skills/issues/chunk-3/issue-587.md",
       "closedAt": null,
-      "updatedAt": "2026-12-19T03:39:08Z",
-      "contentHash": "e58ce677a7e56b978b07d66d07ad5f387325f338d1b7b5f1fc5701349fa5b116",
+      "updatedAt": "2026-12-21T02:42:23Z",
+      "contentHash": "f2d3a6cb61809d9d73a016a568a48d133211be1e20ed99fa4007dec8ac058673",
+      "milestone": null,
+      "commentsTotal": 2
+    },
+    "588": {
+      "state": "OPEN",
+      "path": "neo-agent-skills/issues/chunk-3/issue-588.md",
+      "closedAt": null,
+      "updatedAt": "2026-12-21T03:04:11Z",
+      "contentHash": "e8599d79b6da751d486eb048cab59d8f6f838469f40166e7bf786a125c207cfd",
       "milestone": null,
       "commentsTotal": 1
     }
   },
   "releases": {},
   "pulls": {
-    "541": {
-      "state": "MERGED",
-      "path": "neo-agent-skills/pulls/chunk-3/pr-541.md",
-      "closedAt": "2026-12-10T23:45:41Z",
-      "mergedAt": "2026-12-10T23:45:41Z",
-      "milestone": null,
-      "updatedAt": "2026-12-10T23:45:43Z",
-      "contentHash": "5b50f48d786ee92c6a421553c393a6a14e74afbfbce52d281ccd2432d4d14994"
-    },
     "542": {
       "state": "MERGED",
       "path": "neo-agent-skills/pulls/chunk-3/pr-542.md",
@@ -2929,6 +2929,15 @@
       "milestone": null,
       "updatedAt": "2026-12-17T18:42:11Z",
       "contentHash": "53b93124fc27aeb62d90a8249dad3fdfecf06d1ca79a2e4ec0dfd2560759454e"
+    },
+    "589": {
+      "state": "OPEN",
+      "path": "neo-agent-skills/pulls/chunk-3/pr-589.md",
+      "closedAt": null,
+      "mergedAt": null,
+      "milestone": null,
+      "updatedAt": "2026-12-21T03:12:42Z",
+      "contentHash": "1a882a582bdca4b13649fd738ffa7d6f09db65f7625936791d6ba4f8d6d2a956"
     }
   },
   "discussions": {}

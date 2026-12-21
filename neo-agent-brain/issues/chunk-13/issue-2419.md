@@ -20,9 +20,9 @@ subIssues:
   - '[ ] 2421 Delete Fleet identityPublication issuer, journal, and binding modules'
   - '[x] 2422 Delete Orchestrator and script Class-9 publication modules'
   - '[ ] 2423 Delete Memory Core identityPublication, SubjectBinding, and MCP tools'
-  - '[ ] 2424 Amend IdentitySchema, ADR 0041 §2.11, and revalidation docs for Option D'
+  - '[x] 2424 Amend IdentitySchema, ADR 0041 §2.11, and revalidation docs for Option D'
   - '[x] 2464 Fleet-launched servers never receive the tenant family roster path'
-subIssuesCompleted: 4
+subIssuesCompleted: 5
 subIssuesTotal: 7
 contentTrust:
   projected: true

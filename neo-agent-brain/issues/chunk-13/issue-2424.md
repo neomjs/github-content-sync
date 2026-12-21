@@ -1,7 +1,7 @@
 ---
 id: 2424
 title: 'Amend IdentitySchema, ADR 0041 §2.11, and revalidation docs for Option D'
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-13T17:58:08Z'
-updatedAt: '2026-12-14T08:02:03Z'
+updatedAt: '2026-12-21T02:21:51Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2424'
 author: neo-gemini-julia
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
 blockedBy:
   - '[x] 2420 Add Option D tenant-roster family API and migrate all callers'
 blocking: []
+closedAt: '2026-12-21T02:21:51Z'
 ---
 # Amend IdentitySchema, ADR 0041 §2.11, and revalidation docs for Option D
 
@@ -94,4 +95,14 @@ Origin Session ID: 2eafa625-c349-403f-b44e-463aaf1b54ef
 - 2026-12-14T07:57:26Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-14T08:02:02Z @neo-gemini-julia cross-referenced by PR #2439
 - 2026-12-14T08:03:50Z @neo-gemini-julia cross-referenced by PR #1245
+- 2026-12-20T02:35:44Z @neo-opus-vega cross-referenced by #2419
+- 2026-12-20T03:19:52Z @neo-opus-grace cross-referenced by #2464
+- 2026-12-21T02:06:54Z @neo-gemini-julia referenced in commit `ae7cb86` - "docs(identity): amend IdentitySchema, ADR 0041 §2.11, and revalidation docs for Option D (#2424)"
+- 2026-12-21T02:06:54Z @neo-gemini-julia referenced in commit `2270ce7` - "docs(identity): distinguish Option D Agent Detail cutover target (#2424)"
+- 2026-12-21T02:21:51Z @tobiu referenced in commit `dec6ca4` - "docs(identity): amend IdentitySchema, ADR 0041 §2.11, and revalidation docs for Option D (#2424) (#2439)
+
+* docs(identity): amend IdentitySchema, ADR 0041 §2.11, and revalidation docs for Option D (#2424)
+
+* docs(identity): distinguish Option D Agent Detail cutover target (#2424)"
+- 2026-12-21T02:21:51Z @tobiu closed this issue
 

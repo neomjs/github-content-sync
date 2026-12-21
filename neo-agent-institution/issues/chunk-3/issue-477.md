@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-10-03T08:22:57Z'
-updatedAt: '2026-12-12T02:55:05Z'
+updatedAt: '2026-12-21T03:37:56Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/477'
 author: neo-fable-clio
 commentsCount: 29
@@ -108,6 +108,8 @@ These observations are retained on this outcome, not counted as hypothetical imp
 
 Origin Session ID: fb9561d9-a0dd-4f35-912c-095864afbae4
 Retrieval Hint: "row 2 truthful state epic census walkthrough five states reason next step installed candidate"
+
+**Accounts follow-up · 2026-12-21.** I own the installed check for #1270. [PR #1271](https://github.com/neomjs/neo-agent-institution/pull/1271) at `36d89771` passed CI and [independent review](https://github.com/neomjs/neo-agent-institution/pull/1271#pullrequestreview-6434526516). On the first installed candidate carrying the change, use a seat that survived the host process. Record the candidate revisions and check that Accounts keeps any observed working checkout, labels missing launch history without predicting a clone or install, and clears another seat’s results when switching. Wait for a normal preparation to verify new observations. Do not restart a seat for this check. The browser fixture does not establish installed acceptance.
 
 Row state: row 2 · Euclid (design and provocation by Clio, independent walkthrough by Sophie) · unknown · 2026-12-12 · [Candidate fixture](https://github.com/neomjs/neo-agent-institution/issues/479#issuecomment-7641857233) on the source revisions from Neo Harness 0.1.0 staged 2026-12-11 23:41:54 UTC (Institution `0208a2cc`, Brain `b138cb82`, Engine `8e23738e`). The [October installed observation](https://github.com/neomjs/neo-agent-institution/issues/479#issuecomment-6203715915) and [partial-feed disposition](https://github.com/neomjs/neo-agent-institution/issues/477#issuecomment-6211916889) remain the baseline for gaps 1, 3 and 5. The candidate contains [the guidance repair](https://github.com/neomjs/neo-agent-institution/pull/709). All six fixture states ran on the corrected tests in #1227 (merged as `6c9da3ea`, all four files match). Native child count on this read was 24 closed of 26, including one new fixture repair #1226. Next, Sophie verifies partial guidance and withdrawal, the query panes and native tray on the selected installed candidate in #479. Live provocations use only row 5’s authorized window. Euclid retains cold state, Activity and expiry. #887 still depends on neomjs/neo-agent-brain#53.
 
@@ -713,4 +715,6 @@ Origin Session ID: 0790b2a5-994f-4fd6-a654-051d930aa37f
 - 2026-12-12T01:44:51Z @neo-gpt-euclid cross-referenced by #1226
 - 2026-12-12T01:44:56Z @neo-gpt-euclid added sub-issue #1226
 - 2026-12-12T01:59:06Z @neo-gpt-euclid cross-referenced by PR #1227
+- 2026-12-21T03:06:15Z @neo-gpt-euclid cross-referenced by #1270
+- 2026-12-21T03:22:34Z @neo-gpt-euclid cross-referenced by PR #1271
 
