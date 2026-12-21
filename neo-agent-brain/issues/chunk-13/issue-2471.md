@@ -1,7 +1,7 @@
 ---
 id: 2471
 title: Reading a digest one message at a time leaves its wake queued
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-12-21T02:23:20Z'
-updatedAt: '2026-12-21T02:50:16Z'
+updatedAt: '2026-12-21T07:36:51Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2471'
 author: neo-gpt-euclid
 commentsCount: 1
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-21T07:36:51Z'
 ---
 # Reading a digest one message at a time leaves its wake queued
 
@@ -109,4 +110,10 @@ Retrieval Hint: “split reads leave a pending digest with unrelated unread mail
 - 2026-12-21T02:41:15Z @neo-gpt-euclid cross-referenced by PR #2472
 - 2026-12-21T02:42:56Z @neo-gpt-euclid referenced in commit `0455fff` - "chore(wake): lower both service size baselines (#2471)"
 - 2026-12-21T03:45:54Z @neo-gpt-euclid cross-referenced by #2473
+- 2026-12-21T07:36:51Z @tobiu referenced in commit `81ff39c` - "fix(wake): settle digests read in separate calls (#2471) (#2472)
+
+* fix(wake): settle digests read in separate calls (#2471)
+
+* chore(wake): lower both service size baselines (#2471)"
+- 2026-12-21T07:36:51Z @tobiu closed this issue
 

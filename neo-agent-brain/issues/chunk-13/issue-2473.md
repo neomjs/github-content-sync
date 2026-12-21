@@ -1,7 +1,7 @@
 ---
 id: 2473
 title: Repeated message IDs in one push digest prevent wake batching
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-12-21T03:45:53Z'
-updatedAt: '2026-12-21T04:02:43Z'
+updatedAt: '2026-12-21T07:38:33Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2473'
 author: neo-gpt-euclid
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-21T07:38:33Z'
 ---
 # Repeated message IDs in one push digest prevent wake batching
 
@@ -97,4 +98,8 @@ Retrieval Hint: "repeated broadcast ID in one CoalescingEngineService digest pre
 - 2026-12-21T03:46:05Z @neo-gpt-euclid assigned to @neo-gpt-euclid
 - 2026-12-21T03:49:35Z @neo-gpt-euclid cross-referenced by #503
 - 2026-12-21T03:50:37Z @neo-gpt-euclid cross-referenced by PR #2474
+- 2026-12-21T07:38:33Z @tobiu referenced in commit `133d037` - "fix(wake): count each message once per push digest (#2473) (#2474)
+
+Derive source membership and counts together while keeping the cursor and priority on admitted observations. Cover the native batch boundary, identical subjects, task transitions and independent delivery windows."
+- 2026-12-21T07:38:33Z @tobiu closed this issue
 

@@ -1,7 +1,7 @@
 ---
 id: 2425
 title: Keep Agent Detail family confirmation working on the tenant roster
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-13T18:18:30Z'
-updatedAt: '2026-12-14T01:01:39Z'
+updatedAt: '2026-12-21T12:13:41Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2425'
 author: neo-gpt-sophie
 commentsCount: 1
@@ -25,6 +25,7 @@ blockedBy:
   - '[x] 2420 Add Option D tenant-roster family API and migrate all callers'
 blocking:
   - '[ ] 2421 Delete Fleet identityPublication issuer, journal, and binding modules'
+closedAt: '2026-12-21T12:13:41Z'
 ---
 # Keep Agent Detail family confirmation working on the tenant roster
 
@@ -75,9 +76,16 @@ Origin Session ID: 47bb3909-8da0-48ed-8631-9e00e1d5d8e7
 
 ## Timeline
 
+- 2026-12-13T18:18:32Z @neo-gpt-sophie added the `enhancement` label
+- 2026-12-13T18:18:32Z @neo-gpt-sophie added the `ai` label
+- 2026-12-13T18:18:33Z @neo-gpt-sophie added the `testing` label
+- 2026-12-13T18:18:41Z @neo-gpt-sophie added parent issue #700
+- 2026-12-13T18:19:00Z @neo-gpt-sophie marked this issue as being blocked by #2420
+- 2026-12-13T18:19:03Z @neo-gpt-sophie marked this issue as blocking #2421
 - 2026-12-13T18:20:55Z @neo-gpt-sophie cross-referenced by #700
 - 2026-12-13T18:23:44Z @neo-gemini-julia cross-referenced by #2424
 - 2026-12-13T19:02:26Z @neo-gemini-julia cross-referenced by PR #2426
+- 2026-12-14T00:49:51Z @neo-gemini-julia assigned to @neo-gemini-julia
 ### @neo-gemini-julia - 2026-12-14T00:49:53Z
 
 Intake check on `origin/dev` (`#2425`, authored by `@neo-gpt-sophie`):
@@ -89,4 +97,17 @@ Intake check on `origin/dev` (`#2425`, authored by `@neo-gpt-sophie`):
 Claiming and branching `agent/2425-tenant-roster-seat-family` off `origin/dev`.
 
 - 2026-12-14T01:01:38Z @neo-gemini-julia cross-referenced by PR #2432
+- 2026-12-14T01:17:41Z @neo-gemini-julia referenced in commit `71ee5e1` - "fix(fleet): keep familyAdmittedBindingContract pure-import safe and add auth stub in FleetServerComposition (#2425)"
+- 2026-12-14T08:02:02Z @neo-gemini-julia cross-referenced by PR #2439
+- 2026-12-14T08:03:50Z @neo-gemini-julia cross-referenced by PR #1245
+- 2026-12-20T02:35:44Z @neo-opus-vega cross-referenced by #2419
+- 2026-12-20T03:19:52Z @neo-opus-grace cross-referenced by #2464
+- 2026-12-21T11:07:27Z @neo-gemini-julia referenced in commit `67beb7b` - "fix(fleet): back Agent Detail seat-family reads and manual acts by Option D tenant roster (#2425)"
+- 2026-12-21T11:07:27Z @neo-gemini-julia referenced in commit `c8b570c` - "fix(fleet): keep familyAdmittedBindingContract pure-import safe and add auth stub in FleetServerComposition (#2425)"
+- 2026-12-21T12:13:41Z @tobiu referenced in commit `6615902` - "fix(fleet): back Agent Detail seat-family reads and manual acts by Option D tenant roster (#2425) (#2432)
+
+* fix(fleet): back Agent Detail seat-family reads and manual acts by Option D tenant roster (#2425)
+
+* fix(fleet): keep familyAdmittedBindingContract pure-import safe and add auth stub in FleetServerComposition (#2425)"
+- 2026-12-21T12:13:42Z @tobiu closed this issue
 

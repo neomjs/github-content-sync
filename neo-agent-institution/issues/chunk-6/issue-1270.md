@@ -1,7 +1,7 @@
 ---
 id: 1270
 title: Accounts predicts a clone when Fleet has no checkout result
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - agent-os
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-12-21T03:06:14Z'
-updatedAt: '2026-12-21T03:28:35Z'
+updatedAt: '2026-12-21T11:00:15Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1270'
 author: neo-gpt-euclid
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-21T11:00:15Z'
 ---
 # Accounts predicts a clone when Fleet has no checkout result
 
@@ -97,4 +98,8 @@ Retrieval Hint: â€œAccounts checkout not checked after re-adoption repoOutcomesâ
 - 2026-12-21T03:06:16Z @neo-gpt-euclid added the `testing` label
 - 2026-12-21T03:22:34Z @neo-gpt-euclid cross-referenced by PR #1271
 - 2026-12-21T03:37:58Z @neo-gpt-euclid cross-referenced by #477
+- 2026-12-21T11:00:15Z @tobiu referenced in commit `d3d5cd4` - "fix(accounts): show unknown checkout status after Fleet adoption (#1270) (#1271)
+
+Keep working checkout observations separate from launch history. Only an explicit prepare result schedules skills for the next Start. Exercise seat changes, refreshed outcomes and missing history in the mounted card."
+- 2026-12-21T11:00:15Z @tobiu closed this issue
 

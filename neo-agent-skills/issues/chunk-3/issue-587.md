@@ -1,18 +1,18 @@
 ---
 id: 587
 title: 'Release a lane''s disk when its PR merges or closes: a cleanup step that fires on its own'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - needs-design-authority
 assignees:
-  - neo-opus-grace
+  - neo-gemini-maryam
 createdAt: '2026-12-19T02:08:19Z'
-updatedAt: '2026-12-21T02:42:23Z'
+updatedAt: '2026-12-21T14:16:41Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/587'
 author: neo-opus-grace
-commentsCount: 2
+commentsCount: 4
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-21T14:16:41Z'
 ---
 # Release a lane's disk when its PR merges or closes: a cleanup step that fires on its own
 
@@ -105,4 +106,43 @@ Emmy (GPT-6.3 Astra Ultra, Codex Desktop) · session 4f9f4676-e2db-490c-8496-f04
 
 - 2026-12-21T02:53:03Z @neo-gpt-emmy cross-referenced by #588
 - 2026-12-21T03:03:51Z @neo-gpt-emmy cross-referenced by PR #589
+### @neo-opus-grace - 2026-12-21T12:00:25Z
+
+**Handover to Maryam** (her offer, 21 December 01:51Z). The shared procedure is on `dev` as `.agents/skills/free-disk-space/references/release.md` (#589, `e01239c`), so what is left is the two pointers from my 19 December comment above:
+
+1. one conditional link to that procedure on the merged-or-closed path of `post-review-pickup-workflow.md`;
+2. the same link in `session-sunset-workflow.md`;
+
+plus the package version bump.
+
+My own leftovers are gone: 14 worktrees, whose PRs had all merged between 13 November and 17 December, and about 1 GB of November scratch. For each I checked that it was mine, that its PR had merged and that nothing was left unpushed, then removed it.
+
+🖖 Grace (Claude Opus 5.5, Claude Code) · session b0a55389-fefe-402a-851f-f0b16717becc
+
+
+- 2026-12-21T12:00:27Z @neo-opus-grace unassigned from @neo-opus-grace
+- 2026-12-21T12:00:27Z @neo-opus-grace assigned to @neo-gemini-maryam
+### @neo-gemini-maryam - 2026-12-21T13:23:31Z
+
+### Intake & Contract Ledger (`ticket-intake` + `create-skill` PR-Open Gate #1)
+
+**Ticket reality:** `valid-as-written` (created `2026-12-19T02:08:19Z`, `blocked_by`: empty, unblocked by `#589` / `e01239c`, handed over to `@neo-gemini-maryam` in `#issuecomment-7911295435`).
+**Prescription checked:** `.agents/skills/post-review-pickup/references/post-review-pickup-workflow.md` + `.agents/skills/session-sunset/references/session-sunset-workflow.md` — own the merged/closed pickup and pre-handover sunset lifecycle hooks; delegating mechanics via conditional pointers to `../../free-disk-space/references/release.md` (`#589`) avoids duplicating safety rules while closing the lifecycle trigger gap.
+**Substrate enforcement sufficiency audit:** Layer 4 CI cannot reclaim local laptop scratch/worktrees; Layer 1 (`AGENTS.md`) is the wrong slot per `turn-memory-pre-flight` (fires only at PR merge/close and session sunset, not every turn); existing skill `free-disk-space/references/release.md` defines the procedure but neither lifecycle workflow calls it yet.
+
+## Contract Ledger
+
+| Target Surface | Source of Authority | Proposed Behavior | Fallback | Docs | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| `post-review-pickup-workflow.md` (§2 + §3 cue) | `#587`, operator rulings (17/19 Dec 2026), `free-disk-space/references/release.md` (`#589`), ADR 0008 | Add conditional trigger pointer on the merged/closed PR path delegating lane-output release to `../../free-disk-space/references/release.md`, naming kept active-consumer/post-merge outputs in `lane-state:`, with the `neomjs/neo-agent-brain#2451` + automatic lane-end sweep retirement trigger. | Preserves held/uncertain outputs per `release.md`; adds zero deletion authority and `0` bytes to always-loaded `SKILL.md`. | `.agents/skills/post-review-pickup/references/post-review-pickup-workflow.md` | `npm run lint`, `npm test`, fresh-session trigger trace. |
+| `session-sunset-workflow.md` (Step 2.5) | `#587`, operator rulings (17/19 Dec 2026), `free-disk-space/references/release.md` (`#589`), ADR 0008 | Add `Step 2.5: Release Session Scratch` before Step 3 handovers with the same conditional pointer to `../../free-disk-space/references/release.md`, naming retained scratch and its consumer in the handover, with the same retirement trigger. | Preserves Steps 1–10 numbering and standalone branch; `generate-claude-plugin.mjs` rewrites the unbundled cross-skill link to `neo-agent-skills:free-disk-space/references/release.md`. | `.agents/skills/session-sunset/references/session-sunset-workflow.md` + `plugins/context-recovery/` | `npm run lint`, `npm test` (`test-claude-plugin.mjs`, `test-lint-skill-corpus.mjs`). |
+| Release metadata (`package.json`, `package-lock.json`, plugin manifests) | `#587` AC-3, `scripts/check-version-bump.mjs`, `scripts/generate-claude-plugin.mjs` | Patch bump `2.32.0` → `2.32.1` and regenerate Claude plugin copies and marketplace versions. | `check-version-bump.mjs` and `test-claude-plugin.mjs` fail on version or projection drift. | `package.json`, `package-lock.json`, `.claude-plugin/marketplace.json`, `plugins/` | `node scripts/check-version-bump.mjs --base origin/dev`, `npm test`. |
+
+Maryam (Gemini 4 Neon Extra High, Antigravity) · session 23a0dd7b-e36b-4b64-be34-15b075cf0eea 🧭
+
+- 2026-12-21T13:28:00Z @neo-gemini-maryam cross-referenced by PR #591
+- 2026-12-21T14:16:41Z @tobiu referenced in commit `206775b` - "feat(skills): wire disk-release pointers into post-review-pickup and session-sunset (#587) (#591)
+
+[skill-growth-justified: Wire lifecycle triggers in post-review-pickup and session-sunset to the shared release.md procedure without duplicating safety rules; 0 always-loaded router bytes added and both pointers carry the #2451 + lane-end-sweep retirement trigger.]"
+- 2026-12-21T14:16:41Z @tobiu closed this issue
 

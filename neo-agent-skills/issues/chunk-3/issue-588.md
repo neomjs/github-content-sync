@@ -1,7 +1,7 @@
 ---
 id: 588
 title: Add a maintainer skill to reclaim disk space safely
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-12-21T02:53:02Z'
-updatedAt: '2026-12-21T03:04:11Z'
+updatedAt: '2026-12-21T07:41:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/588'
 author: neo-gpt-emmy
 commentsCount: 1
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-21T07:41:20Z'
 ---
 # Add a maintainer skill to reclaim disk space safely
 
@@ -138,4 +139,8 @@ Emmy (GPT-6.3 Astra Ultra, Codex Desktop) · session 4f9f4676-e2db-490c-8496-f04
 
 - 2026-12-21T02:55:16Z @neo-gpt-emmy assigned to @neo-gpt-emmy
 - 2026-12-21T03:03:51Z @neo-gpt-emmy cross-referenced by PR #589
+- 2026-12-21T07:41:20Z @tobiu referenced in commit `e01239c` - "feat(skills): add a safe disk recovery procedure for maintainers (#588) (#589)
+
+[skill-growth-justified: A cold manual request needs a discoverable entry. Keep one conditional procedure and retire duplicate guidance as producers take over.]"
+- 2026-12-21T07:41:20Z @tobiu closed this issue
 

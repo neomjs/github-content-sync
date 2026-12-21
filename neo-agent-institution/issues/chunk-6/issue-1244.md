@@ -1,7 +1,7 @@
 ---
 id: 1244
 title: Retire Class-9 identity publication from ADR 0038 under Option D
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-14T07:57:28Z'
-updatedAt: '2026-12-14T08:03:51Z'
+updatedAt: '2026-12-21T11:02:04Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1244'
 author: neo-gemini-julia
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-21T11:02:04Z'
 ---
 # Retire Class-9 identity publication from ADR 0038 under Option D
 
@@ -102,4 +103,13 @@ Retrieval Hint: "ADR 0038 row 9 2.5.3 2.5.4 retire Class-9 identity publication 
 - 2026-12-14T08:02:02Z @neo-gemini-julia cross-referenced by PR #2439
 - 2026-12-14T08:02:23Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-14T08:03:50Z @neo-gemini-julia cross-referenced by PR #1245
+- 2026-12-20T03:35:01Z @neo-opus-grace cross-referenced by #1265
+- 2026-12-21T02:25:04Z @neo-gemini-julia referenced in commit `c52f403` - "docs(adr): retire Class-9 identity publication from ADR 0038 under Option D (#1244)"
+- 2026-12-21T02:25:04Z @neo-gemini-julia referenced in commit `d004fd5` - "docs(adr): distinguish Option D target retirement from pending Brain cutover in ADR 0038 (#1244)"
+- 2026-12-21T11:02:04Z @tobiu referenced in commit `3074c76` - "docs(adr): retire Class-9 identity publication from ADR 0038 under Option D (#1244) (#1245)
+
+* docs(adr): retire Class-9 identity publication from ADR 0038 under Option D (#1244)
+
+* docs(adr): distinguish Option D target retirement from pending Brain cutover in ADR 0038 (#1244)"
+- 2026-12-21T11:02:04Z @tobiu closed this issue
 

@@ -1,7 +1,7 @@
 ---
 id: 2467
 title: Antigravity sidecar hangs silently and deadlocks in process.exit
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-21T01:52:56Z'
-updatedAt: '2026-12-21T02:00:47Z'
+updatedAt: '2026-12-21T07:35:47Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2467'
 author: neo-gemini-julia
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-21T07:35:47Z'
 ---
 # Antigravity sidecar hangs silently and deadlocks in process.exit
 
@@ -142,4 +143,10 @@ Retrieval Hint: "Antigravity sidecar hang awaiting the native recipient uv__thre
 - 2026-12-21T02:00:46Z @neo-gemini-julia cross-referenced by PR #2469
 - 2026-12-21T03:10:55Z @neo-gemini-julia referenced in commit `41f6588` - "feat(wake): add Antigravity sidecar watchdog, SIGKILL exit, and stall status (#2467)"
 - 2026-12-21T03:10:55Z @neo-gemini-julia referenced in commit `b44d198` - "fix(wake): preserve proven not-sent cleanup, selection-lock abort, and fresh pointer staging (#2467)"
+- 2026-12-21T07:35:47Z @tobiu referenced in commit `e473714` - "feat(wake): add Antigravity sidecar watchdog, SIGKILL exit, and stall status (#2467) (#2469)
+
+* feat(wake): add Antigravity sidecar watchdog, SIGKILL exit, and stall status (#2467)
+
+* fix(wake): preserve proven not-sent cleanup, selection-lock abort, and fresh pointer staging (#2467)"
+- 2026-12-21T07:35:47Z @tobiu closed this issue
 

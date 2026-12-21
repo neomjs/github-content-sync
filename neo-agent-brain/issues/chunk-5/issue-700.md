@@ -23,8 +23,8 @@ subIssues:
   - '[x] 2138 Expose the admitted family vocabulary to the Fleet Detail chooser'
   - '[x] 2141 Reserve family publication alongside legacy REM class concepts'
   - '[x] 2148 Index the protected graph census used by family snapshots'
-  - '[ ] 2425 Keep Agent Detail family confirmation working on the tenant roster'
-subIssuesCompleted: 8
+  - '[x] 2425 Keep Agent Detail family confirmation working on the tenant roster'
+subIssuesCompleted: 9
 subIssuesTotal: 9
 contentTrust:
   projected: true
@@ -1560,4 +1560,5 @@ Two additions:
 - 2026-12-13T18:23:44Z @neo-gemini-julia cross-referenced by #2424
 - 2026-12-13T19:02:26Z @neo-gemini-julia cross-referenced by PR #2426
 - 2026-12-14T01:01:38Z @neo-gemini-julia cross-referenced by PR #2432
+- 2026-12-14T08:02:02Z @neo-gemini-julia cross-referenced by PR #2439
 
