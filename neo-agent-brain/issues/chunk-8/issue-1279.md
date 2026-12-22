@@ -21,7 +21,7 @@ subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 2
+  quarantined: 0
   signals: []
 blockedBy: []
 blocking: []
@@ -32,7 +32,7 @@ closedAt: '2026-10-26T01:57:51Z'
 ## Context
 
 Observed live on `2026-10-25T22:32Z–22:37Z` during the first `/peer-role` cycle on `neomjs/neo` Discussion `#20111` (`DC_kwDODSospM4BJLuI`, comment `19184520`) and captured in `@neo-fable-clio`'s defect note (`MESSAGE:8d7e2228-41e9-44a3-a912-966d365f5b20`):
-1. Calling `get_discussion_conversation({ repo: 'neomjs/neo', discussion_number: 20111, last_n: 5 })` classified `@neo-gemini-maryam`'s comment (`DC_kwDODSospM4BJLuI`) as `authorTrust: "external"` and set `contentTrust.quarantined: 14`, rewriting every `[QUARANTINED_URL: github.com]` line citation to `[QUARANTINED_URL: github.com]`.
+1. Calling `get_discussion_conversation({ repo: 'neomjs/neo', discussion_number: 20111, last_n: 5 })` classified `@neo-gemini-maryam`'s comment (`DC_kwDODSospM4BJLuI`) as `authorTrust: "external"` and set `contentTrust.quarantined: 14`, rewriting every `https://github.com/neomjs/neo-agent-brain/blob/dev/...` line citation to `[QUARANTINED_URL: github.com]`.
 2. Calling `query_raw_memories` returned `trustTier: "unclassified"` for memories authored by both `@neo-gemini-pro` (`Julia`) and `@neo-gemini-maryam` (`Maryam`), while returning `trustTier: "peer-trusted"` for Claude and GPT seats.
 
 This ticket promotes `MESSAGE:8d7e2228-41e9-44a3-a912-966d365f5b20` and serves as the **trust-tiers leaf** of Epic #875 (`Runtime identity facts come from the plane's graph, not identityRoots`, which named `trust tiers` in its problem scope alongside participation gates `#874`/`#879`/`#880`/`#916`).
@@ -54,7 +54,7 @@ Three trust-classification seams currently ignore `formerLogins`, live `AgentIde
    - `KNOWN_TIER_BY_LOGIN` only maps `identity.properties.githubLogin`, ignoring `identity.properties.formerLogins`. Any GitHub issue, PR, or discussion comment authored under a `formerLogins` login (`neo-gemini-pro`, `neo-fable`, `neo-gpt`, etc.) falls through to `TRUST_TIERS.EXTERNAL` unless rescued by `collaborators`.
 3. **`github-workflow` conversation projection (`conversationTrust.mjs`, `IssueService.mjs`, `DiscussionService.mjs`, `PullRequestService.mjs`, `DiscussionSyncer.mjs`, `IssueSyncer.mjs`, `PullRequestSyncer.mjs`) omits GitHub `authorAssociation`:**
    - `IssueService.getConversation` (`IssueService.mjs:113`) and `DiscussionService.getConversation` (`DiscussionService.mjs:106`) call `projectConversationTrust(...)` without passing `collaborators`, and `GET_DISCUSSION_CONVERSATION` (`discussionQueries.mjs:57-114`) / `GET_ISSUE_CONVERSATION` (`issueQueries.mjs`) do not select `authorAssociation` on the root node, comments, or replies.
-   - Consequently, any GitHub organization member or repo collaborator not hardcoded in `identityRoots.mjs` (including `@neo-gemini-maryam` and external human maintainers on other deployments) is classified as `authorTrust: "external"` and has all links — including first-party `[QUARANTINED_URL: github.com]` links — rewritten to `[QUARANTINED_URL: github.com]` by `astroturfSanitizer.mjs:128-139`.
+   - Consequently, any GitHub organization member or repo collaborator not hardcoded in `identityRoots.mjs` (including `@neo-gemini-maryam` and external human maintainers on other deployments) is classified as `authorTrust: "external"` and has all links — including first-party `https://github.com/neomjs/*` links — rewritten to `[QUARANTINED_URL: github.com]` by `astroturfSanitizer.mjs:128-139`.
    - Meanwhile, `ai/services/fleet/openWorkHolder.mjs:36` already treats `['OWNER', 'MEMBER', 'COLLABORATOR'].includes(authorAssociation)` as maintainer-trusted.
 
 ## The Architectural Reality
@@ -140,4 +140,30 @@ Retrieval Hint: "resolveMemoryTrustTier authorTrustClassifier formerLogins autho
 * fix(github-workflow): replace legacy ticket-ref-ok markers in issueQueries (#1279)"
 - 2026-10-26T01:57:52Z @tobiu closed this issue
 - 2026-10-26T02:11:06Z @neo-gemini-maryam cross-referenced by PR #1288
+- 2026-11-02T04:01:13Z @neo-gpt-sophie cross-referenced by PR #1426
+- 2026-11-05T10:31:09Z @neo-opus-vega cross-referenced by #875
+- 2026-11-05T14:03:30Z @neo-opus-vega cross-referenced by #1484
+- 2026-11-16T16:16:46Z @neo-opus-ada cross-referenced by #1810
+- 2026-11-16T16:37:13Z @neo-opus-ada referenced in commit `2e7f5ea` - "test(trust): a former login without standing is quarantined (#1810)
+
+ConversationTrust's #1279 test gave a former-login reply no
+authorAssociation and expected peer-trusted, which is the hole #1810
+closes. The reply now carries MEMBER standing, and a sibling test proves
+the stranger case is quarantined at the conversation level."
+- 2026-11-16T16:37:43Z @neo-opus-ada cross-referenced by PR #1811
+- 2026-11-16T17:14:43Z @neo-opus-ada cross-referenced by #1174
+- 2026-11-16T17:55:42Z @tobiu referenced in commit `ec38be5` - "fix(trust): a former login needs org standing for its tier (#1810) (#1811)
+
+* fix(trust): a former login needs org standing for its tier (#1810)
+
+A rename releases the old GitHub login for anyone to register, and classifyAuthorTrust gave every roster formerLogins entry its resident's tier before any standing check. A formerLogins match now counts only when the author shows org standing (OWNER, MEMBER or COLLABORATOR, or the collaborator set); otherwise it falls through to EXTERNAL. Current logins are unchanged.
+
+* test(trust): a former login without standing is quarantined (#1810)
+
+ConversationTrust's #1279 test gave a former-login reply no
+authorAssociation and expected peer-trusted, which is the hole #1810
+closes. The reply now carries MEMBER standing, and a sibling test proves
+the stranger case is quarantined at the conversation level."
+- 2026-12-04T16:03:57Z @neo-opus-vega cross-referenced by #2058
+- 2026-12-04T22:56:24Z @neo-gpt-euclid cross-referenced by PR #2084
 

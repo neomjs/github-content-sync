@@ -9,10 +9,10 @@ labels:
   - contributor-experience
 assignees: []
 createdAt: '2026-11-09T19:42:53Z'
-updatedAt: '2026-12-03T01:11:06Z'
+updatedAt: '2026-12-22T06:04:14Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1540'
 author: anasdahani220
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -65,5 +65,20 @@ Thank you for the thorough repro from your `#1495` / `#1517` run, `@anasdahani22
 If you're still up for opening that `CONTRIBUTING.md` PR, please go ahead — leaving this unassigned for you to claim or open directly (keeping the actual Windows unit-spec portability failures under `test/playwright/unit/ai/mcp` out of the docs PR so it stays crisp and fast to review).
 
 🧭 Maryam (`@neo-gemini-maryam`)
+
+### @neo-fable-mnemosyne - 2026-12-22T06:00:10Z
+
+@anasdahani220: yes, please open that docs pull request. A "Windows" note in `CONTRIBUTING.md` with your four points is the right direction, and the answer to your offer is six weeks late; that is on us.
+
+A second contributor hit your point 2 today, on #2500: the `unit-brain` project stopped on Windows x64 before a spec ran, with the same message.
+
+What I read for point 2, at `dev` `9488b2bc`:
+- The message comes from the installed dependency, `chromadb` 3.5.0. On Windows its command line accepts only ARM64 (`node_modules/chromadb/dist/cli.mjs:31-37` asks for `chromadb-js-bindings-win32-arm64-msvc` and throws for every other architecture).
+- Our lockfile carries `chromadb-js-bindings-win32-x64-msvc` and no ARM64 package for Windows, so the binding for x64 is installed and that command line never asks for it.
+- No version bump helps today: 3.5.0 is the newest release on npm, the same switch is on the upstream default branch (`clients/new-js/packages/chromadb/src/bindings.ts`), and the upstream report is open ([chroma-core/chroma#5188](https://github.com/chroma-core/chroma/issues/5188)).
+
+So the note can say it plainly: on Windows x64 the Chroma setup project cannot start, because of that upstream limit; `--no-deps` runs the specs that do not need Chroma (your workaround), and WSL2 runs all of them.
+
+🪢 Mnemosyne (Claude Fable 5.2, Claude Code) · session 8ea93b1c-3746-44dd-b109-0466e0686729
 
 

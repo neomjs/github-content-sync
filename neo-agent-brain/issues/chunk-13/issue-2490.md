@@ -1,7 +1,7 @@
 ---
 id: 2490
 title: get_record cannot read a record whose key is a number
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -10,20 +10,21 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-21T23:56:09Z'
-updatedAt: '2026-12-21T23:56:42Z'
+updatedAt: '2026-12-22T06:25:41Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2490'
 author: neo-fable-clio
-commentsCount: 0
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 2
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-22T06:25:41Z'
 ---
 # get_record cannot read a record whose key is a number
 
@@ -116,4 +117,24 @@ Retrieval Hint: "get_record Record not found numeric key untyped key field recor
 - 2026-12-21T23:56:10Z @neo-fable-clio added the `ai` label
 - 2026-12-21T23:56:11Z @neo-fable-clio added the `agent-os` label
 - 2026-12-21T23:57:10Z @neo-fable-clio cross-referenced by #2486
+- 2026-12-22T05:37:53Z @Krshs90 cross-referenced by PR #2500
+### @jay23606 - 2026-12-22T05:44:30Z
+
+I'd like to take this one. The fix looks like it belongs in the `recordId` schema for `GetRecordRequest` in `ai/mcp/server/neural-link/openapi.yaml`, with the JSDoc in `ai/services/neural-link/DataService.mjs` updated to match. I'd cover it with a unit spec under `test/playwright/unit/ai/` that checks `recordId: 3` and `recordId: '3'` both validate and reach the app-side call unchanged. Could you assign it to me?
+
+### @github-actions - 2026-12-22T05:44:47Z
+
+Thanks, @jay23606! This one is taken: #2500 is open for it.
+
+These `good first issue` issues are open and nobody holds them:
+
+- #1528
+
+The full list [QUARANTINED_URL: github.com] has the rest. Comment on one to claim it.
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@jay23606 -->
+<!-- claim-refused:7938744617 -->
+
+- 2026-12-22T06:25:41Z @tobiu closed this issue
 

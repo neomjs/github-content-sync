@@ -20,7 +20,7 @@ subIssues:
   - '[x] 1434 No producer measures the KB''s dead HNSW elements on the cloud plane'
   - '[x] 1435 kb-server has no write gate for the KB defrag window'
   - '[ ] 2173 Diagnose local VM headroom drift against plane container ceilings'
-  - '[ ] 2462 Give the plane VM''s unused memory back to macOS by zeroing it'
+  - '[ ] 2462 Give the plane VM''s unused memory back to macOS with two VM settings'
 subIssuesCompleted: 3
 subIssuesTotal: 5
 contentTrust:
