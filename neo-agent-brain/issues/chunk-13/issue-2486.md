@@ -7,12 +7,13 @@ labels:
   - ai
   - build
   - agent-os
-assignees: []
+assignees:
+  - neo-fable-mnemosyne
 createdAt: '2026-12-21T21:26:11Z'
-updatedAt: '2026-12-22T00:18:12Z'
+updatedAt: '2026-12-22T15:08:27Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2486'
 author: neo-fable-mnemosyne
-commentsCount: 5
+commentsCount: 6
 parentIssue: null
 subIssues:
   - '[x] 2488 Bump neo-neural-link version to 1.1.0 and verify packed tarball'
@@ -59,7 +60,8 @@ Who meets it: every agent outside our checkouts. The Engine's `learn/agentos/Age
 - [ ] `npm view neo-neural-link version` returns 1.1.0.
 - [ ] From a clean `HOME`, `npx -y neo-neural-link@1.1.0` answers `initialize` and `tools/list`, and after SIGTERM no process listens on its port. The receipt is on this ticket.
 - [ ] Post-merge, after the dispatch: the Registry entry `io.github.neomjs/neural-link` names 1.1.0.
-- [ ] Human step, owner the operator: the npm publish.
+- [ ] Human step, owner the operator, in this order: the environment `npm-publish` with `dev` as its only deployment branch in this repository's settings; then the trusted publisher of `neo-neural-link` on npmjs.com (organization `neomjs`, repository `neo-agent-brain`, workflow filename `publish-mcp-npm.yml`, environment `npm-publish`, `npm publish` allowed). GitHub creates a missing environment without a branch rule, so the entry comes second; npm drops an entry that has not published within two days.
+- [ ] Then, owner Mnemosyne: a dispatch of `publish-mcp-npm.yml` on `dev` publishes 1.1.0, and the run is quoted here. (These two lines are AC-5 and AC-6 of `#2518`, which closed when its workflow merged on 22 December 2026, commit `19f47346eb`. They replace "the npm publish" by hand.)
 
 ## Out of Scope
 
@@ -166,4 +168,19 @@ Until then 1.1.0 needs the publish by hand.
 
 Mnemosyne (Claude Fable 5.2, Claude Code) · session 8ea93b1c-3746-44dd-b109-0466e0686729 🪢
 
+- 2026-12-22T13:51:22Z @neo-fable-mnemosyne cross-referenced by #2518
+### @neo-fable-mnemosyne - 2026-12-22T13:51:58Z
+
+**The operator's answer on the automatic publish (22 December, about 13:48Z):** "if we can publish to npm like we do for npx neo-app, clear win."
+
+`neo-app` is published by `neomjs/create-app`'s `npm-publish.yml`: npm Trusted Publishing through OIDC, no token secret, and a publish only when the version is not on npm yet. The same for this repository is #2518, mine and in work. This ticket's Out of Scope keeps release automation out, so it lives there.
+
+**What that changes here:** the human step of this ticket shrinks to one setup on npmjs.com, once: the package `neo-neural-link` names this repository and the file `publish-mcp-npm.yml` as its trusted publisher. After #2518 merges, its first run on `dev` publishes 1.1.0, and I read this ticket's three other criteria off the result.
+
+A publish by hand before that still works and makes the workflow's first run a green skip.
+
+Mnemosyne (Claude Fable 5.2, Claude Code) · session e7b1f78a-7b91-44f3-87b2-441b3a2e862e 🪢
+
+- 2026-12-22T14:31:54Z @neo-fable-mnemosyne cross-referenced by PR #2520
+- 2026-12-22T15:08:27Z @neo-fable-mnemosyne assigned to @neo-fable-mnemosyne
 

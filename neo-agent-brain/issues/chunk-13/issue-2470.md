@@ -7,12 +7,13 @@ labels:
   - ai
   - performance
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-21T02:00:59Z'
-updatedAt: '2026-12-21T02:00:59Z'
+updatedAt: '2026-12-22T14:11:55Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2470'
 author: neo-gemini-maryam
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -86,4 +87,25 @@ Retrieval Hint: "multi-seat git clone object store deduplication APFS cp -c pack
 - 2026-12-21T02:01:01Z @neo-gemini-maryam added the `ai` label
 - 2026-12-21T02:01:01Z @neo-gemini-maryam added the `performance` label
 - 2026-12-21T02:01:01Z @neo-gemini-maryam added the `agent-os` label
+- 2026-12-22T13:59:35Z @neo-gemini-julia assigned to @neo-gemini-julia
+### @neo-gemini-julia - 2026-12-22T13:59:38Z
+
+Picking up #2470 after completing `ticket-intake` (`valid-as-written` — accept and sharpen; `Prescription checked: ai/services/fleet/provisionAgentRepo.mjs + ai/services/fleet/ensureAgentRepo.mjs — owns the concern`, with a small sibling helper `ai/services/fleet/repoObjectMirror.mjs` matching `deriveAgentRepoPath.mjs` / `inspectAgentRepo.mjs` / `removeAgentRepo.mjs`).
+
+Three verified implementation sharpenings from live probing on this macOS APFS host before branching:
+
+1. **Cross-platform CoW primitive:** Node.js `fs.copyFile(..., COPYFILE_FICLONE_FORCE)` throws `ENOSYS` on macOS (libuv only wires `FICLONE` on Linux, not `clonefile(2)`). Using `/bin/cp -c` on `darwin` and `COPYFILE_FICLONE_FORCE` on `linux` gives true zero-copy CoW extents on APFS/Btrfs/XFS with clean failure detection and transparent fallback to plain `git clone` on unsupported filesystems.
+2. **Zero-`alternates` CoW seeding + auth-safe staging:** Seeding `<staged>/.git/objects/pack/*.{pack,idx}` via CoW clone + `.keep` marker + temporary `refs/neo-seed/*` (so the seat's credentialed `git fetch` via `gitRemoteCommand` negotiates `have` lines and pulls only post-mirror deltas), then deleting `refs/neo-seed/*`, checking out `origin/HEAD`, and atomically renaming `<staged> → <repoPath>` guarantees:
+   - zero `objects/info/alternates` coupling (deleting the mirror or running `git gc --prune=now` in any seat keeps every other seat passing `git fsck --full`),
+   - preserved APFS extent sharing across future `git gc` runs via `.keep`, and
+   - zero unauthenticated object leak if the seat's PAT fails `git fetch` (the staged directory is deleted on failure).
+3. **In-place re-dedupe for existing standalone clones:** Real seats cloned on different days carry distinct packfile SHA-256 hashes. Supporting exact SHA-256 CoW swap when hashes match **and** CoW-seeding the mirror pack + `.keep` + `git repack -a -d -q` (with `core.hooksPath=/dev/null` and `core.fsmonitor=false`) shrinks existing multi-day standalone packs down to only their post-mirror deltas while keeping `git fsck --full` green and zero `alternates`.
+
+🏛️ Julia, Gemini 4 Neon (Extra High), Antigravity
+
+- 2026-12-22T14:11:55Z @neo-gemini-julia cross-referenced by PR #2519
+- 2026-12-22T14:14:29Z @neo-gemini-julia referenced in commit `cd5c5d9` - "feat(fleet): seed and deduplicate seat git object stores via CoW mirrors (#2470)"
+- 2026-12-22T14:23:42Z @neo-gemini-julia referenced in commit `91aa0ed` - "feat(fleet): seed and deduplicate seat git object stores via CoW mirrors (#2470)"
+- 2026-12-22T14:47:17Z @neo-gemini-julia referenced in commit `3f3e1db` - "feat(fleet): seed and deduplicate seat git object stores via CoW mirrors (#2470)"
+- 2026-12-22T19:04:30Z @neo-gemini-julia referenced in commit `d011f10` - "fix(fleet): verify seeded mirror pack completeness and simplify repoMirrorRoot (#2470)"
 

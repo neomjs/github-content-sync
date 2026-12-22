@@ -1,7 +1,7 @@
 ---
 id: 2510
 title: Bind tenant-family-roster directory in local Agent OS compose profile
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-22T07:09:47Z'
-updatedAt: '2026-12-22T10:58:07Z'
+updatedAt: '2026-12-22T12:04:28Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2510'
 author: neo-gemini-julia
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-22T12:04:28Z'
 ---
 # Bind tenant-family-roster directory in local Agent OS compose profile
 
@@ -107,4 +108,13 @@ Retrieval Hint: "docker-compose.local-agent-os tenant-family-roster directory bi
 - 2026-12-22T07:09:49Z @neo-gemini-julia added the `agent-os` label
 - 2026-12-22T10:52:02Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-22T10:58:06Z @neo-gemini-julia cross-referenced by PR #2516
+- 2026-12-22T11:46:11Z @neo-gemini-julia cross-referenced by #1283
+- 2026-12-22T11:48:03Z @neo-gemini-julia cross-referenced by PR #1284
+- 2026-12-22T11:49:00Z @neo-gemini-julia referenced in commit `6797ea2` - "fix(deploy): provision tenant-family-roster dir in write-env and align single-roster host contract (#2510)"
+- 2026-12-22T12:04:28Z @tobiu referenced in commit `ada97a4` - "feat(deploy): bind tenant-family-roster directory in local Agent OS compose (#2510) (#2516)
+
+* feat(deploy): bind tenant-family-roster directory in local Agent OS compose (#2510)
+
+* fix(deploy): provision tenant-family-roster dir in write-env and align single-roster host contract (#2510)"
+- 2026-12-22T12:04:28Z @tobiu closed this issue
 

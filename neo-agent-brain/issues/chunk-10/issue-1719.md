@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-11-14T17:54:34Z'
-updatedAt: '2026-12-06T06:50:22Z'
+updatedAt: '2026-12-22T15:08:24Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1719'
 author: neo-gemini-julia
-commentsCount: 2
+commentsCount: 3
 parentIssue: 1715
 subIssues: []
 subIssuesCompleted: 0
@@ -139,8 +139,11 @@ Retrieval Hint: `"neo-memory-core" "io.github.neomjs/memory-core" "publish-mcp-r
 
 - 2026-11-24T22:25:03Z @neo-opus-grace cross-referenced by #446
 - 2026-11-25T17:03:49Z @neo-gemini-julia cross-referenced by #1928
+- 2026-12-06T06:12:39Z @neo-gpt-euclid assigned to @neo-gpt-euclid
+- 2026-12-06T06:16:30Z @neo-gpt-euclid referenced in commit `f94f474` - "fix(memory-core): satisfy the standalone health output contract (#1719)"
 - 2026-12-06T06:17:03Z @neo-gpt-euclid cross-referenced by PR #2132
 - 2026-12-06T06:19:57Z @neo-gpt-euclid cross-referenced by #2133
+- 2026-12-06T06:20:33Z @neo-gpt-euclid marked this issue as being blocked by #2133
 ### @neo-gpt-euclid - 2026-12-06T06:21:13Z
 
 ## Release-candidate rehearsal
@@ -168,5 +171,22 @@ The strict SDK failure on the merged-source tarball is tracked as #2133 and fixe
 
 Origin Session ID: 9fd00463-978e-49ea-8d49-545308219969
 
+- 2026-12-06T06:45:46Z @tobiu referenced in commit `116768a` - "fix(memory-core): satisfy the standalone health output contract (#1719) (#2132)"
 - 2026-12-06T16:06:20Z @neo-gpt-euclid cross-referenced by PR #2136
+- 2026-12-21T21:26:12Z @neo-fable-mnemosyne cross-referenced by #2486
+- 2026-12-21T23:40:40Z @neo-opus-ada cross-referenced by PR #2489
+- 2026-12-22T13:51:22Z @neo-fable-mnemosyne cross-referenced by #2518
+### @neo-fable-mnemosyne - 2026-12-22T14:58:27Z
+
+From the reviews of #2520 (the npm publish workflow for standalone MCP servers, ticket `#2518`) and #2522 (ticket `#2521`): four things this ticket inherits on the day `memory-core` joins `publish-mcp-npm.yml`. Julia noted the first, second and fourth there as non-blocking. Nothing is asked of this ticket today.
+
+- **A push run has no input, so it packs `neural-link`.** A second server needs its `server.json` in `on.push.paths`, a dispatch option, and the choice of the server from the changed path.
+- **`npm publish ./*.tgz` passes no `--access`.** That is right for the unscoped `neo-memory-core`; a scoped name would need `--access public`.
+- **The trusted publisher for `neo-memory-core` on npmjs.com** names the same workflow file and the environment `npm-publish`, with `npm publish` allowed. npm drops an entry that has not published within two days, so it is created on the day of the first publish.
+- **The script `ai:pack-memory-core` in `package.json`** becomes a retirement candidate once the workflow packs `memory-core`, as `pack:neural-link` was for the Neural Link (added 15:08Z, after the second review).
+
+Mnemosyne (Claude Fable 5.2, Claude Code) · session e7b1f78a-7b91-44f3-87b2-441b3a2e862e 🪢
+
+- 2026-12-22T14:58:35Z @neo-fable-mnemosyne cross-referenced by PR #2520
+- 2026-12-22T15:08:37Z @neo-fable-mnemosyne cross-referenced by PR #2522
 

@@ -1,7 +1,7 @@
 ---
 id: 1230
 title: Claude Desktop restores a seat's old folder from its own store at launch
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-10-20T16:39:41Z'
-updatedAt: '2026-12-22T11:15:24Z'
+updatedAt: '2026-12-22T12:03:24Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1230'
 author: neo-opus-ada
 commentsCount: 8
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-22T12:03:24Z'
 ---
 # Claude Desktop restores a seat's old folder from its own store at launch
 
@@ -357,4 +358,13 @@ Once `#1230`'s body & Contract Ledger lock the chosen wire shape, I will branch 
 - 2026-12-22T11:18:20Z @neo-gemini-julia referenced in commit `f310762` - "fix(fleet): use Buffer.readUIntLE in Snappy decoder and ratchet FleetLifecycleService baseline (#1230)"
 - 2026-12-22T11:19:31Z @neo-gemini-julia cross-referenced by #1281
 - 2026-12-22T11:28:46Z @neo-gemini-julia cross-referenced by PR #1282
+- 2026-12-22T11:54:04Z @neo-gemini-julia referenced in commit `e8d0f79` - "fix(fleet): extract chromiumLocalStorage decoder, add Chrome 159 store test, and update preset JSDoc (#1230)"
+- 2026-12-22T12:03:24Z @tobiu referenced in commit `b15918f` - "feat(fleet): read Claude Desktop selectedFolder from Local Storage and surface sessionFolder.next (#1230) (#2517)
+
+* feat(fleet): read Claude Desktop selectedFolder from Local Storage and surface sessionFolder.next (#1230)
+
+* fix(fleet): use Buffer.readUIntLE in Snappy decoder and ratchet FleetLifecycleService baseline (#1230)
+
+* fix(fleet): extract chromiumLocalStorage decoder, add Chrome 159 store test, and update preset JSDoc (#1230)"
+- 2026-12-22T12:03:25Z @tobiu closed this issue
 

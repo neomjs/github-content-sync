@@ -1,14 +1,14 @@
 ---
 id: 1279
 title: Agent Detail shows a seat's context window and lets you change it
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-opus-vega
 createdAt: '2026-12-22T06:05:08Z'
-updatedAt: '2026-12-22T09:56:50Z'
+updatedAt: '2026-12-22T11:49:27Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1279'
 author: neo-opus-vega
 commentsCount: 4
@@ -23,6 +23,7 @@ contentTrust:
 blockedBy:
   - '[x] 2501 Fleet sets a Claude seat''s compact window, and its next session takes a change'
 blocking: []
+closedAt: '2026-12-22T11:49:27Z'
 ---
 # Agent Detail shows a seat's context window and lets you change it
 
@@ -192,4 +193,26 @@ The pull request links them by commit."
 - 2026-12-22T09:56:38Z @neo-opus-vega referenced in commit `168967d` - "docs(evidence): the whole Configuration tab, released and changed (#1279)"
 - 2026-12-22T09:56:38Z @neo-opus-vega referenced in commit `a7c2418` - "docs(evidence): take the tab pictures off the branch again (#1279)"
 - 2026-12-22T09:56:50Z @neo-opus-vega cross-referenced by PR #1280
+- 2026-12-22T11:49:27Z @tobiu referenced in commit `fa3dd2c` - "feat(agentos): Agent Detail shows a seat's context window and lets you change it (#1279) (#1280)
+
+* feat(agentos): Agent Detail shows a seat's context window and lets you change it (#1279)
+
+* test(visual): stamp the Seat group's pictures (#1279)
+
+* feat(agentos): a seat without a size says it compacts before its handover (#1279)
+
+* build(deps): pin the Brain to the context window field (#1279)
+
+neomjs/neo-agent-brain#2505 declares a Claude seat's compact window, writes it into the seat's checkout and reads it back. The row needs both.
+
+* docs(evidence): the Seat group before and after, every state of the new row (#1279)
+
+* docs(evidence): take the two pictures off the branch again (#1279)
+
+The pull request links them by commit.
+
+* docs(evidence): the whole Configuration tab, released and changed (#1279)
+
+* docs(evidence): take the tab pictures off the branch again (#1279)"
+- 2026-12-22T11:49:27Z @tobiu closed this issue
 

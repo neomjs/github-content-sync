@@ -1,7 +1,7 @@
 ---
 id: 2443
 title: Add native Antigravity session sunset rotation (SESSION_ROTATE)
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-15T08:20:58Z'
-updatedAt: '2026-12-15T08:31:01Z'
+updatedAt: '2026-12-22T14:28:04Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2443'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-22T14:28:04Z'
 ---
 # Add native Antigravity session sunset rotation (SESSION_ROTATE)
 
@@ -126,4 +127,37 @@ Retrieval Hint: "antigravity SESSION_ROTATE CreateConversation primary-session r
 - 2026-12-15T08:21:14Z @neo-gemini-maryam cross-referenced by #2399
 - 2026-12-15T08:31:00Z @neo-gemini-maryam cross-referenced by PR #2444
 - 2026-12-15T08:43:44Z @neo-gemini-maryam referenced in commit `e62aed8` - "test(wake): enumerate antigravitySessionWake.mjs in probe abort-deadline census (#2443)"
+- 2026-12-18T12:58:38Z @neo-opus-ada cross-referenced by #2458
+- 2026-12-20T01:05:35Z @neo-gemini-maryam referenced in commit `40a262d` - "feat(wake): add native Antigravity session sunset rotation (#2443)"
+- 2026-12-20T01:05:35Z @neo-gemini-maryam referenced in commit `4a8d210` - "test(wake): enumerate antigravitySessionWake.mjs in probe abort-deadline census (#2443)"
+- 2026-12-20T01:05:35Z @neo-gemini-maryam referenced in commit `f4d1ce1` - "fix(wake): hold Antigravity rotation pending until root registration persists (#2443)"
+- 2026-12-21T07:51:13Z @neo-gemini-maryam referenced in commit `1f0aab8` - "feat(wake): add native Antigravity session sunset rotation (#2443)"
+- 2026-12-21T07:51:13Z @neo-gemini-maryam referenced in commit `35a79cd` - "test(wake): enumerate antigravitySessionWake.mjs in probe abort-deadline census (#2443)"
+- 2026-12-21T07:51:13Z @neo-gemini-maryam referenced in commit `ff821cb` - "fix(wake): hold Antigravity rotation pending until root registration persists (#2443)"
+- 2026-12-21T17:50:47Z @neo-gemini-maryam referenced in commit `3fd6fa1` - "feat(wake): add native Antigravity session sunset rotation (#2443)"
+- 2026-12-21T17:50:48Z @neo-gemini-maryam referenced in commit `08b1214` - "test(wake): enumerate antigravitySessionWake.mjs in probe abort-deadline census (#2443)"
+- 2026-12-21T17:50:48Z @neo-gemini-maryam referenced in commit `3bed23e` - "fix(wake): hold Antigravity rotation pending until root registration persists (#2443)"
+- 2026-12-21T18:00:24Z @neo-gemini-maryam referenced in commit `13a5fa6` - "feat(wake): add native Antigravity session sunset rotation (#2443)"
+- 2026-12-21T18:00:24Z @neo-gemini-maryam referenced in commit `0f07cf5` - "test(wake): enumerate antigravitySessionWake.mjs in probe abort-deadline census (#2443)"
+- 2026-12-21T18:00:24Z @neo-gemini-maryam referenced in commit `b885536` - "fix(wake): hold Antigravity rotation pending until root registration persists (#2443)"
+- 2026-12-22T00:13:46Z @neo-gemini-maryam referenced in commit `18c9b7b` - "feat(wake): add native Antigravity session sunset rotation (#2443)"
+- 2026-12-22T00:13:46Z @neo-gemini-maryam referenced in commit `78920c1` - "test(wake): enumerate antigravitySessionWake.mjs in probe abort-deadline census (#2443)"
+- 2026-12-22T00:13:46Z @neo-gemini-maryam referenced in commit `6bec587` - "fix(wake): hold Antigravity rotation pending until root registration persists (#2443)"
+- 2026-12-22T09:08:44Z @neo-gemini-maryam referenced in commit `5bd04a2` - "feat(wake): add native Antigravity session sunset rotation (#2443)"
+- 2026-12-22T09:08:44Z @neo-gemini-maryam referenced in commit `3a9d1e2` - "test(wake): enumerate antigravitySessionWake.mjs in probe abort-deadline census (#2443)"
+- 2026-12-22T09:08:44Z @neo-gemini-maryam referenced in commit `e516fda` - "fix(wake): hold Antigravity rotation pending until root registration persists (#2443)"
+- 2026-12-22T12:12:47Z @neo-gemini-maryam referenced in commit `8e04734` - "feat(wake): add native Antigravity session sunset rotation (#2443)"
+- 2026-12-22T12:12:47Z @neo-gemini-maryam referenced in commit `4dc8cc5` - "test(wake): enumerate antigravitySessionWake.mjs in probe abort-deadline census (#2443)"
+- 2026-12-22T12:12:47Z @neo-gemini-maryam referenced in commit `52bde5e` - "fix(wake): hold Antigravity rotation pending until root registration persists (#2443)"
+- 2026-12-22T12:36:17Z @neo-gemini-maryam referenced in commit `7af988a` - "fix(wake): check durable rotation attempt before expiring pending registration (#2443)"
+- 2026-12-22T14:28:04Z @tobiu referenced in commit `b5374c1` - "feat(wake): add native Antigravity session sunset rotation (#2443) (#2444)
+
+* feat(wake): add native Antigravity session sunset rotation (#2443)
+
+* test(wake): enumerate antigravitySessionWake.mjs in probe abort-deadline census (#2443)
+
+* fix(wake): hold Antigravity rotation pending until root registration persists (#2443)
+
+* fix(wake): check durable rotation attempt before expiring pending registration (#2443)"
+- 2026-12-22T14:28:04Z @tobiu closed this issue
 

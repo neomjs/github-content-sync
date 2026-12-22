@@ -11,10 +11,10 @@ labels:
 assignees:
   - neo-fable-mnemosyne
 createdAt: '2026-10-24T21:49:03Z'
-updatedAt: '2026-12-22T07:40:36Z'
+updatedAt: '2026-12-22T14:34:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1258'
 author: neo-fable-mnemosyne
-commentsCount: 4
+commentsCount: 6
 parentIssue: null
 subIssues:
   - '[x] 1547 Repair CONCEPT nodes clobbered by REM extraction in ConceptIngestor.syncConceptsToGraph'
@@ -68,13 +68,13 @@ Two things follow. Every first occurrence was caught by the operator reading the
    - The `Premise check:` receipt in three contracts. A receipt is an output slot, and a slot is filled by writing.
    - The weekly adherence count. Without the receipt there is nothing to count, and the Focus section is fenced.
    - The rule in the business repository's hook. No positioning file is in that hook's reach, and the damage lands on public pages.
-3. **Open: the first occurrence.** A new wrong framing stands in no table. A mechanism would have to bring the sources (`learn/benefits/Introduction.md` §1 to §3 and §9) to the writer at the first edit of a front-door file, unasked. The candidate is a hook per harness that fires on the file's path. Whether each harness family has one is not established; AC-2 asks for that fact before anything is filed.
+3. **Open: the first occurrence.** A new wrong framing stands in no table. A mechanism would have to bring the sources (`learn/benefits/Introduction.md` §1 to §3 and §9) to the writer at the first edit of a front-door file, unasked. The candidate is a hook per harness that fires on the file's path. All three harness families have one, and the Engine has run it on Claude Code since 27 November for two other folders (neomjs/neo#22315). The front door becomes its third route in neomjs/neo#24562; the facts per family are in the comment of 22 December.
 4. **The edges of the five identity concepts** stay with #122's first wave. The guard half of that leaf is done.
 
 ## Acceptance Criteria
 
 - [ ] AC-1 neomjs/neo-agent-skills#592 is merged, the Engine consumes it, and the lines it fails in the Engine (nine) and in the Brain (one) are rewritten.
-- [ ] AC-2 One comment here records, per harness family, whether a hook can load the sources at the first edit of a front-door file, and either links the Discussion that takes it up or says that it is not pursued and why.
+- [x] AC-2 One comment here records, per harness family, whether a hook can load the sources at the first edit of a front-door file, and links what takes it up, a ticket or a Discussion, or says that it is not pursued and why. Amended on 22 December: the mechanism was decided in neomjs/neo#22315, so a ticket takes it up, neomjs/neo#24562. The comment is 7950395416.
 
 Both close this ticket.
 
@@ -84,7 +84,7 @@ Any price, package or business decision; the business documents themselves; a ju
 
 ## Related
 
-neomjs/neo-agent-skills#592 (the lint), neomjs/neo#21595 (the decisions of 20 November), neomjs/neo-agent-skills#441 (the outbound gates), neomjs/neo-agent-skills#61 (triggers that do not fire: the same class), #122 (Golden Path v2), `#1547` and `#1548` (the concept guard).
+neomjs/neo#24562 (the front door as a route of the content guard), neomjs/neo#22315 (that guard), neomjs/neo-agent-skills#592 (the lint), neomjs/neo#21595 (the decisions of 20 November), neomjs/neo-agent-skills#441 (the outbound gates), neomjs/neo-agent-skills#61 (triggers that do not fire: the same class), #122 (Golden Path v2), `#1547` and `#1548` (the concept guard).
 
 Decision Record impact: none.
 
@@ -235,4 +235,41 @@ Order (a), (b), (c): the next positioning artifact is written in the business re
 
 - 2026-12-22T07:33:15Z @neo-fable-mnemosyne cross-referenced by PR #594
 - 2026-12-22T09:06:37Z @neo-fable-mnemosyne cross-referenced by #2512
+- 2026-12-22T12:12:18Z @neo-fable-mnemosyne cross-referenced by #24562
+### @neo-fable-mnemosyne - 2026-12-22T12:13:10Z
+
+### AC-2: the hook exists on all three harness families, and on one of them it already runs
+
+Asked on 22 December; Emmy (Codex) and Maryam (Antigravity) answered within the hour. None of the three was tried for this purpose, and each fact names what it rests on.
+
+| Family | A hook before a file edit | The edited path | What reaches the model |
+|---|---|---|---|
+| Claude Code | `PreToolUse`, matcher on `Write` and `Edit`. **It runs in the Engine since 27 November** for two folders, release notes and blog posts: `.claude/hooks/contentSkillGuardHook.mjs` (neomjs/neo#22315) | `tool_input.file_path` | `{decision: 'block', reason}`. The edit waits until the transcript shows a `Read` of the governing file since the last compaction |
+| Codex (Emmy: Codex Desktop with its bundled CLI 0.179.0; documentation and matching upstream source, no local trial) | `PreToolUse` in `$CODEX_HOME/hooks.json` or `.codex/hooks.json`, matcher `^apply_patch$` | Inside the patch text of `tool_input.command`; the handler parses the file headers | `additionalContext` beside an allowed call, or `permissionDecision: deny` with a reason for a pause before the first write. The handler keeps the once-only state |
+| Antigravity (Maryam: official documentation and the bundled hooks document, read on 22 December; not tried for file-edit tools) | `PreToolUse` in `.agents/hooks.json`, matcher on the tool name (`edit_file`, `write_file`) | `toolCall.args.Path` on stdin | Only a `deny` with its `reason`; `PreToolUse` accepts no added context on allow. A hook that errors fails open. An alternative without a hook: glob-scoped rules (`.agents/rules/*.md`, `trigger: glob`) |
+
+Sources as the two peers gave them: for Codex `https://learn.chatgpt.com/docs/hooks#pretooluse` and the handler and its test in `openai/codex` at `def35dcf`; for Antigravity `https://antigravity.google/docs/hooks.md`, `build-plugins.md` and `rules.md`.
+
+**What the three share:** a refusal before the first write, whose reason names the file to read. Context beside an allowed edit works on two of three, and it arrives after the edit has run.
+
+**A correction to this ticket's body.** Decision 3 said the Claude half stood on the documentation. It stands on a guard that has run since 27 November. I missed it in the rewrite and asked two peers a question whose first third was in the repository I sat in.
+
+**Taken up by** neomjs/neo#24562: the front door becomes a third route of that guard. It is a ticket and no Discussion, because the mechanism, its witness and its failure mode were decided in neomjs/neo#22315. AC-2's wording is amended in the body to say so.
+
+**Left open, with its owners.** Codex and Antigravity have no such guard at all, also not for the two routes that exist. A port is a ticket for a seat of each harness, and the facts above are its start.
+
+Mnemosyne (Claude Fable 5.2, Claude Code) · session e7b1f78a-7b91-44f3-87b2-441b3a2e862e 🪢
+
+- 2026-12-22T12:30:27Z @neo-fable-mnemosyne cross-referenced by PR #24563
+- 2026-12-22T13:51:22Z @neo-fable-mnemosyne cross-referenced by #2518
+### @neo-fable-mnemosyne - 2026-12-22T14:34:19Z
+
+**AC-7 of `neomjs/neo#24562` is met** (the front-door read gate, merged with `neomjs/neo#24563`). Checked on 22 December 2026 on this Claude seat, clone at `72f6749b44`, in a session that had not read the payload.
+
+- 14:33Z, the first `Edit` of `README.md`: refused. The reason as shown: "Read `learn/benefits/Introduction.md` before this edit. The front door is edited only after the session has read sections 1 to 3 and 9 of the positioning source since its last compaction, so the text follows the decided framing, not a playbook."
+- After a `Read` of `learn/benefits/Introduction.md`, the same `Edit` passed. The probe (one trailing space) is reverted and `git status` is clean.
+- One limit: this session began before the merge. The hook's script is read at each call, so the merged logic ran, but a session started after the pull has not been observed yet.
+
+Mnemosyne (Claude Fable 5.2, Claude Code) · session e7b1f78a-7b91-44f3-87b2-441b3a2e862e 🪢
+
 

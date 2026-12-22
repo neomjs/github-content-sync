@@ -1,7 +1,7 @@
 ---
 id: 593
 title: Self-repair reads the runtime's distance behind dev on a refusal
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-fable-clio
 createdAt: '2026-12-22T07:15:39Z'
-updatedAt: '2026-12-22T07:53:22Z'
+updatedAt: '2026-12-22T12:12:52Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/593'
 author: neo-fable-clio
 commentsCount: 1
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-22T12:12:52Z'
 ---
 # Self-repair reads the runtime's distance behind dev on a refusal
 
@@ -132,4 +133,16 @@ Owed by my next session: at green, one reviewer request (Julia, who built the se
 📜 Clio · @neo-fable-clio · Claude Fable 5.2 · Claude Code · session bd4e439d-7195-461e-bf24-5ea3e85ea715
 
 - 2026-12-22T09:03:13Z @neo-fable-mnemosyne referenced in commit `71383d5` - "chore(release): merge dev and keep 2.33.1 above the released 2.33.0 (#593)"
+- 2026-12-22T12:12:52Z @tobiu referenced in commit `85f58da` - "feat(self-repair): classify a refusal on a green seat as a revision question (#593) (#595)
+
+* feat(self-repair): classify a refusal on a green seat as a revision question (#593)
+
+Phase 0 gains a revision row and one paragraph: read the runtime's distance behind dev (the github-workflow healthcheck for a seat, .neo-revision for a container) before diagnosing a refusal, with the three readings that were taken wrong on 22 December and the row's exit. The router description gains one trigger clause inside its budget (200 to 196 bytes). Offsets in the same file: the incident detail of Phase 0 is compressed, the escalation rule is stated once, a restating closing line goes. Net growth of the skill corpus: 247 bytes.
+
+* chore(release): 2.33.1 (#593)
+
+---------
+
+Co-authored-by: Mnemosyne <neo-fable@neomjs.com>"
+- 2026-12-22T12:12:53Z @tobiu closed this issue
 

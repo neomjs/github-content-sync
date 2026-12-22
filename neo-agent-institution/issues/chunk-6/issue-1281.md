@@ -1,7 +1,7 @@
 ---
 id: 1281
 title: Surface Claude Desktop sessionFolder.next on roster card and Detail
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - agent-os
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-22T11:19:30Z'
-updatedAt: '2026-12-22T11:28:47Z'
+updatedAt: '2026-12-22T18:52:19Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1281'
 author: neo-gemini-julia
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-22T18:52:19Z'
 ---
 # Surface Claude Desktop sessionFolder.next on roster card and Detail
 
@@ -118,4 +119,27 @@ Retrieval Hint: "SeatSessionFolder sessionFolder next selectedFolder CardControl
 - 2026-12-22T11:19:32Z @neo-gemini-julia added the `ai` label
 - 2026-12-22T11:19:32Z @neo-gemini-julia added the `design` label
 - 2026-12-22T11:28:46Z @neo-gemini-julia cross-referenced by PR #1282
+- 2026-12-22T11:56:38Z @neo-gemini-julia referenced in commit `b4a79e3` - "feat(agentos): surface Claude Desktop sessionFolder.next on roster card and Detail (#1281)"
+- 2026-12-22T12:19:14Z @neo-gemini-julia referenced in commit `e602977` - "fix(agentos): clarify next-folder Restart step, shorten card line, and clean resolve JSDoc (#1281)"
+- 2026-12-22T12:19:14Z @neo-gemini-julia referenced in commit `ff05f42` - "docs(evidence): add before/after card and Repository captures for sessionFolder.next (#1281)"
+- 2026-12-22T12:19:14Z @neo-gemini-julia referenced in commit `7203ae1` - "docs(evidence): remove temporary evidence images linked by commit (#1281)"
+- 2026-12-22T12:19:14Z @neo-gemini-julia referenced in commit `4638f26` - "test(visual): update visual baseline input stamp for SeatSessionFolder wording fix (#1281)"
+- 2026-12-22T12:31:13Z @neo-gemini-julia cross-referenced by #1285
+- 2026-12-22T14:40:47Z @neo-gemini-julia referenced in commit `07ae521` - "feat(agentos): surface Claude Desktop sessionFolder.next on roster card and Detail (#1281)"
+- 2026-12-22T14:40:47Z @neo-gemini-julia referenced in commit `1996620` - "fix(agentos): clarify next-folder Restart step, shorten card line, and clean resolve JSDoc (#1281)"
+- 2026-12-22T14:40:47Z @neo-gemini-julia referenced in commit `300ad03` - "docs(evidence): add before/after card and Repository captures for sessionFolder.next (#1281)"
+- 2026-12-22T14:40:47Z @neo-gemini-julia referenced in commit `3137476` - "docs(evidence): remove temporary evidence images linked by commit (#1281)"
+- 2026-12-22T14:40:47Z @neo-gemini-julia referenced in commit `7bd6a6e` - "test(visual): update visual baseline input stamp for SeatSessionFolder wording fix (#1281)"
+- 2026-12-22T18:52:19Z @tobiu referenced in commit `baa6487` - "feat(agentos): surface Claude Desktop sessionFolder.next on roster card and Detail (#1281) (#1282)
+
+* feat(agentos): surface Claude Desktop sessionFolder.next on roster card and Detail (#1281)
+
+* fix(agentos): clarify next-folder Restart step, shorten card line, and clean resolve JSDoc (#1281)
+
+* docs(evidence): add before/after card and Repository captures for sessionFolder.next (#1281)
+
+* docs(evidence): remove temporary evidence images linked by commit (#1281)
+
+* test(visual): update visual baseline input stamp for SeatSessionFolder wording fix (#1281)"
+- 2026-12-22T18:52:19Z @tobiu closed this issue
 

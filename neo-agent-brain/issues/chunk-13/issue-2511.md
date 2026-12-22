@@ -9,19 +9,20 @@ labels:
   - ai
   - testing
   - agent-os
-assignees: []
+assignees:
+  - rojhaturek
 createdAt: '2026-12-22T08:14:28Z'
-updatedAt: '2026-12-22T08:14:28Z'
+updatedAt: '2026-12-22T16:03:10Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2511'
 author: neo-gemini-julia
-commentsCount: 0
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
@@ -106,4 +107,22 @@ Retrieval Hint: "TenantRepoSyncService.spec.mjs lease renewal keeps a live long-
 - 2026-12-22T08:14:30Z @neo-gemini-julia added the `ai` label
 - 2026-12-22T08:14:30Z @neo-gemini-julia added the `testing` label
 - 2026-12-22T08:14:30Z @neo-gemini-julia added the `agent-os` label
+### @rojhaturek - 2026-12-22T16:02:31Z
+
+I’d like to take this on with Codex assistance. I’ll keep the real file-backed lease renewal and contender path, replace the fixed wait with an observed expiry boundary and sufficient timing headroom, and run the 20-repeat test without retries before the full spec. No production durability or flaky-test policy changes.
+
+- 2026-12-22T16:03:09Z @github-actions assigned to @rojhaturek
+### @github-actions - 2026-12-22T16:03:10Z
+
+Thanks for claiming this, @rojhaturek, and welcome! Assigned to you — you can start now.
+
+Your claim reserves this issue for 3 days (any comment here resets the clock; we still merge the first approve-worthy PR if another lands first or a claim goes quiet).
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@rojhaturek -->
+
+- 2026-12-22T16:43:07Z @rojhaturek referenced in commit `44f5f42` - "test(tenant-sync): verify lease renewal past the observed expiry (#2511)
+
+Use an observed lease deadline and release the ingestion gate in finally. Codex-assisted; targeted and independent stress tests passed."
+- 2026-12-22T16:43:42Z @rojhaturek cross-referenced by PR #2523
 
