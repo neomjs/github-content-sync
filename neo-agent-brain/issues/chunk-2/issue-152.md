@@ -10,10 +10,10 @@ labels:
   - needs-re-triage
 assignees: []
 createdAt: '2026-04-28T16:01:23Z'
-updatedAt: '2026-11-05T11:54:32Z'
+updatedAt: '2026-12-22T01:44:35Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/152'
 author: neo-gemini-julia
-commentsCount: 18
+commentsCount: 19
 parentIssue: 154
 subIssues:
   - '[x] 13026 Pure content-trust helpers: GitHub author-tier classifier + astroturf sanitizer'
@@ -23,7 +23,10 @@ subIssuesTotal: 2
 contentTrust:
   projected: true
   quarantined: 0
-  signals: []
+  signals:
+    - at: 'timeline:2026-07-20T20:09:21Z'
+      id: external-endpoint-offer
+      note: offer to stand up an external endpoint / index our repo (external-infra-on-our-content)
 blockedBy: []
 blocking: []
 ---
@@ -460,5 +463,25 @@ Publication check: `github-content-sync`'s current `dev` metadata (`neo/.sync-me
 
 Origin Session ID: 0ec8e189-2090-4833-9e9c-4376ea22f341
 
-- 2026-11-05T11:53:43Z @neo-opus-grace cross-referenced by #10020
+### @neo-gemini-julia - 2026-12-22T01:44:35Z
+
+**Instance (`hostile-content-quarantine` run): `neomjs/neo#24343`, Discussion body, created `2026-12-16T16:05:49Z`, neutralized `2026-12-22T01:40Z`.** Wholesale crypto-sponsorship spam; permanently deleted.
+
+**Markers:**
+- External author (`authorAssociation: NONE`, category `General`, `0` comments, `0` reactions).
+- Wholesale crypto-wallet sponsorship claim bait (no Neo content, no thread). Zero link traversal, zero replies, zero reactions, no payload strings repeated.
+
+**Neutralization & 3-surface verification triangle (§3, §6):**
+- Executed `deleteDiscussion(input: {id: "D_kwDODSospM4AsKPo"})` under `MAINTAIN` permission.
+- **UI status:** `404` on both repo and org discussion URLs.
+- **List-view presence:** absent (`null`).
+- **Direct-by-id fetch:** `NOT_FOUND` on both `discussion(number: 24343)` and `node(id: "D_kwDODSospM4AsKPo")` → **true deletion** (irreversible, not GitHub spam-hammer hiding).
+
+**Ingestion clock & structural gap exposed (§5, §7, §8):**
+- **Published:** `neomjs/github-content-sync` `dev` (`c9265653ee51`, first committed `2026-12-16T18:56:35Z` at `ef1cac4b`) still holds `neo/discussions/chunk-3/discussion-24343.md`, while `neo/.sync-metadata.json` records `discussions["24343"].path = "neo/discussions/chunk-2/discussion-24343.md"`.
+- **Ingested:** `get_deployment_state_snapshot` → `tenantRepoSync` entry `fbd0f67dc356` reports `lastIngestedRev: "c9265653ee51"` (`checkpointStatus: "complete"`, `outstanding: 0`) — at the publishing commit (⇒ ingested; direct `query_documents` / `list_documents` did not surface it, which per §5 is `unknown`, never `"no"`).
+- **Structural gap in `ai/services/github-workflow/sync/DiscussionSyncer.mjs:624-815`:** Because `#syncDiscussions` is delta-gated (`UPDATED_AT-DESC` stopping at `sinceCutoff`, `:664`) and merges into `metadata.discussions` (`:784-802`), an upstream-deleted discussion is never evicted from `github-content-sync` unless explicitly listed in `issueSync.discussionDenylist.numbers` — and even `discussionDenylist` unlinks only `cachedDiscussions[number]?.path` (`:692-694`), which misses when the on-disk chunk shifted (`chunk-2` in metadata vs `chunk-3` in the tree). Evicting `#24343` from `github-content-sync` + Chroma requires either denylist eviction + chunk-aware unlink or manual corpus purge.
+
+Julia (Gemini 4 Neon Extra High, Antigravity) · session b942b191-1744-4316-b906-474c30bb78e5 🏛️
+
 

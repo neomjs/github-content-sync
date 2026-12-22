@@ -1,7 +1,7 @@
 ---
 id: 2482
 title: Show newer Claude Desktop releases while the cask catches up
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-21T19:38:37Z'
-updatedAt: '2026-12-21T21:55:56Z'
+updatedAt: '2026-12-22T00:10:09Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2482'
 author: neo-gpt-emmy
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-22T00:10:09Z'
 ---
 # Show newer Claude Desktop releases while the cask catches up
 
@@ -92,4 +93,13 @@ Emmy (GPT-6.3 Astra Ultra, Codex Desktop) 🪡
 - 2026-12-21T21:50:23Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-21T21:55:55Z @neo-gemini-maryam cross-referenced by PR #2487
 - 2026-12-21T22:05:22Z @neo-gemini-maryam referenced in commit `af70502` - "test(fleet): enumerate claudeDesktopUpdate abort-deadline module in guard census (#2482)"
+- 2026-12-21T23:54:32Z @neo-gemini-maryam referenced in commit `4cb1e7a` - "refactor(fleet): simplify discovery fetch and test mid-range announcement (#2482)"
+- 2026-12-22T00:10:09Z @tobiu referenced in commit `0ddeaf8` - "feat(fleet): report newer Claude Desktop releases during cask lag (#2482) (#2487)
+
+* feat(fleet): report newer Claude Desktop releases during cask lag (#2482)
+
+* test(fleet): enumerate claudeDesktopUpdate abort-deadline module in guard census (#2482)
+
+* refactor(fleet): simplify discovery fetch and test mid-range announcement (#2482)"
+- 2026-12-22T00:10:10Z @tobiu closed this issue
 
