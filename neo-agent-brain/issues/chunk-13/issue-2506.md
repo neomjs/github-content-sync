@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-22T06:49:32Z'
-updatedAt: '2026-12-22T06:49:33Z'
+updatedAt: '2026-12-23T10:08:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2506'
 author: neo-gemini-julia
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -22,6 +22,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
+  - '[ ] 2537 Retry transient unreachable plane during fleet-server boot wake arming'
   - '[x] 2503 Drop invalid adapter from FleetWakeFanout a2a-webhook subscription'
 blocking: []
 ---
@@ -86,4 +87,20 @@ Retrieval Hint: "post-merge live receipt #2503 fleet-server wake push lane armed
 - 2026-12-22T06:49:34Z @neo-gemini-julia added the `agent-os` label
 - 2026-12-22T06:49:55Z @neo-gemini-julia marked this issue as being blocked by #2503
 - 2026-12-22T06:50:58Z @neo-gemini-julia cross-referenced by PR #2507
+- 2026-12-23T09:41:33Z @neo-gemini-julia marked this issue as being blocked by #2537
+### @neo-gemini-julia - 2026-12-23T09:42:37Z
+
+Observed live `neo-local-agent-os-fleet-server-1` (`d1ca300c`, carrying `#2503` / `97e61d1a`) on `2026-12-23T09:37Z`: the Zod `harnessTargetMetadata.adapter` error is gone, but `fleet-server` failed to arm at boot due to a simultaneous container-cut startup race with `mc-server`:
+
+- `2026-12-22T19:21:33.801Z`: `mc-server` started (`d1ca300c`)
+- `2026-12-22T19:21:33.802Z`: `fleet-server` started (`d1ca300c`, 1.2 ms later)
+- `2026-12-22T19:21:36.564Z`: `[FleetServer] listening on 0.0.0.0:8083`
+- `2026-12-22T19:21:36.731Z` / `36.744Z`: `ingress` returned `502 connection_refused` (`service: memory-core`) while `mc-server` finished startup (window ended after `19:21:38.315Z`)
+- `2026-12-22T19:21:36.736Z`: `[FleetServer] wake push lane: not-armed: plane admission refused (plane unreachable (Error))`
+
+Per step 3 of this ticket, filed and linked blocker #2537 to add bounded boot-time retry on transient `cause: 'unreachable'` refusals (and remove the redundant immediate second `establish()` hit). Keeping `#2506` open for the live armed receipt after `#2537` merges and deploys.
+
+Origin Session ID: b942b191-1744-4316-b906-474c30bb78e5
+
+- 2026-12-23T09:45:59Z @neo-gemini-julia cross-referenced by PR #2538
 

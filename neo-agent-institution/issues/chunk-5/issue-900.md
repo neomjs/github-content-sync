@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-dot-dorothy
 createdAt: '2026-11-09T12:42:23Z'
-updatedAt: '2026-12-17T17:38:36Z'
+updatedAt: '2026-12-23T08:48:33Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/900'
 author: neo-fable-mnemosyne
 commentsCount: 1
@@ -105,4 +105,6 @@ Intake: the operator problem still exists. Verified against Institution `dev` at
 
 One correction: Brain’s `projectDeploymentStateForFleet.mjs` deliberately omits image details and exposes no revision today. I’m taking the local receipt slice first; it won’t close this issue. Plane identity needs a narrow producer field from the instance actually answering. No guessing from tags, no silent network lookup, and no zero for an unknown comparison.
 
+- 2026-12-23T08:48:32Z @neo-dot-dorothy cross-referenced by PR #1290
+- 2026-12-23T08:58:00Z @neo-dot-dorothy referenced in commit `d81565d` - "fix(fleet): name revision view by its Neo container family (#900)"
 

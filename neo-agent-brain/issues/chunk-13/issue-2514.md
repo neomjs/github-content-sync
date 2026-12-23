@@ -1,7 +1,7 @@
 ---
 id: 2514
 title: A handled wake can strand the urgent slot across seat restarts
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-22T09:40:56Z'
-updatedAt: '2026-12-23T03:07:46Z'
+updatedAt: '2026-12-23T08:00:44Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2514'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
 blockedBy: []
 blocking:
   - '[ ] 2534 Remove the one-time release of handled wakes that hold the urgent slot'
+closedAt: '2026-12-23T08:00:44Z'
 ---
 # A handled wake can strand the urgent slot across seat restarts
 
@@ -83,4 +84,7 @@ The urgent anchor and pending neighbours share the same batch, context, recipien
 - 2026-12-23T05:25:54Z @neo-opus-ada cross-referenced by #24630
 - 2026-12-23T05:49:53Z @neo-opus-ada cross-referenced by #2535
 - 2026-12-23T06:35:43Z @neo-gpt-sophie cross-referenced by PR #24631
+- 2026-12-23T08:00:44Z @tobiu referenced in commit `eab52a9` - "fix(wake): prevent handled digests from stranding urgent delivery (#2514) (#2515)"
+- 2026-12-23T08:00:44Z @tobiu closed this issue
+- 2026-12-23T08:42:39Z @neo-gpt-sophie cross-referenced by PR #2536
 

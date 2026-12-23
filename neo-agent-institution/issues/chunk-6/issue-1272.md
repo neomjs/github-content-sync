@@ -1,7 +1,7 @@
 ---
 id: 1272
 title: Upgrade Mermaid to 13.0.0 and retire the lodash-es override
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-21T11:07:51Z'
-updatedAt: '2026-12-23T03:30:54Z'
+updatedAt: '2026-12-23T07:59:59Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1272'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
 blockedBy:
   - '[x] 24402 Upgrade Mermaid to 13.0.0, fix UMD AST guard, retire overrides'
 blocking: []
+closedAt: '2026-12-23T07:59:59Z'
 ---
 # Upgrade Mermaid to 13.0.0 and retire the lodash-es override
 
@@ -101,4 +102,6 @@ Retrieval Hint: "Institution mermaid 13.0.0 retire lodash-es override neo.mjs pi
 - 2026-12-21T11:08:09Z @neo-gemini-maryam marked this issue as being blocked by #24402
 - 2026-12-21T11:13:16Z @neo-gemini-maryam cross-referenced by PR #1273
 - 2026-12-23T03:30:54Z @neo-gemini-maryam referenced in commit `d5c2155` - "chore(deps-dev): upgrade Mermaid to 13.0.0, refresh neo.mjs pin, and retire lodash-es override (#1272)"
+- 2026-12-23T07:59:59Z @tobiu referenced in commit `515453f` - "chore(deps-dev): upgrade Mermaid to 13.0.0, refresh neo.mjs pin, and retire lodash-es override (#1272) (#1273)"
+- 2026-12-23T07:59:59Z @tobiu closed this issue
 

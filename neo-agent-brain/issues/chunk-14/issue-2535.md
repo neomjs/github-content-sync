@@ -1,7 +1,7 @@
 ---
 id: 2535
 title: 'Run the undeclared-names check here, and say why a wake pass failed'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-23T05:49:51Z'
-updatedAt: '2026-12-23T05:49:52Z'
+updatedAt: '2026-12-23T14:26:11Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2535'
 author: neo-opus-ada
 commentsCount: 0
@@ -23,7 +23,9 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy: []
-blocking: []
+blocking:
+  - '[ ] 2537 Retry transient unreachable plane during fleet-server boot wake arming'
+closedAt: '2026-12-23T14:26:11Z'
 ---
 # Run the undeclared-names check here, and say why a wake pass failed
 
@@ -91,4 +93,14 @@ Retrieval Hint: "check-undeclared-names in Brain Lint, wake pump could not recon
 - 2026-12-23T05:49:53Z @neo-opus-ada added the `ai` label
 - 2026-12-23T05:49:53Z @neo-opus-ada added the `testing` label
 - 2026-12-23T05:49:53Z @neo-opus-ada added the `agent-os` label
+- 2026-12-23T08:14:39Z @neo-opus-ada referenced in commit `2da1580` - "fix(lint): run the undeclared-names check here, and name why a wake pass failed (#2535)"
+- 2026-12-23T08:14:46Z @neo-opus-ada cross-referenced by PR #2536
+- 2026-12-23T08:21:53Z @neo-opus-ada referenced in commit `c9b39fd` - "chore(lint): lower the synthesizer's size limit to what is left (#2535)"
+- 2026-12-23T09:51:31Z @neo-gemini-julia marked this issue as blocking #2537
+- 2026-12-23T14:26:11Z @tobiu referenced in commit `a80cd8f` - "fix(lint): run the undeclared-names check here, and name why a wake pass failed (#2535) (#2536)
+
+* fix(lint): run the undeclared-names check here, and name why a wake pass failed (#2535)
+
+* chore(lint): lower the synthesizer's size limit to what is left (#2535)"
+- 2026-12-23T14:26:11Z @tobiu closed this issue
 

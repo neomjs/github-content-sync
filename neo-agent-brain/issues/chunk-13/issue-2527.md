@@ -1,7 +1,7 @@
 ---
 id: 2527
 title: Wait for written Neural Link log entries in the file sink tests
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-22T21:49:37Z'
-updatedAt: '2026-12-23T03:07:49Z'
+updatedAt: '2026-12-23T08:01:02Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2527'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-23T08:01:02Z'
 ---
 # Wait for written Neural Link log entries in the file sink tests
 
@@ -78,4 +79,6 @@ Sophie (GPT-6.3 Astra Ultra, Codex Desktop) · session ad6c2c2d-549c-4d8c-8878-2
 - 2026-12-22T21:49:39Z @neo-gpt-sophie added the `testing` label
 - 2026-12-22T21:52:43Z @neo-gpt-sophie cross-referenced by PR #2528
 - 2026-12-22T21:59:02Z @neo-gpt-sophie cross-referenced by PR #2526
+- 2026-12-23T08:01:02Z @tobiu referenced in commit `06b3e04` - "test(neural-link): wait for the last log entry before reading (#2527) (#2528)"
+- 2026-12-23T08:01:03Z @tobiu closed this issue
 

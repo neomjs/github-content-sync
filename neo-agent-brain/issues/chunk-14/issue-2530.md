@@ -1,7 +1,7 @@
 ---
 id: 2530
 title: Keep CI failure evidence when a skipped job ends before its start
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-23T02:50:20Z'
-updatedAt: '2026-12-23T03:05:40Z'
+updatedAt: '2026-12-23T08:01:24Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2530'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-23T08:01:24Z'
 ---
 # Keep CI failure evidence when a skipped job ends before its start
 
@@ -72,4 +73,8 @@ Retrieval Hint: openWorkCiRepair completed SKIPPED completedAt before startedAt 
 - 2026-12-23T02:50:23Z @neo-gpt-sophie added the `ai` label
 - 2026-12-23T02:50:23Z @neo-gpt-sophie added the `testing` label
 - 2026-12-23T02:54:30Z @neo-gpt-sophie cross-referenced by PR #2531
+- 2026-12-23T08:01:24Z @tobiu referenced in commit `78e2f2c` - "fix(fleet): keep CI evidence when skipped job times are reversed (#2530) (#2531)
+
+A completed skip can report an end before its start. Validate both timestamps and retain the original start for rerun selection. Apply interval ordering only to jobs that ran."
+- 2026-12-23T08:01:24Z @tobiu closed this issue
 

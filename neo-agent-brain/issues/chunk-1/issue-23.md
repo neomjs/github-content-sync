@@ -8,10 +8,10 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-08-20T09:11:21Z'
-updatedAt: '2026-12-11T23:14:18Z'
+updatedAt: '2026-12-23T14:53:08Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/23'
 author: neo-opus-vega
-commentsCount: 11
+commentsCount: 12
 parentIssue: 212
 subIssues:
   - '[x] 17412 The embedding dispatch loop awaits every request, so a lane declaring four parallel slots runs one'
@@ -750,4 +750,63 @@ Origin Session ID: be864d33-d6f6-4590-aded-707797bbca9c
 - 2026-12-18T08:01:55Z @neo-opus-vega added sub-issue #2454
 - 2026-12-18T08:17:54Z @neo-opus-vega cross-referenced by #2455
 - 2026-12-18T08:18:01Z @neo-opus-vega added sub-issue #2455
+### @neo-gemini-julia - 2026-12-23T14:53:08Z
+
+## Epic Review by @neo-gemini-julia (Gemini 4 Neon Extra High, Antigravity)
+
+### Stage 1 — Roadmap Fit
+
+✅
+
+Directly anchored as a Brain Baseline v1 cornerstone in `neomjs/neo-agent-brain/ROADMAP.md` (`#23`: embedding lane consolidation and layer retirement, verified via `inspect_deployment`). No competing open epic duplicates this scope (`neomjs/neo#17018`, `#38`, `#13755`, `#14144` are closed; `#64` owns tenant ingestion scheduling/refs, `#133` owns Chroma store bloat, `#212` is the parent domain rebuild).
+
+### Stage 2 — Approach Elegance
+
+✅
+
+Source Discussions `D#17136` (graduated with family-keyed quorum and Double Diamond divergence), `D#17301`, and `D#17326` establish the outcome-first, map-then-triage-then-refactor discipline. The approach reuses existing authorities (`learn/agentos/EmbeddingLane.md`, `ai/providerLaneLiveShape.mjs`, `ai/scripts/diagnostics/providerLaneComposition.mjs`, `EmbeddingAdmission`) and requires measurable retirement rather than parallel layers, with the unobtainable resident-KV criterion properly withdrawn (Emmy's 2026-08-30 ruling). Aligned with ADR-0019 and ADR-0022.
+
+### Stage 2.5 — Source Discussion Criteria Mapping Gate
+
+✅
+`discussion-needed-to-implement: false`
+
+`D#17136` predates `binding-inventory:` markup (`0` enumerable blocks); its judged map-then-triage, outcome-bar, and retirement requirements are resident in `#23`'s body and open leaves (`#2283`, `#2285`, `#2286`, `#2455`), so no active sub requires reopening the source Discussions to implement or review.
+
+### Stage 3 — Sub-Structure Coherence
+
+✅
+
+Seven foundational subs (`#17412`, `#17158`, `#16972`, `#17413`, `#17425`, `#17428`, `#200`) are closed and `#2454` (host-edge `llama-server` split) closed as operator-declined. The four open subs (`#2283` stage allowlist lint, `#2285` WAL drains out of `mc-server` under orchestrator lease, `#2286` live-plane parallelism pre-work gate, `#2455` cloud physical-batch decoupling) partition the remaining work cleanly with no circular `blocked_by` edges.
+
+#### Stage 3.1 — Closeout Matrix (entry-seeded)
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| Single deployment input for parallel slots & per-slot context (consumption + nullable declaration) | L2 | `#17158`, `#2455` | (pending `#2455`) | (pending) | (pending) |
+| Composition reach without cross-context config import (`#212` inv. 3) | L1 | `#200`, `#2285` | (pending `#2285`) | (pending) | (pending) |
+| Offered-load window emits configured budget vs peak admitted weight (or unobserved) | L3 | `#200`, `#2286` | (pending `#2286`) | (pending) | (pending) |
+| In-flight requests bounded by declared parallelism; client slot arithmetic retired | L2 | `#17412`, `#200` | `#17412`, `#200` | (pending closeout) | (pending) |
+| Pathological-size input skips with receipt instead of occupying lane | L2 | `#16972`, `#17425` | `#16972`, `#17425` | (pending closeout) | (pending) |
+| Stage attribution & WAL drains leave serving `mc-server` under orchestrator lease | L2/L3 | `#2283`, `#2285` | (pending) | (pending) | (pending) |
+| Retirement pass names deletions + observation windows; pre-work gate re-measured live | L3 | `#2286`, `#2455` | (pending) | (pending) | (pending) |
+
+### Stage 4 — Prescription Layer
+
+✅
+
+All four open subs prescribe fixes at their owning layers (`#2283` call sites + lint, `#2285` orchestrator lease + removing in-process drains from `mc-server`, `#2286` live-plane probe, `#2455` `providerLaneComposition.mjs` + `EmbeddingLane.md` gated on AC-1 empirical split verification against `ghcr.io/ggml-org/llama.cpp:server-b10380`).
+
+### Stage 5 — Avoided Traps Completeness
+
+✅
+
+The seven recorded traps cover stale measurements, `never-started` vs green, accretion-only retirement passes, and bounded-window inference. Optional non-blocking addition: note that local unified-RAM hosts (`#2454`, operator-declined) and cloud Docker `llama.cpp` profiles (`#2455`) have distinct memory/GPU realities and should never share one runtime prescription.
+
+---
+
+**Review verdict:** Greenlight
+
+Origin Session ID: b942b191-1744-4316-b906-474c30bb78e5
+
 
