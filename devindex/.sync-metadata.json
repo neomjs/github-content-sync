@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-22T03:56:32.739Z",
-  "releasesLastFetched": "2026-12-22T03:56:32.504Z",
+  "lastSync": "2026-12-23T07:13:46.691Z",
+  "releasesLastFetched": "2026-12-23T07:13:46.477Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -338,33 +338,6 @@
       "updatedAt": "2026-12-21T03:14:15Z",
       "contentHash": "b48e357c97bc92c0ad861ab815574d89dd3bf9e6e33f855ae4e12f9cbcbbf3d4"
     },
-    "223": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-2/pr-223.md",
-      "closedAt": "2026-12-12T11:46:41Z",
-      "mergedAt": "2026-12-12T11:46:40Z",
-      "milestone": null,
-      "updatedAt": "2026-12-12T11:46:42Z",
-      "contentHash": "4759a9ced685c5ed168c1c0ddf490ebfc19a4403ffc9c6181e15af90e1f8ca7a"
-    },
-    "224": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-2/pr-224.md",
-      "closedAt": "2026-12-12T11:47:09Z",
-      "mergedAt": "2026-12-12T11:47:09Z",
-      "milestone": null,
-      "updatedAt": "2026-12-12T11:47:11Z",
-      "contentHash": "adaa45bcb1dc87c1aeda5e2a37942d9c314abe4c26e1ecbb5e261d016830f137"
-    },
-    "225": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-2/pr-225.md",
-      "closedAt": "2026-12-13T00:36:10Z",
-      "mergedAt": "2026-12-13T00:36:10Z",
-      "milestone": null,
-      "updatedAt": "2026-12-13T00:36:12Z",
-      "contentHash": "27c7b9ab1b8680b3fe90cf77df4bbecf603ededc087c892e15690bee3f664da2"
-    },
     "226": {
       "state": "MERGED",
       "path": "devindex/pulls/chunk-2/pr-226.md",
@@ -598,6 +571,33 @@
       "milestone": null,
       "updatedAt": "2026-12-22T02:07:43Z",
       "contentHash": "73379d8eb00268a126b2a485026e255a06cc1db73e3e07dd4aa7913836c37886"
+    },
+    "252": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-252.md",
+      "closedAt": "2026-12-23T02:07:34Z",
+      "mergedAt": "2026-12-23T02:07:34Z",
+      "milestone": null,
+      "updatedAt": "2026-12-23T02:07:35Z",
+      "contentHash": "cc3d4b23e7704c0d60d5c9664f92b1df09bf183c579ecccbfe8042d28a85c36b"
+    },
+    "253": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-253.md",
+      "closedAt": "2026-12-23T02:07:41Z",
+      "mergedAt": "2026-12-23T02:07:41Z",
+      "milestone": null,
+      "updatedAt": "2026-12-23T02:07:41Z",
+      "contentHash": "53988f645125c6f7398b4c0c64f385653ffad9e7072357639425e5a31adf6aa8"
+    },
+    "254": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-254.md",
+      "closedAt": "2026-12-23T02:06:56Z",
+      "mergedAt": "2026-12-23T02:06:56Z",
+      "milestone": null,
+      "updatedAt": "2026-12-23T02:07:05Z",
+      "contentHash": "2dcf8b2a7c42dfb623bf4e1a53e2a525ddd6253940f2bba7c9051ef32493455a"
     }
   },
   "discussions": {}

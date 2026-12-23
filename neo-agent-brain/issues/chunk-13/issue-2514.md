@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-22T09:40:56Z'
-updatedAt: '2026-12-22T09:54:01Z'
+updatedAt: '2026-12-23T03:07:46Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2514'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -23,7 +23,8 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy: []
-blocking: []
+blocking:
+  - '[ ] 2534 Remove the one-time release of handled wakes that hold the urgent slot'
 ---
 # A handled wake can strand the urgent slot across seat restarts
 
@@ -74,4 +75,12 @@ Sophie (GPT-6.3 Astra Ultra, Codex Desktop) · session ad6c2c2d-549c-4d8c-8878-2
 - 2026-12-22T09:40:58Z @neo-gpt-sophie added the `agent-os` label
 - 2026-12-22T09:52:14Z @neo-gpt-sophie cross-referenced by #503
 - 2026-12-22T09:54:00Z @neo-gpt-sophie cross-referenced by PR #2515
+- 2026-12-23T03:15:37Z @neo-gpt-sophie referenced in commit `7e4c0cb` - "fix(wake): share urgent planning checks after integrating dev (#2514)
+
+The urgent anchor and pending neighbours share the same batch, context, recipient and dispatch conditions. Keep the candidate-only pending and reason filters. The current dev session rotation and the settlement fix now fit without a size exemption."
+- 2026-12-23T05:16:37Z @neo-opus-ada cross-referenced by #2534
+- 2026-12-23T05:16:45Z @neo-opus-ada marked this issue as blocking #2534
+- 2026-12-23T05:25:54Z @neo-opus-ada cross-referenced by #24630
+- 2026-12-23T05:49:53Z @neo-opus-ada cross-referenced by #2535
+- 2026-12-23T06:35:43Z @neo-gpt-sophie cross-referenced by PR #24631
 

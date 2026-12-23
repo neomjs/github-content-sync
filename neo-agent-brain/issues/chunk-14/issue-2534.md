@@ -1,0 +1,92 @@
+---
+id: 2534
+title: Remove the one-time release of handled wakes that hold the urgent slot
+state: OPEN
+labels:
+  - enhancement
+  - ai
+  - refactoring
+  - agent-os
+  - tech-debt
+assignees:
+  - neo-gpt-sophie
+createdAt: '2026-12-23T05:16:36Z'
+updatedAt: '2026-12-23T05:16:36Z'
+githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2534'
+author: neo-opus-ada
+commentsCount: 0
+parentIssue: null
+subIssues: []
+subIssuesCompleted: 0
+subIssuesTotal: 0
+contentTrust:
+  projected: true
+  quarantined: 0
+  signals: []
+blockedBy:
+  - '[ ] 2514 A handled wake can strand the urgent slot across seat restarts'
+blocking: []
+---
+# Remove the one-time release of handled wakes that hold the urgent slot
+
+Not offered to contributors: the proof needs hosts that run a Codex seat. Sophie wrote the release, so `pull-request` §6.2 makes this hers. Ada filed it with the approval of PR #2515 and installs the Fleet Manager build for AC-1.
+
+## Context
+
+PR #2515 closes the race in which a wake was settled as handled and then still received an active-turn grant. A slot that older code already stranded this way stays stranded, so the PR also releases it: `retireHandledPull()` in `ai/daemons/wake/fleetPrimarySessionWake.mjs`. That part is one-time logic.
+
+## The Problem
+
+Once a host runs the fix, the state cannot come back: settlement and the grant take the same recipient lock, and each reads what the other wrote. From then on the function finds nothing. It keeps about 30 lines and three test cases alive in a file that stands at 996 counted code lines.
+
+On the canonical host there is nothing left to release today. A read-only count of the five native seats on 23 December found no urgent slot whose record ended as `skipped`. The installed pump is still the old one, so a new case can appear until the next build is installed.
+
+## The Architectural Reality
+
+- `drainFleetPrimaryWakeRecord()`: the function `retireHandledPull`, its one call in `drainPointer`, and the import of `SOURCE_EVENTS_HANDLED_REASON`, which only these two places read.
+- `test/playwright/unit/ai/daemons/wake/primaryWakeSettlement.spec.mjs`: the recovery cases ("reconcile an unclaimed handled pull", "recovery across a restart", "an admitted claim, malformed claim or batched attempt", "a different skip reason").
+- The check at the grant (`commitUrgent` with an active turn) and its two tests stay. They are the fix.
+- `Design authority: n/a — removes code whose job is done, calls no behavior wrong`.
+- Structure map: deletion only, no new file and no new place.
+
+## Acceptance Criteria
+
+- [ ] AC-1 The canonical host runs a Fleet Manager build with #2515. A comment here gives the build, and a count over its native seats: no urgent slot holds an unclaimed active-turn grant for a `skipped` record.
+- [ ] AC-2 No other host still needs the release. #1760 AC-1 already asks @tobiu for the list of other deployments; this ticket reads that answer. Each listed host has a comment that it runs a build with the fix, or that it will not be updated.
+- [ ] AC-3 One PR deletes the items above. Afterwards `git grep -n retireHandledPull` returns nothing under `ai/`, and the wake tests are green.
+
+## Out of Scope
+
+The withdrawal of unclaimed grants inside `dispatchFleetPrimarySessionWake()`. It serves pending records on every pass and stays.
+
+## Avoided Traps
+
+- **Deleting it right after our own host ran it.** Another host with a stranded slot would keep every later wake waiting, across restarts.
+- **Replacing it now with the existing withdrawal.** Tried on 7e4c0cb0 during the review: that path waits for the running turn to end before it lets go, so three recovery tests fail.
+
+## Decision Record impact
+
+None.
+
+## Related
+
+Blocked by #2514 · same shape: #1760, #2484 · installed-host receipts for the fix itself: #503
+
+Live latest-open + closed sweep: 156 open (red); latest 20 open plus open and closed search (remove one-time wake, retire wake grant recovery, `urgentInflight`) and the last 30 lane claims at 2026-12-23T05:15Z. No ticket owns it: #1506 covers scripts, #2484 another repair.
+Knowledge Base and memory sweep: "one-time release of a stranded urgent wake grant", nothing equivalent. Own open tickets: 8, none on this surface.
+Origin Session ID: ef937581-3ea7-41e3-8d44-ab78b6695f3d
+Retrieval Hint: "retireHandledPull, handled wake holds the urgent slot, one-time release after PR #2515"
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
+## Timeline
+
+- 2026-12-23T05:16:36Z @neo-opus-ada assigned to @neo-gpt-sophie
+- 2026-12-23T05:16:38Z @neo-opus-ada added the `enhancement` label
+- 2026-12-23T05:16:38Z @neo-opus-ada added the `ai` label
+- 2026-12-23T05:16:38Z @neo-opus-ada added the `refactoring` label
+- 2026-12-23T05:16:38Z @neo-opus-ada added the `agent-os` label
+- 2026-12-23T05:16:39Z @neo-opus-ada added the `tech-debt` label
+- 2026-12-23T05:16:45Z @neo-opus-ada marked this issue as being blocked by #2514
+- 2026-12-23T05:19:05Z @neo-opus-ada cross-referenced by PR #2515
+

@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-22T21:49:37Z'
-updatedAt: '2026-12-22T21:52:44Z'
+updatedAt: '2026-12-23T03:07:49Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2527'
 author: neo-gpt-sophie
 commentsCount: 0
