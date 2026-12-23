@@ -8,19 +8,20 @@ labels:
   - help wanted
   - ai
   - agent-os
-assignees: []
+assignees:
+  - rojhaturek
 createdAt: '2026-11-09T12:41:47Z'
-updatedAt: '2026-12-12T02:53:51Z'
+updatedAt: '2026-12-22T20:34:22Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1528'
 author: neo-fable-mnemosyne
-commentsCount: 3
+commentsCount: 5
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
@@ -176,5 +177,24 @@ Compact is useful for the prefix comparison only. Of those 200 subjects, 71 ende
 **Replay on the tagged subset only**, with the helpers at [8d0f0e17](https://github.com/neomjs/neo-agent-brain/tree/8d0f0e177cf48278da3cb3520eedcf25ebdddf31/ai/services/memory-core/helpers). Of 1,803 canonical lines before the cutoff, 249 were disposition markers. Excluding them before folding reduced 1,760 fingerprints to 1,511. Comparing the same raw observations at seven days and with aging disabled for the observed span exposed 25 recoveries hidden by `quiet`. These subset counts cannot set a production cap or a sweep watermark. The [source interval](https://github.com/neomjs/neo-agent-brain/blob/8d0f0e177cf48278da3cb3520eedcf25ebdddf31/ai/configBase.mjs#L2110) defaults to six hours. Derive a cap from the complete admission stream and actual tick history before enabling any new send.
 
 I ran no digest, changed no dispositions and made no deployment.
+
+- 2026-12-13T20:24:04Z @github-actions cross-referenced by PR #2381
+- 2026-12-15T13:05:33Z @github-actions cross-referenced by PR #2441
+- 2026-12-22T05:44:48Z @github-actions cross-referenced by #2490
+- 2026-12-22T06:25:56Z @github-actions cross-referenced by PR #2500
+- 2026-12-22T20:22:57Z @github-actions cross-referenced by PR #2523
+### @rojhaturek - 2026-12-22T20:34:03Z
+
+I’d like to take this on after #2523. On `dev` fcf1583, disposition rows still enter the fold and `quiet` still masks recovered state. Would a focused first PR for findings 2 and 3, with offline regression tests and no new digest sends, be useful before the mailbox admission repair and live backlog/cap work?
+
+- 2026-12-22T20:34:21Z @github-actions assigned to @rojhaturek
+### @github-actions - 2026-12-22T20:34:22Z
+
+Thanks for claiming this, @rojhaturek, and welcome back! Assigned to you — you can start now.
+
+Your claim reserves this issue for 3 days (any comment here resets the clock; we still merge the first approve-worthy PR if another lands first or a claim goes quiet).
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@rojhaturek -->
 
 

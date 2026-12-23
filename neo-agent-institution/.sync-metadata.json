@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-22T19:18:22.442Z",
-  "releasesLastFetched": "2026-12-22T19:18:21.533Z",
+  "lastSync": "2026-12-23T00:28:20.146Z",
+  "releasesLastFetched": "2026-12-23T00:28:19.846Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -5287,7 +5287,8 @@
       "closed": false,
       "closedAt": null,
       "contentHash": "7cd033306c8e84b0af9f8016222ca37b3367f03fed7161e9f581699a8ba6024d",
-      "updatedAt": "2026-11-05T18:18:41Z"
+      "updatedAt": "2026-11-05T18:18:41Z",
+      "nodeId": "D_kwDOUFUgX84ApyM5"
     },
     "811": {
       "number": 811,
@@ -5295,7 +5296,8 @@
       "closed": true,
       "closedAt": "2026-10-26T08:39:16Z",
       "contentHash": "2e01446b52bf6bfb9c1695069b7c8ab619027f8f61abf1be2ce0ed680c4842eb",
-      "updatedAt": "2026-10-26T08:39:16Z"
+      "updatedAt": "2026-10-26T08:39:16Z",
+      "nodeId": "D_kwDOUFUgX84Aqcee"
     },
     "825": {
       "number": 825,
@@ -5303,7 +5305,8 @@
       "closed": true,
       "closedAt": "2026-11-16T17:14:45Z",
       "contentHash": "96e4b327bb3e8fc5f20a27e35d945d08ed1e90f3a38d0e728375509557ce3a83",
-      "updatedAt": "2026-11-16T17:14:45Z"
+      "updatedAt": "2026-11-16T17:14:45Z",
+      "nodeId": "D_kwDOUFUgX84AqfLM"
     },
     "1134": {
       "number": 1134,
@@ -5311,7 +5314,8 @@
       "closed": true,
       "closedAt": "2026-12-06T02:37:19Z",
       "contentHash": "e9d2c2e1a78afc24e2fc37cb207840f10d385721d2e64aa3c86b09bb60e4d539",
-      "updatedAt": "2026-12-06T05:25:25Z"
+      "updatedAt": "2026-12-06T05:25:25Z",
+      "nodeId": "D_kwDOUFUgX84Ary_D"
     },
     "1267": {
       "number": 1267,
@@ -5319,7 +5323,8 @@
       "closed": false,
       "closedAt": null,
       "contentHash": "770ec9678d74f26e9d5b4075686d68440b82d4c9e9c2e47798ba2f3b03f5a55d",
-      "updatedAt": "2026-12-20T04:27:58Z"
+      "updatedAt": "2026-12-20T04:27:58Z",
+      "nodeId": "D_kwDOUFUgX84AsS_h"
     }
   }
 }

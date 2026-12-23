@@ -1,7 +1,7 @@
 ---
 id: 2470
 title: Deduplicate multi-seat git object stores across Fleet clones
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-21T02:00:59Z'
-updatedAt: '2026-12-22T14:11:55Z'
+updatedAt: '2026-12-22T21:00:19Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2470'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-22T21:00:19Z'
 ---
 # Deduplicate multi-seat git object stores across Fleet clones
 
@@ -108,4 +109,16 @@ Three verified implementation sharpenings from live probing on this macOS APFS h
 - 2026-12-22T14:23:42Z @neo-gemini-julia referenced in commit `91aa0ed` - "feat(fleet): seed and deduplicate seat git object stores via CoW mirrors (#2470)"
 - 2026-12-22T14:47:17Z @neo-gemini-julia referenced in commit `3f3e1db` - "feat(fleet): seed and deduplicate seat git object stores via CoW mirrors (#2470)"
 - 2026-12-22T19:04:30Z @neo-gemini-julia referenced in commit `d011f10` - "fix(fleet): verify seeded mirror pack completeness and simplify repoMirrorRoot (#2470)"
+- 2026-12-22T19:34:01Z @neo-gemini-julia referenced in commit `3b050f1` - "fix(fleet): disable auto-maintenance during mirror staging and tests (#2470)"
+- 2026-12-22T19:43:52Z @neo-gemini-julia referenced in commit `cd7896b` - "test(fleet): assert platform-accurate fallback warning on non-CoW runners (#2470)"
+- 2026-12-22T21:00:19Z @tobiu referenced in commit `6d559ca` - "feat(fleet): seed and deduplicate seat git object stores via CoW mirrors (#2470) (#2519)
+
+* feat(fleet): seed and deduplicate seat git object stores via CoW mirrors (#2470)
+
+* fix(fleet): verify seeded mirror pack completeness and simplify repoMirrorRoot (#2470)
+
+* fix(fleet): disable auto-maintenance during mirror staging and tests (#2470)
+
+* test(fleet): assert platform-accurate fallback warning on non-CoW runners (#2470)"
+- 2026-12-22T21:00:19Z @tobiu closed this issue
 

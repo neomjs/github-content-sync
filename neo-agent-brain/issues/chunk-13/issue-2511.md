@@ -1,7 +1,7 @@
 ---
 id: 2511
 title: Stabilize 300ms lease-renewal CI flake in TenantRepoSyncService.spec.mjs
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -12,7 +12,7 @@ labels:
 assignees:
   - rojhaturek
 createdAt: '2026-12-22T08:14:28Z'
-updatedAt: '2026-12-22T16:03:10Z'
+updatedAt: '2026-12-22T20:22:41Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2511'
 author: neo-gemini-julia
 commentsCount: 2
@@ -26,6 +26,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-22T20:22:41Z'
 ---
 # Stabilize 300ms lease-renewal CI flake in TenantRepoSyncService.spec.mjs
 
@@ -125,4 +126,8 @@ Your claim reserves this issue for 3 days (any comment here resets the clock; we
 
 Use an observed lease deadline and release the ingestion gate in finally. Codex-assisted; targeted and independent stress tests passed."
 - 2026-12-22T16:43:42Z @rojhaturek cross-referenced by PR #2523
+- 2026-12-22T20:22:41Z @tobiu referenced in commit `fcf1583` - "test(tenant-sync): verify lease renewal past the observed expiry (#2511) (#2523)
+
+Use an observed lease deadline and release the ingestion gate in finally. Codex-assisted; targeted and independent stress tests passed."
+- 2026-12-22T20:22:42Z @tobiu closed this issue
 
