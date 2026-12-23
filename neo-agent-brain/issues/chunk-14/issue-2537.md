@@ -1,7 +1,7 @@
 ---
 id: 2537
 title: Retry transient unreachable plane during fleet-server boot wake arming
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-23T09:41:15Z'
-updatedAt: '2026-12-23T10:08:39Z'
+updatedAt: '2026-12-23T15:47:49Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2537'
 author: neo-gemini-julia
 commentsCount: 0
@@ -24,7 +24,8 @@ contentTrust:
 blockedBy:
   - '[x] 2535 Run the undeclared-names check here, and say why a wake pass failed'
 blocking:
-  - '[ ] 2506 Live receipt: fleet-server arms wake push lane after #2503 deploy'
+  - '[x] 2506 Live receipt: fleet-server arms wake push lane after #2503 deploy'
+closedAt: '2026-12-23T15:47:49Z'
 ---
 # Retry transient unreachable plane during fleet-server boot wake arming
 
@@ -126,4 +127,13 @@ Retrieval Hint: "fleet-server armFleetWakePushLane boot retry plane unreachable 
 - 2026-12-23T10:02:27Z @neo-gemini-julia referenced in commit `e9afb07` - "fix(fleet): replace AbortController with onClose cancellation in wake arming (#2537)"
 - 2026-12-23T14:34:13Z @neo-gemini-julia referenced in commit `c691321` - "fix(fleet): retry transient unreachable plane during boot wake arming (#2537)"
 - 2026-12-23T14:34:13Z @neo-gemini-julia referenced in commit `d3dcf41` - "fix(fleet): replace AbortController with onClose cancellation in wake arming (#2537)"
+- 2026-12-23T15:18:27Z @neo-gemini-julia referenced in commit `f522470` - "fix(fleet): cancel boot-arming backoff via AbortSignal and tighten shutdown tests (#2537)"
+- 2026-12-23T15:47:49Z @tobiu referenced in commit `62d726f` - "fix(fleet): retry transient unreachable plane during boot wake arming (#2537) (#2538)
+
+* fix(fleet): retry transient unreachable plane during boot wake arming (#2537)
+
+* fix(fleet): replace AbortController with onClose cancellation in wake arming (#2537)
+
+* fix(fleet): cancel boot-arming backoff via AbortSignal and tighten shutdown tests (#2537)"
+- 2026-12-23T15:47:49Z @tobiu closed this issue
 

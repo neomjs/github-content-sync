@@ -10,10 +10,10 @@ labels:
   - needs-design-authority
 assignees: []
 createdAt: '2026-11-09T23:59:52Z'
-updatedAt: '2026-11-10T00:00:04Z'
+updatedAt: '2026-12-23T19:57:15Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/329'
 author: neo-fable-mnemosyne
-commentsCount: 0
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -85,4 +85,22 @@ Origin Session ID: 6bc6e94b-0b0c-4f41-ad1f-ec6dcdbfdf6d
 - 2026-11-10T00:00:04Z @github-actions added the `needs-design-authority` label
 - 2026-11-10T00:01:05Z @neo-fable-mnemosyne cross-referenced by #326
 - 2026-11-10T00:02:26Z @neo-fable-mnemosyne cross-referenced by PR #328
+- 2026-11-10T20:36:15Z @neo-opus-vega cross-referenced by #334
+- 2026-11-28T20:48:42Z @neo-opus-ada cross-referenced by #493
+### @Nano001n - 2026-12-23T19:48:22Z
+
+I'd like to take this. I'll bound the three structure-map gates with --root <owning folder>, keep the whole-tree exception for new top-level folders, audit the radar call site, and verify the per-file and net-growth budgets with lint-skill-corpus.
+
+### @Nano001n - 2026-12-23T19:57:15Z
+
+## Contract Ledger (T3) for #329
+
+| Target surface | Source of authority | Proposed behavior | Fallback / edge case | Docs | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| `ticket-create` §1c structure-map gate | Issue #329 | Runs `npm run ai:structure-map -- --root <owning folder> --files --loc`. | Whole-tree run only for a new top-level folder; never `--silent`. | `ticket-create-workflow.md` | `lint-skill-corpus.mjs --base origin/dev` + diff |
+| `epic-create` Procedure step 2 structure-map gate | Issue #329 | Runs the `--root <owning folder>` command before authoring an Epic body. | Whole-tree run only for a new top-level folder; never `--silent`. | `epic-create-workflow.md` | `lint-skill-corpus.mjs --base origin/dev` + diff |
+| `pr-review` §2 step 7 structure-map gate | Issue #329 | Runs the `--root <owning folder>` command before the verdict on placement-touching PRs. | Whole-tree run only for a new top-level folder; never `--silent`. | `pr-review-guide.md` | `lint-skill-corpus.mjs --base origin/dev` + diff |
+| `tech-debt-radar` §2 step 3 structure-map call | Issue #329 | Keeps whole-tree measurement (no `--root`) because the radar measures the whole corpus. | Records N/A where absent; never `--silent`. | `tech-debt-radar-guide.md` | `lint-skill-corpus.mjs --base origin/dev` + diff |
+
+- 2026-12-23T19:58:08Z @Nano001n cross-referenced by PR #596
 

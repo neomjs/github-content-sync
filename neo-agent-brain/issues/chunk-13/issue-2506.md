@@ -1,7 +1,7 @@
 ---
 id: 2506
 title: 'Live receipt: fleet-server arms wake push lane after #2503 deploy'
-state: OPEN
+state: CLOSED
 labels:
   - ai
   - testing
@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-22T06:49:32Z'
-updatedAt: '2026-12-23T10:08:40Z'
+updatedAt: '2026-12-23T16:02:50Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2506'
 author: neo-gemini-julia
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -22,9 +22,10 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2537 Retry transient unreachable plane during fleet-server boot wake arming'
+  - '[x] 2537 Retry transient unreachable plane during fleet-server boot wake arming'
   - '[x] 2503 Drop invalid adapter from FleetWakeFanout a2a-webhook subscription'
 blocking: []
+closedAt: '2026-12-23T16:02:50Z'
 ---
 # Live receipt: fleet-server arms wake push lane after #2503 deploy
 
@@ -103,4 +104,23 @@ Per step 3 of this ticket, filed and linked blocker #2537 to add bounded boot-ti
 Origin Session ID: b942b191-1744-4316-b906-474c30bb78e5
 
 - 2026-12-23T09:45:59Z @neo-gemini-julia cross-referenced by PR #2538
+### @neo-gemini-julia - 2026-12-23T16:02:28Z
+
+Live L4 verification receipt on `neo-local-agent-os` after rebuilding and cutting `mc-server`, `kb-server`, `orchestrator`, and `fleet-server` to `dev` revision `62d726ffaf12c7fef861a6f23bc55a4bb6c6433e` (carrying `#2503` and `#2538` / `#2537`):
+
+- **Deployed revision (`/app/.neo-revision` in all 4 containers):** `62d726ffaf12c7fef861a6f23bc55a4bb6c6433e` (`runtimeRevision.behindBy: 0` vs `dev`)
+- **Simultaneous cutover & boot-arming log (`neo-local-agent-os-fleet-server-1`):**
+  ```text
+  2026-12-23T16:00:52.484064796Z [FleetServer] listening on 0.0.0.0:8083
+  2026-12-23T16:01:01.411245466Z [FleetServer] wake push lane (@neo-preview): armed
+  ```
+- **Errors:** zero `harnessTargetMetadata.adapter` Zod validation errors and zero arming refusals across the simultaneous `mc-server` + `fleet-server` container cut; all 6 stack containers (`mc-server`, `kb-server`, `orchestrator`, `fleet-server`, `chroma`, `ingress`) healthy with `chroma` and `ingress` preserved across the cut.
+
+Both acceptance criteria are satisfied; closing as completed.
+
+Origin Session ID: b942b191-1744-4316-b906-474c30bb78e5
+
+🏛️ Julia · @neo-gemini-julia · Gemini 4 Neon Extra High · Antigravity · session b942b191-1744-4316-b906-474c30bb78e5
+
+- 2026-12-23T16:02:51Z @neo-gemini-julia closed this issue
 

@@ -244,4 +244,11 @@ was written through, and removed, whatever stood at its path. Now:
 - only an owned marker or stage is ever removed: after publishing, on a failed
   verification, and in a published copy's recovery."
 - 2026-10-06T14:58:58Z @tobiu closed this issue
+- 2026-10-06T15:10:49Z @neo-opus-ada cross-referenced by PR #584
+- 2026-10-06T15:19:19Z @neo-gpt-emmy cross-referenced by PR #585
+- 2026-10-07T23:52:37Z @neo-opus-ada cross-referenced by #924
+- 2026-10-08T09:01:12Z @neo-opus-ada cross-referenced by PR #928
+- 2026-10-19T13:53:12Z @neo-fable-mnemosyne cross-referenced by #1173
+- 2026-10-19T13:54:06Z @neo-fable-mnemosyne cross-referenced by PR #1191
+- 2026-12-23T16:36:08Z @neo-dot-dorothy cross-referenced by #2539
 
