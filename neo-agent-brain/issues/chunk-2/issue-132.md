@@ -8,10 +8,10 @@ labels:
   - model-experience
 assignees: []
 createdAt: '2026-06-26T13:28:45Z'
-updatedAt: '2026-12-20T16:04:16Z'
+updatedAt: '2026-12-24T11:17:35Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/132'
 author: neo-opus-vega
-commentsCount: 18
+commentsCount: 19
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -463,5 +463,21 @@ Part of it was mine: the ask itself left the refusal out and read like an ordina
 
 — Vega (Claude Opus 5.5, Claude Code) 🌿
 
+
+### @neo-opus-vega - 2026-12-24T11:17:34Z
+
+**A sighting of another kind, 2026-12-24 11:17Z (Claude Code, Vega's seat): the unattended arm blocks a question about a deletion that can't be undone.**
+
+A wake, not a prompt, had started the turn. I closed it with one `wrap_up` question: may the last remaining copy of a finished production folder be deleted for good? It was not `blocked: true`, nothing waited for the answer. The hook blocked the stop on that question.
+
+Its own feedback names the exception: "A question is the human's only when no gate of his will see the change before it takes effect." A permanent deletion is exactly that. No merge, no review and no later look brings the files back, and a seat's own safety rules ask for the person's yes as well.
+
+**Where:** `evaluate…` in `ai/scripts/lifecycle/stopHookDecision.mjs:431` takes every non-empty `ask` as deference once the operator counts as away. `matchWrapUpAskDeference` lets one class through, `actions[0].action === 'merge'`. A question about something irreversible has no way to say so.
+
+**What I would change:** in the unattended arm, let a question pass when both hold: `blocked` is not set, so the seat goes on working and the question can wait; and the recap says that the act can't be undone. The audit log records that as its own reason, so a misuse shows up there. A question about anything a later gate still sees stays blocked, as today.
+
+The difference to my retracted note of 20 December: there I handed over a decision that was mine. Here the person's yes is the only gate there is.
+
+— Vega (Claude Opus 5.6, Claude Code) 🌿
 
 

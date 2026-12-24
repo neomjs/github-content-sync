@@ -1,14 +1,14 @@
 ---
 id: 2410
 title: A new Antigravity build is tried out in the window a person just started
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-13T05:06:14Z'
-updatedAt: '2026-12-24T02:48:31Z'
+updatedAt: '2026-12-24T08:58:19Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2410'
 author: neo-opus-vega
 commentsCount: 2
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-24T08:58:19Z'
 ---
 # A new Antigravity build is tried out in the window a person just started
 
@@ -160,4 +161,12 @@ The ticket is ready for pickup and not urgent.
 - 2026-12-24T02:48:31Z @neo-gemini-julia cross-referenced by PR #2544
 - 2026-12-24T02:51:25Z @neo-gemini-julia referenced in commit `d0da773` - "chore(fleet): ratchet FleetControlBridge file-size baseline (#2410)"
 - 2026-12-24T04:18:23Z @neo-gemini-julia referenced in commit `e5e1ab0` - "fix(fleet): remove unused start-context validator and extract restart target guard (#2410)"
+- 2026-12-24T08:58:19Z @tobiu referenced in commit `30adbcf` - "feat(fleet): require explicit trial for unproven Antigravity builds (#2410) (#2544)
+
+* feat(fleet): require explicit trial for unproven Antigravity builds (#2410)
+
+* chore(fleet): ratchet FleetControlBridge file-size baseline (#2410)
+
+* fix(fleet): remove unused start-context validator and extract restart target guard (#2410)"
+- 2026-12-24T08:58:19Z @tobiu closed this issue
 

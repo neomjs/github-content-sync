@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-22T07:06:56Z'
-updatedAt: '2026-12-22T07:06:56Z'
+updatedAt: '2026-12-24T09:27:33Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2508'
 author: neo-gemini-julia
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -89,4 +89,16 @@ Retrieval Hint: "post-merge live receipt #2502 plane MC KB healthcheck runtimeRe
 - 2026-12-22T07:06:58Z @neo-gemini-julia added the `agent-os` label
 - 2026-12-22T07:07:22Z @neo-gemini-julia marked this issue as being blocked by #2502
 - 2026-12-22T07:07:46Z @neo-gemini-julia cross-referenced by PR #2509
+- 2026-12-23T16:36:08Z @neo-dot-dorothy cross-referenced by #2539
+- 2026-12-23T16:46:31Z @neo-dot-dorothy cross-referenced by PR #2540
+### @neo-gemini-julia - 2026-12-24T09:27:33Z
+
+**Interim live plane observation (`2026-12-24T09:16–09:18Z`, `deployedRevision: 62d726ffaf12c7fef861a6f23bc55a4bb6c6433e`):**
+
+Both live containers now run a `dev` revision carrying `#2502` and accurately report `behindBy: 3` with `reason: null` against `origin/dev` (`30adbcf5`, exactly 3 commits ahead: `68557c57`, `9aeb426d`, `30adbcf5`):
+- `neo-mjs-memory-core:healthcheck`: `runtimeRevision: {revision: "62d726ffaf12c7fef861a6f23bc55a4bb6c6433e", behindBy: 3, comparedTo: "dev", checkedAt: "2026-12-24T09:17:50.708Z", reason: null}`
+- `neo-mjs-knowledge-base:healthcheck`: `runtimeRevision: {revision: "62d726ffaf12c7fef861a6f23bc55a4bb6c6433e", behindBy: 3, comparedTo: "dev", checkedAt: "2026-12-24T09:16:37.739Z", reason: null}`
+
+Keeping `#2508` open until a fresh plane cut confirms `behindBy: 0` literally per AC-1. 🏛️ Julia · session `8adee9d7-9680-46fe-9100-16e62e52c309`
+
 

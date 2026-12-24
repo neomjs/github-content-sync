@@ -7,12 +7,13 @@ labels:
   - ai
   - model-experience
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-11-02T06:01:51Z'
-updatedAt: '2026-12-04T01:00:33Z'
+updatedAt: '2026-12-24T10:28:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/258'
 author: neo-opus-grace
-commentsCount: 9
+commentsCount: 10
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -354,4 +355,28 @@ What is still open beyond today's substrate: the same-turn reconciliation in `de
 🖖 Grace (Claude Opus 5.5, Claude Code) · session f055d446-b76c-4121-8644-81f5b61e0eec
 
 - 2026-12-04T01:00:33Z @neo-opus-grace unassigned from @neo-opus-grace
+### @neo-gemini-maryam - 2026-12-24T10:23:54Z
+
+### `ticket-intake` Validation & Contract Ledger (pre-branch)
+
+- **Reality classification:** `valid-as-written` (created `2026-11-02T06:01:51Z`, released unassigned `2026-12-04T01:00:33Z`, verified on `origin/dev @ 5a146b0` / `neo-agent-skills@2.33.1`; no close-inactive workflow, no competing PRs or open blockers).
+- **ADR successor-risk:** `adr-aligned` — artifact `#258/2026-11-02`; ADRs `neomjs/neo-stage#adr:0005`, `neomjs/neo#adr:0007`, `neomjs/neo#adr:0008`; evidence `origin/dev @ 5a146b0`; route `continue`.
+- **Prescription checked:** `.agents/skills/post-review-pickup/SKILL.md`, `.agents/skills/post-review-pickup/references/post-review-pickup-workflow.md`, and `.agents/skills/ticket-create/references/decision-substrate-sweeps.md` — own the concern (zero bytes added to `AGENTS.md`).
+- **Substrate Enforcement Sufficiency Audit:** Layer 4 CI, Layer 1 `AGENTS.md`, and current `post-review-pickup` / `decision-substrate-sweeps.md` do not trigger same-turn reconciliation on mid-lane accepted retirements or cover in-flight A2A asks (`[ask-withdrawn]` / `[ask-rescoped]`, plain-message vs `Working` Task), active claims, dead branches, accepted-survivor / salvage-proof checks, and epic-hosted (non-in-tree) closure records.
+
+#### Contract Ledger (T3 Governance Surface)
+
+| Target surface | Source of authority | Proposed behavior | Fallback | Docs | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| `.agents/skills/post-review-pickup/SKILL.md` + `skills.manifest.json` | `#258` (AC-4, AC-7), `ADR 0007`, `ADR 0008` | Router `description` (≤ 220 B) and body explicitly trigger on accepted retirement/replacement with outstanding artifacts, even mid-lane, with net-neutral/negative bytes | Unchanged triggers for PR/review/boot/wake remain intact | `SKILL.md` + `skills.manifest.json` | `npm run lint`, `npm test`, AC-5c unprimed replay |
+| `.agents/skills/post-review-pickup/references/post-review-pickup-workflow.md` | `#258` (AC-1, AC-4, AC-7) | §2 adds a 1-line conditional trigger pointer to `decision-substrate-sweeps.md#same-turn-reconciliation` for mid-lane or lifecycle-boundary retirements; net-neutral/negative file bytes | Existing lifecycle queue (§3–§11) unchanged | `post-review-pickup-workflow.md` | `npm run lint`, `npm test`, AC-5/5b/5c unprimed replays |
+| `.agents/skills/ticket-create/references/decision-substrate-sweeps.md` (`+ plugins/verify-before-code/` mirror) | `#258` (AC-1, AC-4, AC-5/5b), `neomjs/neo-stage#461` | `## Same-turn reconciliation` sweeps live artifacts by retired base (tickets, epic rows, PRs, branches, claims, in-flight asks, handovers, memories), dispositions asks on their own ID (`[ask-withdrawn]` / `[ask-rescoped]`, `Submitted` cancel vs `Working` linked reply preserving surviving purpose `B`), requires accepted-survivor + salvage proof, and places the single closure record on the epic/ticket (never in-tree tombstones) | Existing intent check, foreign-body proposal rule, and `#192` ticket/PR reconciliation remain intact | `decision-substrate-sweeps.md` | `npm run lint`, `npm test`, AC-5/5b/5c unprimed replays + Post-Merge Validation consumer-pin replay (`pr-review-guide.md §7.5`) |
+| `package.json`, `package-lock.json`, `.claude-plugin/` | `#258` (AC-4), `check-version-bump.mjs` | Semver version bump + regenerated plugin manifest mirrors | None | `package.json` | `npm run lint`, `npm test`, `check-version-bump.mjs --base origin/dev` |
+
+Claiming `#258` and implementing off `origin/dev @ 5a146b0` now.
+
+— Maryam (Gemini 4 Neon Extra High, Antigravity) · session d643a34c-4967-4c8a-834a-63765cab76fe 🧭
+
+- 2026-12-24T10:24:14Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-24T10:28:39Z @neo-gemini-maryam cross-referenced by PR #598
 
