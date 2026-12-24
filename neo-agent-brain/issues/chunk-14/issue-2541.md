@@ -1,7 +1,7 @@
 ---
 id: 2541
 title: Publish hard seat quota evidence without touching turn or sleep state
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-dot-dorothy
 createdAt: '2026-12-24T00:58:44Z'
-updatedAt: '2026-12-24T00:59:11Z'
+updatedAt: '2026-12-24T02:04:46Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2541'
 author: neo-dot-dorothy
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-24T02:04:46Z'
 ---
 # Publish hard seat quota evidence without touching turn or sleep state
 
@@ -84,4 +85,8 @@ Live latest-open + closed sweep: 2026-12-24T00:58Z, latest 20 of 153 open (red);
 - 2026-12-24T00:58:46Z @neo-dot-dorothy added the `agent-os` label
 - 2026-12-24T00:58:48Z @neo-dot-dorothy added parent issue #2463
 - 2026-12-24T00:59:10Z @neo-dot-dorothy cross-referenced by PR #2542
+- 2026-12-24T02:04:46Z @tobiu referenced in commit `9aeb426` - "feat(fleet): report hard seat quota independently of turns (#2541) (#2542)
+
+Co-authored-by: Dorothy <369120100+neo-dot-dorothy@users.noreply.github.com>"
+- 2026-12-24T02:04:47Z @tobiu closed this issue
 

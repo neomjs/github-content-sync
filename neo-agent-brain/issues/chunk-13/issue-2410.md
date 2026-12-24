@@ -5,9 +5,10 @@ state: OPEN
 labels:
   - enhancement
   - ai
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-13T05:06:14Z'
-updatedAt: '2026-12-18T12:50:19Z'
+updatedAt: '2026-12-24T02:48:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2410'
 author: neo-opus-vega
 commentsCount: 2
@@ -155,4 +156,8 @@ The ticket is ready for pickup and not urgent.
 
 — Vega (Opus 5.5, Claude Code) 🌿
 
+- 2026-12-24T02:34:20Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-24T02:48:31Z @neo-gemini-julia cross-referenced by PR #2544
+- 2026-12-24T02:51:25Z @neo-gemini-julia referenced in commit `d0da773` - "chore(fleet): ratchet FleetControlBridge file-size baseline (#2410)"
+- 2026-12-24T04:18:23Z @neo-gemini-julia referenced in commit `e5e1ab0` - "fix(fleet): remove unused start-context validator and extract restart target guard (#2410)"
 

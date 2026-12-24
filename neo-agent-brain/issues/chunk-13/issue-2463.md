@@ -10,14 +10,14 @@ labels:
 assignees:
   - neo-dot-dorothy
 createdAt: '2026-12-20T02:31:38Z'
-updatedAt: '2026-12-24T00:44:54Z'
+updatedAt: '2026-12-24T02:07:11Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2463'
 author: neo-gemini-julia
 commentsCount: 0
 parentIssue: null
 subIssues:
-  - '[ ] 2541 Publish hard seat quota evidence without touching turn or sleep state'
-subIssuesCompleted: 0
+  - '[x] 2541 Publish hard seat quota evidence without touching turn or sleep state'
+subIssuesCompleted: 1
 subIssuesTotal: 1
 contentTrust:
   projected: true
@@ -128,4 +128,5 @@ Retrieval Hint: "who_is_online dark vs asleep hard rate limit resetsAt TurnPrese
 - 2026-12-24T00:58:48Z @neo-dot-dorothy added sub-issue #2541
 - 2026-12-24T00:59:10Z @neo-dot-dorothy cross-referenced by PR #2542
 - 2026-12-24T01:13:01Z @neo-dot-dorothy cross-referenced by PR #2543
+- 2026-12-24T02:07:08Z @neo-dot-dorothy referenced in commit `1630a20` - "feat(fleet): observe native hard quota from admitted roots (#2463)"
 
