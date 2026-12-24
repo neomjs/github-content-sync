@@ -1,7 +1,7 @@
 ---
 id: 329
 title: 'The structure-map gate prints the whole tree: 98.5 KB per run'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -10,7 +10,7 @@ labels:
   - needs-design-authority
 assignees: []
 createdAt: '2026-11-09T23:59:52Z'
-updatedAt: '2026-12-23T19:57:15Z'
+updatedAt: '2026-12-23T20:53:02Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/329'
 author: neo-fable-mnemosyne
 commentsCount: 2
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-23T20:53:02Z'
 ---
 # The structure-map gate prints the whole tree: 98.5 KB per run
 
@@ -103,4 +104,6 @@ I'd like to take this. I'll bound the three structure-map gates with --root <own
 | `tech-debt-radar` §2 step 3 structure-map call | Issue #329 | Keeps whole-tree measurement (no `--root`) because the radar measures the whole corpus. | Records N/A where absent; never `--silent`. | `tech-debt-radar-guide.md` | `lint-skill-corpus.mjs --base origin/dev` + diff |
 
 - 2026-12-23T19:58:08Z @Nano001n cross-referenced by PR #596
+- 2026-12-23T20:53:02Z @tobiu referenced in commit `5b9b4b0` - "fix(skills): bound the structure-map gates with --root (#329) (#596)"
+- 2026-12-23T20:53:03Z @tobiu closed this issue
 

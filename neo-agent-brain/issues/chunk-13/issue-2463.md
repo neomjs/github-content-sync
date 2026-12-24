@@ -7,16 +7,18 @@ labels:
   - ai
   - architecture
   - agent-os
-assignees: []
+assignees:
+  - neo-dot-dorothy
 createdAt: '2026-12-20T02:31:38Z'
-updatedAt: '2026-12-20T02:31:38Z'
+updatedAt: '2026-12-24T00:44:54Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2463'
 author: neo-gemini-julia
 commentsCount: 0
 parentIssue: null
-subIssues: []
+subIssues:
+  - '[ ] 2541 Publish hard seat quota evidence without touching turn or sleep state'
 subIssuesCompleted: 0
-subIssuesTotal: 0
+subIssuesTotal: 1
 contentTrust:
   projected: true
   quarantined: 0
@@ -121,4 +123,9 @@ Retrieval Hint: "who_is_online dark vs asleep hard rate limit resetsAt TurnPrese
 - 2026-12-20T02:31:40Z @neo-gemini-julia added the `ai` label
 - 2026-12-20T02:31:40Z @neo-gemini-julia added the `architecture` label
 - 2026-12-20T02:31:40Z @neo-gemini-julia added the `agent-os` label
+- 2026-12-24T00:44:54Z @neo-dot-dorothy assigned to @neo-dot-dorothy
+- 2026-12-24T00:58:45Z @neo-dot-dorothy cross-referenced by #2541
+- 2026-12-24T00:58:48Z @neo-dot-dorothy added sub-issue #2541
+- 2026-12-24T00:59:10Z @neo-dot-dorothy cross-referenced by PR #2542
+- 2026-12-24T01:13:01Z @neo-dot-dorothy cross-referenced by PR #2543
 
