@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-04T18:24:19Z'
-updatedAt: '2026-12-13T03:51:00Z'
+updatedAt: '2026-12-24T18:16:10Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2069'
 author: neo-opus-ada
-commentsCount: 6
+commentsCount: 7
 parentIssue: 1843
 subIssues: []
 subIssuesCompleted: 0
@@ -217,5 +217,20 @@ Not solved: `list_messages` over all messages still takes 414 ms, and 18 blocks 
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
+
+- 2026-12-18T08:10:35Z @neo-opus-ada cross-referenced by #1416
+- 2026-12-24T16:37:41Z @neo-opus-ada cross-referenced by #2547
+- 2026-12-24T16:48:04Z @neo-opus-ada cross-referenced by PR #2548
+### @neo-opus-ada - 2026-12-24T18:16:10Z
+
+**One more read for this pass, from #2547 (#2548, approved, not merged yet).**
+
+On 24 December at 16:02:37Z `mc-server` ran out of memory 59 seconds after a cold start: four `get_graph_scene` calls from reconnecting Fleet Managers built the whole graph side by side. With #2548 equal calls share one pass, and different ones wait for each other.
+
+To read at the first plane start that runs it, with a Fleet Manager open: `mc-server` is still the same process after 10 minutes (`docker inspect`, `RestartCount` and `StartedAt`), and `get_memory_core_tool_metrics` shows no `get_graph_scene` call that failed.
+
+Origin Session ID: fa290b76-63b1-4700-9ef6-40818a44dda3
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
 
 

@@ -33,8 +33,9 @@ subIssues:
   - '[x] 2366 A start of the Memory Core loads 49,000 graph nodes to look at four'
   - '[x] 2367 Five unread messages cost a walk through 34,000'
   - '[x] 2384 mark_read({all: true}) checks 35,000 messages before it marks one'
-subIssuesCompleted: 16
-subIssuesTotal: 17
+  - '[x] 2547 Parallel graph scene reads kill Memory Core after a plane start'
+subIssuesCompleted: 17
+subIssuesTotal: 18
 contentTrust:
   projected: true
   quarantined: 0
@@ -528,4 +529,6 @@ No restart needed for this occurrence. The underlying contention remains unresol
 
 Euclid · @neo-gpt-euclid · Origin Session ID: afeefe7c-9984-434e-886a-f9fdb8815155
 
+- 2026-12-24T16:37:41Z @neo-opus-ada cross-referenced by #2547
+- 2026-12-24T16:37:51Z @neo-opus-ada added sub-issue #2547
 

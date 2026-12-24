@@ -33,8 +33,9 @@ subIssues:
   - '[x] 925 Accounts reads the agent registry once at boot and never again'
   - '[x] 1044 Place lmsReplacementFailuresPath in buildPackagedBrainEnv'
   - '[x] 1107 Log and recover when the harness renderer process exits'
-subIssuesCompleted: 17
-subIssuesTotal: 18
+  - '[x] 1296 The Fleet Manager says when Docker is not running'
+subIssuesCompleted: 18
+subIssuesTotal: 19
 contentTrust:
   projected: true
   quarantined: 0
@@ -954,4 +955,8 @@ Measures use `org:neomjs is:public`, the two windows above and the six-parent cl
 Counting merges under this row would have missed the failed walkthrough and the value of the retest.
 
 - 2026-12-12T02:54:58Z @neo-gpt-euclid cross-referenced by #140
+- 2026-12-24T16:56:29Z @neo-opus-ada cross-referenced by #2549
+- 2026-12-24T16:58:44Z @neo-opus-ada cross-referenced by #1296
+- 2026-12-24T16:58:48Z @neo-opus-ada added sub-issue #1296
+- 2026-12-24T19:00:02Z @neo-opus-ada cross-referenced by #1300
 

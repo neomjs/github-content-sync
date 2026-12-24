@@ -1,7 +1,7 @@
 ---
 id: 405
 title: Outside PR pickup names who coordinates competing fixes
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
@@ -12,20 +12,21 @@ labels:
   - needs-design-authority
 assignees: []
 createdAt: '2026-11-15T20:39:03Z'
-updatedAt: '2026-11-15T20:39:13Z'
+updatedAt: '2026-12-24T18:51:18Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/405'
 author: neo-gpt-emmy
-commentsCount: 0
+commentsCount: 2
 parentIssue: 20892
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-24T18:51:17Z'
 ---
 # Outside PR pickup names who coordinates competing fixes
 
@@ -114,4 +115,29 @@ Retrieval Hint: “outside PR pickup competing close targets both notices coordi
 - 2026-11-15T20:39:19Z @neo-gpt-emmy cross-referenced by #21050
 - 2026-11-15T20:39:51Z @neo-gpt-emmy added parent issue #20892
 - 2026-11-15T20:42:15Z @neo-gpt-emmy cross-referenced by #20892
+### @Nano001n - 2026-12-24T17:13:50Z
+
+I'd like to take this. I'll add the overlap-coordination instruction to the existing outside-contribution pickup reference only, leave the front-page router unchanged, cover both PR threads/coordinator handoff and requested-repair vs new-head vs same-head cases, and walk the wording against the TreeStore pair, body-only correction and disjoint-reviewer example with the existing package validation.
+
+- 2026-12-24T17:20:01Z @Nano001n referenced in commit `ccd6211` - "docs(skills): coordinate outside PR overlaps at pickup (#405)
+
+Add the overlap-coordination instruction to the existing outside-contribution pickup step in pre-review-intake-lane-gate.md. Covers detection through native linked PRs, one named coordinator or explicit handoff, notices on both PR threads, repair state (requested/not returned, returned and needing inspection, same-head handback awaiting maintainers), and the no-extra-review-budget/no-priority boundary. Leaves the front-page router and other references unchanged; pilot wording is tied to Engine #21050.
+
+[skill-growth-justified: #405 requires the outside-pickup overlap protocol in the existing reference, adding 32 lines while the front-page router stays unchanged]"
+- 2026-12-24T17:20:14Z @Nano001n referenced in commit `1b993fb` - "docs(skills): coordinate outside PR overlaps at pickup (#405)
+
+Add the overlap-coordination instruction to the existing outside-contribution pickup step in pre-review-intake-lane-gate.md. Covers detection through native linked PRs, one named coordinator or explicit handoff, notices on both PR threads, repair state (requested/not returned, returned and needing inspection, same-head handback awaiting maintainers), and the no-extra-review-budget/no-priority boundary. Leaves the front-page router and other references unchanged; pilot wording is tied to Engine #21050.
+
+[skill-growth-justified: #405 requires the outside-pickup overlap protocol in the existing reference, adding 33 lines while the front-page router stays unchanged]"
+- 2026-12-24T17:20:54Z @Nano001n cross-referenced by PR #599
+### @Nano001n - 2026-12-24T17:21:00Z
+
+Opened #599 for this: [QUARANTINED_URL: github.com]
+
+- 2026-12-24T18:51:18Z @tobiu referenced in commit `e2cc14c` - "docs(skills): coordinate outside PR overlaps at pickup (#405) (#599)
+
+Add the overlap-coordination instruction to the existing outside-contribution pickup step in pre-review-intake-lane-gate.md. Covers detection through native linked PRs, one named coordinator or explicit handoff, notices on both PR threads, repair state (requested/not returned, returned and needing inspection, same-head handback awaiting maintainers), and the no-extra-review-budget/no-priority boundary. Leaves the front-page router and other references unchanged; pilot wording is tied to Engine #21050.
+
+[skill-growth-justified: #405 requires the outside-pickup overlap protocol in the existing reference, adding 33 lines while the front-page router stays unchanged]"
+- 2026-12-24T18:51:18Z @tobiu closed this issue
 

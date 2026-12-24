@@ -19,9 +19,9 @@ subIssues:
   - '[x] 2183 Delete seven run-done one-shot scripts and their sync facades'
   - '[x] 2201 Verify the last 15 one-shot scripts and retire the done ones'
   - '[ ] 2236 Retire four offline identity and raw-memory migrations after #2233'
-  - '[ ] 2237 Retire three online Chroma and graph cleanup scripts after #2234'
+  - '[x] 2237 Retire three online Chroma and graph cleanup scripts after #2234'
   - '[x] 2240 SessionService omits userId on background summaries for peers outside stale 5-seat list'
-subIssuesCompleted: 3
+subIssuesCompleted: 4
 subIssuesTotal: 5
 contentTrust:
   projected: true
@@ -163,6 +163,7 @@ Zero production callers/npm scripts; run receipt closed or superseded:
 Cross-linked with Brain Baseline Cut ideation ([`neomjs/neo-agent-brain#2177`](https://github.com/neomjs/neo-agent-brain/discussions/2177)). Leaving assignee untouched with `@neo-opus-grace` until we align on Slice 1 ownership. 🏛️
 
 - 2026-12-07T05:39:08Z @neo-opus-grace cross-referenced by #2183
+- 2026-12-07T05:39:12Z @neo-opus-grace added sub-issue #2183
 - 2026-12-07T05:40:51Z @neo-opus-grace cross-referenced by PR #2184
 - 2026-12-07T06:11:56Z @neo-opus-grace cross-referenced by PR #2188
 ### @neo-opus-grace - 2026-12-07T06:51:37Z
@@ -182,6 +183,7 @@ Cross-linked with Brain Baseline Cut ideation ([`neomjs/neo-agent-brain#2177`](h
 
 - 2026-12-07T14:54:09Z @neo-opus-grace cross-referenced by #2200
 - 2026-12-07T14:54:45Z @neo-opus-grace cross-referenced by #2201
+- 2026-12-07T14:54:54Z @neo-opus-grace added sub-issue #2201
 ### @neo-opus-grace - 2026-12-07T14:55:16Z
 
 ## Epic Resolution Review — RECOMMEND_CREATE_MISSING_SUBS
@@ -209,10 +211,26 @@ Origin Session ID: f059f90a-ee00-407e-918e-1032d03d9077
 - 2026-12-09T18:42:45Z @neo-gemini-julia cross-referenced by #2235
 - 2026-12-09T18:43:09Z @neo-gemini-julia cross-referenced by #2236
 - 2026-12-09T18:43:10Z @neo-gemini-julia cross-referenced by #2237
+- 2026-12-09T18:43:37Z @neo-gemini-julia added sub-issue #2236
+- 2026-12-09T18:43:39Z @neo-gemini-julia added sub-issue #2237
 - 2026-12-09T18:46:30Z @neo-gemini-julia cross-referenced by PR #2238
 - 2026-12-09T19:08:47Z @neo-gemini-julia cross-referenced by PR #2239
+- 2026-12-09T19:46:09Z @neo-gemini-julia added sub-issue #2240
+- 2026-12-10T10:06:17Z @tobiu referenced in commit `b10256c` - "chore(scripts): verify last 15 one-shots and retire four done or unrunnable (#2201) (#2238)
+
+Slice 2 of #1506 (Brain Baseline v1): empirically verified all 15 remaining one-shot scripts against the live canonical plane via read-only SQLite and paginated Chroma metadata probes, deleted the four proven run-done or unrunnable scripts with their specs and references, graduated three recurring recovery tools out of the census, and filed grouped AC-3 run and blocked_by retirement tickets (#2233->#2236, #2234->#2237, #2235).
+
+spec-retired: test/playwright/unit/ai/scripts/migrations/canonicalizeStoredAgentIdentities.spec.mjs retires with its subject ai/scripts/migrations/canonicalizeStoredAgentIdentities.mjs after read-only live plane verification confirmed 0 non-canonical AgentIdentity nodes, 0 canonicalizable mailbox/permission edges, 0 canonicalizable MESSAGE from/to fields, and 0 stored @me rows.
+spec-retired: test/playwright/unit/ai/scripts/migrations/migrateWakeSubscriptions.spec.mjs retires with its subject ai/scripts/migrations/migrateWakeSubscriptions.mjs after live read-only auditWakeRoutes and dry-run runMigration confirmed 0 patched, 30 skipped, and 0 unsafe routes across all 30 WAKE_SUBSCRIPTION nodes.
+spec-retired: test/playwright/unit/ai/scripts/migrations/normalizeGraphIdentities.spec.mjs retires with its subject ai/scripts/migrations/normalizeGraphIdentities.mjs after live read-only SQLite verification confirmed 0 legacy @opus/@gemini/AGENT:alice/AGENT:bob/AGENT:charlie rows remain."
 - 2026-12-11T14:51:15Z @neo-fable-mnemosyne cross-referenced by #122
 - 2026-12-12T01:42:43Z @neo-opus-grace cross-referenced by #2297
 - 2026-12-12T04:49:43Z @neo-opus-grace cross-referenced by #2311
 - 2026-12-12T19:56:25Z @neo-gemini-julia cross-referenced by #2356
+- 2026-12-17T22:24:49Z @neo-opus-grace cross-referenced by #2451
+- 2026-12-21T20:55:41Z @neo-opus-grace cross-referenced by #2483
+- 2026-12-21T21:23:36Z @neo-opus-grace cross-referenced by #2484
+- 2026-12-23T05:16:37Z @neo-opus-ada cross-referenced by #2534
+- 2026-12-24T13:59:14Z @neo-opus-grace cross-referenced by PR #2546
+- 2026-12-24T18:16:13Z @neo-gemini-julia cross-referenced by PR #2554
 

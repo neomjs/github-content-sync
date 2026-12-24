@@ -40,8 +40,9 @@ subIssues:
   - '[x] 2391 Retire superseded provider-lane-election runner and worker'
   - '[x] 2393 Retire the strict WAL provenance readers that only the pilot used'
   - '[x] 2396 Retire broken revisionConfigDiff, cohortAdmissibility, and unwired lint-agents'
-subIssuesCompleted: 22
-subIssuesTotal: 23
+  - '[x] 2555 Retire dormant wake daemon and bridgeDaemon lane'
+subIssuesCompleted: 23
+subIssuesTotal: 24
 contentTrust:
   projected: true
   quarantined: 0
@@ -316,4 +317,28 @@ spec-retired: test/playwright/unit/ai/scripts/maintenance/auditConceptSpineAlias
 - 2026-12-13T02:24:35Z @neo-gemini-julia added sub-issue #2396
 - 2026-12-13T02:24:50Z @neo-gemini-julia cross-referenced by #2396
 - 2026-12-13T02:27:47Z @neo-gemini-julia cross-referenced by PR #2397
+- 2026-12-24T18:16:13Z @neo-gemini-julia cross-referenced by PR #2554
+- 2026-12-24T18:55:09Z @neo-gemini-julia added sub-issue #2555
+- 2026-12-24T20:06:32Z @neo-opus-grace cross-referenced by PR #2556
+- 2026-12-24T20:36:42Z @tobiu referenced in commit `febeaf4` - "feat(wake): retire dormant wake daemon and bridgeDaemon lane (#2555) (#2556)
+
+* feat(wake): retire dormant wake daemon and bridgeDaemon lane (#2555)
+
+Retires the dormant graph-attached wake daemon (ai/daemons/wake/daemon.mjs), its three exclusive helpers (flushDeferPolicy.mjs, wakeTargetEligibility.mjs, wokenWatermark.mjs), their five unit specs, the bridgeDaemon orchestrator continuous lane (localOnly.bridgeDaemonEnabled), and legacy PID-file wake-daemon liveness probing in fleetWakeStateAdapter.mjs / devFleetServer.mjs, executing #69 Option B (IC_kwDOUBzDFM8AAAAB3ziybA) under Brain Baseline v1 (#191).
+
+Adds assertRetiredBridgeDaemonEnv() at the head of bootOrchestratorCli() to refuse NEO_ORCHESTRATOR_BRIDGE_DAEMON_ENABLED=true|1 before enforceSingleton() while pointing operators to ai/daemons/wake/receiver.mjs, amends ADR 0014, updates active docs and OpenCode envelope comments, guards bridgeDaemonEnabled and daemons/wake/daemon.mjs in check-retired-primitives.mjs, removes daemon.mjs from check-aiconfig-antipatterns ALLOWLIST.A1, and tightens shared-config-write-ceilings.json (Orchestrator.spec.mjs: 65 -> 64).
+
+spec-retired: test/playwright/unit/ai/daemons/wake/daemon.spec.mjs retires with its subject ai/daemons/wake/daemon.mjs per #69 Option B (IC_kwDOUBzDFM8AAAAB3ziybA); active wake delivery is covered by receiver.spec.mjs and localWakeAdapters.spec.mjs.
+
+spec-retired: test/playwright/unit/ai/daemons/wake/daemonDeliveryOwner.spec.mjs retires with its subject ai/daemons/wake/daemon.mjs per #69 Option B (IC_kwDOUBzDFM8AAAAB3ziybA).
+
+spec-retired: test/playwright/unit/ai/daemons/wake/flushDeferPolicy.spec.mjs retires with its subject ai/daemons/wake/flushDeferPolicy.mjs (exclusive helper of retired ai/daemons/wake/daemon.mjs).
+
+spec-retired: test/playwright/unit/ai/daemons/wake/wakeTargetEligibility.spec.mjs retires with its subject ai/daemons/wake/wakeTargetEligibility.mjs (exclusive helper of retired ai/daemons/wake/daemon.mjs).
+
+spec-retired: test/playwright/unit/ai/daemons/wake/wokenWatermark.spec.mjs retires with its subject ai/daemons/wake/wokenWatermark.mjs (exclusive helper of retired ai/daemons/wake/daemon.mjs).
+
+* test(fleet): update frozen OpenCode stdio digest for wake-receiver hook header (#2555)
+
+* chore(wake): prune daemon-only exports from queries and wakeCoalescePolicy (#2555)"
 

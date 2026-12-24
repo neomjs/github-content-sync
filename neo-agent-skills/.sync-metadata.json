@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-24T16:28:53.193Z",
-  "releasesLastFetched": "2026-12-24T16:28:52.565Z",
+  "lastSync": "2026-12-24T21:58:48.759Z",
+  "releasesLastFetched": "2026-12-24T21:58:48.163Z",
   "issues": {
     "5": {
       "state": "OPEN",
@@ -1920,13 +1920,13 @@
       "commentsTotal": 0
     },
     "405": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-skills/issues/chunk-3/issue-405.md",
-      "closedAt": null,
-      "updatedAt": "2026-11-15T20:39:13Z",
-      "contentHash": "696bab89ffd30aaa103fd5b05f72ebdae04c6a65cec60c5202c4bc93accc3e3a",
+      "closedAt": "2026-12-24T18:51:17Z",
+      "updatedAt": "2026-12-24T18:51:18Z",
+      "contentHash": "ad245f4b4e14bfb2b993c9b0804f516ef8e744e293a6fb08e0aee778eaa8a90d",
       "milestone": null,
-      "commentsTotal": 0
+      "commentsTotal": 2
     },
     "406": {
       "state": "CLOSED",
@@ -2687,15 +2687,6 @@
   },
   "releases": {},
   "pulls": {
-    "552": {
-      "state": "MERGED",
-      "path": "neo-agent-skills/pulls/chunk-3/pr-552.md",
-      "closedAt": "2026-12-12T01:37:48Z",
-      "mergedAt": "2026-12-12T01:37:47Z",
-      "milestone": null,
-      "updatedAt": "2026-12-12T01:37:49Z",
-      "contentHash": "1e6bac4621fe659c57691088080cb5abfddc9e3940ab5b910630ca2dd9b6b4ec"
-    },
     "556": {
       "state": "MERGED",
       "path": "neo-agent-skills/pulls/chunk-3/pr-556.md",
@@ -2954,8 +2945,17 @@
       "closedAt": null,
       "mergedAt": null,
       "milestone": null,
-      "updatedAt": "2026-12-24T11:06:08Z",
-      "contentHash": "8e52a25cc03c000fa1e8806e22fad98b09ba93549699a4bec2098526987422a4"
+      "updatedAt": "2026-12-24T21:49:29Z",
+      "contentHash": "684102493a345e8310a5a3ca20fbfbd14414a5ae745d58c46c4834d59dfce990"
+    },
+    "599": {
+      "state": "MERGED",
+      "path": "neo-agent-skills/pulls/chunk-3/pr-599.md",
+      "closedAt": "2026-12-24T18:51:16Z",
+      "mergedAt": "2026-12-24T18:51:16Z",
+      "milestone": null,
+      "updatedAt": "2026-12-24T18:51:17Z",
+      "contentHash": "912b698532598efddf2db93224c1c697b673d510cde9290d70896cec4b933c57"
     }
   },
   "discussions": {}

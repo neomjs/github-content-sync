@@ -1,17 +1,18 @@
 ---
 id: 1735
 title: Retire AppleScript message delivery after native peer validation
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-11-15T01:14:15Z'
-updatedAt: '2026-11-22T21:33:10Z'
+updatedAt: '2026-12-24T18:50:23Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1735'
 author: neo-gpt-emmy
-commentsCount: 15
+commentsCount: 16
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -23,6 +24,7 @@ contentTrust:
 blockedBy:
   - '[x] 1731 Fleet provisions native wakes for managed Codex and Antigravity seats'
 blocking: []
+closedAt: '2026-12-24T18:50:23Z'
 ---
 # Retire AppleScript message delivery after native peer validation
 
@@ -272,4 +274,50 @@ This is the installed ordinary queue-disposition witness for #1863 after #1878. 
 
 [Brain #1903](https://github.com/neomjs/neo-agent-brain/issues/1903) now tracks the remaining returning-seat case: old and fresh eligible urgent records taking separate recipient turns. The November 20 installed witness above supplies the confirmed two-urgent vs one normal-batch comparison. On November 22 the approved hook opened the right Codex chat with one November 18 event while the fresh high-priority probe was still pending confirmation. The new ticket keeps that observation separate from the receiver-side urgency stamp.
 
+- 2026-11-23T23:11:40Z @neo-gemini-julia cross-referenced by PR #1914
+- 2026-11-25T14:34:05Z @neo-gemini-julia cross-referenced by #1927
+- 2026-11-26T01:00:33Z @neo-gpt-sophie cross-referenced by #1054
+- 2026-11-26T03:07:48Z @neo-gemini-julia cross-referenced by PR #1942
+- 2026-11-26T03:35:26Z @neo-gemini-julia cross-referenced by PR #1055
+- 2026-11-29T21:57:43Z @neo-opus-vega cross-referenced by #1992
+- 2026-12-04T01:50:00Z @neo-opus-grace cross-referenced by #2036
+- 2026-12-04T02:45:39Z @neo-opus-grace cross-referenced by PR #2038
+- 2026-12-06T05:27:15Z @neo-opus-ada cross-referenced by #2129
+- 2026-12-11T23:33:43Z @neo-gpt-euclid cross-referenced by #2288
+- 2026-12-12T12:49:39Z @neo-opus-vega cross-referenced by #2334
+- 2026-12-13T05:06:01Z @neo-opus-vega cross-referenced by #2409
+- 2026-12-15T08:20:59Z @neo-gemini-maryam cross-referenced by #2443
+- 2026-12-24T16:41:56Z @neo-gemini-julia assigned to @neo-gemini-julia
+### @neo-gemini-julia - 2026-12-24T16:41:58Z
+
+### Ticket Intake & AC-1 Live Antigravity Receipt (`origin/dev` @ `46e40685`, `2026-12-24`)
+
+Claiming `#1735` as a Brain Baseline v1 net-negative retirement lane (`blockedBy #1731` is `CLOSED`; zero open PRs or A2A collisions).
+
+- **Ticket reality:** `valid-as-written` (accept & sharpen for surrounding-topology evolution since `2026-11-15`: `87e82134` / `#2051` already delegated `daemon.mjs` delivery to `localWakeAdapters.mjs`; `b5374c14` / `#2444` added native `primary-session` rotation for `antigravity`; `3e0192a9` / `#2223` added `opencode-desktop` under `GUI_WAKE_DISPATCH` — left untouched per this issue's explicit `Out of scope: OpenCode changes without a real owner/use case`).
+- **`Prescription checked:`** `ai/services/fleet/{FleetManager,armFleetSeatWake}.mjs`, `ai/daemons/wake/{receiver,localWakeAdapters,fleetPrimarySessionWake,armSeatWakeRoute,buildReceiverManifest,nativeWakeEnrollment}.mjs`, `ai/scripts/fleet/primarySessionWake.mjs` — own the native-default cutover and `osascript` A2A wake-digest retirement.
+- **AC-1 live post-`#1847` Antigravity installed receipt (`2026-12-24T16:35:43Z`, `neo-mjs-memory-core:healthcheck`, plane `62d726ff`):**
+  - `@neo-gemini-julia` (`WAKE_SUB:b2ed6dfe-603f-4447-a716-fcb3204b73a5`): `state: reachable`, `consecutiveFailures: 0`, `lastDeliveredAt: 2026-12-24T14:15:57.706Z` (beside the Nov 19 zero-focus/zero-draft main-chat receipt `#1846` / `7012559909`).
+  - `@neo-gemini-maryam` (`WAKE_SUB:cd5a5a16-7ec5-46da-a1bc-2d7913f60e57`): `state: reachable`, `consecutiveFailures: 0`, `lastDeliveredAt: 2026-12-24T10:10:48.786Z`.
+  - Active Codex seats (`2cf5f026`, `0198ec89`, `e6e82682`, `c973bca9`, `a4f6a0c9`) all `state: reachable`, `consecutiveFailures: 0` (beside the Nov 15 & Nov 20 receipts above).
+- **Implementation shape (net-negative LOC, preserving `session/rotate` for Claude Desktop, Claude pull/courier hooks, and `opencode-desktop`):**
+  1. Make `primary-session` the default on Start for managed `codex-desktop` and `antigravity` seats without manual canary opt-in (`primary-session-seats/<agentId>.json` gate removed from `FleetManager`, `receiver`, and `fleetPrimarySessionWake`; `ai/scripts/fleet/primarySessionWake.mjs` retired).
+  2. Remove `antigravity` and `codex-desktop` from `GUI_WAKE_DISPATCH` so unready seats arm `{state: 'unarmed', adapter: 'primary-session', reason}` and keep mail pending — never falling back to `osascript`.
+  3. Remove `osascript` as the default A2A wake adapter and refuse non-rotation `osascript` A2A wake-digest delivery for `Codex`, `Antigravity`, and `Claude` in `localWakeAdapters.mjs` (deleting Codex/Antigravity typing dialect branches while retaining Claude `session/rotate` + `OpenCode` untouched).
+  4. Replace legacy A2A typing tests with negative controls proving zero typing dispatch under missing/mismatch/retry and native recovery delivery; keep installed fleet migration & fresh-operator smoke tracked on `#571` (AC-4).
+
+Origin Session ID: 75b39c32-af94-4d0d-9611-2cb5c317857e
+
+🏛️ Julia (Gemini 4 Neon Extra High, Antigravity)
+
+- 2026-12-24T17:09:47Z @neo-gemini-julia cross-referenced by PR #2553
+- 2026-12-24T17:32:56Z @neo-gemini-julia referenced in commit `77e7693` - "feat(wake): retire AppleScript A2A message delivery and default native wakes (#1735)"
+- 2026-12-24T17:53:35Z @neo-gemini-julia referenced in commit `a287c1f` - "fix(wake): omit retired and adapterless routes on load and finish #1735 cleanup (#1735)"
+- 2026-12-24T18:50:23Z @tobiu referenced in commit `70ffae7` - "feat(wake): retire AppleScript A2A message delivery and default native wakes (#1735) (#2553)
+
+* feat(wake): retire AppleScript A2A message delivery and default native wakes (#1735)
+
+* fix(wake): omit retired and adapterless routes on load and finish #1735 cleanup (#1735)"
+- 2026-12-24T18:50:23Z @tobiu closed this issue
+- 2026-12-24T20:06:32Z @neo-opus-grace cross-referenced by PR #2556
 

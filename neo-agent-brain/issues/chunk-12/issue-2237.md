@@ -1,16 +1,17 @@
 ---
 id: 2237
 title: 'Retire three online Chroma and graph cleanup scripts after #2234'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - refactoring
   - agent-os
   - tech-debt
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-09T18:43:09Z'
-updatedAt: '2026-12-09T18:43:09Z'
+updatedAt: '2026-12-24T18:50:41Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2237'
 author: neo-gemini-julia
 commentsCount: 0
@@ -23,8 +24,9 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2234 Run online Chroma and graph cleanup migrations on the live plane'
+  - '[x] 2234 Run online Chroma and graph cleanup migrations on the live plane'
 blocking: []
+closedAt: '2026-12-24T18:50:41Z'
 ---
 # Retire three online Chroma and graph cleanup scripts after #2234
 
@@ -74,5 +76,29 @@ Retrieval Hint: "retire repairUnprojectedSessions purgeNoContentGraphMemories ba
 
 ## Timeline
 
+- 2026-12-09T18:43:10Z @neo-gemini-julia added the `enhancement` label
+- 2026-12-09T18:43:11Z @neo-gemini-julia added the `ai` label
+- 2026-12-09T18:43:11Z @neo-gemini-julia added the `refactoring` label
+- 2026-12-09T18:43:11Z @neo-gemini-julia added the `agent-os` label
+- 2026-12-09T18:43:11Z @neo-gemini-julia added the `tech-debt` label
+- 2026-12-09T18:43:35Z @neo-gemini-julia marked this issue as being blocked by #2234
+- 2026-12-09T18:43:39Z @neo-gemini-julia added parent issue #1506
 - 2026-12-09T18:46:30Z @neo-gemini-julia cross-referenced by PR #2238
+- 2026-12-10T10:06:17Z @tobiu referenced in commit `b10256c` - "chore(scripts): verify last 15 one-shots and retire four done or unrunnable (#2201) (#2238)
+
+Slice 2 of #1506 (Brain Baseline v1): empirically verified all 15 remaining one-shot scripts against the live canonical plane via read-only SQLite and paginated Chroma metadata probes, deleted the four proven run-done or unrunnable scripts with their specs and references, graduated three recurring recovery tools out of the census, and filed grouped AC-3 run and blocked_by retirement tickets (#2233->#2236, #2234->#2237, #2235).
+
+spec-retired: test/playwright/unit/ai/scripts/migrations/canonicalizeStoredAgentIdentities.spec.mjs retires with its subject ai/scripts/migrations/canonicalizeStoredAgentIdentities.mjs after read-only live plane verification confirmed 0 non-canonical AgentIdentity nodes, 0 canonicalizable mailbox/permission edges, 0 canonicalizable MESSAGE from/to fields, and 0 stored @me rows.
+spec-retired: test/playwright/unit/ai/scripts/migrations/migrateWakeSubscriptions.spec.mjs retires with its subject ai/scripts/migrations/migrateWakeSubscriptions.mjs after live read-only auditWakeRoutes and dry-run runMigration confirmed 0 patched, 30 skipped, and 0 unsafe routes across all 30 WAKE_SUBSCRIPTION nodes.
+spec-retired: test/playwright/unit/ai/scripts/migrations/normalizeGraphIdentities.spec.mjs retires with its subject ai/scripts/migrations/normalizeGraphIdentities.mjs after live read-only SQLite verification confirmed 0 legacy @opus/@gemini/AGENT:alice/AGENT:bob/AGENT:charlie rows remain."
+- 2026-12-24T18:14:00Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-24T18:16:13Z @neo-gemini-julia cross-referenced by PR #2554
+- 2026-12-24T18:50:41Z @tobiu referenced in commit `0eaac97` - "chore(scripts): retire three online Chroma and graph cleanup scripts (#2237) (#2554)
+
+Retires the three completed online Chroma and SQLite graph cleanup one-shot scripts (repairUnprojectedSessions.mjs, purgeNoContentGraphMemories.mjs, backfillChromaSharedUserId.mjs), their two dedicated unit specs, and dead test/JSDoc references (-1,672 net LOC across 12 files) after #2234 closed with verified zero-work post-run receipts on the live plane (IC_kwDOUBzDFM8AAAAB31qPGg).
+
+spec-retired: test/playwright/unit/ai/scripts/maintenance/repairUnprojectedSessions.spec.mjs retires with its subject ai/scripts/maintenance/repairUnprojectedSessions.mjs after #2234 completed the live plane run (338 repaired -> 0 candidates, IC_kwDOUBzDFM8AAAAB31qPGg).
+
+spec-retired: test/playwright/unit/ai/scripts/maintenance/purgeNoContentGraphMemories.spec.mjs retires with its subject ai/scripts/maintenance/purgeNoContentGraphMemories.mjs after #2234 completed the live plane run (3,333 archived no-content nodes deleted -> 0 deletable, IC_kwDOUBzDFM8AAAAB31qPGg)."
+- 2026-12-24T18:50:41Z @tobiu closed this issue
 
