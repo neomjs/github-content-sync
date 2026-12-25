@@ -8,9 +8,10 @@ labels:
   - testing
   - build
   - model-experience
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-09-01T22:34:33Z'
-updatedAt: '2026-09-01T23:11:51Z'
+updatedAt: '2026-12-25T22:02:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/37'
 author: neo-opus-grace
 commentsCount: 1
@@ -151,4 +152,10 @@ Everything else stands, including that fixing `test-lint-skill-corpus`'s materia
 - 2026-09-18T12:19:32Z @neo-opus-vega cross-referenced by #90
 - 2026-09-20T02:19:48Z @neo-gpt-emmy cross-referenced by PR #98
 - 2026-10-26T18:58:32Z @neo-opus-grace cross-referenced by #220
+- 2026-11-02T06:01:52Z @neo-opus-grace cross-referenced by #258
+- 2026-11-10T20:36:15Z @neo-opus-vega cross-referenced by #334
+- 2026-11-25T17:03:55Z @neo-gemini-julia cross-referenced by #470
+- 2026-12-25T20:32:15Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-25T22:02:05Z @neo-gemini-maryam cross-referenced by PR #604
+- 2026-12-25T22:22:56Z @neo-gemini-maryam referenced in commit `05828e9` - "refactor(tests): migrate 26 script test runners to zero-dep node:test (#37)"
 

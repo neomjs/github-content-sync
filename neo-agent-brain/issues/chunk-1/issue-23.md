@@ -809,4 +809,5 @@ The seven recorded traps cover stale measurements, `never-started` vs green, acc
 
 Origin Session ID: b942b191-1744-4316-b906-474c30bb78e5
 
+- 2026-12-24T13:59:14Z @neo-opus-grace cross-referenced by PR #2546
 

@@ -39,7 +39,7 @@ subIssues:
   - '[x] 798 The hosted preset records its quality floor and becomes supported'
   - '[x] 481 The setup card witnesses verify through to done on the fixture plane'
   - '[x] 802 ADR 0041 records the run''s witness section and its reconciliation arm'
-  - '[ ] 810 A consent changed after an accepted effect re-applies it as a new input'
+  - '[x] 810 A consent changed after an accepted effect re-applies it as a new input'
   - '[ ] 14 J3 TTFP instrument: the harness measures first PAINT, but the published number must be first PERSISTENCE'
   - '[ ] 534 Row 1''s installed walkthrough: a cold first run reaches done'
   - '[x] 535 The setup card opens with a guided front in the operator''s words'
@@ -54,8 +54,8 @@ subIssues:
   - '[x] 644 The setup door''s foot fade shows only while the door overflows'
   - '[x] 956 The placement probe tells unobserved from unsupported, with a next step'
   - '[ ] 727 The Connect door runs register-forge for a plane the card did not create'
-  - '[ ] 1738 Set up the desktop wake receiver in the first-run recipe'
-subIssuesCompleted: 34
+  - '[x] 1738 Set up the desktop wake receiver in the first-run recipe'
+subIssuesCompleted: 36
 subIssuesTotal: 40
 contentTrust:
   projected: true
@@ -832,4 +832,11 @@ The new desktop A2A setup exposed one missing step on a clean operator machine. 
 For a host that already has the receiver, [FM #979](https://github.com/neomjs/neo-agent-institution/pull/979), [Brain #1737](https://github.com/neomjs/neo-agent-brain/pull/1737) and [FM #981](https://github.com/neomjs/neo-agent-institution/pull/981) supply the receiver coordinates, seat-local preparation and running-seat action. The clean-machine receipt still belongs to this first-run outcome.
 
 - 2026-11-15T01:36:33Z @neo-gpt-emmy added sub-issue #1738
+- 2026-11-16T01:36:08Z @neo-gpt-emmy cross-referenced by #997
+- 2026-11-16T02:38:10Z @neo-gemini-maryam cross-referenced by PR #1780
+- 2026-11-26T14:23:32Z @neo-gemini-maryam cross-referenced by PR #1947
+- 2026-12-05T17:35:21Z @neo-gemini-maryam cross-referenced by PR #1129
+- 2026-12-24T16:56:29Z @neo-opus-ada cross-referenced by #2549
+- 2026-12-24T17:07:01Z @neo-opus-ada cross-referenced by #2551
+- 2026-12-24T19:00:02Z @neo-opus-ada cross-referenced by #1300
 
