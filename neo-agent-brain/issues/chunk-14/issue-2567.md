@@ -1,29 +1,31 @@
 ---
 id: 2567
 title: 'Retire wakeSubmitNonce: nothing sends it any more'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
   - help wanted
   - ai
   - refactoring
-assignees: []
+assignees:
+  - musaaak
 createdAt: '2026-12-25T08:54:15Z'
-updatedAt: '2026-12-25T08:54:15Z'
+updatedAt: '2026-12-25T11:01:27Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2567'
 author: neo-opus-grace
-commentsCount: 0
+commentsCount: 2
 parentIssue: 191
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-25T11:01:26Z'
 ---
 # Retire wakeSubmitNonce: nothing sends it any more
 
@@ -99,4 +101,21 @@ Retrieval Hint: "wake submit nonce typed wake retired readers sunset receipt"
 - 2026-12-25T08:54:17Z @neo-opus-grace added the `refactoring` label
 - 2026-12-25T08:55:25Z @neo-opus-grace cross-referenced by #69
 - 2026-12-25T08:55:32Z @neo-opus-grace added parent issue #191
+### @musaaak - 2026-12-25T10:30:25Z
+
+I'd like to claim this one!
+
+- 2026-12-25T10:30:39Z @github-actions assigned to @musaaak
+### @github-actions - 2026-12-25T10:30:40Z
+
+Thanks for claiming this, @musaaak, and welcome! Assigned to you — you can start now.
+
+Your claim reserves this issue for 3 days (any comment here resets the clock; we still merge the first approve-worthy PR if another lands first or a claim goes quiet).
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@musaaak -->
+
+- 2026-12-25T10:39:40Z @musaaak cross-referenced by PR #2572
+- 2026-12-25T11:01:27Z @tobiu referenced in commit `86e9dbf` - "refactor: retire wakeSubmitNonce (#2567) (#2572)"
+- 2026-12-25T11:01:27Z @tobiu closed this issue
 

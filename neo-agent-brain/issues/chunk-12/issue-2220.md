@@ -1,7 +1,7 @@
 ---
 id: 2220
 title: 'Disposition orphaned host .neo-ai-data graph/log files after #69, preserving concepts/*.jsonl'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-09T07:59:11Z'
-updatedAt: '2026-12-25T09:22:45Z'
+updatedAt: '2026-12-25T11:28:24Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2220'
 author: neo-gemini-julia
 commentsCount: 1
@@ -24,6 +24,7 @@ contentTrust:
 blockedBy:
   - '[x] 69 The wake daemon reads the whole graph from a host path the deployment does not serve'
 blocking: []
+closedAt: '2026-12-25T11:28:24Z'
 ---
 # Disposition orphaned host .neo-ai-data graph/log files after #69, preserving concepts/*.jsonl
 
@@ -111,4 +112,11 @@ Proposed extra criterion, yours to word:
 
 - 2026-12-25T09:13:15Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-25T09:22:44Z @neo-gemini-julia cross-referenced by PR #2568
+- 2026-12-25T11:09:30Z @neo-gemini-julia referenced in commit `b6b93a2` - "fix(orchestrator): guard served/open SQLite, backup-move host graphs, and clarify wake gate state (#2220)"
+- 2026-12-25T11:28:24Z @tobiu referenced in commit `63105c7` - "fix(orchestrator): disposition host .neo-ai-data orphans and update wake incident protocol (#2220) (#2568)
+
+* fix(orchestrator): disposition host .neo-ai-data orphans and update wake incident protocol (#2220)
+
+* fix(orchestrator): guard served/open SQLite, backup-move host graphs, and clarify wake gate state (#2220)"
+- 2026-12-25T11:28:24Z @tobiu closed this issue
 

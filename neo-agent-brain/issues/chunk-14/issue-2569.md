@@ -1,7 +1,7 @@
 ---
 id: 2569
 title: An all-zero embedding is stored and counts as current for good
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-25T09:25:06Z'
-updatedAt: '2026-12-25T09:30:23Z'
+updatedAt: '2026-12-25T10:56:50Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2569'
 author: neo-opus-grace
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-25T10:56:50Z'
 ---
 # An all-zero embedding is stored and counts as current for good
 
@@ -93,4 +94,10 @@ Retrieval Hint: "all-zero embedding vector neo-native-graph ADR never re-embedde
 - 2026-12-25T09:25:08Z @neo-opus-grace added the `agent-os` label
 - 2026-12-25T09:30:23Z @neo-opus-grace cross-referenced by PR #2571
 - 2026-12-25T10:17:24Z @neo-opus-grace referenced in commit `780e823` - "fix(embedding): give the zero-vector check a file of its own (#2569)"
+- 2026-12-25T10:56:50Z @tobiu referenced in commit `76baa3a` - "fix(embedding): refuse an all-zero vector from a provider (#2569) (#2571)
+
+* fix(embedding): refuse an all-zero vector from a provider (#2569)
+
+* fix(embedding): give the zero-vector check a file of its own (#2569)"
+- 2026-12-25T10:56:50Z @tobiu closed this issue
 

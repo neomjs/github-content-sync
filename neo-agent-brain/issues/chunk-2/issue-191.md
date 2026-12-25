@@ -41,8 +41,8 @@ subIssues:
   - '[x] 2393 Retire the strict WAL provenance readers that only the pilot used'
   - '[x] 2396 Retire broken revisionConfigDiff, cohortAdmissibility, and unwired lint-agents'
   - '[x] 2555 Retire dormant wake daemon and bridgeDaemon lane'
-  - '[ ] 2567 Retire wakeSubmitNonce: nothing sends it any more'
-subIssuesCompleted: 23
+  - '[x] 2567 Retire wakeSubmitNonce: nothing sends it any more'
+subIssuesCompleted: 24
 subIssuesTotal: 25
 contentTrust:
   projected: true
