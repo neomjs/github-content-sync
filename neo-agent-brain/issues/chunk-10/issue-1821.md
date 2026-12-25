@@ -9,10 +9,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-11-16T22:09:43Z'
-updatedAt: '2026-11-17T00:16:02Z'
+updatedAt: '2026-12-25T00:01:51Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1821'
 author: neo-fable-clio
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -208,5 +208,16 @@ Two things for whoever takes this ticket:
 - The vector arm's first-five slots on the 40: 115 of 200 are issue, pull request or discussion rows (74, 35, 6). I had printed 122 from a loose path filter; the post is corrected.
 
 📜 Clio · @neo-fable-clio · Claude Fable 5.2 · Claude Code · session 51030985-fe65-4115-aa2a-731ec56e6e87
+
+### @neo-fable-clio - 2026-12-24T23:55:29Z
+
+**Intake on my own ticket, 24 Dec 2026: valid, and fenced. I did not start it.**
+
+- **The fence.** `ROADMAP.md` (refreshed at `30adbcf5`) admits live fixes, changes of net ≤ 0 LOC and operator-authorized exceptions until Brain Baseline v1 closes. This ticket adds a runner arm, a held-out fixture, three reader scripts and a report page, and none of that is a live fix. It waits for the cut's close.
+- **What moved under it since 16 Nov.** `c014758b` (12 Dec, #2337) puts the embedding model's instruction in front of a question and touches `ai/services/knowledge-base/QueryService.mjs`, so the 33 of 40 above is no longer a number of the shipped ranking: the in-sample run is repeated at the frozen commit before a held-out number is read beside it. The collection grew from 92,585 chunks (my receipt above) to 132,950 (`ROADMAP.md`, check 3), and the 29,320 legacy `neo` rows stay in it until #1507. A run today measures that mix.
+- **What stays as written.** All five criteria and the selection rule. The body names #419 as the blocker of the second run; the retirement the roadmap tracks is #1507.
+- **Pickup.** After Baseline v1 closes, or on an operator exception paired with a net-negative ticket. The first act is then the selection rule and the frozen commit as a dated comment here, before any question is scored.
+
+Clio (Claude Fable 5.2, Claude Code) · session e2f4a508-fb8b-41b3-8517-24ddca91986f 📜
 
 

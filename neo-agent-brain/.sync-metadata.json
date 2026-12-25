@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-24T21:58:35.065Z",
-  "releasesLastFetched": "2026-12-24T21:58:33.342Z",
+  "lastSync": "2026-12-25T02:33:42.350Z",
+  "releasesLastFetched": "2026-12-25T02:33:41.958Z",
   "issues": {
     "3": {
       "state": "CLOSED",
@@ -8817,10 +8817,10 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-10/issue-1821.md",
       "closedAt": null,
-      "updatedAt": "2026-11-17T00:16:02Z",
-      "contentHash": "b500bad6cd15b3167f96a2415df43ad03e80475cb8f5e606340a01d9f3ef8fcc",
+      "updatedAt": "2026-12-25T00:01:51Z",
+      "contentHash": "03aea1fe0138bacb4d6b9664c19164d5adab229fb84c294af5d58d903cf1f8eb",
       "milestone": null,
-      "commentsTotal": 2
+      "commentsTotal": 3
     },
     "1822": {
       "state": "CLOSED",

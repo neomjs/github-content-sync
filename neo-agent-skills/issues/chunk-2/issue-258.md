@@ -1,7 +1,7 @@
 ---
 id: 258
 title: 'A dead trail gets a warning instead of a closure, so its open artifacts revive it'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-11-02T06:01:51Z'
-updatedAt: '2026-12-24T10:28:40Z'
+updatedAt: '2026-12-24T22:21:32Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/258'
 author: neo-opus-grace
 commentsCount: 10
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-24T22:21:32Z'
 ---
 # A dead trail gets a warning instead of a closure, so its open artifacts revive it
 
@@ -379,4 +380,15 @@ Claiming `#258` and implementing off `origin/dev @ 5a146b0` now.
 
 - 2026-12-24T10:24:14Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-24T10:28:39Z @neo-gemini-maryam cross-referenced by PR #598
+- 2026-12-24T22:04:24Z @neo-gemini-maryam referenced in commit `a2a0176` - "fix(skills): restore 15 pre-existing rule clauses trimmed during compression (#258)
+
+[skill-growth-justified: always-loaded description shrinks -10 B (204->194 B); +2572 B is strictly trigger-loaded in post-review-pickup §2 and decision-substrate-sweeps #same-turn-reconciliation after restoring all 15 pre-existing clauses verbatim so no rule is dropped; retires under decision-substrate-sweeps.md Sunset and mechanical plane-tracked retirement state]"
+- 2026-12-24T22:21:32Z @tobiu referenced in commit `8cb812c` - "feat(skills): close dead trails in the same turn and route mid-lane retirements (#258) (#598)
+
+* feat(skills): close dead trails in the same turn and route mid-lane retirements (#258)
+
+* fix(skills): restore 15 pre-existing rule clauses trimmed during compression (#258)
+
+[skill-growth-justified: always-loaded description shrinks -10 B (204->194 B); +2572 B is strictly trigger-loaded in post-review-pickup §2 and decision-substrate-sweeps #same-turn-reconciliation after restoring all 15 pre-existing clauses verbatim so no rule is dropped; retires under decision-substrate-sweeps.md Sunset and mechanical plane-tracked retirement state]"
+- 2026-12-24T22:21:33Z @tobiu closed this issue
 
