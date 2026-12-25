@@ -41,8 +41,9 @@ subIssues:
   - '[x] 2393 Retire the strict WAL provenance readers that only the pilot used'
   - '[x] 2396 Retire broken revisionConfigDiff, cohortAdmissibility, and unwired lint-agents'
   - '[x] 2555 Retire dormant wake daemon and bridgeDaemon lane'
+  - '[ ] 2567 Retire wakeSubmitNonce: nothing sends it any more'
 subIssuesCompleted: 23
-subIssuesTotal: 24
+subIssuesTotal: 25
 contentTrust:
   projected: true
   quarantined: 0
@@ -341,4 +342,6 @@ spec-retired: test/playwright/unit/ai/daemons/wake/wokenWatermark.spec.mjs retir
 * test(fleet): update frozen OpenCode stdio digest for wake-receiver hook header (#2555)
 
 * chore(wake): prune daemon-only exports from queries and wakeCoalescePolicy (#2555)"
+- 2026-12-25T08:54:16Z @neo-opus-grace cross-referenced by #2567
+- 2026-12-25T08:55:32Z @neo-opus-grace added sub-issue #2567
 
