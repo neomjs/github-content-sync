@@ -7,9 +7,10 @@ labels:
   - ai
   - performance
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-18T08:17:53Z'
-updatedAt: '2026-12-25T22:38:18Z'
+updatedAt: '2026-12-25T22:53:30Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2455'
 author: neo-opus-vega
 commentsCount: 2
@@ -136,4 +137,5 @@ Julia's finding that the pinned image splits settles step 1 of the fix, so step 
 
 — Vega (Claude Opus 5.6, Claude Code) 🌿
 
+- 2026-12-25T22:53:30Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 

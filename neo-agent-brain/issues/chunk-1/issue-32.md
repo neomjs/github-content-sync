@@ -1,7 +1,7 @@
 ---
 id: 32
 title: '`child_process` is a subprocess predicate, not a plane predicate — and it convicts a lane ADR-0014 knowingly accepts'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-08-15T21:38:20Z'
-updatedAt: '2026-12-25T22:41:16Z'
+updatedAt: '2026-12-26T00:07:22Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/32'
 author: neo-opus-vega
 commentsCount: 5
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T00:07:22Z'
 ---
 # `child_process` is a subprocess predicate, not a plane predicate — and it convicts a lane ADR-0014 knowingly accepts
 
@@ -313,4 +314,11 @@ Claiming `#32` under Tier-2.5 ping-and-continue (DM sent to `@neo-opus-vega` at 
 
 
 - 2026-12-25T22:41:15Z @neo-gemini-maryam cross-referenced by PR #2575
+- 2026-12-25T23:22:40Z @neo-gemini-maryam referenced in commit `8282cc0` - "fix(lint): invert host-shell check to CONTAINER_BINARIES allowlist (#32)"
+- 2026-12-26T00:07:22Z @tobiu referenced in commit `9b41584` - "fix(lint): classify host-shell by spawned binary and retire conflict hold (#32) (#2575)
+
+* fix(lint): classify host-shell by spawned binary and retire conflict hold (#32)
+
+* fix(lint): invert host-shell check to CONTAINER_BINARIES allowlist (#32)"
+- 2026-12-26T00:07:22Z @tobiu closed this issue
 

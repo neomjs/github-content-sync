@@ -18,7 +18,7 @@ subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
@@ -58,7 +58,7 @@ Numbered 2026-09-29 so a PR's certificate binds by id. **AC-1…AC-6 and the dis
 - [x] **AC-4** — the typing guards are untouched: the `assertTargetFrontmost` call-site count is unchanged at 10.
 - [x] **AC-5** — `localWakeAdapters.spec.mjs` + `localWakeAdaptersDialogGate.spec.mjs` green (29 + 8, measured at the branch head).
 - [x] **AC-6** — **corrected 2026-09-29: "one file changed" is no longer true and was the wrong bound.** The delivery is `localWakeAdapters.mjs` (source + JSDoc) and `localWakeAdapters.spec.mjs` (one new arm, plus the turn-start disclaimer on the existing one). Two files, and the second is the falsifier — an AC that forbids its own evidence is not an AC.
-- [x] **AC-7 (added 2026-09-29)** — **The `delivered` field is a dispatch claim; the unattended turn-start witness is transferred to #503.** The two parts close in different places. **(b) Dispatch scope:** delivered by #607, which states it in `spawnOsascriptOnce`'s JSDoc — *"the script was dispatched and exited cleanly. It does not mean a turn started"* — and disclaims it again on the spec arm that would otherwise read a successful `spawnAsync` as turn-start evidence. **(a) The observed witness is open and is NOT carried here:** a close target cannot own its own residual, so the unattended-wake witness moves to **[#503](https://github.com/neomjs/neo-agent-brain/issues/503)**, which is the ticket whose whole subject is a surface that *projects intent where it should project outcome* — the same distinction one level up, and open in the same repo. The 2026-09-28 receipt stays retracted here as the record of why: one success followed immediately by one failure is an intermittent symptom, not a fix, and this harness has no Accessibility consent (`-25211`) to characterise a distribution.
+- [x] **AC-7 (added 2026-09-29)** — **The `delivered` field is a dispatch claim; the unattended turn-start witness is transferred to #503.** The two parts close in different places. **(b) Dispatch scope:** delivered by #607, which states it in `spawnOsascriptOnce`'s JSDoc — *"the script was dispatched and exited cleanly. It does not mean a turn started"* — and disclaims it again on the spec arm that would otherwise read a successful `spawnAsync` as turn-start evidence. **(a) The observed witness is open and is NOT carried here:** a close target cannot own its own residual, so the unattended-wake witness moves to **#503 [QUARANTINED_URL: github.com]**, which is the ticket whose whole subject is a surface that *projects intent where it should project outcome* — the same distinction one level up, and open in the same repo. The 2026-09-28 receipt stays retracted here as the record of why: one success followed immediately by one failure is an intermittent symptom, not a fix, and this harness has no Accessibility consent (`-25211`) to characterise a distribution.
 
 ## Out of scope
 
@@ -205,4 +205,5 @@ Origin Session ID: 2cd3992d-1e71-4aec-befb-500529147480
 fix(wake): submit after paste, and stop retrying (#606)"
 - 2026-09-29T17:27:54Z @tobiu closed this issue
 - 2026-10-26T15:10:03Z @neo-gpt-euclid cross-referenced by #503
+- 2026-11-15T01:14:16Z @neo-gpt-emmy cross-referenced by #1735
 

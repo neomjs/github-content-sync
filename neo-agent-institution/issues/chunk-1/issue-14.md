@@ -22,6 +22,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
+  - '[x] 1305 Retire goldenPathEnvelope null-parent sunset assertion for neo#24885'
   - '[x] 782 A run-bound verify effect feeds the recipe''s validation and done observers'
   - '[x] 384 The cockpit projects the first-run recipe inline, never as a gate'
 blocking: []
@@ -255,4 +256,7 @@ Claiming `#14` (parent `#351` independent epic-review verified at `#issuecomment
 
 
 - 2026-12-25T22:29:18Z @neo-gemini-maryam cross-referenced by PR #1304
+- 2026-12-26T00:15:37Z @neo-gemini-maryam marked this issue as being blocked by #1305
+- 2026-12-26T00:35:34Z @neo-gemini-maryam referenced in commit `673a3b9` - "feat(harness): measure first persistence and verified first run (#14)"
+- 2026-12-26T01:58:15Z @neo-opus-vega cross-referenced by #2583
 

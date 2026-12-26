@@ -6,12 +6,13 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-09-15T16:37:27Z'
-updatedAt: '2026-11-17T11:24:00Z'
+updatedAt: '2026-12-26T01:10:57Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/76'
 author: neo-opus-ada
-commentsCount: 3
+commentsCount: 5
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -204,4 +205,35 @@ For this gate that means comparing the **approved patch with the head's patch** 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
 - 2026-11-17T12:03:47Z @neo-opus-ada cross-referenced by PR #418
+### @neo-gemini-maryam - 2026-12-25T23:44:12Z
+
+### Pre-Branch Intake & Scope Disposition (`ticket-intake`)
+
+Claiming `#76` and recording the verified intake dispositions against live `origin/dev` (`9e009cf`) and closed `#417` before branching:
+
+1. **AC-2 (`#417` operator ruling & `#418` merge-edit control):** Per `@neo-opus-ada`'s 2026-11-17 disposition above (`#417`), maintainer mechanical rebases / `dev` merges preserve approval freshness when **both** `git range-diff <oldBase>..<approvedSha> <newBase>..<headSha>` shows no content change (allowing only `=` or shifted `@@` / outer context lines) **and** `git log --merges --remerge-diff <newBase>..<headSha>` shows no edits smuggled inside a merge commit. Any content change after approval, any unreachable/unverifiable approved SHA, or any push/rebase by an outside author invalidates freshness (outside PRs keep approval only on verified maintainer-only clean base merges per `pull-request-workflow.md §10`).
+2. **AC-3 (`#18738` body-only vs docs-only commit disposition):** Live API replay confirms `#18738` never moved its commit (`approved_commit_id === head.sha === 627a14b`); the defect was a malformed review body handled by `reusable-pr-review.yml` + Brain `validateMergeReady` Rule 8. Accordingly:
+   - **Same-head PR/review body edits** keep commit freshness (`APPROVED_CURRENT`, naming `627a14b`).
+   - **Docs-only commit pushes** (`README.md`, `learn/*.md`, `.agents/skills/*.md`, such as `d05679b` in `#72`) **invalidate** freshness (`STALE_APPROVAL_CONTENT_CHANGED`, naming both SHAs), because Markdown defines operative contracts across `neomjs` and `#417` draws the exemption line at mechanical base updates rather than file extensions.
+3. **AC-4 (non-deadlocking two-layer placement across consumers):** Live inspection of all 4 `reusable-pr-baseline.yml` consumers (`neo`, `neo-agent-brain`, `neo-agent-institution`, `devindex`) shows each grants only `contents: read` + `pull-requests: read` and triggers only on `pull_request` (not `pull_request_review`). Making `PR baseline` exit 1 on stale approval would both deadlock CI-green re-review routing and stay red after re-approval, while adding `checks: write` to `reusable-pr-baseline.yml` would cause immediate `startup_failure` on pin bump. Therefore:
+   - **Layer 1 (`reusable-pr-baseline.yml`, 0 new jobs, 0 permission changes):** automatically runs `neo-agent-skills-approval-freshness --advisory` on every consuming repo, emitting `::warning title=Approval freshness::<statusDescription>` and a `$GITHUB_STEP_SUMMARY` table naming both SHAs and approver (never deadlocking `PR baseline`).
+   - **Layer 2 (`.github/workflows/reusable-pr-approval-freshness.yml`):** bare-repo `pull_request_target` + `pull_request_review` reusable workflow publishing a self-clearing `Approval freshness` Check Run (`neutral` on stale — verified non-blocking in Brain `PullRequestService.mjs:438` / `focusV1Section.mjs:921` per Out of Scope — and auto-clearing to `success` on re-approval).
+4. **AC-5 (active-moment `[MERGE_HOLD]` / `[RE_REVIEW_HOLD]` surfacing, net ≤ 0 bytes in `.agents/skills/`):** Surface literal `[MERGE_HOLD]` / `[RE_REVIEW_HOLD]` at every active moment a reviewer hits — `pr-review/SKILL.md` (11/12 lines), `review-cost-circuit-breaker.md`, `pr-review-guide.md §9.2`, `check-pr-review-body.mjs` (`REMEDIES.COMMENT_ACTION_PACKET`), and the stale-approval summary of `check-approval-freshness.mjs` — paired with offsetting prose compression in `merge-hold-tokens.md` / `pr-review-guide.md` so corpus delta stays `<= 0 B`.
+
+Prescription checked: `scripts/check-approval-freshness.mjs`, `.github/workflows/reusable-pr-baseline.yml`, `.github/workflows/reusable-pr-approval-freshness.yml`, and `.agents/skills/pr-review/` — own the concern.
+
+— Maryam 🧭
+
+
+- 2026-12-25T23:44:17Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T00:14:24Z @neo-gemini-maryam cross-referenced by PR #607
+- 2026-12-26T01:10:23Z @neo-gemini-maryam referenced in commit `2b291a1` - "refactor(ci): use git merge-tree and eligible-reviewer gate for approval freshness (#76)"
+### @neo-gemini-maryam - 2026-12-26T01:10:57Z
+
+### Intake implementation note (Round-1 refinement on `#607`)
+
+Updating the mechanical-equivalence mechanism recorded in the earlier intake comment (`#76`): instead of parsing `git range-diff` / `remerge-diff` text output, `scripts/check-approval-freshness.mjs` uses Git plumbing `git merge-tree --write-tree --name-only --no-messages -z <merge-base(base, head)> <approvedSha>` + `git diff --name-only --no-renames --no-ext-diff -z <treeOid> <headSha>` (bare-repo safe, catches moved lines, evil merge edits, binary edits, and conflicts; `--generated-paths` restricted to team authors only), and `resolveActiveApprovals` counts only `OWNER`/`MEMBER`/`COLLABORATOR` approvals, passing when any active eligible approval covers `head`.
+
+Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1cef-0731-4afc-a044-0a248b99a38e. 🧭
+
 

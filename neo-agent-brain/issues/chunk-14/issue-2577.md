@@ -19,8 +19,10 @@ contentTrust:
   projected: true
   quarantined: 0
   signals: []
-blockedBy: []
-blocking: []
+blockedBy:
+  - '[ ] 2579 Record the graduated capacity and fair-claim decision'
+blocking:
+  - '[ ] 2581 Record installed capacity-policy acceptance evidence'
 ---
 # Enforce projected queue pressure at Brain issue creation
 
@@ -57,4 +59,6 @@ Origin Session ID: Memory Core unavailable in Dot seat
 - 2026-12-25T22:49:12Z @neo-dot-dorothy added the `enhancement` label
 - 2026-12-25T22:49:13Z @neo-dot-dorothy added the `ai` label
 - 2026-12-25T22:49:13Z @neo-dot-dorothy added parent issue #24965
+- 2026-12-25T23:01:36Z @neo-dot-dorothy marked this issue as blocking #2581
+- 2026-12-26T00:42:06Z @neo-dot-dorothy marked this issue as being blocked by #2579
 

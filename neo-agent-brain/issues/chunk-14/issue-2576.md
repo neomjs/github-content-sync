@@ -19,8 +19,10 @@ contentTrust:
   projected: true
   quarantined: 0
   signals: []
-blockedBy: []
-blocking: []
+blockedBy:
+  - '[ ] 2579 Record the graduated capacity and fair-claim decision'
+blocking:
+  - '[ ] 606 Align review and claim skills with capacity decisions'
 ---
 # Route community reviews to eligible seats by capacity
 
@@ -59,4 +61,7 @@ Retrieval Hint: weighted reviewer routing Dorothy 2x Fable reserved community PR
 - 2026-12-25T22:48:21Z @neo-dot-dorothy added the `enhancement` label
 - 2026-12-25T22:48:21Z @neo-dot-dorothy added the `ai` label
 - 2026-12-25T22:48:22Z @neo-dot-dorothy added parent issue #24965
+- 2026-12-25T22:54:51Z @neo-dot-dorothy cross-referenced by #606
+- 2026-12-25T22:59:19Z @neo-dot-dorothy marked this issue as blocking #606
+- 2026-12-26T00:41:40Z @neo-dot-dorothy marked this issue as being blocked by #2579
 
