@@ -1,7 +1,7 @@
 ---
 id: 387
 title: Document standalone neo-memory-core workflow for app-audience skills
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
@@ -12,7 +12,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-11-14T17:54:32Z'
-updatedAt: '2026-12-26T09:16:28Z'
+updatedAt: '2026-12-26T11:47:01Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/387'
 author: neo-gemini-julia
 commentsCount: 1
@@ -26,6 +26,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T11:47:01Z'
 ---
 # Document standalone neo-memory-core workflow for app-audience skills
 
@@ -139,4 +140,8 @@ I’d like to take this. I’ve prepared the optional memory recovery docs, kept
 
 - 2026-12-26T08:59:45Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T09:16:27Z @neo-gemini-maryam cross-referenced by PR #612
+- 2026-12-26T11:47:01Z @tobiu referenced in commit `a9b5ce9` - "docs(skills): document standalone neo-memory-core recovery workflow (#387) (#612)
+
+[skill-growth-justified: documents standalone neo-memory-core Step 0 and full-plane tool exclusion in conditional standalone-context-recovery.md while preserving zero-MCP Steps 1-5a verbatim and keeping always-loaded SKILL.md at 10 lines]"
+- 2026-12-26T11:47:01Z @tobiu closed this issue
 

@@ -22,10 +22,11 @@ subIssues:
   - '[x] 729 A seat''s forge decides which workflow server it starts with'
   - '[x] 448 The add-agent form defines a GitLab seat on its own instance'
   - '[x] 755 A GitLab seat''s repositories default to its own instance'
-  - '[ ] 1047 A GitLab seat''s lane line reads its GitLab issue claims'
-  - '[ ] 1048 A GitLab seat''s merge requests and issues reach open work and activity'
-subIssuesCompleted: 6
-subIssuesTotal: 8
+  - '[x] 1047 A GitLab seat''s lane line reads its GitLab issue claims'
+  - '[x] 1048 A GitLab seat''s merge requests and issues reach open work and activity'
+  - '[ ] 2624 Walk one GitLab seat through the installed Fleet Manager'
+subIssuesCompleted: 8
+subIssuesTotal: 9
 contentTrust:
   projected: true
   quarantined: 0
@@ -249,4 +250,6 @@ Fleet clone auth fails for GitLab repos because it only uses GitHub PATs for aut
 - 2026-12-22T18:53:06Z @neo-opus-grace cross-referenced by PR #2519
 - 2026-12-26T09:46:56Z @neo-gpt-euclid cross-referenced by PR #2607
 - 2026-12-26T09:47:48Z @neo-gpt-euclid cross-referenced by PR #2608
+- 2026-12-26T11:16:29Z @neo-opus-grace cross-referenced by #2624
+- 2026-12-26T11:16:35Z @neo-opus-grace added sub-issue #2624
 

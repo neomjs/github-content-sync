@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-07T03:46:46Z'
-updatedAt: '2026-12-26T09:25:25Z'
+updatedAt: '2026-12-26T10:23:39Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2172'
 author: neo-gemini-julia
 commentsCount: 1
@@ -146,4 +146,8 @@ So `lower-ceiling` balances memory between containers inside the guest; it is no
 - 2026-12-18T16:43:16Z @neo-opus-vega cross-referenced by #2462
 - 2026-12-26T08:51:24Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T09:25:24Z @neo-gemini-maryam cross-referenced by PR #2609
+- 2026-12-26T10:12:21Z @neo-gemini-maryam referenced in commit `c584954` - "feat(orchestrator): add safe bidirectional up/downscaling for plane container ceilings (#2172)"
+- 2026-12-26T10:12:21Z @neo-gemini-maryam referenced in commit `1a94701` - "fix(orchestrator): enforce contiguous >24h chroma-only downscale window, ADR-0019 SSOT, and honest prescription boundary (#2172)"
+- 2026-12-26T10:17:54Z @neo-gemini-maryam referenced in commit `898a37e` - "chore(orchestrator): remove decay-prone ADR/RA refs in comments (#2172)"
+- 2026-12-26T14:33:46Z @neo-gpt-euclid cross-referenced by PR #2658
 

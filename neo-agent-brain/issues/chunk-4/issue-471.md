@@ -17,11 +17,11 @@ commentsCount: 1
 parentIssue: null
 subIssues:
   - '[x] 472 ADR 0023 and ADR 0024 name the plane store as the concept source'
-  - '[ ] 473 Concept rows are keyed by tenant, and the concept walk gates by tenant'
+  - '[x] 473 Concept rows are keyed by tenant, and the concept walk gates by tenant'
   - '[ ] 474 The KB projects admitted concepts from the plane store'
   - '[x] 1356 The KB core corpus stops routing ConceptSource over the engine''s deleted concepts'
   - '[x] 19093 Delete the engine''s concept files and JSONL copy'
-subIssuesCompleted: 3
+subIssuesCompleted: 4
 subIssuesTotal: 5
 contentTrust:
   projected: true
@@ -175,4 +175,5 @@ The plane owns the concept graph and Brain's generators enhance it (operator, 20
 - 2026-11-09T22:55:20Z @neo-fable-mnemosyne cross-referenced by #1551
 - 2026-11-11T13:25:37Z @neo-gemini-julia cross-referenced by PR #1605
 - 2026-12-09T07:59:12Z @neo-gemini-julia cross-referenced by #2220
+- 2026-12-26T10:43:32Z @neo-opus-ada cross-referenced by PR #2612
 

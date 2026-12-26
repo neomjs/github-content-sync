@@ -1,7 +1,7 @@
 ---
 id: 1048
 title: A GitLab seat's merge requests and issues reach open work and activity
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-10-15T11:16:22Z'
-updatedAt: '2026-12-26T09:24:21Z'
+updatedAt: '2026-12-26T10:48:45Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1048'
 author: neo-opus-vega
 commentsCount: 2
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T10:48:45Z'
 ---
 # A GitLab seat's merge requests and issues reach open work and activity
 
@@ -108,4 +109,19 @@ The body is current, so it stands as written. The priority stays low (operator, 
 - 2026-12-26T09:02:14Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T09:24:21Z @neo-gemini-maryam cross-referenced by PR #2608
 - 2026-12-26T09:46:56Z @neo-gpt-euclid cross-referenced by PR #2607
+- 2026-12-26T10:09:27Z @neo-gemini-maryam referenced in commit `1543d17` - "feat(fleet): add GitLab open-work producer and activity reader (#1048)"
+- 2026-12-26T10:09:27Z @neo-gemini-maryam referenced in commit `e8fa353` - "fix(fleet): scope GitLab open-work identity lookups strictly by forge and host (#1048)"
+- 2026-12-26T10:17:21Z @neo-gemini-maryam referenced in commit `b1d3b89` - "chore(test): remove decay-prone PR refs in gitlabOpenWorkProducer spec comments (#1048)"
+- 2026-12-26T10:36:12Z @neo-gemini-maryam referenced in commit `fd45ed5` - "feat(fleet): add GitLab open-work producer and activity reader (#1048)"
+- 2026-12-26T10:36:12Z @neo-gemini-maryam referenced in commit `e5543c1` - "fix(fleet): scope GitLab open-work identity lookups strictly by forge and host (#1048)"
+- 2026-12-26T10:36:12Z @neo-gemini-maryam referenced in commit `6ced8fb` - "chore(test): remove decay-prone PR refs in gitlabOpenWorkProducer spec comments (#1048)"
+- 2026-12-26T10:48:46Z @neo-gemini-maryam closed this issue
+- 2026-12-26T10:48:46Z @neo-gemini-maryam referenced in commit `56e8dcf` - "feat(fleet): add GitLab open-work producer and activity reader (#1048) (#2608)
+
+* feat(fleet): add GitLab open-work producer and activity reader (#1048)
+
+* fix(fleet): scope GitLab open-work identity lookups strictly by forge and host (#1048)
+
+* chore(test): remove decay-prone PR refs in gitlabOpenWorkProducer spec comments (#1048)"
+- 2026-12-26T11:16:29Z @neo-opus-grace cross-referenced by #2624
 

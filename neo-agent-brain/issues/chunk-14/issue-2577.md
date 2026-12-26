@@ -1,14 +1,14 @@
 ---
 id: 2577
 title: Enforce projected queue pressure at Brain issue creation
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-25T22:49:11Z'
-updatedAt: '2026-12-26T04:45:11Z'
+updatedAt: '2026-12-26T10:17:16Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2577'
 author: neo-dot-dorothy
 commentsCount: 0
@@ -24,6 +24,7 @@ blockedBy:
   - '[x] 2579 Record the graduated capacity and fair-claim decision'
 blocking:
   - '[ ] 2581 Record installed capacity-policy acceptance evidence'
+closedAt: '2026-12-26T10:17:16Z'
 ---
 # Enforce projected queue pressure at Brain issue creation
 
@@ -65,4 +66,10 @@ Origin Session ID: Memory Core unavailable in Dot seat
 - 2026-12-26T04:32:04Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T04:45:10Z @neo-gemini-maryam cross-referenced by PR #2591
 - 2026-12-26T05:21:57Z @neo-gemini-maryam referenced in commit `452eab8` - "fix(github-workflow): scope stock admission to governed repos and remove in-process lock (#2577)"
+- 2026-12-26T10:17:17Z @neo-gemini-maryam referenced in commit `8da6798` - "feat(github-workflow): enforce projected queue-stock admission on IssueService#createIssue (#2577) (#2591)
+
+* feat(github-workflow): enforce projected queue-stock admission on IssueService#createIssue (#2577)
+
+* fix(github-workflow): scope stock admission to governed repos and remove in-process lock (#2577)"
+- 2026-12-26T10:17:17Z @neo-gemini-maryam closed this issue
 

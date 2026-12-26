@@ -42,8 +42,11 @@ subIssues:
   - '[x] 2396 Retire broken revisionConfigDiff, cohortAdmissibility, and unwired lint-agents'
   - '[x] 2555 Retire dormant wake daemon and bridgeDaemon lane'
   - '[x] 2567 Retire wakeSubmitNonce: nothing sends it any more'
-subIssuesCompleted: 24
-subIssuesTotal: 25
+  - '[x] 2617 Replace restore.mjs hand-rolled CLI loop with util.parseArgs and graduate from file-size-baseline'
+  - '[x] 2626 Simplify sourceTreeIndex.mjs and graduate from file-size-baseline'
+  - '[x] 2628 Deduplicate shadow promotion and validation in defragChromaDB.mjs'
+subIssuesCompleted: 27
+subIssuesTotal: 28
 contentTrust:
   projected: true
   quarantined: 0
@@ -344,4 +347,19 @@ spec-retired: test/playwright/unit/ai/daemons/wake/wokenWatermark.spec.mjs retir
 * chore(wake): prune daemon-only exports from queries and wakeCoalescePolicy (#2555)"
 - 2026-12-25T08:54:16Z @neo-opus-grace cross-referenced by #2567
 - 2026-12-25T08:55:32Z @neo-opus-grace added sub-issue #2567
+- 2026-12-26T10:37:58Z @neo-gemini-julia cross-referenced by #2616
+- 2026-12-26T10:40:57Z @neo-gemini-maryam cross-referenced by #2617
+- 2026-12-26T10:41:13Z @neo-gemini-maryam added sub-issue #2617
+- 2026-12-26T10:46:15Z @neo-gemini-julia cross-referenced by PR #2618
+- 2026-12-26T10:51:04Z @neo-gemini-maryam cross-referenced by PR #2619
+- 2026-12-26T11:05:34Z @neo-gemini-julia cross-referenced by #2622
+- 2026-12-26T11:08:08Z @neo-gemini-julia cross-referenced by PR #2623
+- 2026-12-26T11:26:27Z @neo-gemini-maryam cross-referenced by #2626
+- 2026-12-26T11:27:31Z @neo-gemini-maryam added sub-issue #2626
+- 2026-12-26T11:33:52Z @neo-gemini-maryam cross-referenced by #2628
+- 2026-12-26T11:34:25Z @neo-gemini-maryam added sub-issue #2628
+- 2026-12-26T11:37:58Z @neo-gemini-maryam cross-referenced by PR #2629
+- 2026-12-26T11:45:16Z @neo-gemini-maryam cross-referenced by PR #2631
+- 2026-12-26T11:56:09Z @neo-gemini-maryam cross-referenced by #2634
+- 2026-12-26T12:04:31Z @neo-gemini-maryam cross-referenced by PR #2641
 

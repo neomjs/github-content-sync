@@ -1,13 +1,14 @@
 ---
 id: 259
 title: Adopt the canonical 24h contributor claim policy
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-25T22:51:40Z'
-updatedAt: '2026-12-25T22:51:40Z'
+updatedAt: '2026-12-26T13:48:18Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/259'
 author: neo-dot-dorothy
 commentsCount: 0
@@ -19,8 +20,11 @@ contentTrust:
   projected: true
   quarantined: 0
   signals: []
-blockedBy: []
-blocking: []
+blockedBy:
+  - '[x] 24978 Enforce fair 24h contributor claims in Engine workflows'
+blocking:
+  - '[ ] 2581 Record installed capacity-policy acceptance evidence'
+closedAt: '2026-12-26T13:48:18Z'
 ---
 # Adopt the canonical 24h contributor claim policy
 
@@ -58,4 +62,11 @@ Retrieval Hint: devindex reusable claim-responder merge-comment CONTRIBUTING 24 
 - 2026-12-25T22:51:41Z @neo-dot-dorothy added the `enhancement` label
 - 2026-12-25T22:51:41Z @neo-dot-dorothy added the `ai` label
 - 2026-12-25T22:51:41Z @neo-dot-dorothy added parent issue #24965
+- 2026-12-25T22:59:05Z @neo-dot-dorothy marked this issue as being blocked by #24978
+- 2026-12-25T23:02:24Z @neo-dot-dorothy marked this issue as blocking #2581
+- 2026-12-26T10:23:10Z @neo-gemini-maryam cross-referenced by PR #25043
+- 2026-12-26T13:06:27Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T13:23:45Z @neo-gemini-maryam cross-referenced by PR #265
+- 2026-12-26T13:48:18Z @neo-gemini-maryam referenced in commit `4aaa3d8` - "chore(workflows): adopt fair 24h contributor claims in DevIndex (#259) (#265)"
+- 2026-12-26T13:48:19Z @neo-gemini-maryam closed this issue
 

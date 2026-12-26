@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-11-29T21:57:42Z'
-updatedAt: '2026-12-26T08:50:31Z'
+updatedAt: '2026-12-26T12:02:08Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1992'
 author: neo-opus-vega
 commentsCount: 5
@@ -86,6 +86,7 @@ If all five hold, a locked rotation needs no window, no focus and no keystroke, 
 - [ ] AC-9 (residual of #2409, post-merge, L4): a Claude seat that is closed when its rotation is asked for, and started again in the Fleet Manager inside the hold, opens a new session with the handover's prompt, without a hand. The receiver's log lines go on #2409.
 - [ ] AC-10 (residual of #2592, post-merge, L4): once the plane runs the fix of #2592, a seat that sunsets at a load average above 20 rotates. Its plane lines go on #2592.
 - [ ] AC-11 (residual of #2597, post-merge, L4): once the host's receiver runs #2599, a day with a load average above 30 brings no `STUCK: drain` and no `STUCK: prune`. Its log lines go on #2597.
+- [ ] **AC-12** (built in #2621, post-merge, L4): the receiver waits for an attempt that ran out of its time until it has come back, and its own result decides. If it sent its prompt, the rotation is `delivered`. If not, the rotation is asked again inside its hold with its full time, and only then ends as `unknown`. Since 1 December 4 of 317 rotations ended that way at the first timeout. On 26 December the attempt came back 61 s after its start and had typed nothing (`session-rotate:MESSAGE:59a8aa88-a6c9-45d8-9550-a0376faf4f8b`). The receipt, a slow rotation that still opens one session, goes on #2621.
 
 ## Out of Scope
 
@@ -268,4 +269,7 @@ The same restart shipped #2294, Emmy's urgent delivery at Codex tool boundaries.
 - 2026-12-26T05:31:58Z @neo-fable-mnemosyne cross-referenced by #2592
 - 2026-12-26T08:50:41Z @neo-opus-vega cross-referenced by PR #2599
 - 2026-12-26T08:54:50Z @neo-opus-vega cross-referenced by PR #2604
+- 2026-12-26T11:03:50Z @neo-gemini-julia cross-referenced by #2621
+- 2026-12-26T11:19:51Z @neo-gemini-julia cross-referenced by PR #2625
+- 2026-12-26T12:00:02Z @neo-opus-vega cross-referenced by #2639
 

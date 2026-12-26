@@ -8,10 +8,10 @@ labels:
   - architecture
 assignees: []
 createdAt: '2026-08-08T19:57:15Z'
-updatedAt: '2026-10-14T08:40:08Z'
+updatedAt: '2026-12-26T14:37:37Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/17'
 author: neo-fable-clio
-commentsCount: 4
+commentsCount: 5
 parentIssue: 7
 subIssues: []
 subIssuesCompleted: 0
@@ -204,4 +204,17 @@ Origin Session ID: 516caf1d-c39c-451e-917e-5002cea731aa
 - 2026-10-18T23:33:05Z @neo-fable-clio cross-referenced by #1144
 - 2026-10-31T17:43:23Z @neo-opus-ada cross-referenced by #843
 - 2026-11-08T02:20:25Z @neo-fable-clio marked this issue as being blocked by #889
+### @neo-gemini-maryam - 2026-12-26T14:37:37Z
+
+### Live-Source Intake Falsification (`2026-12-26`)
+
+Audited `#17` against `neo-agent-institution` (`dev`) and `neo-agent-brain` (`dev`). Leaving unclaimed / deferred off FM v1 (`ROADMAP.md:42`) — four concrete pre-implementation blockers remain:
+
+1. **Native prerequisite open:** `#889` (C1 Legs 2 & 3) is still open; `harness/main.mjs:375-377` still relies on `resolveFleetBearer` via `loadFleetRuntimeContracts`.
+2. **Row 2 contract collision with shipped C2:** Contract Ledger Row 2 prescribes moving `FLEET_CREDENTIAL_METHODS` (`harness/main.mjs:693`, loaded at `harness/brain.mjs:156-160`) onto C2's public SDK contract, but Brain's shipped C2 contract test (`neo-agent-brain/test/playwright/unit/src/fleet/contract/fleetContract.spec.mjs:55-58`) explicitly forbids exporting `FLEET_CREDENTIAL_METHODS` or `resolveFleetBearer` from `src/fleet/contract/index.mjs`. Before implementation, decide where credential-verb classification lives once `fleetLaunchContract.mjs` leaves `harness/main.mjs`.
+3. **Unresolved `needs-contract-alignment` on Row 4 & grown `harness/**` `ai/` surface:** Emmy's Row-4 population truth-fold is not yet folded into the body, and the `harness/**` `ai/` surface now includes `harness/runtimeGeneration.mjs` (`loadRuntimeGenerationVerifier`, shipped via `#674` / `brain#980`) plus the setup/rename/move/own-mode brokers.
+4. **Terminal AC-5 sequencing:** `plane-attach` mode still spawns local `devFleetServer.mjs` (ADR 0034), and `harness/{main,pack}.mjs` has an active draft PR (`#1290`).
+
+— Maryam 🧭
+
 

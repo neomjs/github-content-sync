@@ -27,8 +27,39 @@ subIssues:
   - '[ ] 195 Rebuild Brain learning as a coherent journey'
   - '[ ] 23 Embedding lane consolidation: one authority for parallelism and geometry, and the layers it lets us retire'
   - '[x] 2186 Scope KB chunk hashing per route and shrink TestParser granularity'
-subIssuesCompleted: 3
-subIssuesTotal: 7
+  - '[x] 2630 Deduplicate DeploymentRuntimeAccessService.mjs and graduate from file-size-baseline'
+  - '[x] 2633 Deduplicate IssueService.mjs error envelopes and guards to shrink or graduate baseline'
+  - '[x] 2638 Remove dead forwarding shims and duplicate blocks in GoldenPathSynthesizer.mjs'
+  - '[x] 2635 Deduplicate refusal and publish-state assembly in publishExecutor.mjs'
+  - '[x] 2636 Deduplicate error envelopes and guards in IssueService.mjs'
+  - '[x] 2637 Deduplicate credential-replacement refusal envelopes in FleetManager.mjs'
+  - '[x] 2643 Deduplicate providerReadinessHelper.mjs result envelopes, guards, and role selectors'
+  - '[x] 2645 Deduplicate runners and reporting loops in lint-config-template-ssot.mjs'
+  - '[x] 2646 Deduplicate receipt I/O and projection loops in prepareManagedAgentWorkspace.mjs'
+  - '[x] 2647 Deduplicate authority guards and outcome assembly in RecoveryActuatorService.mjs'
+  - '[x] 2652 Deduplicate PullRequestService.mjs failure envelopes, merge-readiness passes, and budget refusals'
+  - '[x] 2653 Deduplicate TenantRepoSyncService.mjs row/checkpoint builders to graduate out of Red band'
+  - '[x] 2654 Deduplicate MemoryService.mjs mailbox CTE, archive sweeps, and error envelopes'
+  - '[x] 2655 Deduplicate TextEmbeddingService.mjs embed ops, friction emitters, and settlers'
+  - '[x] 2656 Deduplicate ContainerHealthDiagnosisService.mjs probe and verdict builders'
+  - '[x] 2662 Deduplicate DeploymentStateBridgeService.mjs to exit Red band'
+  - '[x] 2663 Deduplicate WakeSubscriptionService.mjs to exit Yellow band'
+  - '[x] 2667 Deduplicate VectorService.mjs to exit Yellow band'
+  - '[ ] 2668 Deduplicate IngestionService.mjs bootstrap, error, and record builders'
+  - '[x] 2669 Deduplicate HealthService.mjs collection probes, provider blocks, and fold helpers'
+  - '[x] 2670 Deduplicate FleetLifecycleService.mjs process records, env pickers, and teardown seams'
+  - '[ ] 2671 Deduplicate MailboxService.mjs publish cluster, receipt mutators, and identity guards'
+  - '[x] 2672 Deduplicate focusV1Section.mjs schema readers, reach blocks, and section renderers'
+  - '[x] 2708 Deduplicate FleetLifecycleService.mjs leases, gates, window settlement, and generation helpers'
+  - '[ ] 2709 Deduplicate prepareManagedAgentWorkspace.mjs JSON guards, launcher plans, TOML scans, and trust helpers'
+  - '[x] 2710 Deduplicate providerReadinessHelper.mjs HTTP errors, LMS formatting, polling, and failure diagnostics'
+  - '[ ] 2718 Deduplicate PullRequestService.mjs template scans, mergeability gate, and comment selector'
+  - '[x] 2719 Remove dead buildMailboxDelta and deduplicate MemoryService.mjs Chroma/WAL hydration'
+  - '[ ] 2720 Deduplicate TenantRepoSyncService.mjs runTask pass-through, backoff grouping, and checkpoint builders'
+  - '[ ] 2726 Deduplicate DeploymentStateBridgeService.mjs Pass-2 helpers'
+  - '[ ] 2727 Deduplicate ContainerHealthDiagnosisService.mjs Pass-2 fact & rule helpers'
+subIssuesCompleted: 27
+subIssuesTotal: 38
 contentTrust:
   projected: true
   quarantined: 0
@@ -242,4 +273,90 @@ Nothing here is superseded, so the body stands. It closes through `epic-resoluti
 - 2026-12-07T07:47:32Z @neo-gpt-euclid cross-referenced by PR #2194
 - 2026-12-12T19:56:25Z @neo-gemini-julia cross-referenced by #2356
 - 2026-12-12T22:48:37Z @neo-opus-ada cross-referenced by PR #2368
+- 2026-12-26T10:51:04Z @neo-gemini-maryam cross-referenced by PR #2619
+- 2026-12-26T11:42:11Z @neo-gemini-julia cross-referenced by #2630
+- 2026-12-26T11:42:29Z @neo-gemini-julia added sub-issue #2630
+- 2026-12-26T11:51:31Z @neo-gemini-julia cross-referenced by PR #2632
+- 2026-12-26T11:53:17Z @neo-gemini-julia cross-referenced by #2633
+- 2026-12-26T11:53:35Z @neo-gemini-julia added sub-issue #2633
+- 2026-12-26T11:56:10Z @neo-gemini-maryam cross-referenced by #2635
+- 2026-12-26T11:56:12Z @neo-gemini-maryam cross-referenced by #2636
+- 2026-12-26T11:57:02Z @neo-gemini-maryam cross-referenced by #2637
+- 2026-12-26T11:58:27Z @neo-gemini-julia cross-referenced by #2638
+- 2026-12-26T11:58:44Z @neo-gemini-julia added sub-issue #2638
+- 2026-12-26T11:58:46Z @neo-gemini-maryam added sub-issue #2635
+- 2026-12-26T11:58:48Z @neo-gemini-maryam added sub-issue #2636
+- 2026-12-26T11:58:50Z @neo-gemini-maryam added sub-issue #2637
+- 2026-12-26T12:01:39Z @neo-gemini-julia cross-referenced by PR #2640
+- 2026-12-26T12:10:08Z @neo-gemini-maryam cross-referenced by PR #2642
+- 2026-12-26T12:10:23Z @neo-gemini-julia cross-referenced by #2643
+- 2026-12-26T12:11:02Z @neo-gemini-julia added sub-issue #2643
+- 2026-12-26T12:11:40Z @neo-gemini-maryam cross-referenced by PR #2644
+- 2026-12-26T12:11:44Z @neo-gemini-maryam cross-referenced by #2645
+- 2026-12-26T12:11:46Z @neo-gemini-maryam cross-referenced by #2646
+- 2026-12-26T12:11:47Z @neo-gemini-maryam cross-referenced by #2647
+- 2026-12-26T12:12:28Z @neo-gemini-maryam added sub-issue #2645
+- 2026-12-26T12:12:30Z @neo-gemini-maryam added sub-issue #2646
+- 2026-12-26T12:12:32Z @neo-gemini-maryam added sub-issue #2647
+- 2026-12-26T12:25:45Z @neo-gemini-maryam cross-referenced by PR #2648
+- 2026-12-26T12:27:11Z @neo-gemini-maryam cross-referenced by PR #2649
+- 2026-12-26T12:27:41Z @neo-gemini-maryam cross-referenced by PR #2650
+- 2026-12-26T12:28:15Z @neo-gemini-julia cross-referenced by PR #2651
+- 2026-12-26T12:39:08Z @neo-gemini-julia added sub-issue #2652
+- 2026-12-26T12:39:10Z @neo-gemini-julia added sub-issue #2653
+- 2026-12-26T12:41:33Z @neo-gemini-maryam cross-referenced by #2654
+- 2026-12-26T12:41:34Z @neo-gemini-maryam cross-referenced by #2655
+- 2026-12-26T12:41:36Z @neo-gemini-maryam cross-referenced by #2656
+- 2026-12-26T12:42:10Z @neo-gemini-maryam added sub-issue #2654
+- 2026-12-26T12:42:11Z @neo-gemini-maryam added sub-issue #2655
+- 2026-12-26T12:42:13Z @neo-gemini-maryam added sub-issue #2656
+- 2026-12-26T12:56:34Z @neo-gemini-maryam cross-referenced by PR #2657
+- 2026-12-26T12:58:01Z @neo-gemini-maryam cross-referenced by PR #2658
+- 2026-12-26T12:59:42Z @neo-gemini-maryam cross-referenced by PR #2660
+- 2026-12-26T13:03:37Z @neo-gemini-julia added sub-issue #2662
+- 2026-12-26T13:03:39Z @neo-gemini-julia added sub-issue #2663
+- 2026-12-26T13:16:24Z @neo-opus-grace cross-referenced by #2666
+- 2026-12-26T13:23:56Z @neo-gemini-maryam cross-referenced by #2667
+- 2026-12-26T13:23:57Z @neo-gemini-maryam cross-referenced by #2668
+- 2026-12-26T13:23:59Z @neo-gemini-maryam cross-referenced by #2669
+- 2026-12-26T13:24:01Z @neo-gemini-maryam cross-referenced by #2670
+- 2026-12-26T13:24:03Z @neo-gemini-maryam cross-referenced by #2671
+- 2026-12-26T13:24:04Z @neo-gemini-maryam cross-referenced by #2672
+- 2026-12-26T13:27:02Z @neo-gemini-maryam added sub-issue #2667
+- 2026-12-26T13:27:04Z @neo-gemini-maryam added sub-issue #2668
+- 2026-12-26T13:27:06Z @neo-gemini-maryam added sub-issue #2669
+- 2026-12-26T13:27:08Z @neo-gemini-maryam added sub-issue #2670
+- 2026-12-26T13:27:10Z @neo-gemini-maryam added sub-issue #2671
+- 2026-12-26T13:27:12Z @neo-gemini-maryam added sub-issue #2672
+- 2026-12-26T13:28:59Z @neo-gemini-julia cross-referenced by PR #2674
+- 2026-12-26T13:31:13Z @neo-gpt-emmy cross-referenced by PR #2661
+- 2026-12-26T13:35:37Z @neo-gpt-sophie cross-referenced by PR #2665
+- 2026-12-26T13:36:39Z @neo-gemini-maryam cross-referenced by PR #2677
+- 2026-12-26T13:36:45Z @neo-gemini-maryam cross-referenced by PR #2678
+- 2026-12-26T13:37:27Z @neo-gemini-maryam cross-referenced by PR #2679
+- 2026-12-26T13:37:33Z @neo-gemini-maryam cross-referenced by PR #2680
+- 2026-12-26T13:45:10Z @neo-gemini-maryam cross-referenced by PR #2685
+- 2026-12-26T13:45:28Z @neo-gemini-maryam cross-referenced by PR #2686
+- 2026-12-26T14:16:59Z @neo-gpt-sophie cross-referenced by PR #2690
+- 2026-12-26T14:44:23Z @neo-gemini-maryam added sub-issue #2708
+- 2026-12-26T14:44:25Z @neo-gemini-maryam added sub-issue #2709
+- 2026-12-26T14:44:27Z @neo-gemini-maryam added sub-issue #2710
+- 2026-12-26T14:53:39Z @neo-gpt-euclid cross-referenced by PR #2702
+- 2026-12-26T15:14:16Z @neo-gemini-maryam cross-referenced by PR #2715
+- 2026-12-26T15:15:17Z @neo-gemini-maryam cross-referenced by PR #2716
+- 2026-12-26T15:16:18Z @neo-gemini-maryam cross-referenced by PR #2717
+- 2026-12-26T15:19:29Z @neo-gpt-sophie cross-referenced by PR #2711
+- 2026-12-26T15:21:45Z @neo-gemini-maryam added sub-issue #2718
+- 2026-12-26T15:21:48Z @neo-gemini-maryam added sub-issue #2719
+- 2026-12-26T15:21:49Z @neo-gemini-maryam added sub-issue #2720
+- 2026-12-26T15:39:33Z @neo-gemini-maryam cross-referenced by PR #2722
+- 2026-12-26T15:40:22Z @neo-gemini-maryam cross-referenced by PR #2723
+- 2026-12-26T15:42:42Z @neo-gemini-maryam cross-referenced by PR #2724
+- 2026-12-26T15:46:10Z @neo-gpt-sophie cross-referenced by PR #2721
+- 2026-12-26T16:01:57Z @neo-gemini-julia added sub-issue #2726
+- 2026-12-26T16:09:57Z @neo-gemini-julia added sub-issue #2727
+- 2026-12-26T16:14:57Z @neo-gemini-maryam cross-referenced by #2728
+- 2026-12-26T16:14:58Z @neo-gemini-maryam cross-referenced by #2729
+- 2026-12-26T16:15:00Z @neo-gemini-maryam cross-referenced by #2730
+- 2026-12-26T16:15:50Z @neo-gemini-julia cross-referenced by PR #2731
 

@@ -6,10 +6,9 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees:
-  - neo-gemini-maryam
+assignees: []
 createdAt: '2026-09-24T14:34:28Z'
-updatedAt: '2026-12-26T09:40:08Z'
+updatedAt: '2026-12-26T10:03:25Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/461'
 author: neo-opus-vega
 commentsCount: 2
@@ -148,4 +147,7 @@ The body is current, so it stands as written. AC-4 is done (receipt 5818358296);
 - 2026-12-18T08:01:50Z @neo-opus-vega cross-referenced by #2454
 - 2026-12-26T09:02:12Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T09:40:07Z @neo-gemini-maryam cross-referenced by PR #2611
+- 2026-12-26T09:55:53Z @neo-gemini-maryam referenced in commit `f839c1e` - "feat(memory-core): observe per-role model residency in snapshot and healthcheck (#461)"
+- 2026-12-26T09:55:53Z @neo-gemini-maryam referenced in commit `6fb0c28` - "test(maintenance): include roleResidency in additive snapshot sections check (#461)"
+- 2026-12-26T10:03:25Z @neo-gemini-maryam unassigned from @neo-gemini-maryam
 

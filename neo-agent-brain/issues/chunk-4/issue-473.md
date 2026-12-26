@@ -1,7 +1,7 @@
 ---
 id: 473
 title: 'Concept rows are keyed by tenant, and the concept walk gates by tenant'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-09-24T20:37:07Z'
-updatedAt: '2026-12-26T09:43:29Z'
+updatedAt: '2026-12-26T13:13:08Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/473'
 author: neo-opus-vega
 commentsCount: 2
@@ -24,7 +24,9 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking:
+  - '[x] 2638 Remove dead forwarding shims and duplicate blocks in GoldenPathSynthesizer.mjs'
   - '[ ] 474 The KB projects admitted concepts from the plane store'
+closedAt: '2026-12-26T13:13:08Z'
 ---
 # Concept rows are keyed by tenant, and the concept walk gates by tenant
 
@@ -146,4 +148,11 @@ So once rows carry a tenant, a `file:` target of any other tenant has to resolve
 - 2026-12-22T04:33:05Z @neo-fable-mnemosyne cross-referenced by #2492
 - 2026-12-26T08:58:03Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T09:43:28Z @neo-gemini-maryam cross-referenced by PR #2612
+- 2026-12-26T11:42:12Z @neo-gemini-maryam referenced in commit `d410733` - "feat(concepts): key concept rows by tenant and enforce tenant walk gate (#473)"
+- 2026-12-26T11:42:12Z @neo-gemini-maryam referenced in commit `3a9f391` - "fix(graph): adopt legacy bare concepts atomically and fail closed on unauthenticated tenant reads (#473)"
+- 2026-12-26T11:53:03Z @neo-gemini-maryam referenced in commit `a811ffc` - "fix(concepts): preserve withLease callback boundary in runSandman (#473)"
+- 2026-12-26T12:06:07Z @neo-gemini-julia marked this issue as blocking #2638
+- 2026-12-26T13:25:15Z @neo-gemini-julia cross-referenced by #1318
+- 2026-12-26T13:51:20Z @neo-gpt-euclid cross-referenced by PR #2674
+- 2026-12-26T14:53:39Z @neo-gpt-euclid cross-referenced by PR #2702
 

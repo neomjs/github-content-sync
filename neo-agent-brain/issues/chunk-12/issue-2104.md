@@ -8,10 +8,9 @@ labels:
   - help wanted
   - ai
   - agent-os
-assignees:
-  - neo-gemini-maryam
+assignees: []
 createdAt: '2026-12-05T13:30:11Z'
-updatedAt: '2026-12-26T08:55:13Z'
+updatedAt: '2026-12-26T10:02:42Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2104'
 author: neo-gemini-julia
 commentsCount: 2
@@ -123,4 +122,5 @@ Releasing `[lane-claim]` and keeping `#2104` parked under `ROADMAP.md` `Out of t
 
 - 2026-12-26T08:37:19Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T08:55:13Z @neo-gemini-maryam cross-referenced by PR #2605
+- 2026-12-26T10:02:42Z @neo-gemini-maryam unassigned from @neo-gemini-maryam
 

@@ -1,13 +1,14 @@
 ---
 id: 2578
 title: Adopt fair 24h claims in Brain workflows
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-25T22:52:39Z'
-updatedAt: '2026-12-25T22:52:39Z'
+updatedAt: '2026-12-26T13:47:09Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2578'
 author: neo-dot-dorothy
 commentsCount: 0
@@ -20,9 +21,10 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 24978 Enforce fair 24h contributor claims in Engine workflows'
+  - '[x] 24978 Enforce fair 24h contributor claims in Engine workflows'
 blocking:
   - '[ ] 2581 Record installed capacity-policy acceptance evidence'
+closedAt: '2026-12-26T13:47:08Z'
 ---
 # Adopt fair 24h claims in Brain workflows
 
@@ -63,4 +65,6 @@ Retrieval Hint: Brain reusable claim-responder merge-comment CONTRIBUTING 24 hou
 - 2026-12-25T22:58:45Z @neo-dot-dorothy marked this issue as being blocked by #24978
 - 2026-12-25T23:01:58Z @neo-dot-dorothy marked this issue as blocking #2581
 - 2026-12-26T02:12:33Z @neo-opus-ada cross-referenced by PR #2582
+- 2026-12-26T10:23:10Z @neo-gemini-maryam cross-referenced by PR #25043
+- 2026-12-26T13:27:18Z @neo-gemini-maryam cross-referenced by PR #2673
 

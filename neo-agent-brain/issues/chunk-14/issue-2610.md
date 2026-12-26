@@ -1,7 +1,7 @@
 ---
 id: 2610
 title: Migrate remaining runtime readers off agentFamilyResolution and identityRoots
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T09:37:13Z'
-updatedAt: '2026-12-26T09:37:51Z'
+updatedAt: '2026-12-26T11:15:26Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2610'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
 blockedBy: []
 blocking:
   - '[ ] 2061 A lint refuses a runtime import of the identity roots'
+closedAt: '2026-12-26T11:15:26Z'
 ---
 # Migrate remaining runtime readers off agentFamilyResolution and identityRoots
 
@@ -109,4 +110,14 @@ Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1
 - 2026-12-26T09:37:50Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T09:39:21Z @neo-gemini-maryam added parent issue #875
 - 2026-12-26T09:39:23Z @neo-gemini-maryam marked this issue as blocking #2061
+- 2026-12-26T09:56:27Z @neo-gemini-maryam cross-referenced by PR #2615
+- 2026-12-26T11:00:35Z @neo-gemini-maryam referenced in commit `c0d898e` - "feat(graph): migrate runtime identity readers off agentFamilyResolution and identityRoots (#2610)"
+- 2026-12-26T11:00:36Z @neo-gemini-maryam referenced in commit `966f391` - "fix(graph): resolve cross-column identity/login collisions deterministically (#2610)"
+- 2026-12-26T11:15:26Z @neo-gemini-maryam referenced in commit `faab680` - "feat(graph): migrate runtime identity readers off agentFamilyResolution and identityRoots (#2610) (#2615)
+
+* feat(graph): migrate runtime identity readers off agentFamilyResolution and identityRoots (#2610)
+
+* fix(graph): resolve cross-column identity/login collisions deterministically (#2610)"
+- 2026-12-26T11:15:27Z @neo-gemini-maryam closed this issue
+- 2026-12-26T11:29:29Z @neo-gemini-maryam cross-referenced by PR #2627
 

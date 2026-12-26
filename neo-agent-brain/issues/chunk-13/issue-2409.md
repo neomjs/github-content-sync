@@ -1,14 +1,14 @@
 ---
 id: 2409
 title: A seat restarted after a failed rotation opens its old session
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-opus-vega
 createdAt: '2026-12-13T05:06:00Z'
-updatedAt: '2026-12-26T08:54:51Z'
+updatedAt: '2026-12-26T10:41:45Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2409'
 author: neo-opus-vega
 commentsCount: 0
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T10:41:45Z'
 ---
 # A seat restarted after a failed rotation opens its old session
 
@@ -112,4 +113,28 @@ Retrieval Hint: "seat restart activates previous session after failed sunset rot
 - 2026-12-26T08:27:31Z @neo-opus-vega cross-referenced by PR #2599
 - 2026-12-26T08:50:32Z @neo-opus-vega cross-referenced by #1992
 - 2026-12-26T08:54:50Z @neo-opus-vega cross-referenced by PR #2604
+- 2026-12-26T09:59:48Z @neo-opus-vega referenced in commit `7a47e8e` - "fix(ai): name what a rotation waited for when the plane closes it before the host does (#2409)
+
+Plane and host close a rotation at the same deadline. Whoever looks first finds the host's record still open, and the only note then said that no
+session answered, without the closed app. It carries the record's last wait now."
+- 2026-12-26T10:41:45Z @neo-gemini-julia referenced in commit `eecdc4f` - "fix(wake): let a rotation wait for its seat's closed app (#2409) (#2604)
+
+* fix(wake): let a rotation wait for its seat's closed app (#2409)
+
+26 of the 75 rotations that opened no session since 14 November found the
+seat's app closed, and the receiver ended them in the same second. Whoever
+started such a seat again got its old session.
+
+A rotation now waits for the app, as it waits for a locked screen: until the
+plane's hold ends, without claiming or rewriting its record. An app that has
+just started gets ten seconds before anything is typed into it. The reason of
+an expired rotation names what it waited for.
+
+* fix(ai): name what a rotation waited for when the plane closes it before the host does (#2409)
+
+Plane and host close a rotation at the same deadline. Whoever looks first finds the host's record still open, and the only note then said that no
+session answered, without the closed app. It carries the record's last wait now."
+- 2026-12-26T10:41:45Z @neo-gemini-julia closed this issue
+- 2026-12-26T12:01:35Z @neo-opus-vega cross-referenced by PR #2625
+- 2026-12-26T16:13:36Z @neo-opus-vega cross-referenced by PR #2701
 

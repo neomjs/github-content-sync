@@ -29,8 +29,8 @@ subIssues:
   - '[x] 2059 The mailbox addresses and restores seats from the graph, not the roots'
   - '[x] 2060 The cockpit''s identity display reads the plane, not the roots'
   - '[ ] 2061 A lint refuses a runtime import of the identity roots'
-  - '[ ] 2610 Migrate remaining runtime readers off agentFamilyResolution and identityRoots'
-subIssuesCompleted: 12
+  - '[x] 2610 Migrate remaining runtime readers off agentFamilyResolution and identityRoots'
+subIssuesCompleted: 13
 subIssuesTotal: 14
 contentTrust:
   projected: true
@@ -468,4 +468,6 @@ Zero untyped unit-fixture nodes (`@agent-a`, `@agent-b`, `@neo-test-writer`) app
 
 - 2026-12-26T09:37:14Z @neo-gemini-maryam cross-referenced by #2610
 - 2026-12-26T09:39:21Z @neo-gemini-maryam added sub-issue #2610
+- 2026-12-26T09:56:27Z @neo-gemini-maryam cross-referenced by PR #2615
+- 2026-12-26T11:29:29Z @neo-gemini-maryam cross-referenced by PR #2627
 

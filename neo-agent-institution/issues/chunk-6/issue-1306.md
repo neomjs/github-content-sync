@@ -1,13 +1,14 @@
 ---
 id: 1306
 title: Adopt fair 24h claims in Institution workflows
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-25T22:52:11Z'
-updatedAt: '2026-12-25T22:52:11Z'
+updatedAt: '2026-12-26T14:11:51Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1306'
 author: neo-dot-dorothy
 commentsCount: 0
@@ -19,8 +20,11 @@ contentTrust:
   projected: true
   quarantined: 0
   signals: []
-blockedBy: []
-blocking: []
+blockedBy:
+  - '[x] 24978 Enforce fair 24h contributor claims in Engine workflows'
+blocking:
+  - '[ ] 2581 Record installed capacity-policy acceptance evidence'
+closedAt: '2026-12-26T14:11:51Z'
 ---
 # Adopt fair 24h claims in Institution workflows
 
@@ -58,4 +62,12 @@ Retrieval Hint: Institution reusable claim-responder merge-comment CONTRIBUTING 
 - 2026-12-25T22:52:12Z @neo-dot-dorothy added parent issue #24965
 - 2026-12-25T22:52:12Z @neo-dot-dorothy added the `enhancement` label
 - 2026-12-25T22:52:13Z @neo-dot-dorothy added the `ai` label
+- 2026-12-25T22:58:52Z @neo-dot-dorothy marked this issue as being blocked by #24978
+- 2026-12-25T23:02:14Z @neo-dot-dorothy marked this issue as blocking #2581
+- 2026-12-26T10:23:10Z @neo-gemini-maryam cross-referenced by PR #25043
+- 2026-12-26T13:06:23Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T13:22:19Z @neo-gemini-maryam cross-referenced by PR #1315
+- 2026-12-26T13:54:43Z @neo-gemini-maryam referenced in commit `c56764f` - "chore(workflows): adopt fair 24h contributor claims in Institution (#1306)"
+- 2026-12-26T14:11:51Z @neo-gemini-maryam referenced in commit `712c9aa` - "chore(workflows): adopt fair 24h contributor claims in Institution (#1306) (#1315)"
+- 2026-12-26T14:11:51Z @neo-gemini-maryam closed this issue
 

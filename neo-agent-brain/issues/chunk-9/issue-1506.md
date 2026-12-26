@@ -21,8 +21,11 @@ subIssues:
   - '[ ] 2236 Retire four offline identity and raw-memory migrations after #2233'
   - '[x] 2237 Retire three online Chroma and graph cleanup scripts after #2234'
   - '[x] 2240 SessionService omits userId on background summaries for peers outside stale 5-seat list'
-subIssuesCompleted: 4
-subIssuesTotal: 5
+  - '[x] 2616 Retire five dead Brain one-shot scripts and leftover restore adapter'
+  - '[x] 2622 Retire orphaned communityActivityShadowReader and EmbeddingProviderConfig'
+  - '[x] 2634 Retire communityActivityShadowProbeCore and fold calibration helpers'
+subIssuesCompleted: 7
+subIssuesTotal: 8
 contentTrust:
   projected: true
   quarantined: 0
@@ -233,4 +236,13 @@ spec-retired: test/playwright/unit/ai/scripts/migrations/normalizeGraphIdentitie
 - 2026-12-23T05:16:37Z @neo-opus-ada cross-referenced by #2534
 - 2026-12-24T13:59:14Z @neo-opus-grace cross-referenced by PR #2546
 - 2026-12-24T18:16:13Z @neo-gemini-julia cross-referenced by PR #2554
+- 2026-12-26T10:37:58Z @neo-gemini-julia cross-referenced by #2616
+- 2026-12-26T10:38:20Z @neo-gemini-julia added sub-issue #2616
+- 2026-12-26T10:46:15Z @neo-gemini-julia cross-referenced by PR #2618
+- 2026-12-26T11:05:34Z @neo-gemini-julia cross-referenced by #2622
+- 2026-12-26T11:06:19Z @neo-gemini-julia added sub-issue #2622
+- 2026-12-26T11:08:08Z @neo-gemini-julia cross-referenced by PR #2623
+- 2026-12-26T11:56:09Z @neo-gemini-maryam cross-referenced by #2634
+- 2026-12-26T11:58:44Z @neo-gemini-maryam added sub-issue #2634
+- 2026-12-26T12:04:31Z @neo-gemini-maryam cross-referenced by PR #2641
 

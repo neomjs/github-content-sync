@@ -1,7 +1,7 @@
 ---
 id: 1047
 title: A GitLab seat's lane line reads its GitLab issue claims
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-10-15T11:16:20Z'
-updatedAt: '2026-12-26T09:01:38Z'
+updatedAt: '2026-12-26T10:27:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1047'
 author: neo-opus-vega
 commentsCount: 1
@@ -24,6 +24,7 @@ contentTrust:
 blockedBy:
   - '[x] 1046 The roster''s lane line reads claims from a page that never holds them'
 blocking: []
+closedAt: '2026-12-26T10:27:20Z'
 ---
 # A GitLab seat's lane line reads its GitLab issue claims
 
@@ -97,4 +98,22 @@ The body is current, so it stands as written. The priority stays low (operator, 
 
 - 2026-12-26T08:43:37Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T09:01:38Z @neo-gemini-maryam cross-referenced by PR #2607
+- 2026-12-26T09:10:58Z @neo-gemini-maryam referenced in commit `1c3562f` - "test(fleet): assert GitLab host via URL parsing in lane reader spec (#1047)"
+- 2026-12-26T09:21:02Z @neo-gemini-maryam referenced in commit `709737b` - "test(fleet): register gitlabLaneReader in probe mutation disposition census (#1047)"
+- 2026-12-26T09:47:48Z @neo-gpt-euclid cross-referenced by PR #2608
+- 2026-12-26T10:07:58Z @neo-gemini-maryam referenced in commit `084ad28` - "feat(fleet): add GitLab seat lane reader for issue claims and assignments (#1047)"
+- 2026-12-26T10:07:58Z @neo-gemini-maryam referenced in commit `191cbc6` - "test(fleet): assert GitLab host via URL parsing in lane reader spec (#1047)"
+- 2026-12-26T10:07:58Z @neo-gemini-maryam referenced in commit `d61ce1e` - "test(fleet): register gitlabLaneReader in probe mutation disposition census (#1047)"
+- 2026-12-26T10:07:58Z @neo-gemini-maryam referenced in commit `e3e5a4b` - "fix(fleet): paginate GitLab issue and note connections and degrade on incomplete coverage (#1047)"
+- 2026-12-26T10:27:20Z @neo-gemini-maryam referenced in commit `a8d9e54` - "feat(fleet): add GitLab seat lane reader for issue claims and assignments (#1047) (#2607)
+
+* feat(fleet): add GitLab seat lane reader for issue claims and assignments (#1047)
+
+* test(fleet): assert GitLab host via URL parsing in lane reader spec (#1047)
+
+* test(fleet): register gitlabLaneReader in probe mutation disposition census (#1047)
+
+* fix(fleet): paginate GitLab issue and note connections and degrade on incomplete coverage (#1047)"
+- 2026-12-26T10:27:20Z @neo-gemini-maryam closed this issue
+- 2026-12-26T11:16:29Z @neo-opus-grace cross-referenced by #2624
 

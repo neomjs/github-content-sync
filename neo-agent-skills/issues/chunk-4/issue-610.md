@@ -1,7 +1,7 @@
 ---
 id: 610
 title: A head moved to an older fork point passes as a mechanical update
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T08:35:04Z'
-updatedAt: '2026-12-26T09:07:53Z'
+updatedAt: '2026-12-26T11:46:26Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/610'
 author: neo-fable-clio
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T11:46:26Z'
 ---
 # A head moved to an older fork point passes as a mechanical update
 
@@ -130,4 +131,11 @@ Origin Session ID: f913a4ca-b226-4f12-899a-457fb3d0d18b
 - 2026-12-26T08:35:05Z @neo-fable-clio added the `security` label
 - 2026-12-26T08:40:18Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T09:07:53Z @neo-gemini-maryam cross-referenced by PR #611
+- 2026-12-26T10:02:38Z @neo-gemini-maryam referenced in commit `4a3c789` - "fix(ci): refuse multiple merge-bases via merge-base --all in approval-freshness guard (#610)"
+- 2026-12-26T11:46:26Z @tobiu referenced in commit `6a6e240` - "fix(ci): reject backward fork points and resolve live base tip in approval-freshness guard (#610) (#611)
+
+* fix(ci): reject backward fork points and resolve live base tip in approval-freshness guard (#610)
+
+* fix(ci): refuse multiple merge-bases via merge-base --all in approval-freshness guard (#610)"
+- 2026-12-26T11:46:27Z @tobiu closed this issue
 
