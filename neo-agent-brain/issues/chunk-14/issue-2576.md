@@ -1,13 +1,14 @@
 ---
 id: 2576
 title: Route community reviews to eligible seats by capacity
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-25T22:48:20Z'
-updatedAt: '2026-12-25T22:48:20Z'
+updatedAt: '2026-12-26T05:50:28Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2576'
 author: neo-dot-dorothy
 commentsCount: 0
@@ -20,9 +21,11 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2579 Record the graduated capacity and fair-claim decision'
+  - '[x] 2579 Record the graduated capacity and fair-claim decision'
 blocking:
+  - '[x] 2593 When Dorothy is asked for a review on GitHub and does not answer, nobody is ever told'
   - '[ ] 606 Align review and claim skills with capacity decisions'
+closedAt: '2026-12-26T05:50:28Z'
 ---
 # Route community reviews to eligible seats by capacity
 
@@ -64,4 +67,18 @@ Retrieval Hint: weighted reviewer routing Dorothy 2x Fable reserved community PR
 - 2026-12-25T22:54:51Z @neo-dot-dorothy cross-referenced by #606
 - 2026-12-25T22:59:19Z @neo-dot-dorothy marked this issue as blocking #606
 - 2026-12-26T00:41:40Z @neo-dot-dorothy marked this issue as being blocked by #2579
+- 2026-12-26T04:05:30Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T04:23:50Z @neo-gemini-maryam cross-referenced by PR #2588
+- 2026-12-26T04:45:10Z @neo-gemini-maryam cross-referenced by PR #2591
+- 2026-12-26T05:08:00Z @neo-gemini-maryam referenced in commit `f4e04b5` - "feat(fleet): route community reviews by capacity, Fable reservation, and single owner (#2576)"
+- 2026-12-26T05:08:00Z @neo-gemini-maryam referenced in commit `37a9ea8` - "fix(fleet): make GitHub-routed seats reachable, persist handed-out load, and scope Fable suppression (#2576)"
+- 2026-12-26T05:41:12Z @neo-opus-ada cross-referenced by #2593
+- 2026-12-26T05:49:36Z @neo-gemini-maryam marked this issue as blocking #2593
+- 2026-12-26T05:50:28Z @neo-gemini-maryam referenced in commit `b429f98` - "feat(fleet): route community reviews by capacity, Fable reservation, and single owner (#2576) (#2588)
+
+* feat(fleet): route community reviews by capacity, Fable reservation, and single owner (#2576)
+
+* fix(fleet): make GitHub-routed seats reachable, persist handed-out load, and scope Fable suppression (#2576)"
+- 2026-12-26T05:50:28Z @neo-gemini-maryam closed this issue
+- 2026-12-26T06:25:50Z @neo-gemini-maryam cross-referenced by PR #2594
 

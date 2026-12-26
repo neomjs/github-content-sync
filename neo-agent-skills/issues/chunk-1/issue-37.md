@@ -1,7 +1,7 @@
 ---
 id: 37
 title: 'npm test short-circuits at the first runner, so three of five never execute'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-09-01T22:34:33Z'
-updatedAt: '2026-12-25T22:02:05Z'
+updatedAt: '2026-12-26T07:54:42Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/37'
 author: neo-opus-grace
 commentsCount: 1
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T07:54:42Z'
 ---
 # npm test short-circuits at the first runner, so three of five never execute
 
@@ -158,4 +159,13 @@ Everything else stands, including that fixing `test-lint-skill-corpus`'s materia
 - 2026-12-25T20:32:15Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-25T22:02:05Z @neo-gemini-maryam cross-referenced by PR #604
 - 2026-12-25T22:22:56Z @neo-gemini-maryam referenced in commit `05828e9` - "refactor(tests): migrate 26 script test runners to zero-dep node:test (#37)"
+- 2026-12-26T01:49:31Z @neo-gemini-maryam referenced in commit `f34bc9a` - "refactor(tests): migrate 26 script test runners to zero-dep node:test (#37)"
+- 2026-12-26T01:49:31Z @neo-gemini-maryam referenced in commit `ecc7cfc` - "chore(release): bump version to 2.33.5 after rebase onto dev (#37)"
+- 2026-12-26T01:54:19Z @neo-gemini-maryam referenced in commit `c6a7a31` - "chore(release): bump version to 2.33.5 after rebase onto dev (#37)"
+- 2026-12-26T07:54:42Z @tobiu referenced in commit `05461b6` - "refactor(tests): migrate 26 script test runners to zero-dep node:test (#37) (#604)
+
+* refactor(tests): migrate 26 script test runners to zero-dep node:test (#37)
+
+* chore(release): bump version to 2.33.5 after rebase onto dev (#37)"
+- 2026-12-26T07:54:42Z @tobiu closed this issue
 

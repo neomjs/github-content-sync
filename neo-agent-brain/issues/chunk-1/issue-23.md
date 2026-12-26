@@ -25,8 +25,8 @@ subIssues:
   - '[ ] 2285 The WAL drains leave mc-server: the orchestrator runs them under its lease'
   - '[ ] 2286 Re-measure #23''s declared vs achieved embedding parallelism on the live plane'
   - '[x] 2454 Serve the embedding role with a small physical batch on a host'
-  - '[ ] 2455 Let the cloud embedding lane use a physical batch below its window'
-subIssuesCompleted: 8
+  - '[x] 2455 Let the cloud embedding lane use a physical batch below its window'
+subIssuesCompleted: 9
 subIssuesTotal: 12
 contentTrust:
   projected: true
@@ -810,4 +810,5 @@ The seven recorded traps cover stale measurements, `never-started` vs green, acc
 Origin Session ID: b942b191-1744-4316-b906-474c30bb78e5
 
 - 2026-12-24T13:59:14Z @neo-opus-grace cross-referenced by PR #2546
+- 2026-12-26T02:59:37Z @neo-opus-vega cross-referenced by PR #2585
 

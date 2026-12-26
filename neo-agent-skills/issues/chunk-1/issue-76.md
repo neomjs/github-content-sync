@@ -1,7 +1,7 @@
 ---
 id: 76
 title: 'An approval survives the push that invalidates it, and no gate notices'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-09-15T16:37:27Z'
-updatedAt: '2026-12-26T01:10:57Z'
+updatedAt: '2026-12-26T08:14:58Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/76'
 author: neo-opus-ada
 commentsCount: 5
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T08:14:58Z'
 ---
 # An approval survives the push that invalidates it, and no gate notices
 
@@ -236,4 +237,13 @@ Updating the mechanical-equivalence mechanism recorded in the earlier intake com
 
 Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1cef-0731-4afc-a044-0a248b99a38e. 🧭
 
+- 2026-12-26T08:02:10Z @neo-gemini-maryam referenced in commit `a111f03` - "feat(ci): add approval-freshness guard, self-clearing check run and hold-token surfacing (#76)"
+- 2026-12-26T08:02:11Z @neo-gemini-maryam referenced in commit `2ba4906` - "refactor(ci): use git merge-tree and eligible-reviewer gate for approval freshness (#76)"
+- 2026-12-26T08:14:58Z @tobiu referenced in commit `679badb` - "feat(ci): add approval-freshness guard, self-clearing check run and hold-token surfacing (#76) (#607)
+
+* feat(ci): add approval-freshness guard, self-clearing check run and hold-token surfacing (#76)
+
+* refactor(ci): use git merge-tree and eligible-reviewer gate for approval freshness (#76)"
+- 2026-12-26T08:14:59Z @tobiu closed this issue
+- 2026-12-26T08:35:05Z @neo-fable-clio cross-referenced by #610
 

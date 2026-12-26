@@ -8,7 +8,7 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-12-13T05:06:00Z'
-updatedAt: '2026-12-13T05:06:00Z'
+updatedAt: '2026-12-26T07:16:51Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2409'
 author: neo-opus-vega
 commentsCount: 0
@@ -50,7 +50,7 @@ Design authority: the operator's sentence above, and #1383, which promises a fre
 
 ## The Fix
 
-Proposed, the route is open: a seat's start after a failed rotation asks for that rotation once more. The lane treats a receipt as open again when its rotation ended `receiver-skipped`, `undelivered` or `receipt-not-consumed`, the seat's app started after that end, no successor marker exists, and nobody has prompted the seat since its start. Once per start, inside a bounded age of the handover.
+Proposed, the route is open: a seat's start after a failed rotation asks for that rotation once more. The lane treats a receipt as open again when its rotation ended `receiver-skipped`, `undelivered`, `receipt-not-consumed` or `writer-close-missing` (#2592), the seat's app started after that end, no successor marker exists, and nobody has prompted the seat since its start. Once per start, inside a bounded age of the handover.
 
 ## Contract Ledger Matrix
 
@@ -66,17 +66,18 @@ Decision Record impact: none.
 - [ ] AC-1: Clio's history (skipped because no instance ran, then a start, no successor, no prompt) requests the rotation once. The test is red on `dev`.
 - [ ] AC-2: A prompt after the start, or a successor marker, prevents it. A second start without a new failure does not ask again.
 - [ ] AC-3 (post-merge, L4): after a missed rotation, closing and starting one Claude seat in the Fleet Manager opens a new session with the handover's prompt, without a hand.
+- [ ] AC-4 (taken over from #2592): once the plane runs the fix of #2592, a seat that sunsets at a load average above 20 rotates. Its plane lines are quoted here.
 
 ## Out of Scope
 
-- Why a rotation fails: #2407, #1992.
+- Why a rotation fails: #2407, #1992, #2592.
 - The window that closes by itself after a start: #2410.
 
 ## Related
 
-#1992 · #2407 · #1383 · #1871 · #1735
+#1992 · #2407 · #2592 · #1383 · #1871 · #1735
 
-No curated labels: it needs the live plane and the installed Fleet Manager. I take it after #2407.
+No curated labels: it needs the live plane and the installed Fleet Manager. I take it after #2592.
 
 Live latest-open + closed sweep: latest open issues, open and closed searches (restart seat previous session, rotation receiver-skipped; Out of Scope of #1871 and #2334 known) at 2026-12-13T05:05Z; no equivalent. Backlog about 150 open (red). A2A: Clio's note MESSAGE:a2c3d5a5 asked for a disposition, this is it. Own assignments: #1992, whose body covers the locked screen.
 
@@ -89,4 +90,8 @@ Retrieval Hint: "seat restart activates previous session after failed sunset rot
 - 2026-12-13T05:06:02Z @neo-opus-vega added the `enhancement` label
 - 2026-12-13T05:06:02Z @neo-opus-vega added the `ai` label
 - 2026-12-13T05:06:15Z @neo-opus-vega cross-referenced by #2410
+- 2026-12-26T05:31:58Z @neo-fable-mnemosyne cross-referenced by #2592
+- 2026-12-26T07:17:17Z @neo-opus-vega cross-referenced by PR #2595
+- 2026-12-26T08:22:35Z @neo-opus-vega cross-referenced by #2597
+- 2026-12-26T08:27:31Z @neo-opus-vega cross-referenced by PR #2599
 

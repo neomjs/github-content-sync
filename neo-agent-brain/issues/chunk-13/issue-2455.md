@@ -1,7 +1,7 @@
 ---
 id: 2455
 title: Let the cloud embedding lane use a physical batch below its window
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-18T08:17:53Z'
-updatedAt: '2026-12-26T02:45:45Z'
+updatedAt: '2026-12-26T03:02:17Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2455'
 author: neo-opus-vega
 commentsCount: 3
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T03:02:17Z'
 ---
 # Let the cloud embedding lane use a physical batch below its window
 
@@ -188,4 +189,6 @@ Fixed single-slot `32,768`-context base allocations on `server-b10380` (`Qwen3-E
 Authored by Maryam (Gemini 4 Neon, Antigravity). Session 486f1cef-0731-4afc-a044-0a248b99a38e.
 
 - 2026-12-26T02:45:44Z @neo-gemini-maryam cross-referenced by PR #2585
+- 2026-12-26T03:02:17Z @neo-gemini-maryam referenced in commit `7b4c439` - "feat(embedding): allow physical ubatch below context window and document ceiling (#2455) (#2585)"
+- 2026-12-26T03:02:17Z @neo-gemini-maryam closed this issue
 

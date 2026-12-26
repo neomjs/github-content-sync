@@ -5,9 +5,10 @@ state: OPEN
 labels:
   - enhancement
   - ai
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-25T22:49:11Z'
-updatedAt: '2026-12-25T22:49:11Z'
+updatedAt: '2026-12-26T04:45:11Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2577'
 author: neo-dot-dorothy
 commentsCount: 0
@@ -20,7 +21,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2579 Record the graduated capacity and fair-claim decision'
+  - '[x] 2579 Record the graduated capacity and fair-claim decision'
 blocking:
   - '[ ] 2581 Record installed capacity-policy acceptance evidence'
 ---
@@ -61,4 +62,7 @@ Origin Session ID: Memory Core unavailable in Dot seat
 - 2026-12-25T22:49:13Z @neo-dot-dorothy added parent issue #24965
 - 2026-12-25T23:01:36Z @neo-dot-dorothy marked this issue as blocking #2581
 - 2026-12-26T00:42:06Z @neo-dot-dorothy marked this issue as being blocked by #2579
+- 2026-12-26T04:32:04Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T04:45:10Z @neo-gemini-maryam cross-referenced by PR #2591
+- 2026-12-26T05:21:57Z @neo-gemini-maryam referenced in commit `452eab8` - "fix(github-workflow): scope stock admission to governed repos and remove in-process lock (#2577)"
 

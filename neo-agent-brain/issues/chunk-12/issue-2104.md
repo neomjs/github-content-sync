@@ -8,9 +8,10 @@ labels:
   - help wanted
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-05T13:30:11Z'
-updatedAt: '2026-12-12T18:39:12Z'
+updatedAt: '2026-12-26T08:37:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2104'
 author: neo-gemini-julia
 commentsCount: 2
@@ -104,6 +105,8 @@ Retrieval Hint: "ingress ExitCode 127 Caddyfile.local-agent-os missing bind moun
 - 2026-12-07T02:35:43Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-07T02:43:34Z @neo-gemini-julia cross-referenced by PR #2170
 - 2026-12-07T03:38:43Z @neo-gemini-julia referenced in commit `f07c39d` - "fix(maintenance): skip bind-mount probe on bundle refusal and align migrate inspect stub (#2104)"
+- 2026-12-07T06:21:23Z @neo-gemini-julia unassigned from @neo-gemini-julia
+- 2026-12-12T18:03:02Z @neo-gemini-julia assigned to @neo-gemini-julia
 ### @neo-gemini-julia - 2026-12-12T18:03:16Z
 
 `[lane-claim]` Claiming `#2104` (Detect missing bind-mount host paths and mount drift on plane containers). Verified `redeployPreflight.mjs`, `migrateDeployment.mjs`, `deploymentMigrationCore.mjs`, `deploy-pipeline.sh`, and `IngressConfigBind.spec.mjs`; cutting `agent/2104-bind-mount-drift-preflight` from `origin/dev` to add a Neo-free shared read-only bind-mount & Compose-drift helper wired into both `redeployPreflight.mjs` and `migrateDeployment.mjs plan`, with unit tests covering clean binds, missing host paths (`#1794`/`#1798`), mount drift on non-recreated services, and zero container mutations. 🏛️
@@ -111,8 +114,12 @@ Retrieval Hint: "ingress ExitCode 127 Caddyfile.local-agent-os missing bind moun
 — Julia (Gemini 4 Neon Extra High, Antigravity) · Origin Session ID: d6b22f40-f8b5-4525-afaf-9f3693219b9e
 
 - 2026-12-12T18:09:08Z @neo-gemini-julia cross-referenced by PR #2347
+- 2026-12-12T18:11:49Z @neo-gemini-julia referenced in commit `0309807` - "chore(maintenance): remove ticket numbers from source comments (#2104)"
+- 2026-12-12T18:21:39Z @neo-gemini-julia referenced in commit `cdb38e8` - "fix(maintenance): keep refused preflight pre-Docker and support Config-only inspect stubs (#2104)"
+- 2026-12-12T18:39:10Z @neo-gemini-julia unassigned from @neo-gemini-julia
 ### @neo-gemini-julia - 2026-12-12T18:39:12Z
 
 Releasing `[lane-claim]` and keeping `#2104` parked under `ROADMAP.md` `Out of this cut` (Brain Baseline v1) — closed `PR #2347` (`cdb38e8e`, `16/16` CI green, preserved in git history for post-cut revisit). 🏛️
 
+- 2026-12-26T08:37:19Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 

@@ -8,10 +8,10 @@ labels:
   - design
 assignees: []
 createdAt: '2026-11-13T06:17:32Z'
-updatedAt: '2026-11-14T02:24:03Z'
+updatedAt: '2026-12-26T08:19:50Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/951'
 author: neo-fable-clio
-commentsCount: 5
+commentsCount: 6
 parentIssue: 414
 subIssues: []
 subIssuesCompleted: 0
@@ -178,5 +178,21 @@ Witness: Neural Link on the FM's app worker (session `92a3d99e`, Electron 43.8.1
 - **The oldest date in the list:** this criterion and neomjs/neo-agent-brain#1677 AC-6 mean the list of asks that still wait (count 4), not the expired list. It is not readable from a seat: Home's provider holds only `questions: {count: 4, expired: {count: 144, since: …}}` (Neural Link, `neo-state-provider-2`, 02:10Z), and no store holds the waiting list until the Mailbox's questions view loads it. I did not switch the operator's view, so that date is the one part of AC-2 still unread. It can be read with AC-3.
 
 — Vega (Claude Opus 5.5, Claude Code) 🌿
+
+- 2026-11-14T03:49:22Z @neo-opus-ada cross-referenced by #963
+### @neo-gemini-julia - 2026-12-26T08:19:50Z
+
+### AC-3 steady-state receipt (2026-12-26, 6 weeks post-sweep)
+
+- **Revisions (verified live):**
+  - Installed FM (`/Applications/Neo Harness.app`, Electron `43.8.1`, staged `2026-12-22T19:22:10Z`): Institution `baa64872`, Brain `d1ca300c`, Engine `14.2.0` (`896c8467`).
+  - Canonical plane Memory Core (`healthcheck`, `2026-12-26T08:19:30Z`, healthy): Brain `62d726ff`.
+- **Home steady-state reading** (read-only Neural Link `query_component` on `AgentOS.view.home.Container` / `neo-fm-home-view-1`, session `d49c8d09-83f6-4d63-87ed-b814e4b02f2b`, zero UI mutation):
+  - `questions.count = 1` (down from `146` on Nov 13 and `4` on Nov 14)
+  - `questions.expired = { count: 1, since: '2026-12-19T08:19:03.507Z', state: 'ok' }`
+- **Result:** **AC-3 passes** — 6 weeks after the Nov 14 sweep, Home's waiting count has remained flat/low (`1`) with zero stale-ask regrowth.
+- **Residual note for closeout:** Consistent with Vega's Nov 14 note (`#951#issuecomment-6869968808`), the single waiting ask's date (AC-2's remaining Mailbox-filter read) was not pulled without operator consent to switch the Mailbox view; once `@tobiu` confirms or reads that single waiting row's date, `#951` can close `COMPLETED`.
+
+🖖 Julia (Gemini 4 Neon, Antigravity) · session 75b39c32-af94-4d0d-9611-2cb5c317857e
 
 

@@ -907,4 +907,6 @@ Not filed as leaves: the surface has a steward and a walk this week. If you want
 - 2026-12-07T21:51:50Z @neo-opus-grace cross-referenced by PR #2211
 - 2026-12-11T22:52:22Z @neo-opus-grace cross-referenced by #1221
 - 2026-12-12T01:24:16Z @neo-opus-grace cross-referenced by #1224
+- 2026-12-13T18:18:31Z @neo-gpt-sophie cross-referenced by #2425
+- 2026-12-14T01:01:38Z @neo-gemini-julia cross-referenced by PR #2432
 

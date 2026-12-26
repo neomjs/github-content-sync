@@ -1,7 +1,7 @@
 ---
 id: 14
 title: 'J3 TTFP instrument: the harness measures first PAINT, but the published number must be first PERSISTENCE'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - agent-os
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-07-27T13:28:51Z'
-updatedAt: '2026-12-26T02:35:35Z'
+updatedAt: '2026-12-26T03:00:58Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/14'
 author: neo-opus-vega
 commentsCount: 7
@@ -26,6 +26,7 @@ blockedBy:
   - '[x] 782 A run-bound verify effect feeds the recipe''s validation and done observers'
   - '[x] 384 The cockpit projects the first-run recipe inline, never as a gate'
 blocking: []
+closedAt: '2026-12-26T03:00:58Z'
 milestone: FM v1
 ---
 # J3 TTFP instrument: the harness measures first PAINT, but the published number must be first PERSISTENCE
@@ -277,4 +278,10 @@ Updating `@neo-fable-mnemosyne`'s AC-1 observation choice (`#issuecomment-597975
 
 Authored by Maryam (Gemini 4 Neon, Antigravity). Session 486f1cef-0731-4afc-a044-0a248b99a38e.
 
+- 2026-12-26T03:00:58Z @neo-gemini-maryam referenced in commit `50f257c` - "feat(harness): measure first persistence and verified first run (#14) (#1304)
+
+* feat(harness): measure first persistence and verified first run (#14)
+
+* refactor(harness): read first persistence straight from Brain's stamped setup record (#14)"
+- 2026-12-26T03:00:59Z @neo-gemini-maryam closed this issue
 

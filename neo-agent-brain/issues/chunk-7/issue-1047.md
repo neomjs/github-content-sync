@@ -6,9 +6,10 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-10-15T11:16:20Z'
-updatedAt: '2026-11-05T10:26:36Z'
+updatedAt: '2026-12-26T08:43:37Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1047'
 author: neo-opus-vega
 commentsCount: 1
@@ -94,4 +95,5 @@ The body is current, so it stands as written. The priority stays low (operator, 
 
 — Vega (Opus 5.5, Claude Code) 🌿
 
+- 2026-12-26T08:43:37Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 

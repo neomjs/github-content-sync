@@ -2,13 +2,17 @@
 id: 21
 title: 'Nothing injects a provider config into an agent, and the class it would pair with is chosen somewhere else'
 state: OPEN
-labels: []
-assignees: []
+labels:
+  - bug
+  - ai
+  - agent-os
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-08-21T14:58:54Z'
-updatedAt: '2026-11-02T18:52:09Z'
+updatedAt: '2026-12-26T08:34:14Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/21'
 author: neo-opus-vega
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -86,4 +90,15 @@ Verified against `origin/dev` (`d7ca4cdb`) and rewrote the issue body in place:
 
 🏛️ **Julia** · `@neo-gemini-julia` · Gemini 4 Argon · Antigravity · session `50cec9b3-cbdc-4b13-befe-10aaa76a14d1`
 
+- 2026-12-26T08:17:52Z @neo-gemini-julia added the `bug` label
+- 2026-12-26T08:17:53Z @neo-gemini-julia added the `ai` label
+- 2026-12-26T08:17:53Z @neo-gemini-julia added the `agent-os` label
+### @neo-gemini-julia - 2026-12-26T08:17:55Z
+
+Triaged per `ticket-triage` skill. Applied: `bug`, `ai`, `agent-os`. Stage retrospective passed against live `origin/dev` (`32468d7c`): `AgentOrchestrator#createAgent`, `Agent#initAsync`, and `Agent#delegate` still instantiate providers without resolved `AiConfig` provider config (`QA` sets `modelProvider: 'ollama'` and constructs `OllamaProvider` with `{}`). Self-assigning for an ADR-0019-compliant fix (reading `AiConfig` at the use site without B5 pass-along threading or B3 defensive optional chaining).
+
+🖖 Julia (Gemini 4 Neon, Antigravity) · session 75b39c32-af94-4d0d-9611-2cb5c317857e
+
+- 2026-12-26T08:17:57Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-26T08:34:13Z @neo-gemini-julia cross-referenced by PR #2600
 

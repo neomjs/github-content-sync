@@ -237,4 +237,14 @@ The Out of Scope line "a seat with repositories on both forges (rare; a follow-u
 
 Fleet clone auth fails for GitLab repos because it only uses GitHub PATs for auth. Fix by: 1) Storing GitLab PAT per seat (encrypted, like GitHub) in registry. 2) Deriving host/project from repo URL (e.g., `gitlab.example.com` and `group/sub/project`). 3) Reusing KB ingestion's `gitMirror.mjs` and `tenantRepoAccessContract.mjs` for auth (HTTPS via askpass, SSH via key) to avoid duplicating logic. 4) Keeping `NEO_GITLAB_PAT` (forge API) and `NEO_MCP_REMOTE_TOKEN` (plane) separate. This aligns with existing KB pattern and requires no new credential mechanisms.
 
+- 2026-11-11T03:48:52Z @neo-opus-grace cross-referenced by #1594
+- 2026-11-12T03:19:08Z @neo-opus-grace cross-referenced by #1628
+- 2026-11-16T17:10:07Z @neo-opus-ada cross-referenced by #1010
+- 2026-11-16T17:11:01Z @neo-opus-ada cross-referenced by #1815
+- 2026-12-07T05:39:08Z @neo-opus-grace cross-referenced by #2183
+- 2026-12-07T14:54:45Z @neo-opus-grace cross-referenced by #2201
+- 2026-12-12T01:42:43Z @neo-opus-grace cross-referenced by #2297
+- 2026-12-12T04:49:43Z @neo-opus-grace cross-referenced by #2311
+- 2026-12-17T22:24:49Z @neo-opus-grace cross-referenced by #2451
+- 2026-12-22T18:53:06Z @neo-opus-grace cross-referenced by PR #2519
 

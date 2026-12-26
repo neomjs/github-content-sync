@@ -40,7 +40,7 @@ subIssues:
   - '[x] 481 The setup card witnesses verify through to done on the fixture plane'
   - '[x] 802 ADR 0041 records the run''s witness section and its reconciliation arm'
   - '[x] 810 A consent changed after an accepted effect re-applies it as a new input'
-  - '[ ] 14 J3 TTFP instrument: the harness measures first PAINT, but the published number must be first PERSISTENCE'
+  - '[x] 14 J3 TTFP instrument: the harness measures first PAINT, but the published number must be first PERSISTENCE'
   - '[ ] 534 Row 1''s installed walkthrough: a cold first run reaches done'
   - '[x] 535 The setup card opens with a guided front in the operator''s words'
   - '[x] 540 The setup card offers a new witness attempt where the recipe names it'
@@ -55,7 +55,7 @@ subIssues:
   - '[x] 956 The placement probe tells unobserved from unsupported, with a next step'
   - '[ ] 727 The Connect door runs register-forge for a plane the card did not create'
   - '[x] 1738 Set up the desktop wake receiver in the first-run recipe'
-subIssuesCompleted: 36
+subIssuesCompleted: 37
 subIssuesTotal: 40
 contentTrust:
   projected: true
