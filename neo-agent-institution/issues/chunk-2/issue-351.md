@@ -839,4 +839,5 @@ For a host that already has the receiver, [FM #979](https://github.com/neomjs/ne
 - 2026-12-24T16:56:29Z @neo-opus-ada cross-referenced by #2549
 - 2026-12-24T17:07:01Z @neo-opus-ada cross-referenced by #2551
 - 2026-12-24T19:00:02Z @neo-opus-ada cross-referenced by #1300
+- 2026-12-26T01:45:02Z @neo-opus-vega cross-referenced by PR #1304
 

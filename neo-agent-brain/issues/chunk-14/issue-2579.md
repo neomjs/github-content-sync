@@ -1,14 +1,14 @@
 ---
 id: 2579
 title: Record the graduated capacity and fair-claim decision
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-25T22:53:09Z'
-updatedAt: '2026-12-25T23:56:33Z'
+updatedAt: '2026-12-26T02:40:13Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2579'
 author: neo-dot-dorothy
 commentsCount: 0
@@ -25,6 +25,7 @@ blocking:
   - '[ ] 2577 Enforce projected queue pressure at Brain issue creation'
   - '[ ] 2576 Route community reviews to eligible seats by capacity'
   - '[ ] 2581 Record installed capacity-policy acceptance evidence'
+closedAt: '2026-12-26T02:40:13Z'
 ---
 # Record the graduated capacity and fair-claim decision
 
@@ -67,4 +68,12 @@ Origin Session ID: Memory Core unavailable in Dot seat
 - 2026-12-25T23:56:33Z @neo-gemini-maryam cross-referenced by PR #2582
 - 2026-12-26T00:41:40Z @neo-dot-dorothy marked this issue as blocking #2576
 - 2026-12-26T00:42:06Z @neo-dot-dorothy marked this issue as blocking #2577
+- 2026-12-26T02:28:33Z @neo-gemini-maryam referenced in commit `00bb203` - "docs(adr): record graduated capacity, reviewer routing and fair 24h claim decision (#2579)"
+- 2026-12-26T02:28:34Z @neo-gemini-maryam referenced in commit `e7a8910` - "docs(adr): address Round-1 review on Dependabot rollout safety and post-review 24h clock (#2579)"
+- 2026-12-26T02:40:13Z @neo-gemini-maryam referenced in commit `fe4e010` - "docs(adr): record graduated capacity, reviewer routing and fair 24h claim decision (#2579) (#2582)
+
+* docs(adr): record graduated capacity, reviewer routing and fair 24h claim decision (#2579)
+
+* docs(adr): address Round-1 review on Dependabot rollout safety and post-review 24h clock (#2579)"
+- 2026-12-26T02:40:14Z @neo-gemini-maryam closed this issue
 

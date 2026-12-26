@@ -2,7 +2,7 @@
   "metadata": {
     "shardType": "release-notes",
     "chunkThreshold": 100,
-    "updatedAt": "2026-12-26T02:21:41.156Z"
+    "updatedAt": "2026-12-26T02:56:12.714Z"
   },
   "items": {
     "8.1.0": {
@@ -1054,6 +1054,12 @@
       "chunk": 2,
       "chunkDir": "chunk-2",
       "path": "neo/release-notes/chunk-2/v14.2.0.md"
+    },
+    "14.3.0": {
+      "itemIndex": 175,
+      "chunk": 2,
+      "chunkDir": "chunk-2",
+      "path": "neo/release-notes/chunk-2/v14.3.0.md"
     }
   }
 }
