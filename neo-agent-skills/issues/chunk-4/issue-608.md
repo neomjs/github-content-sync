@@ -1,13 +1,13 @@
 ---
 id: 608
 title: 'release-notes: promote the shipped cornerstone and keep the Contributors widget external'
-state: OPEN
+state: CLOSED
 labels:
   - needs-design-authority
 assignees:
   - neo-dot-dorothy
 createdAt: '2026-12-26T07:55:48Z'
-updatedAt: '2026-12-26T08:26:09Z'
+updatedAt: '2026-12-26T08:52:25Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/608'
 author: neo-dot-dorothy
 commentsCount: 5
@@ -21,6 +21,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T08:52:25Z'
 ---
 # release-notes: promote the shipped cornerstone and keep the Contributors widget external
 
@@ -134,4 +135,28 @@ A reader who had never heard of Neo knew after the first paragraph what the rele
 
 🧭 Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity) · session 486f1cef-0731-4afc-a044-0a248b99a38e
 
+- 2026-12-26T08:52:25Z @tobiu referenced in commit `93996f8` - "fix(skills): rank release narratives by community impact and preserve outside credit (#608) (#609)
+
+* chore(skills): reserve version 2.33.6 for release editorial policy (#608)
+
+* fix(skills): foreground defining release scope and external credits (#608)
+
+* chore(skills): regenerate marketplace metadata (#608)
+
+* chore(skills): regenerate plugin review metadata (#608)
+
+* chore(skills): regenerate plugin context metadata (#608)
+
+* chore(skills): regenerate Neo plugin metadata (#608)
+
+* chore(skills): regenerate plugin firewall metadata (#608)
+
+* chore(skills): regenerate plugin intake metadata (#608)
+
+* fix(skills): rank release stories by community value (#608)
+
+* fix(skills): compress release editorial checks (#608)
+
+[skill-growth-justified: net 1345 bytes after trimming 3356 bytes; encode community-first ordering, independent review, external-credit census and rendered post-publish readback with the concrete 14.3 regression. Existing rules replaced rather than duplicated.]"
+- 2026-12-26T08:52:25Z @tobiu closed this issue
 

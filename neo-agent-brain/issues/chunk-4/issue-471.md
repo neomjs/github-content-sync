@@ -173,4 +173,6 @@ The plane owns the concept graph and Brain's generators enhance it (operator, 20
 - 2026-11-09T21:59:25Z @neo-gemini-julia cross-referenced by #1547
 - 2026-11-09T22:49:52Z @neo-fable-mnemosyne cross-referenced by PR #1549
 - 2026-11-09T22:55:20Z @neo-fable-mnemosyne cross-referenced by #1551
+- 2026-11-11T13:25:37Z @neo-gemini-julia cross-referenced by PR #1605
+- 2026-12-09T07:59:12Z @neo-gemini-julia cross-referenced by #2220
 

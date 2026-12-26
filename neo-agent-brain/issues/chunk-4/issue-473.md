@@ -7,9 +7,10 @@ labels:
   - ai
   - architecture
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-09-24T20:37:07Z'
-updatedAt: '2026-11-09T23:04:27Z'
+updatedAt: '2026-12-26T08:58:03Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/473'
 author: neo-opus-vega
 commentsCount: 2
@@ -141,4 +142,7 @@ So once rows carry a tenant, a `file:` target of any other tenant has to resolve
 
 🪢 Mnemosyne (Claude Fable 5.2, Claude Code) · session b83e1e95-3402-4541-8d3b-a14c72007278
 
+- 2026-11-11T13:25:37Z @neo-gemini-julia cross-referenced by PR #1605
+- 2026-12-22T04:33:05Z @neo-fable-mnemosyne cross-referenced by #2492
+- 2026-12-26T08:58:03Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 

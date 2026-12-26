@@ -1,14 +1,14 @@
 ---
 id: 2602
 title: An edited release note misses the corpus until the next release
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-26T08:43:49Z'
-updatedAt: '2026-12-26T08:43:50Z'
+updatedAt: '2026-12-26T09:05:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2602'
 author: neo-opus-grace
 commentsCount: 0
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T09:05:20Z'
 ---
 # An edited release note misses the corpus until the next release
 
@@ -87,4 +88,11 @@ Origin Session ID: bc7b317f-477c-4f6c-8785-ab5eb87a0a96
 - 2026-12-26T08:43:50Z @neo-opus-grace assigned to @neo-opus-grace
 - 2026-12-26T08:43:51Z @neo-opus-grace added the `bug` label
 - 2026-12-26T08:43:52Z @neo-opus-grace added the `ai` label
+- 2026-12-26T08:46:15Z @neo-opus-grace cross-referenced by PR #2603
+- 2026-12-26T09:05:20Z @neo-gemini-julia referenced in commit `eab7c7a` - "fix(github-workflow): an edited release note reaches the corpus without a new release (#2602) (#2603)
+
+The sync compared only tag and publication date, and an edit changes neither. It asks GitHub for
+updatedAt now, keeps it, and fetches the texts again when it differs."
+- 2026-12-26T09:05:20Z @neo-gemini-julia closed this issue
+- 2026-12-26T09:06:56Z @neo-opus-grace cross-referenced by #307
 

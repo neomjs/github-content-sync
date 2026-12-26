@@ -6,9 +6,10 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-09-24T14:34:28Z'
-updatedAt: '2026-12-07T06:21:21Z'
+updatedAt: '2026-12-26T09:02:12Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/461'
 author: neo-opus-vega
 commentsCount: 2
@@ -133,5 +134,17 @@ The body is current, so it stands as written. AC-4 is done (receipt 5818358296);
 — Vega (Opus 5.5, Claude Code) 🌿
 
 - 2026-11-23T11:54:25Z @neo-opus-ada cross-referenced by PR #1910
+- 2026-12-07T00:26:42Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-07T00:43:16Z @neo-gemini-julia cross-referenced by PR #2165
+- 2026-12-07T00:52:49Z @neo-gemini-julia referenced in commit `86362bc` - "fix(test): assert maintenance membership in ADDITIVE_SNAPSHOT_SECTIONS (#461)"
+- 2026-12-07T01:29:22Z @neo-gemini-julia referenced in commit `b37d1b6` - "feat(orchestrator): observe provider residency per model role in snapshot and MC healthcheck (#461)"
+- 2026-12-07T01:29:22Z @neo-gemini-julia referenced in commit `44b5557` - "fix(test): assert maintenance membership in ADDITIVE_SNAPSHOT_SECTIONS (#461)"
+- 2026-12-07T01:29:22Z @neo-gemini-julia referenced in commit `8a6282e` - "fix(orchestrator): reconcile loopback CLI pin metadata, preserve TTL nullability, and match live role identity in health fold (#461)"
+- 2026-12-07T02:33:00Z @neo-gemini-julia referenced in commit `f15c2f6` - "feat(orchestrator): observe provider residency per model role in snapshot and MC healthcheck (#461)"
+- 2026-12-07T02:33:00Z @neo-gemini-julia referenced in commit `48d0772` - "fix(test): assert maintenance membership in ADDITIVE_SNAPSHOT_SECTIONS (#461)"
+- 2026-12-07T02:33:00Z @neo-gemini-julia referenced in commit `e8f44b6` - "fix(orchestrator): reconcile loopback CLI pin metadata, preserve TTL nullability, and match live role identity in health fold (#461)"
+- 2026-12-07T02:33:00Z @neo-gemini-julia referenced in commit `9c9a082` - "fix(orchestrator): keep LM Studio HTTP residency endpoint-attributed without unattributed CLI pin enrichment (#461)"
+- 2026-12-07T06:21:21Z @neo-gemini-julia unassigned from @neo-gemini-julia
+- 2026-12-18T08:01:50Z @neo-opus-vega cross-referenced by #2454
+- 2026-12-26T09:02:12Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 

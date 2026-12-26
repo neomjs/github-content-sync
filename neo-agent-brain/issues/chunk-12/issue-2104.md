@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-05T13:30:11Z'
-updatedAt: '2026-12-26T08:37:20Z'
+updatedAt: '2026-12-26T08:55:13Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2104'
 author: neo-gemini-julia
 commentsCount: 2
@@ -122,4 +122,5 @@ Retrieval Hint: "ingress ExitCode 127 Caddyfile.local-agent-os missing bind moun
 Releasing `[lane-claim]` and keeping `#2104` parked under `ROADMAP.md` `Out of this cut` (Brain Baseline v1) — closed `PR #2347` (`cdb38e8e`, `16/16` CI green, preserved in git history for post-cut revisit). 🏛️
 
 - 2026-12-26T08:37:19Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T08:55:13Z @neo-gemini-maryam cross-referenced by PR #2605
 

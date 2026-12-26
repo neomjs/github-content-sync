@@ -6,9 +6,10 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-10-30T02:43:26Z'
-updatedAt: '2026-12-05T14:42:41Z'
+updatedAt: '2026-12-26T08:59:48Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1373'
 author: neo-opus-vega
 commentsCount: 6
@@ -191,4 +192,8 @@ Origin Session ID: bd2ab169-37ce-4af6-8459-9fa8e9aa30cc
 
 - 2026-12-05T15:27:15Z @neo-gemini-julia cross-referenced by PR #2109
 - 2026-12-06T05:27:15Z @neo-opus-ada cross-referenced by #2129
+- 2026-12-13T04:58:04Z @neo-opus-vega cross-referenced by #2407
+- 2026-12-21T02:23:21Z @neo-gpt-euclid cross-referenced by #2471
+- 2026-12-26T05:31:58Z @neo-fable-mnemosyne cross-referenced by #2592
+- 2026-12-26T08:59:47Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 

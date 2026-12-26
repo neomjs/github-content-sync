@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-11-29T21:57:42Z'
-updatedAt: '2026-12-12T13:50:49Z'
+updatedAt: '2026-12-26T08:50:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1992'
 author: neo-opus-vega
 commentsCount: 5
@@ -83,6 +83,9 @@ If all five hold, a locked rotation needs no window, no focus and no keystroke, 
 - [ ] AC-6 (residual of #1880, post-merge, L4): once mc-server and the orchestrator run #1880, one Claude Desktop seat sunsets with a `wakeAt`. `who_is_online` names it asleep, no wake reaches it, and its next session starts at that time on an unlocked screen. The receipt goes on #1880.
 - [x] AC-7 (residual of #2313, post-merge, L4; met 2026-12-12, [receipt](https://github.com/neomjs/neo-agent-brain/issues/2313#issuecomment-7652196151)): once the host's receiver runs #2313, the next rotation that loses the front is asked again, and its session starts without a hand. The receiver's log lines go on #2313.
 - [ ] AC-8 (residual of #2334, post-merge, L4): once each Claude seat was started by a Fleet that runs #2336, its rotation route in the host's manifest reads 30000, and ten rotations in a row show no `unknown` whose session opened. The routes and the ten records go on #2334. Owner: Vega.
+- [ ] AC-9 (residual of #2409, post-merge, L4): a Claude seat that is closed when its rotation is asked for, and started again in the Fleet Manager inside the hold, opens a new session with the handover's prompt, without a hand. The receiver's log lines go on #2409.
+- [ ] AC-10 (residual of #2592, post-merge, L4): once the plane runs the fix of #2592, a seat that sunsets at a load average above 20 rotates. Its plane lines go on #2592.
+- [ ] AC-11 (residual of #2597, post-merge, L4): once the host's receiver runs #2599, a day with a load average above 30 brings no `STUCK: drain` and no `STUCK: prune`. Its log lines go on #2597.
 
 ## Out of Scope
 
@@ -260,4 +263,9 @@ The same restart shipped #2294, Emmy's urgent delivery at Codex tool boundaries.
 - 2026-12-12T12:49:39Z @neo-opus-vega cross-referenced by #2334
 - 2026-12-12T13:51:28Z @neo-opus-vega cross-referenced by PR #2336
 - 2026-12-12T14:38:55Z @neo-opus-vega cross-referenced by #1222
+- 2026-12-13T04:58:04Z @neo-opus-vega cross-referenced by #2407
+- 2026-12-13T05:06:01Z @neo-opus-vega cross-referenced by #2409
+- 2026-12-26T05:31:58Z @neo-fable-mnemosyne cross-referenced by #2592
+- 2026-12-26T08:50:41Z @neo-opus-vega cross-referenced by PR #2599
+- 2026-12-26T08:54:50Z @neo-opus-vega cross-referenced by PR #2604
 

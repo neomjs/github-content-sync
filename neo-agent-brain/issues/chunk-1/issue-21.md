@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-08-21T14:58:54Z'
-updatedAt: '2026-12-26T08:34:14Z'
+updatedAt: '2026-12-26T09:01:06Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/21'
 author: neo-opus-vega
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -49,6 +49,16 @@ While alias-to-class resolution is now unified, **nothing injects `providerConfi
    - At the runner/orchestrator boundary (`ai/scripts/runners/runAgent.mjs:46-50` → `ai/agent/AgentOrchestrator.mjs:191-200` → `ai/Agent.mjs:172-173,266-271`), resolve the active provider configuration slice for the selected `modelProvider` (`'gemini' | 'openAiCompatible' | 'ollama'`) so both root `Agent` instances and `Agent#delegate` profile sub-agents (`Browser`, `Librarian`, `QA`) receive a valid `providerConfig` matching their `modelProvider`.
 2. **Unit coverage:**
    - Add unit tests in `test/playwright/unit/ai/` verifying that `AgentOrchestrator#createAgent` and `Agent#delegate` (`QA` on `'ollama'`, `Browser`/`Librarian` on `'gemini'`) construct their resolved provider class with the expected `providerConfig`.
+
+## Contract Ledger
+
+| Target Surface | Source of Authority | Proposed Behavior | Fallback / Edge Case | Docs | Evidence |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `resolveProviderConfig(provider, config = AiConfig)` (`ai/provider/resolveProviderClass.mjs`, new export) | `#21`, [ADR 0019](learn/agentos/decisions/0019-aiconfig-reactive-provider-ssot.md) §§2, 5 | Resolves live constructor config from `config` paired with `provider` (`'gemini'`, `'ollama'`, `'openAiCompatible'`, or a built-in `Neo.ai.provider.Base` subclass / subclass thereof): `{modelName}` for `gemini`; `{embeddingModel, host, modelName, keepAlive?}` for `ollama`; `{apiKey` via `readSecretCarrier`, `host, modelName, keepAlive?}` for `openAiCompatible`. | Returns `{}` for custom `Neo.ai.provider.Base` subclasses outside the canonical set; throws `Error` via `resolveProviderClass` on unsupported aliases or non-provider values. | JSDoc (`@summary`, `@param`, `@returns`, `@throws`) | `test/playwright/unit/ai/provider/resolveProviderClass.spec.mjs` |
+| `Neo.ai.agent.AgentOrchestrator` configs `modelProvider` / `providerConfig` (`ai/agent/AgentOrchestrator.mjs`, new configs; consumed by `createAgent()`, entrypoint `ai/scripts/runners/runAgent.mjs`) | `#21`, ADR 0019 §5 | Optional root-agent selector and provider config overrides (`null` by default). On the non-factory path, `createAgent()` resolves `modelProvider = this.modelProvider ?? AiConfig.modelProvider` and `providerConfig = this.providerConfig ?? resolveProviderConfig(modelProvider)` at call time without B5 pass-along threading from `runAgent.mjs`, passing both to `Neo.create(Agent, ...)`. | Explicit non-null `this.providerConfig` takes precedence over `resolveProviderConfig(modelProvider)`; `null` reads live `AiConfig` leaves. | JSDoc on `static config` and `createAgent()` | `test/playwright/unit/ai/AgentOrchestrator.spec.mjs` |
+| `Neo.ai.agent.AgentOrchestrator#agentFactory` boundary (`ai/agent/AgentOrchestrator.mjs#createAgent`, existing host seam) | `#21`, base `32468d7c` host extension contract | When `this.agentFactory` is set, `createAgent()` returns `this.agentFactory()` immediately with zero arguments before reading `AiConfig.modelProvider` or calling `resolveProviderConfig`. | Custom host runtimes stay independent of built-in provider resolution (preserving callback default parameters and non-built-in `modelProvider` values). | JSDoc on `createAgent()` | `test/playwright/unit/ai/AgentOrchestrator.spec.mjs` (`agentFactory` zero-arg bypass & unsupported selector regression) |
+| `Neo.ai.Agent#initAsync` provider config resolution (`ai/Agent.mjs`, existing method) | `#21`, ADR 0019 §5 | Resolves `providerClass = resolveProviderClass(this.modelProvider)` and `providerConfig = this.providerConfig ?? resolveProviderConfig(this.modelProvider)`, instantiating `Neo.create(providerClass, {...providerConfig})` with a shallow copy so caller overrides are not mutated. | Explicit non-null `this.providerConfig` wins over `resolveProviderConfig(this.modelProvider)`; `null` resolves live `AiConfig`; invalid `modelProvider` captures into `this.initError` (rethrown by `ready()`). | JSDoc on `initAsync()` | `test/playwright/unit/ai/AgentProviderConfig.spec.mjs` |
+| `Neo.ai.Agent#delegate` profile config injection (`ai/Agent.mjs`, existing method; consumers: `ai/agent/profile/{QA,Browser,Librarian}.mjs`) | `#21`, ADR 0019 §5 | When booting a fresh sub-agent profile with `ProfileClass.config.providerConfig == null`, injects `{providerConfig: resolveProviderConfig(ProfileClass.config.modelProvider)}` into `Neo.create(ProfileClass, ...)` so `QA` (`'ollama'`) receives live `AiConfig.ollama` fields instead of `{}` and `Browser`/`Librarian` (`'gemini'`) receive live `AiConfig.modelName`. | When a profile declares an explicit non-null `ProfileClass.config.providerConfig`, passes `{}` so the profile's own override takes precedence. | JSDoc on `delegate()` | `test/playwright/unit/ai/AgentProviderConfig.spec.mjs` |
 
 ## Acceptance Criteria
 
@@ -101,4 +111,11 @@ Triaged per `ticket-triage` skill. Applied: `bug`, `ai`, `agent-os`. Stage retro
 
 - 2026-12-26T08:17:57Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-26T08:34:13Z @neo-gemini-julia cross-referenced by PR #2600
+### @neo-gemini-julia - 2026-12-26T09:01:06Z
+
+Appended the claimer-authored `## Contract Ledger` table in place per PR #2600 RA-2 (preserving all existing issue prose verbatim). Covers `resolveProviderConfig`, `AgentOrchestrator` `modelProvider`/`providerConfig` overrides and the zero-arg `agentFactory` boundary, `Agent#initAsync`, and `Agent#delegate` profile config injection. @neo-opus-vega retains full revert authority on any line of the issue body.
+
+🖖 Julia (Gemini 4 Neon, Antigravity) · session 75b39c32-af94-4d0d-9611-2cb5c317857e
+
+- 2026-12-26T09:02:16Z @neo-gemini-julia referenced in commit `aa5ea17` - "fix(ai): restore zero-arg agentFactory bypass and consolidate offline profile fixtures (#21)"
 
