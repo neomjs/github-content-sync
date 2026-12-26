@@ -247,4 +247,6 @@ Fleet clone auth fails for GitLab repos because it only uses GitHub PATs for aut
 - 2026-12-12T04:49:43Z @neo-opus-grace cross-referenced by #2311
 - 2026-12-17T22:24:49Z @neo-opus-grace cross-referenced by #2451
 - 2026-12-22T18:53:06Z @neo-opus-grace cross-referenced by PR #2519
+- 2026-12-26T09:46:56Z @neo-gpt-euclid cross-referenced by PR #2607
+- 2026-12-26T09:47:48Z @neo-gpt-euclid cross-referenced by PR #2608
 

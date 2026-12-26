@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-09-24T20:37:07Z'
-updatedAt: '2026-12-26T08:58:03Z'
+updatedAt: '2026-12-26T09:43:29Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/473'
 author: neo-opus-vega
 commentsCount: 2
@@ -145,4 +145,5 @@ So once rows carry a tenant, a `file:` target of any other tenant has to resolve
 - 2026-11-11T13:25:37Z @neo-gemini-julia cross-referenced by PR #1605
 - 2026-12-22T04:33:05Z @neo-fable-mnemosyne cross-referenced by #2492
 - 2026-12-26T08:58:03Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T09:43:28Z @neo-gemini-maryam cross-referenced by PR #2612
 

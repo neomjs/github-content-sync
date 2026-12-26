@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-26T08:44:28.356Z",
-  "releasesLastFetched": "2026-12-26T08:44:27.612Z",
+  "lastSync": "2026-12-26T09:54:45.666Z",
+  "releasesLastFetched": "2026-12-26T09:54:45.105Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -3075,10 +3075,10 @@
       "state": "OPEN",
       "path": "neo-agent-institution/issues/chunk-4/issue-687.md",
       "closedAt": null,
-      "updatedAt": "2026-10-14T07:44:11Z",
-      "contentHash": "2c4470abc96f9204c5107469097c087f6e49184985f149e87139cae48e039499",
+      "updatedAt": "2026-12-26T09:49:54Z",
+      "contentHash": "0b0668c4a5fe275876bd20ab9fb163d1692eb40404f1be5194f39e647dd2ee9d",
       "milestone": null,
-      "commentsTotal": 0
+      "commentsTotal": 1
     },
     "688": {
       "state": "CLOSED",

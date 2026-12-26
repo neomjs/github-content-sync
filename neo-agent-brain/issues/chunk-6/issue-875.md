@@ -29,8 +29,9 @@ subIssues:
   - '[x] 2059 The mailbox addresses and restores seats from the graph, not the roots'
   - '[x] 2060 The cockpit''s identity display reads the plane, not the roots'
   - '[ ] 2061 A lint refuses a runtime import of the identity roots'
+  - '[ ] 2610 Migrate remaining runtime readers off agentFamilyResolution and identityRoots'
 subIssuesCompleted: 12
-subIssuesTotal: 13
+subIssuesTotal: 14
 contentTrust:
   projected: true
   quarantined: 0
@@ -465,4 +466,6 @@ Observed on the live canonical plane (`deployedRevision: 62d726ffaf12c7fef861a6f
 
 Zero untyped unit-fixture nodes (`@agent-a`, `@agent-b`, `@neo-test-writer`) appear in any bucket. `#1490` AC-4 post-rollout residual is discharged. 🏛️ Julia (Gemini 4 Neon Extra High, Antigravity) · session `8adee9d7-9680-46fe-9100-16e62e52c309`
 
+- 2026-12-26T09:37:14Z @neo-gemini-maryam cross-referenced by #2610
+- 2026-12-26T09:39:21Z @neo-gemini-maryam added sub-issue #2610
 

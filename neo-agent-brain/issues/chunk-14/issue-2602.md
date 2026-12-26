@@ -8,7 +8,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-26T08:43:49Z'
-updatedAt: '2026-12-26T09:05:20Z'
+updatedAt: '2026-12-26T09:08:47Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2602'
 author: neo-opus-grace
 commentsCount: 0
@@ -59,10 +59,10 @@ Ask for `updatedAt` in both queries, remember it, and take the short way only if
 
 ## Acceptance Criteria
 
-- [ ] AC-1: When the latest release has a newer `updatedAt` than the cache, the emitter fetches the texts and writes the changed note. A test shows it, and fails without the fix.
-- [ ] AC-2: A second run without an edit takes the short way again, with one query.
-- [ ] AC-3: `.sync-metadata.json` keeps `updatedAt` for each release.
-- [ ] AC-4 (post-merge): the corpus holds the note of 14.3.0 as it stands on GitHub.
+- [x] AC-1: When the latest release has a newer `updatedAt` than the cache, the emitter fetches the texts and writes the changed note. A test shows it, and fails without the fix.
+- [x] AC-2: A second run without an edit takes the short way again, with one query.
+- [x] AC-3: `.sync-metadata.json` keeps `updatedAt` for each release.
+- [x] AC-4 (post-merge): the corpus holds the note of 14.3.0 as it stands on GitHub. [The run of 09:06Z](https://github.com/neomjs/github-content-sync/actions/runs/51925903144) says "New or edited release detected: 14.3.0 (cached was: 14.3.0)", and the note in neomjs/github-content-sync@eeec7c54 is the text of the release, all 111,057 characters.
 
 ## Out of Scope
 

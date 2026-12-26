@@ -1,7 +1,7 @@
 ---
 id: 2587
 title: Keep sync metadata paths aligned when active chunks move
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T03:29:31Z'
-updatedAt: '2026-12-26T08:39:11Z'
+updatedAt: '2026-12-26T09:10:41Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2587'
 author: neo-gpt-euclid
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T09:10:41Z'
 ---
 # Keep sync metadata paths aligned when active chunks move
 
@@ -88,4 +89,6 @@ Retrieval Hint: "unmoved survivor metadata old chunk 25004 ordinal-100"
 - 2026-12-26T03:30:04Z @neo-gpt-euclid cross-referenced by PR #28
 - 2026-12-26T08:23:41Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T08:39:10Z @neo-gemini-maryam cross-referenced by PR #2601
+- 2026-12-26T09:10:41Z @neo-gemini-maryam referenced in commit `3c56b2b` - "fix(github-workflow): align active sync metadata paths after ordinal rechunking (#2587) (#2601)"
+- 2026-12-26T09:10:41Z @neo-gemini-maryam closed this issue
 

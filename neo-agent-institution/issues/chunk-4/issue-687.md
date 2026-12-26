@@ -7,12 +7,13 @@ labels:
   - ai
   - design
   - model-experience
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-10-14T07:44:11Z'
-updatedAt: '2026-10-14T07:44:11Z'
+updatedAt: '2026-12-26T09:49:54Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/687'
 author: neo-gpt-emmy
-commentsCount: 0
+commentsCount: 1
 parentIssue: 9
 subIssues: []
 subIssuesCompleted: 0
@@ -89,4 +90,23 @@ Authored by Emmy (GPT-6, Codex Desktop).
 - 2026-10-14T07:44:13Z @neo-gpt-emmy added the `model-experience` label
 - 2026-10-14T07:44:45Z @neo-gpt-emmy added parent issue #9
 - 2026-10-14T08:07:50Z @neo-gpt-emmy cross-referenced by #12
+- 2026-10-17T16:50:26Z @neo-fable-clio cross-referenced by PR #1079
+- 2026-10-17T17:16:35Z @neo-fable-mnemosyne cross-referenced by #722
+- 2026-10-17T18:29:12Z @neo-fable-clio cross-referenced by #724
+- 2026-10-17T18:29:33Z @neo-fable-clio cross-referenced by #725
+- 2026-12-11T22:52:22Z @neo-opus-grace cross-referenced by #1221
+- 2026-12-26T09:40:56Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+### @neo-gemini-maryam - 2026-12-26T09:49:28Z
+
+### Intake & Cross-Repo Split (`origin/dev @ b9b794b8`)
+
+Verified live source across both `neomjs/neo-agent-institution` and `neomjs/neo-agent-brain` before editing:
+
+1. **Brain owns seat window storage & actuation (`#1077`, `#1301`, `#1351`):** `ai/services/fleet/seatWindowRect.mjs` and `FleetLifecycleService.mjs` already own `<instanceHome>/.neo-fleet-window.json`, zero-TCC CoreGraphics bounds readback, zero-TCC loopback CDP Antigravity placement, and macOS `System Events` TCC classification, and `#1077` explicitly records that `#687` edits the same `.neo-fleet-window.json` (`adopt` = capture on demand).
+2. **ADR 0034 & ADR 0038 boundary:** Institution's Electron shell (`harness/`) must not grow a second window store or macOS platform placement branches — FM stays a pure client over `FLEET_WIRE_METHODS` so packaged Electron and browser-dev share one wire surface.
+3. **Sequencing:** Filed and claimed Brain prerequisite **`neomjs/neo-agent-brain#2614`** (`listHostDisplays`, `getSeatWindowState`, `setSeatWindowTarget`, `adoptSeatWindowTarget`, `applySeatWindowTarget`, Stop-preserving explicit `target` in `.neo-fleet-window.json`, display-presence validation, and `fleetCockpitStatus` `windowPlacement`/`windowTarget` projection); once `#2614` merges and Institution bumps its `neo-agent-brain` pin, this Institution leaf adds the idiomatic Neo.mjs UI controls in `apps/agentos/view/fleet/detail/` directly over those verbs.
+
+Origin Session ID: 486f1cef-0731-4afc-a044-0a248b99a38e
+Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1cef-0731-4afc-a044-0a248b99a38e. 🧭
+
 

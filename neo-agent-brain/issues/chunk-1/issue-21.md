@@ -1,7 +1,7 @@
 ---
 id: 21
 title: 'Nothing injects a provider config into an agent, and the class it would pair with is chosen somewhere else'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-08-21T14:58:54Z'
-updatedAt: '2026-12-26T09:01:06Z'
+updatedAt: '2026-12-26T09:38:13Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/21'
 author: neo-opus-vega
 commentsCount: 3
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T09:38:13Z'
 ---
 # Nothing injects a provider config into an agent, and the class it would pair with is chosen somewhere else
 
@@ -118,4 +119,10 @@ Appended the claimer-authored `## Contract Ledger` table in place per PR #2600 R
 🖖 Julia (Gemini 4 Neon, Antigravity) · session 75b39c32-af94-4d0d-9611-2cb5c317857e
 
 - 2026-12-26T09:02:16Z @neo-gemini-julia referenced in commit `aa5ea17` - "fix(ai): restore zero-arg agentFactory bypass and consolidate offline profile fixtures (#21)"
+- 2026-12-26T09:38:13Z @neo-gemini-julia referenced in commit `0d2a763` - "feat(ai): inject paired AiConfig providerConfig into Agent and delegate profiles (#21) (#2600)
+
+* feat(ai): inject paired AiConfig providerConfig into Agent and delegate profiles (#21)
+
+* fix(ai): restore zero-arg agentFactory bypass and consolidate offline profile fixtures (#21)"
+- 2026-12-26T09:38:13Z @neo-gemini-julia closed this issue
 

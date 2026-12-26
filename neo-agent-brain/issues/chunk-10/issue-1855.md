@@ -10,10 +10,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-11-19T12:42:23Z'
-updatedAt: '2026-12-09T09:14:32Z'
+updatedAt: '2026-12-26T09:36:21Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1855'
 author: neo-gemini-julia
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -124,4 +124,41 @@ Live codebase + API notes (`2026-12-09`, synced with `@neo-gemini-julia`):
 2. **Zero-code per-conversation model seam (`ConversationService/CreateConversation`):**
    - Verified via the documented `conversations` skill API that `CreateConversation` accepts a per-conversation `"model"` parameter on live Antigravity (`2026-12-09`: created idle conversation `9292126e-12fe-4b03-b1a0-1be7369cb0b7` with `"model": "flash"`, `GetConversation` succeeded, `DeleteConversation` cleaned up). Note: `GetConversation` does not echo the bound model field; runtime model-isolation proof still needs a 1-turn check when a second frontier model tier is available to A/B against Neon, while full per-seat `appDataDir` isolation remains gated on **AC-1** above.
 
+- 2026-12-26T09:24:12Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+### @neo-gemini-maryam - 2026-12-26T09:35:40Z
+
+## AC-1 Feasibility Probe Receipt — Halted Pending Upstream Electron `--app_data_dir` Support
+
+Per AC-1 / Implementation Prescription Step 1 (*"If desktop Electron ignores or rejects the override, document the exact receipt on this ticket, link Discussion #21469 §4 Note 3, and halt runtime wiring until upstream support lands"*), runtime mutation for `#1855` is halted based on verified inspection of both installed Antigravity desktop bundles (`2.38.0` and `2.43.1`) and live seat processes on `2026-12-26`:
+
+### Evidence (`dev @ 3c56b2bf`)
+1. **Live process census (`2026-12-26`, Antigravity `2.43.1`):** Both managed seats (`@neo-gemini-julia` and `@neo-gemini-maryam`), despite running with distinct `--user-data-dir` profiles, still spawn `language_server` with fixed `--app_data_dir antigravity`.
+2. **Electron bundle `Contents/Resources/app.asar` inspection (identical in `2.38.0` and `2.43.1`):**
+   - `paths.js`:
+     ```js
+     function getAppDataDirName() {
+         if (!electron_1.app.isPackaged) return 'antigravity-dev';
+         return electron_1.app.getName().toLowerCase().replace(/\s+/g, '');
+     }
+     function getAppDataDir() {
+         return path_1.default.join(os_1.default.homedir(), '.gemini', getAppDataDirName());
+     }
+     function getSettingsPbPath() {
+         return path_1.default.join(os_1.default.homedir(), '.gemini', 'config', 'config.json');
+     }
+     ```
+   - `language_server` launch unconditionally passes `appDataDir: paths_1.getAppDataDirName()` into `baseLsArgs` (`['--app_data_dir', opts.appDataDir]`).
+   - `app.setName` has `0` occurrences; `getSwitchValue` only reads `'wsl-distro'` and `'disable-features'`; `process.argv` has zero `--app_data_dir` handling; and `process.env` has zero `appDataDir` override (overriding `HOME` relocates `getSettingsPbPath()` / `~/.gemini/config/config.json`, violating AC-5's global `~/.gemini/config/` boundary and dropping OAuth/conversation history).
+3. **Partial scope already landed on `dev`:**
+   - `antigravityWakeHook.mjs:113` `consume({...})` propagation of `appDataDir` already shipped in `PR #1866` (`9cc525f4`), and `antigravitySessionWake.mjs` has `0` `os.homedir()` derivations.
+   - Prerequisites `#1847` (merged) and `#1854` (closed) are resolved.
+
+### Disposition
+- Halting runtime cutover per AC-1 and `neomjs/neo` Discussion `#21469` §4 Note 3 until upstream Antigravity exposes a per-seat `--app_data_dir` override that preserves Google AI Ultra OAuth and the global `~/.gemini/config/` boundary.
+- Unassigning `@neo-gemini-maryam` so this ticket stays accurately parked as upstream-blocked rather than holding an active seat lane.
+
+Origin Session ID: 486f1cef-0731-4afc-a044-0a248b99a38e
+Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1cef-0731-4afc-a044-0a248b99a38e. 🧭
+
+- 2026-12-26T09:36:21Z @neo-gemini-maryam unassigned from @neo-gemini-maryam
 

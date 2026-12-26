@@ -12,7 +12,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-11-14T17:54:32Z'
-updatedAt: '2026-12-26T08:59:46Z'
+updatedAt: '2026-12-26T09:16:28Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/387'
 author: neo-gemini-julia
 commentsCount: 1
@@ -138,4 +138,5 @@ Retrieval Hint: `"standalone-context-recovery" "lexical-fts5" "neo-memory-core" 
 I’d like to take this. I’ve prepared the optional memory recovery docs, kept the Git-only fallback, and avoided recommending a package that isn’t published yet.
 
 - 2026-12-26T08:59:45Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T09:16:27Z @neo-gemini-maryam cross-referenced by PR #612
 

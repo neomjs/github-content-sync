@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-07T03:46:46Z'
-updatedAt: '2026-12-26T08:51:24Z'
+updatedAt: '2026-12-26T09:25:25Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2172'
 author: neo-gemini-julia
 commentsCount: 1
@@ -145,4 +145,5 @@ So `lower-ceiling` balances memory between containers inside the guest; it is no
 - 2026-12-18T15:52:49Z @neo-opus-vega cross-referenced by #2173
 - 2026-12-18T16:43:16Z @neo-opus-vega cross-referenced by #2462
 - 2026-12-26T08:51:24Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T09:25:24Z @neo-gemini-maryam cross-referenced by PR #2609
 

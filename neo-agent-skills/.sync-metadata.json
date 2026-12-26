@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-26T09:07:58.554Z",
-  "releasesLastFetched": "2026-12-26T09:07:57.989Z",
+  "lastSync": "2026-12-26T09:54:51.782Z",
+  "releasesLastFetched": "2026-12-26T09:54:51.313Z",
   "issues": {
     "5": {
       "state": "OPEN",
@@ -1833,8 +1833,8 @@
       "state": "OPEN",
       "path": "neo-agent-skills/issues/chunk-3/issue-387.md",
       "closedAt": null,
-      "updatedAt": "2026-12-26T08:59:46Z",
-      "contentHash": "945ef2279a845c9590805d2901a0f23a64c848323a2a26ef321ddde350db3c92",
+      "updatedAt": "2026-12-26T09:16:28Z",
+      "contentHash": "5fe4ff148ca0983b81df5abd8208436cd0c3fa0a8dd9ccbf290bff52e1df3ef6",
       "milestone": null,
       "commentsTotal": 1
     },
@@ -2750,15 +2750,6 @@
       "updatedAt": "2026-12-13T17:24:05Z",
       "contentHash": "9b8004543b2689b716aa88d9ac0b31078b82a39dcae1b06ae3ac8d9edc9d28d5"
     },
-    "571": {
-      "state": "MERGED",
-      "path": "neo-agent-skills/pulls/chunk-3/pr-571.md",
-      "closedAt": "2026-12-13T16:52:16Z",
-      "mergedAt": "2026-12-13T16:52:16Z",
-      "milestone": null,
-      "updatedAt": "2026-12-13T16:52:18Z",
-      "contentHash": "79a8a770e201f50a72df99e62a01cd7558a9290cdcccde71f75478e4a98ac18d"
-    },
     "573": {
       "state": "MERGED",
       "path": "neo-agent-skills/pulls/chunk-3/pr-573.md",
@@ -2999,8 +2990,17 @@
       "closedAt": null,
       "mergedAt": null,
       "milestone": null,
-      "updatedAt": "2026-12-26T09:07:52Z",
-      "contentHash": "a2f9e4c003e1d041b85282b318af604901554deece5705d2caeca0884f07dbe6"
+      "updatedAt": "2026-12-26T09:44:31Z",
+      "contentHash": "5529f539ece4de46fa08a3bbfc427ff1ea30d30480dec26a6ae3db82f3998dd4"
+    },
+    "612": {
+      "state": "OPEN",
+      "path": "neo-agent-skills/pulls/chunk-4/pr-612.md",
+      "closedAt": null,
+      "mergedAt": null,
+      "milestone": null,
+      "updatedAt": "2026-12-26T09:20:34Z",
+      "contentHash": "26b1ba37fc2d3130be652a92f03175a9fa3f0882cb824419c7c7e1326f943a9d"
     }
   },
   "discussions": {}

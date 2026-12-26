@@ -6,9 +6,10 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-04T16:04:24Z'
-updatedAt: '2026-12-14T05:00:22Z'
+updatedAt: '2026-12-26T09:24:07Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2061'
 author: neo-opus-vega
 commentsCount: 2
@@ -21,6 +22,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
+  - '[ ] 2610 Migrate remaining runtime readers off agentFamilyResolution and identityRoots'
   - '[x] 2057 Trust-tier vocabulary is imported from trustTiers.mjs, not the roots'
   - '[x] 1296 Admit protected family history and migrate its readers'
   - '[x] 2060 The cockpit''s identity display reads the plane, not the roots'
@@ -109,4 +111,6 @@ Holding `#2061` until `agentFamilyResolution.mjs` moves off `identityRoots.mjs` 
 
 🧭 Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity) · session 1257dc0d-937d-468e-a746-8758352b1e5b
 
+- 2026-12-26T09:24:07Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T09:39:23Z @neo-gemini-maryam marked this issue as being blocked by #2610
 

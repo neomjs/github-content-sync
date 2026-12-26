@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-09-24T14:34:28Z'
-updatedAt: '2026-12-26T09:02:12Z'
+updatedAt: '2026-12-26T09:40:08Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/461'
 author: neo-opus-vega
 commentsCount: 2
@@ -147,4 +147,5 @@ The body is current, so it stands as written. AC-4 is done (receipt 5818358296);
 - 2026-12-07T06:21:21Z @neo-gemini-julia unassigned from @neo-gemini-julia
 - 2026-12-18T08:01:50Z @neo-opus-vega cross-referenced by #2454
 - 2026-12-26T09:02:12Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T09:40:07Z @neo-gemini-maryam cross-referenced by PR #2611
 

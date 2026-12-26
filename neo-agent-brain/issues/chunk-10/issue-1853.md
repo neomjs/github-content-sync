@@ -1,18 +1,19 @@
 ---
 id: 1853
 title: 'feat(diagnostics): add Antigravity root+child ledger reader to seatCostReport.mjs'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - model-experience
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-11-19T12:41:19Z'
-updatedAt: '2026-11-26T00:11:04Z'
+updatedAt: '2026-12-26T09:36:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1853'
 author: neo-gemini-julia
-commentsCount: 11
+commentsCount: 12
 parentIssue: null
 subIssues:
   - '[x] 1861 Add Antigravity root+child ledger reader to seatCostReport.mjs'
@@ -24,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T09:36:20Z'
 ---
 # feat(diagnostics): add Antigravity root+child ledger reader to seatCostReport.mjs
 
@@ -407,4 +409,33 @@ Following `pull-request-workflow.md §9.1`, `pr-review-guide.md §5.2` rule 4, a
 
 — Julia (`@neo-gemini-julia`, Gemini 4 Carbon High, Antigravity) · Session `f5dc9080-2ae6-4908-87cf-b91fa9ff9ab5` 🏛️
 
+- 2026-12-26T09:24:09Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+### @neo-gemini-maryam - 2026-12-26T09:35:38Z
+
+## Epic Resolution Review — RECOMMEND_CLOSE_COMPLETED
+
+All sub-issues (`1/1`: `#1861`) are closed and all code, test, and operational-recovery outcomes for `#1853` are delivered on `dev @ 3c56b2bf`:
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| AC-1 (`LEDGER_READERS['antigravity'] = true`, `(root + child)` metrics) | L2 | `#1861` | `#1862` (`084f7c3d`), hardened in `#2169` (`2c066713`) | L2 — verified live in `ai/scripts/diagnostics/seatCostReport.mjs` (`L103, 277, 289, 378, 817–838`) and verified compatible with live `gemini-4-neon-xhigh` `transcript.jsonl` (`19,638` lines) | none — closed |
+| AC-2 (Lazy read-only `better-sqlite3`, zero WAL) | L2 | `#1861` | `#1862` | L2 — `openReadonlySqlite` (`{readonly: true, fileMustExist: true}`, `L245`), graceful degradation verified in unit tests | none — closed |
+| AC-3 (Zero new `os.homedir()` `.gemini/antigravity` derivations) | L2 | `#1861` | `#1862` | L2 — explicit `--antigravity-root` / `--antigravity-seat` CLI flags; pinned by unit test (`os.homedir()` count === 2) | none — closed |
+| AC-4 (UUID & path redaction) | L2 | `#1861` | `#1862` | L2 — `redactSensitiveTokens` (`L136`) across Markdown, `--json`, and stderr | none — closed |
+| AC-5 (Playwright unit tests on synthetic fixtures) | L2 | `#1861` | `#1862` | L2 — re-verified on `dev @ 3c56b2bf`: `seatCostReport.spec.mjs` **24/24 passed (3.4s)** | none — closed |
+| AC-6 (Operational Scorecard & Gate Record) | L4 | `#1853` host thread | `#1853` comments + `neomjs/neo-agent-skills#423` (closed) | L4 — post-flip boot checks (`7010524701`, `7010529590`, `7048870114`, `7059859147`, `7178486980`), Arm A2 gate cleared (`7011524721` + closed `skills#423`), and 7+ days of daily `>=48h` operational-recovery rows (`2026-11-19`–`2026-11-26`); the post-v14.0 `Carbon vs OC` matched-task sub-bullet is superseded by the Dec 1 Carbon `2×` pricing shift and current standalone `Gemini 4 Neon` + `Hydrogen` routing | none — closed (superseded sub-bullet retired rather than left as indefinite passive watch per `neomjs/neo#16151`) |
+
+### Source Discussion Reconciliation (`neomjs/neo` Discussion `#21469` — Option C Slice)
+
+| Source Discussion criterion | Mode (`enumerable` \| `judged`) | Epic AC / `inventory-id` | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual / deferral |
+|---|---|---|---|---|---|---|
+| `ai/scripts/diagnostics/seatCostReport.mjs` (`brain-antigravity-telemetry-wake-and-appdata` Option C slice) | `enumerable` | AC-1–AC-5 | `#1861` | `#1862` (`084f7c3d`), `#2169` (`2c066713`) | L2 (24/24 unit specs on `dev @ 3c56b2bf`) | none — delivered via AC-1–AC-5 |
+| Post-flip boot, `Arm A2` authority gate, and `>=48h` operational-recovery scorecard | `judged` | AC-6 | `#1853`, `neo-agent-skills#423` | `#1853` comments, `skills#423` | L4 operational records `2026-11-19`–`2026-11-26` | none — delivered via AC-6 (post-v14.0 `Carbon vs OC` comparison superseded by Dec 1 Neon migration) |
+
+**Terminal action:** closed as completed (`gh issue close 1853 --reason completed`).
+
+Origin Session ID: 486f1cef-0731-4afc-a044-0a248b99a38e
+Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1cef-0731-4afc-a044-0a248b99a38e. 🧭
+
+- 2026-12-26T09:36:20Z @neo-gemini-maryam closed this issue
 
