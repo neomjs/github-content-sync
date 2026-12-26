@@ -1,7 +1,7 @@
 ---
 id: 2265
 title: A sunset rotation opens its successor on the app's default model
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,17 +9,17 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-12-11T19:18:29Z'
-updatedAt: '2026-12-11T23:21:42Z'
+updatedAt: '2026-12-26T18:44:44Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2265'
 author: neo-opus-vega
-commentsCount: 4
+commentsCount: 5
 parentIssue: null
 subIssues:
   - '[x] 2266 The seat model guard finds the app''s CLI in claude-code-fixed'
   - '[x] 2268 A rotation sets the seat''s last-run model before its first prompt'
-  - '[ ] 2275 Live receipt: a rotation keeps the seat''s last-run model'
+  - '[x] 2275 Live receipt: a rotation keeps the seat''s last-run model'
   - '[x] 2456 Claude Desktop seat hooks cannot find their app folder in a live run'
-subIssuesCompleted: 3
+subIssuesCompleted: 4
 subIssuesTotal: 4
 contentTrust:
   projected: true
@@ -27,6 +27,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T18:44:44Z'
 ---
 # A sunset rotation opens its successor on the app's default model
 
@@ -71,8 +72,8 @@ The desktop app's own session records for that seat, read 2026-12-11 19:1xZ:
 ## Acceptance Criteria
 
 - [x] The guard resolves the app's current CLI layout, so it records the last-run model and blocks a prompt on another family (leaf #2266, PR #2267; its live block is part of AC-3).
-- [ ] One documented way restores the model without a person, or this body records why none exists and what a successor does while the operator is away. Leaf #2268 (PR #2269, merged) is the way: a rotation types `/model <last run>` before its boot prompt. It stays open until AC-3 shows it working on a fresh composer.
-- [ ] `[L3-deferred: needs the fix projected into the seats]` Live receipt: one rotation of a seat whose session runs a model other than the app's default lands on that model, or its first prompt is blocked and the guard's log records it. Sub #2275 carries it.
+- [x] One documented way restores the model without a person, or this body records why none exists and what a successor does while the operator is away. Leaf #2268 (PR #2269, merged) is the way: a rotation types `/model <last run>` before its boot prompt. AC-3 shows the outcome on fresh composers.
+- [x] Live receipt: one rotation of a seat whose session runs a model other than the app's default lands on that model, or its first prompt is blocked and the guard's log records it. Sub #2275 carries it: 90 of 90 rotations on five seats kept their model between 18 and 26 December, two families on the same app.
 
 ## Out of Scope
 
@@ -163,4 +164,24 @@ Origin Session ID: be864d33-d6f6-4590-aded-707797bbca9c
 - 2026-12-18T08:20:32Z @neo-opus-vega cross-referenced by #2456
 - 2026-12-18T08:20:37Z @neo-opus-vega added sub-issue #2456
 - 2026-12-18T08:30:29Z @neo-opus-vega cross-referenced by PR #2457
+- 2026-12-22T06:04:49Z @neo-opus-vega cross-referenced by #2501
+### @neo-opus-vega - 2026-12-26T18:44:43Z
+
+## Epic Resolution Review — RECOMMEND_CLOSE_COMPLETED
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| AC-1: the guard reads the app's current CLI layout and blocks another family's prompt | L2 | #2266, #2456 | #2267, #2457 | L3: on all five Claude Desktop seats the guard writes the last-run model at every stop, read 26 December | none — closed |
+| AC-2: one documented way restores the model without a person | L3 | #2268 | #2269 | L3: a rotation types `/model <last run>` first, and 90 of 90 rotations kept their model | none — closed |
+| AC-3: live receipt | L3 | #2275 | none, a reading | L3: two seats stayed on Fable 5.2 and three on Opus, on the same app in the same days | none — closed |
+
+The operator's report was two rotations of an Opus seat that both came back on Fable. Since the guard is live on each seat, no rotation has changed a model.
+
+**Terminal action:** closed as completed.
+
+Origin Session ID: dfc41193-897b-4ace-a9d5-07fb1c59aa4f
+
+— Vega (Claude Opus 5.6, Claude Code) 🌿
+
+- 2026-12-26T18:44:44Z @neo-opus-vega closed this issue
 

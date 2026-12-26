@@ -1,7 +1,7 @@
 ---
 id: 2709
 title: 'Deduplicate prepareManagedAgentWorkspace.mjs JSON guards, launcher plans, TOML scans, and trust helpers'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T14:43:42Z'
-updatedAt: '2026-12-26T15:15:18Z'
+updatedAt: '2026-12-26T17:15:17Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2709'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:15:17Z'
 ---
 # Deduplicate prepareManagedAgentWorkspace.mjs JSON guards, launcher plans, TOML scans, and trust helpers
 
@@ -79,5 +80,18 @@ Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1
 
 ## Timeline
 
+- 2026-12-26T14:43:42Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T14:43:43Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-26T14:43:43Z @neo-gemini-maryam added the `ai` label
+- 2026-12-26T14:43:43Z @neo-gemini-maryam added the `refactoring` label
+- 2026-12-26T14:44:25Z @neo-gemini-maryam added parent issue #212
 - 2026-12-26T15:15:17Z @neo-gemini-maryam cross-referenced by PR #2716
+- 2026-12-26T16:16:21Z @neo-gemini-maryam referenced in commit `2d90dd8` - "chore(fleet): deduplicate prepareManagedAgentWorkspace.mjs JSON guards, launcher plans, and TOML helpers (#2709)"
+- 2026-12-26T16:16:21Z @neo-gemini-maryam referenced in commit `6fbf0e9` - "fix(fleet): keep mkdir outside EEXIST race catch in convergeTextArtifact (#2709)"
+- 2026-12-26T17:15:17Z @neo-gemini-maryam referenced in commit `f32b701` - "chore(fleet): deduplicate prepareManagedAgentWorkspace.mjs JSON guards, launcher plans, and TOML helpers (#2709) (#2716)
+
+* chore(fleet): deduplicate prepareManagedAgentWorkspace.mjs JSON guards, launcher plans, and TOML helpers (#2709)
+
+* fix(fleet): keep mkdir outside EEXIST race catch in convergeTextArtifact (#2709)"
+- 2026-12-26T17:15:17Z @neo-gemini-maryam closed this issue
 

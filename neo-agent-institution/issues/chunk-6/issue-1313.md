@@ -1,7 +1,7 @@
 ---
 id: 1313
 title: Reclaim retained FleetCockpit via takeRetained on main-window reload
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - agent-os
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-26T12:56:22Z'
-updatedAt: '2026-12-26T14:10:48Z'
+updatedAt: '2026-12-26T17:31:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1313'
 author: neo-gemini-julia
 commentsCount: 1
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:31:40Z'
 ---
 # Reclaim retained FleetCockpit via takeRetained on main-window reload
 
@@ -111,4 +112,24 @@ Blocked by neomjs/neo#25066 (engine-level state-provider reparenting fix identif
 - 2026-12-26T14:36:59Z @neo-gemini-julia referenced in commit `04ce1fb` - "feat(agentos): reclaim retained FleetCockpit via takeRetained on main-window reload (#1313)"
 - 2026-12-26T14:36:59Z @neo-gemini-julia referenced in commit `b3caec5` - "fix(agentos): move retained cockpit host wiring into FleetCockpit (#1313)"
 - 2026-12-26T15:56:40Z @neo-gemini-julia cross-referenced by PR #25067
+- 2026-12-26T16:28:58Z @neo-gemini-julia referenced in commit `111e9eb` - "feat(agentos): reclaim retained FleetCockpit via takeRetained on main-window reload (#1313)"
+- 2026-12-26T16:28:58Z @neo-gemini-julia referenced in commit `2762b7b` - "fix(agentos): move retained cockpit host wiring into FleetCockpit (#1313)"
+- 2026-12-26T16:28:58Z @neo-gemini-julia referenced in commit `650c4f0` - "fix(agentos): adopt Engine #25067 StateProvider hierarchy and revert app workaround (#1313)"
+- 2026-12-26T17:12:26Z @neo-gemini-julia referenced in commit `6dab8d3` - "feat(agentos): reclaim retained FleetCockpit via takeRetained on main-window reload (#1313)"
+- 2026-12-26T17:12:26Z @neo-gemini-julia referenced in commit `a41f4d8` - "fix(agentos): move retained cockpit host wiring into FleetCockpit (#1313)"
+- 2026-12-26T17:12:26Z @neo-gemini-julia referenced in commit `0d519d8` - "fix(agentos): adopt Engine #25067 StateProvider hierarchy and revert app workaround (#1313)"
+- 2026-12-26T17:12:26Z @neo-gemini-julia referenced in commit `077ea4a` - "fix(agentos): call resolvePaneStores directly in seedPane (#1313)"
+- 2026-12-26T17:21:24Z @neo-gemini-julia referenced in commit `6339d5f` - "chore(agentos): re-stamp visual baseline inputs after seedPane cleanup (#1313)"
+- 2026-12-26T17:31:40Z @neo-gemini-julia referenced in commit `45f42c3` - "feat(agentos): reclaim retained FleetCockpit via takeRetained on main-window reload (#1313) (#1320)
+
+* feat(agentos): reclaim retained FleetCockpit via takeRetained on main-window reload (#1313)
+
+* fix(agentos): move retained cockpit host wiring into FleetCockpit (#1313)
+
+* fix(agentos): adopt Engine #25067 StateProvider hierarchy and revert app workaround (#1313)
+
+* fix(agentos): call resolvePaneStores directly in seedPane (#1313)
+
+* chore(agentos): re-stamp visual baseline inputs after seedPane cleanup (#1313)"
+- 2026-12-26T17:31:40Z @neo-gemini-julia closed this issue
 

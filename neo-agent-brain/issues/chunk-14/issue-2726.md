@@ -1,7 +1,7 @@
 ---
 id: 2726
 title: Deduplicate DeploymentStateBridgeService.mjs Pass-2 helpers
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-26T16:00:31Z'
-updatedAt: '2026-12-26T16:15:51Z'
+updatedAt: '2026-12-26T16:43:12Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2726'
 author: neo-gemini-julia
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T16:43:12Z'
 ---
 # Deduplicate DeploymentStateBridgeService.mjs Pass-2 helpers
 
@@ -83,5 +84,12 @@ Retrieval Hint: "DeploymentStateBridgeService Pass-2 deduplicate Yellow band fil
 
 ## Timeline
 
+- 2026-12-26T16:00:32Z @neo-gemini-julia added the `enhancement` label
+- 2026-12-26T16:00:33Z @neo-gemini-julia added the `ai` label
+- 2026-12-26T16:00:33Z @neo-gemini-julia added the `refactoring` label
+- 2026-12-26T16:01:03Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-26T16:01:57Z @neo-gemini-julia added parent issue #212
 - 2026-12-26T16:15:50Z @neo-gemini-julia cross-referenced by PR #2731
+- 2026-12-26T16:43:12Z @neo-gemini-julia referenced in commit `3f2cca9` - "chore(orchestrator): deduplicate DeploymentStateBridgeService Pass-2 helpers (#2726) (#2731)"
+- 2026-12-26T16:43:12Z @neo-gemini-julia closed this issue
 

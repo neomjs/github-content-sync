@@ -1,7 +1,7 @@
 ---
 id: 2671
 title: 'Deduplicate MailboxService.mjs publish cluster, receipt mutators, and identity guards'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T13:24:02Z'
-updatedAt: '2026-12-26T13:45:29Z'
+updatedAt: '2026-12-26T16:22:36Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2671'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T16:22:36Z'
 ---
 # Deduplicate MailboxService.mjs publish cluster, receipt mutators, and identity guards
 
@@ -65,5 +66,21 @@ Retrieval Hint: "MailboxService.mjs deduplicate publish cluster receipt mutators
 
 ## Timeline
 
+- 2026-12-26T13:24:02Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T13:24:03Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-26T13:24:04Z @neo-gemini-maryam added the `ai` label
+- 2026-12-26T13:24:04Z @neo-gemini-maryam added the `refactoring` label
+- 2026-12-26T13:27:10Z @neo-gemini-maryam added parent issue #212
 - 2026-12-26T13:45:28Z @neo-gemini-maryam cross-referenced by PR #2686
+- 2026-12-26T15:02:19Z @neo-gemini-maryam referenced in commit `c9b5c4a` - "chore(memory-core): deduplicate MailboxService.mjs publish cluster, receipt mutators, and identity guards (#2671)"
+- 2026-12-26T16:01:24Z @neo-gemini-maryam referenced in commit `aa70aaf` - "chore(memory-core): deduplicate MailboxService.mjs publish cluster, receipt mutators, and identity guards (#2671)"
+- 2026-12-26T16:01:24Z @neo-gemini-maryam referenced in commit `1c239bd` - "docs(memory-core): restore getMessageWalCandidateSegmentLoad JSDoc placement (#2671)"
+- 2026-12-26T16:03:48Z @neo-gemini-maryam referenced in commit `fb66a61` - "chore(memory-core): deduplicate MailboxService.mjs publish cluster, receipt mutators, and identity guards (#2671)"
+- 2026-12-26T16:03:48Z @neo-gemini-maryam referenced in commit `944ceb5` - "docs(memory-core): restore getMessageWalCandidateSegmentLoad JSDoc placement (#2671)"
+- 2026-12-26T16:22:36Z @neo-gemini-maryam referenced in commit `fd98b30` - "chore(memory-core): deduplicate MailboxService.mjs publish cluster, receipt mutators, and identity guards (#2671) (#2686)
+
+* chore(memory-core): deduplicate MailboxService.mjs publish cluster, receipt mutators, and identity guards (#2671)
+
+* docs(memory-core): restore getMessageWalCandidateSegmentLoad JSDoc placement (#2671)"
+- 2026-12-26T16:22:37Z @neo-gemini-maryam closed this issue
 

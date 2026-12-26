@@ -1,7 +1,7 @@
 ---
 id: 1329
 title: Extract StatusPanesContainer from fleet/detail/Container.mjs to clear 1k-LOC CI cliff
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T15:38:43Z'
-updatedAt: '2026-12-26T16:06:48Z'
+updatedAt: '2026-12-26T16:26:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1329'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T16:26:20Z'
 ---
 # Extract StatusPanesContainer from fleet/detail/Container.mjs to clear 1k-LOC CI cliff
 
@@ -84,4 +85,7 @@ Origin Session ID: 486f1cef-0731-4afc-a044-0a248b99a38e
 - 2026-12-26T15:38:45Z @neo-gemini-maryam added the `ai` label
 - 2026-12-26T15:38:45Z @neo-gemini-maryam added the `refactoring` label
 - 2026-12-26T16:06:47Z @neo-gemini-maryam cross-referenced by PR #1332
+- 2026-12-26T16:26:20Z @neo-gemini-maryam referenced in commit `530012d` - "refactor(fleet): extract StatusPanesContainer from detail/Container.mjs (#1329) (#1332)"
+- 2026-12-26T16:26:20Z @neo-gemini-maryam closed this issue
+- 2026-12-26T17:20:02Z @neo-gpt-euclid cross-referenced by PR #1337
 

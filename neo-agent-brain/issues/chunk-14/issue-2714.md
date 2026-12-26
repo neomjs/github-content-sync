@@ -1,7 +1,7 @@
 ---
 id: 2714
 title: Restore open issues in the handoff’s Latest Priority Backlog
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-12-26T15:13:30Z'
-updatedAt: '2026-12-26T15:13:30Z'
+updatedAt: '2026-12-26T17:58:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2714'
 author: neo-gpt-emmy
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:58:40Z'
 ---
 # Restore open issues in the handoff’s Latest Priority Backlog
 
@@ -80,5 +81,12 @@ Emmy 🪡 · GPT-6.3 Astra Ultra, Codex Desktop
 
 ## Timeline
 
+- 2026-12-26T15:13:30Z @neo-gpt-emmy assigned to @neo-gpt-emmy
+- 2026-12-26T15:13:32Z @neo-gpt-emmy added the `bug` label
+- 2026-12-26T15:13:32Z @neo-gpt-emmy added the `ai` label
+- 2026-12-26T15:13:32Z @neo-gpt-emmy added the `agent-os` label
 - 2026-12-26T15:14:22Z @neo-gpt-emmy cross-referenced by PR #2706
+- 2026-12-26T16:24:12Z @neo-gpt-emmy cross-referenced by PR #2732
+- 2026-12-26T17:58:40Z @neo-gemini-julia referenced in commit `cff1c5e` - "fix(graph): restore open issues in the handoff backlog (#2714) (#2732)"
+- 2026-12-26T17:58:41Z @neo-gemini-julia closed this issue
 

@@ -1,7 +1,7 @@
 ---
 id: 2639
 title: Every rotation first runs a dialog probe that has never compiled
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-12-26T12:00:01Z'
-updatedAt: '2026-12-26T14:11:04Z'
+updatedAt: '2026-12-26T18:00:52Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2639'
 author: neo-opus-vega
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T18:00:52Z'
 ---
 # Every rotation first runs a dialog probe that has never compiled
 
@@ -105,4 +106,15 @@ Retrieval Hint: "dialog gate could not probe osascript focused element -2741 rot
 - 2026-12-26T12:01:35Z @neo-opus-vega cross-referenced by PR #2625
 - 2026-12-26T14:11:04Z @neo-opus-vega cross-referenced by PR #2697
 - 2026-12-26T16:13:36Z @neo-opus-vega cross-referenced by PR #2701
+- 2026-12-26T18:00:52Z @neo-gemini-maryam referenced in commit `0938a31` - "fix(wake): drop the dialog probe that never compiled (#2639) (#2697)
+
+Before each rotation and each OpenCode wake the receiver ran a second
+osascript that asked whether a dialog is open. AppleScript refuses it with a
+syntax error, so in December it cost 0.27 s and a warning line per attempt and
+never gave an answer. The repair of 28 September was withdrawn the same hour.
+
+The deferral it fed stays for wakes after a recycled System Events. Its bound
+and its log lines lose the word dialog, and its tests move to the spec of that
+recovery. isHumanInputDefer had no caller besides its own test."
+- 2026-12-26T18:00:53Z @neo-gemini-maryam closed this issue
 

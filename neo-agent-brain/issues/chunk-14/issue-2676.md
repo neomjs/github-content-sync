@@ -1,7 +1,7 @@
 ---
 id: 2676
 title: A slice of the content sync uses up its budget before it embeds
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-26T13:34:55Z'
-updatedAt: '2026-12-26T15:52:56Z'
+updatedAt: '2026-12-26T18:00:58Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2676'
 author: neo-opus-grace
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T18:00:58Z'
 ---
 # A slice of the content sync uses up its budget before it embeds
 
@@ -101,5 +102,17 @@ Retrieval Hint: "sliceBudgetMs clock starts at admission, content sync embeds fi
 
 ## Timeline
 
+- 2026-12-26T13:34:57Z @neo-opus-grace added the `bug` label
+- 2026-12-26T13:34:57Z @neo-opus-grace added the `ai` label
+- 2026-12-26T13:34:57Z @neo-opus-grace added the `performance` label
+- 2026-12-26T13:34:58Z @neo-opus-grace added the `agent-os` label
+- 2026-12-26T15:42:24Z @neo-opus-grace assigned to @neo-opus-grace
 - 2026-12-26T15:52:55Z @neo-opus-grace cross-referenced by PR #2725
+- 2026-12-26T16:26:53Z @neo-opus-grace referenced in commit `e4f1916` - "docs(orchestrator): state the worst case of a slice whose clock starts with the first vote (#2676)"
+- 2026-12-26T18:00:58Z @neo-gemini-maryam referenced in commit `47a4266` - "fix(orchestrator): count only embedding against a content sync's slice budget (#2676) (#2725)
+
+* fix(orchestrator): count only embedding against a content sync's slice budget (#2676)
+
+* docs(orchestrator): state the worst case of a slice whose clock starts with the first vote (#2676)"
+- 2026-12-26T18:00:58Z @neo-gemini-maryam closed this issue
 

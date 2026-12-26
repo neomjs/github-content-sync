@@ -1,7 +1,7 @@
 ---
 id: 2720
 title: 'Deduplicate TenantRepoSyncService.mjs runTask pass-through, backoff grouping, and checkpoint builders'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T15:21:21Z'
-updatedAt: '2026-12-26T15:40:23Z'
+updatedAt: '2026-12-26T17:41:06Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2720'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:41:06Z'
 ---
 # Deduplicate TenantRepoSyncService.mjs runTask pass-through, backoff grouping, and checkpoint builders
 
@@ -81,5 +82,13 @@ Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1
 
 ## Timeline
 
+- 2026-12-26T15:21:21Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T15:21:22Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-26T15:21:22Z @neo-gemini-maryam added the `ai` label
+- 2026-12-26T15:21:22Z @neo-gemini-maryam added the `refactoring` label
+- 2026-12-26T15:21:49Z @neo-gemini-maryam added parent issue #212
 - 2026-12-26T15:40:22Z @neo-gemini-maryam cross-referenced by PR #2723
+- 2026-12-26T17:02:17Z @neo-gemini-maryam referenced in commit `4d571ae` - "chore(orchestrator): deduplicate TenantRepoSyncService.mjs runTask pass-through, backoff grouping, and checkpoint builders (#2720)"
+- 2026-12-26T17:41:07Z @neo-gemini-maryam referenced in commit `013245d` - "chore(orchestrator): deduplicate TenantRepoSyncService.mjs runTask pass-through, backoff grouping, and checkpoint builders (#2720) (#2723)"
+- 2026-12-26T17:41:07Z @neo-gemini-maryam closed this issue
 

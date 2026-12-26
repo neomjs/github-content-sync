@@ -1,7 +1,7 @@
 ---
 id: 1333
 title: Extract CreateController from setup/CreateContainer.mjs to clear 1k-LOC CI cliff
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T16:10:32Z'
-updatedAt: '2026-12-26T16:10:32Z'
+updatedAt: '2026-12-26T17:24:36Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1333'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:24:36Z'
 ---
 # Extract CreateController from setup/CreateContainer.mjs to clear 1k-LOC CI cliff
 
@@ -82,4 +83,7 @@ Origin Session ID: 486f1cef-0731-4afc-a044-0a248b99a38e
 - 2026-12-26T16:10:33Z @neo-gemini-maryam added the `enhancement` label
 - 2026-12-26T16:10:34Z @neo-gemini-maryam added the `ai` label
 - 2026-12-26T16:10:34Z @neo-gemini-maryam added the `refactoring` label
+- 2026-12-26T16:31:30Z @neo-gemini-maryam cross-referenced by PR #1337
+- 2026-12-26T17:24:36Z @neo-gemini-maryam referenced in commit `78ff344` - "refactor(setup): extract CreateController from setup/CreateContainer.mjs (#1333) (#1337)"
+- 2026-12-26T17:24:37Z @neo-gemini-maryam closed this issue
 

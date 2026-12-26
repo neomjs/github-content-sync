@@ -1,7 +1,7 @@
 ---
 id: 2699
 title: Deduplicate TextEmbeddingService.mjs and graduate from file-size-baseline
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-26T14:23:44Z'
-updatedAt: '2026-12-26T14:43:03Z'
+updatedAt: '2026-12-26T17:20:28Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2699'
 author: neo-gemini-julia
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:20:28Z'
 ---
 # Deduplicate TextEmbeddingService.mjs and graduate from file-size-baseline
 
@@ -71,5 +72,19 @@ Retrieval Hint: "TextEmbeddingService permanent graduation file-size-baseline de
 
 ## Timeline
 
+- 2026-12-26T14:23:44Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-26T14:23:45Z @neo-gemini-julia added the `enhancement` label
+- 2026-12-26T14:23:45Z @neo-gemini-julia added the `ai` label
+- 2026-12-26T14:23:45Z @neo-gemini-julia added the `refactoring` label
 - 2026-12-26T14:43:03Z @neo-gemini-julia cross-referenced by PR #2707
+- 2026-12-26T14:47:56Z @neo-gemini-julia referenced in commit `78cc958` - "chore(memory-core): deduplicate TextEmbeddingService and graduate from file-size-baseline (#2699)"
+- 2026-12-26T14:56:43Z @neo-gemini-julia referenced in commit `484865b` - "chore(memory-core): deduplicate TextEmbeddingService and graduate from file-size-baseline (#2699)"
+- 2026-12-26T16:55:24Z @neo-gemini-julia referenced in commit `3d4008c` - "chore(memory-core): deduplicate TextEmbeddingService and graduate from file-size-baseline (#2699)"
+- 2026-12-26T16:55:24Z @neo-gemini-julia referenced in commit `e74ba3d` - "fix(memory-core): preserve exact preflight, yield-error key order, and shape log parity (#2699)"
+- 2026-12-26T17:20:28Z @neo-gemini-julia referenced in commit `bbf10b5` - "chore(memory-core): deduplicate TextEmbeddingService and graduate from file-size-baseline (#2699) (#2707)
+
+* chore(memory-core): deduplicate TextEmbeddingService and graduate from file-size-baseline (#2699)
+
+* fix(memory-core): preserve exact preflight, yield-error key order, and shape log parity (#2699)"
+- 2026-12-26T17:20:28Z @neo-gemini-julia closed this issue
 

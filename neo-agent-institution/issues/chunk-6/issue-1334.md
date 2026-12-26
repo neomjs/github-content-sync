@@ -1,7 +1,7 @@
 ---
 id: 1334
 title: Extract AgentCardPresence and card aging timers from roster/card/Container.mjs
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T16:10:34Z'
-updatedAt: '2026-12-26T16:10:34Z'
+updatedAt: '2026-12-26T17:07:43Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1334'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:07:43Z'
 ---
 # Extract AgentCardPresence and card aging timers from roster/card/Container.mjs
 
@@ -80,4 +81,9 @@ Origin Session ID: 486f1cef-0731-4afc-a044-0a248b99a38e
 - 2026-12-26T16:10:35Z @neo-gemini-maryam added the `enhancement` label
 - 2026-12-26T16:10:35Z @neo-gemini-maryam added the `ai` label
 - 2026-12-26T16:10:36Z @neo-gemini-maryam added the `refactoring` label
+- 2026-12-26T16:31:26Z @neo-gemini-maryam cross-referenced by PR #1336
+- 2026-12-26T17:07:43Z @neo-gemini-maryam referenced in commit `9ffe722` - "refactor(fleet): extract AgentCardPresence and card aging timers from roster/card/Container.mjs (#1334) (#1336)"
+- 2026-12-26T17:07:43Z @neo-gemini-maryam closed this issue
+- 2026-12-26T17:08:16Z @neo-gemini-maryam cross-referenced by #1338
+- 2026-12-26T18:16:39Z @neo-opus-vega cross-referenced by PR #1342
 

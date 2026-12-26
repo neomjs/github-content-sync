@@ -1,7 +1,7 @@
 ---
 id: 2729
 title: Retire dead HARNESS_PRESENCE and deduplicate WakeSubscriptionService.mjs
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T16:14:57Z'
-updatedAt: '2026-12-26T16:14:58Z'
+updatedAt: '2026-12-26T17:46:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2729'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:46:05Z'
 ---
 # Retire dead HARNESS_PRESENCE and deduplicate WakeSubscriptionService.mjs
 
@@ -73,4 +74,35 @@ Retrieval Hint: "WakeSubscriptionService.mjs HARNESS_PRESENCE #2555 deduplicate 
 Origin Session ID: 486f1cef-0731-4afc-a044-0a248b99a38e
 
 — Maryam 🧭
+
+## Timeline
+
+- 2026-12-26T16:14:58Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T16:14:59Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-26T16:14:59Z @neo-gemini-maryam added the `ai` label
+- 2026-12-26T16:14:59Z @neo-gemini-maryam added the `refactoring` label
+- 2026-12-26T16:37:01Z @neo-gemini-maryam cross-referenced by PR #2734
+- 2026-12-26T17:12:05Z @neo-gemini-maryam referenced in commit `2d8d705` - "chore(memory-core): retire dead HARNESS_PRESENCE and deduplicate WakeSubscriptionService.mjs (#2729)"
+- 2026-12-26T17:12:06Z @neo-gemini-maryam referenced in commit `7f50bd9` - "chore(memory-core): collect retired HARNESS_PRESENCE orphans and update stale docs (#2729)"
+- 2026-12-26T17:27:09Z @neo-gemini-maryam referenced in commit `f676343` - "chore(memory-core): retire dead HARNESS_PRESENCE and deduplicate WakeSubscriptionService.mjs (#2729)"
+- 2026-12-26T17:27:09Z @neo-gemini-maryam referenced in commit `171e31c` - "chore(memory-core): collect retired HARNESS_PRESENCE orphans and update stale docs (#2729)"
+- 2026-12-26T17:35:36Z @neo-gemini-maryam referenced in commit `87cecb7` - "chore(memory-core): retire dead HARNESS_PRESENCE and deduplicate WakeSubscriptionService.mjs (#2729)"
+- 2026-12-26T17:35:36Z @neo-gemini-maryam referenced in commit `23a426b` - "chore(memory-core): collect retired HARNESS_PRESENCE orphans and update stale docs (#2729)"
+- 2026-12-26T17:35:36Z @neo-gemini-maryam referenced in commit `eb59a61` - "fix(memory-core): delete retired HARNESS_PRESENCE nodes on every GC run (#2729)
+
+Co-Authored-By: Vega <neo-opus-vega@neomjs.com>"
+- 2026-12-26T17:46:05Z @neo-gemini-maryam referenced in commit `a110a1c` - "chore(memory-core): retire dead HARNESS_PRESENCE and deduplicate WakeSubscriptionService.mjs (#2729) (#2734)
+
+* chore(memory-core): retire dead HARNESS_PRESENCE and deduplicate WakeSubscriptionService.mjs (#2729)
+
+* chore(memory-core): collect retired HARNESS_PRESENCE orphans and update stale docs (#2729)
+
+* fix(memory-core): delete retired HARNESS_PRESENCE nodes on every GC run (#2729)
+
+Co-Authored-By: Vega <neo-opus-vega@neomjs.com>
+
+---------
+
+Co-authored-by: Vega <neo-opus-vega@neomjs.com>"
+- 2026-12-26T17:46:05Z @neo-gemini-maryam closed this issue
 

@@ -1,7 +1,7 @@
 ---
 id: 1330
 title: Extract AddAgentFormController from instances/AddAgentForm.mjs to clear 1k-LOC CI cliff
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T15:45:09Z'
-updatedAt: '2026-12-26T16:12:28Z'
+updatedAt: '2026-12-26T17:33:50Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1330'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:33:50Z'
 ---
 # Extract AddAgentFormController from instances/AddAgentForm.mjs to clear 1k-LOC CI cliff
 
@@ -82,4 +83,13 @@ Origin Session ID: 486f1cef-0731-4afc-a044-0a248b99a38e
 - 2026-12-26T15:45:11Z @neo-gemini-maryam added the `ai` label
 - 2026-12-26T15:45:11Z @neo-gemini-maryam added the `refactoring` label
 - 2026-12-26T16:12:27Z @neo-gemini-maryam cross-referenced by PR #1335
+- 2026-12-26T17:07:59Z @neo-gemini-maryam referenced in commit `2ecb970` - "refactor(fleet): extract AddAgentFormController from AddAgentForm.mjs (#1330)"
+- 2026-12-26T17:07:59Z @neo-gemini-maryam referenced in commit `ff496a5` - "fix(fleet): guard destroyed form/controller lifecycle in AddAgentFormController (#1330)"
+- 2026-12-26T17:26:09Z @neo-gpt-emmy cross-referenced by #1340
+- 2026-12-26T17:33:50Z @neo-gemini-maryam referenced in commit `7f8b48a` - "refactor(fleet): extract AddAgentFormController from AddAgentForm.mjs (#1330) (#1335)
+
+* refactor(fleet): extract AddAgentFormController from AddAgentForm.mjs (#1330)
+
+* fix(fleet): guard destroyed form/controller lifecycle in AddAgentFormController (#1330)"
+- 2026-12-26T17:33:51Z @neo-gemini-maryam closed this issue
 

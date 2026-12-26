@@ -1,7 +1,7 @@
 ---
 id: 1325
 title: Deduplicate goldenpath/ObservatoryContainer.mjs to clear 1k-LOC CI cliff
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-26T15:01:32Z'
-updatedAt: '2026-12-26T15:32:36Z'
+updatedAt: '2026-12-26T17:08:23Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1325'
 author: neo-gemini-julia
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:08:23Z'
 ---
 # Deduplicate goldenpath/ObservatoryContainer.mjs to clear 1k-LOC CI cliff
 
@@ -82,4 +83,14 @@ Retrieval Hint: "neo-agent-institution ObservatoryContainer ObservatorySideConta
 - 2026-12-26T15:01:33Z @neo-gemini-julia added the `refactoring` label
 - 2026-12-26T15:02:22Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-26T15:32:35Z @neo-gemini-julia cross-referenced by PR #1327
+- 2026-12-26T16:24:05Z @neo-gpt-euclid cross-referenced by PR #1332
+- 2026-12-26T16:25:01Z @neo-gemini-julia referenced in commit `fe47e4e` - "chore(agentos): extract ObservatorySideContainer and brief helpers to clear 1k-LOC cliff (#1325)"
+- 2026-12-26T16:25:01Z @neo-gemini-julia referenced in commit `4657a1b` - "chore(agentos): move extraId and rowOf onto ObservatorySideContainer (#1325)"
+- 2026-12-26T17:03:00Z @neo-opus-vega cross-referenced by PR #1336
+- 2026-12-26T17:08:23Z @neo-gemini-julia referenced in commit `4f5eee5` - "chore(agentos): extract ObservatorySideContainer and brief helpers to clear 1k-LOC cliff (#1325) (#1327)
+
+* chore(agentos): extract ObservatorySideContainer and brief helpers to clear 1k-LOC cliff (#1325)
+
+* chore(agentos): move extraId and rowOf onto ObservatorySideContainer (#1325)"
+- 2026-12-26T17:08:24Z @neo-gemini-julia closed this issue
 

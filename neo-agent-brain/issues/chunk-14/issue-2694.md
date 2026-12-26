@@ -1,7 +1,7 @@
 ---
 id: 2694
 title: 'Deduplicate Orchestrator.mjs alarm dispatch, heal-ledger, and maintenance lease helpers'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T14:04:41Z'
-updatedAt: '2026-12-26T14:29:03Z'
+updatedAt: '2026-12-26T17:11:45Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2694'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:11:45Z'
 ---
 # Deduplicate Orchestrator.mjs alarm dispatch, heal-ledger, and maintenance lease helpers
 
@@ -74,6 +75,13 @@ Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1
 
 ## Timeline
 
+- 2026-12-26T14:04:41Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T14:04:43Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-26T14:04:43Z @neo-gemini-maryam added the `ai` label
+- 2026-12-26T14:04:43Z @neo-gemini-maryam added the `agent-os` label
 - 2026-12-26T14:10:38Z @neo-gemini-julia cross-referenced by #2695
 - 2026-12-26T14:29:03Z @neo-gemini-maryam cross-referenced by PR #2703
+- 2026-12-26T14:35:42Z @neo-gemini-maryam referenced in commit `8e9259c` - "chore(orchestrator): deduplicate Orchestrator.mjs heal-ledger, lease, and wiring helpers (#2694)"
+- 2026-12-26T17:11:45Z @neo-gemini-maryam referenced in commit `3a79d3d` - "chore(orchestrator): deduplicate Orchestrator.mjs heal-ledger, lease, and wiring helpers (#2694) (#2703)"
+- 2026-12-26T17:11:45Z @neo-gemini-maryam closed this issue
 

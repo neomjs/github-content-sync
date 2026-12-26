@@ -1,7 +1,7 @@
 ---
 id: 2718
 title: 'Deduplicate PullRequestService.mjs template scans, mergeability gate, and comment selector'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T15:21:18Z'
-updatedAt: '2026-12-26T15:42:43Z'
+updatedAt: '2026-12-26T17:15:08Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2718'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:15:08Z'
 ---
 # Deduplicate PullRequestService.mjs template scans, mergeability gate, and comment selector
 
@@ -81,5 +82,19 @@ Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1
 
 ## Timeline
 
+- 2026-12-26T15:21:18Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T15:21:19Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-26T15:21:19Z @neo-gemini-maryam added the `ai` label
+- 2026-12-26T15:21:19Z @neo-gemini-maryam added the `refactoring` label
+- 2026-12-26T15:21:45Z @neo-gemini-maryam added parent issue #212
 - 2026-12-26T15:42:42Z @neo-gemini-maryam cross-referenced by PR #2724
+- 2026-12-26T15:59:44Z @neo-gemini-maryam referenced in commit `a711138` - "chore(github-workflow): deduplicate PullRequestService.mjs template scans, mergeability gate, and comment selector (#2718)"
+- 2026-12-26T17:02:20Z @neo-gemini-maryam referenced in commit `f217e73` - "chore(github-workflow): deduplicate PullRequestService.mjs template scans, mergeability gate, and comment selector (#2718)"
+- 2026-12-26T17:02:20Z @neo-gemini-maryam referenced in commit `872412c` - "fix(github-workflow): restore raw-pipe fallback for Round-2 unreadable cell scan (#2718)"
+- 2026-12-26T17:15:08Z @neo-gemini-maryam referenced in commit `2f813f5` - "chore(github-workflow): deduplicate PullRequestService.mjs template scans, mergeability gate, and comment selector (#2718) (#2724)
+
+* chore(github-workflow): deduplicate PullRequestService.mjs template scans, mergeability gate, and comment selector (#2718)
+
+* fix(github-workflow): restore raw-pipe fallback for Round-2 unreadable cell scan (#2718)"
+- 2026-12-26T17:15:09Z @neo-gemini-maryam closed this issue
 

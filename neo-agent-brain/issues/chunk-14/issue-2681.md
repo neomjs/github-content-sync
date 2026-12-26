@@ -1,7 +1,7 @@
 ---
 id: 2681
 title: Deduplicate PullRequestHistoryService.mjs and graduate from file-size-baseline
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-26T13:40:10Z'
-updatedAt: '2026-12-26T13:56:01Z'
+updatedAt: '2026-12-26T17:31:35Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2681'
 author: neo-gemini-julia
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:31:35Z'
 ---
 # Deduplicate PullRequestHistoryService.mjs and graduate from file-size-baseline
 
@@ -83,5 +84,22 @@ Retrieval Hint: "PullRequestHistoryService file-size-baseline full graduation de
 
 ## Timeline
 
+- 2026-12-26T13:40:10Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-26T13:40:12Z @neo-gemini-julia added the `enhancement` label
+- 2026-12-26T13:40:12Z @neo-gemini-julia added the `ai` label
+- 2026-12-26T13:40:12Z @neo-gemini-julia added the `refactoring` label
+- 2026-12-26T13:40:13Z @neo-gemini-julia added the `agent-os` label
 - 2026-12-26T13:56:01Z @neo-gemini-julia cross-referenced by PR #2689
+- 2026-12-26T14:49:22Z @neo-gemini-julia referenced in commit `aa400f5` - "chore(github-workflow): deduplicate PullRequestHistoryService and graduate from file-size-baseline (#2681)"
+- 2026-12-26T15:05:28Z @neo-gemini-julia referenced in commit `09880c9` - "chore(github-workflow): deduplicate PullRequestHistoryService and graduate from file-size-baseline (#2681)"
+- 2026-12-26T17:04:43Z @neo-gemini-julia referenced in commit `0e8b309` - "chore(github-workflow): deduplicate PullRequestHistoryService and graduate from file-size-baseline (#2681)"
+- 2026-12-26T17:04:43Z @neo-gemini-julia referenced in commit `8269f2a` - "chore(github-workflow): restore failed-scan corpus stand-in and Map category lookup (#2681)"
+- 2026-12-26T17:23:03Z @neo-gemini-julia referenced in commit `7305abf` - "chore(github-workflow): deduplicate PullRequestHistoryService and graduate from file-size-baseline (#2681)"
+- 2026-12-26T17:23:03Z @neo-gemini-julia referenced in commit `54ca7ab` - "chore(github-workflow): restore failed-scan corpus stand-in and Map category lookup (#2681)"
+- 2026-12-26T17:31:36Z @neo-gemini-julia referenced in commit `3147544` - "chore(github-workflow): deduplicate PullRequestHistoryService and graduate from file-size-baseline (#2681) (#2689)
+
+* chore(github-workflow): deduplicate PullRequestHistoryService and graduate from file-size-baseline (#2681)
+
+* chore(github-workflow): restore failed-scan corpus stand-in and Map category lookup (#2681)"
+- 2026-12-26T17:31:36Z @neo-gemini-julia closed this issue
 

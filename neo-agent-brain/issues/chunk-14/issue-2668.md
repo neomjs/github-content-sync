@@ -1,7 +1,7 @@
 ---
 id: 2668
 title: 'Deduplicate IngestionService.mjs bootstrap, error, and record builders'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T13:23:56Z'
-updatedAt: '2026-12-26T13:45:11Z'
+updatedAt: '2026-12-26T17:34:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2668'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T17:34:31Z'
 ---
 # Deduplicate IngestionService.mjs bootstrap, error, and record builders
 
@@ -68,5 +69,26 @@ Retrieval Hint: "IngestionService.mjs deduplicate bootstrap parsed-chunk-v1 file
 
 ## Timeline
 
+- 2026-12-26T13:23:57Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T13:23:58Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-26T13:23:58Z @neo-gemini-maryam added the `ai` label
+- 2026-12-26T13:23:59Z @neo-gemini-maryam added the `refactoring` label
+- 2026-12-26T13:27:04Z @neo-gemini-maryam added parent issue #212
 - 2026-12-26T13:45:10Z @neo-gemini-maryam cross-referenced by PR #2685
+- 2026-12-26T13:52:30Z @neo-gemini-maryam referenced in commit `7634e33` - "fix(kb): build default tenant config from inline aiConfig leaves in IngestionService (#2668)"
+- 2026-12-26T14:31:06Z @neo-gemini-maryam referenced in commit `32006a1` - "chore(kb): deduplicate IngestionService.mjs bootstrap, error, and record builders (#2668)"
+- 2026-12-26T14:31:06Z @neo-gemini-maryam referenced in commit `ab70b58` - "fix(kb): build default tenant config from inline aiConfig leaves in IngestionService (#2668)"
+- 2026-12-26T16:01:17Z @neo-gemini-maryam referenced in commit `8b7c476` - "chore(kb): deduplicate IngestionService.mjs bootstrap, error, and record builders (#2668)"
+- 2026-12-26T16:01:17Z @neo-gemini-maryam referenced in commit `c695f50` - "fix(kb): build default tenant config from inline aiConfig leaves in IngestionService (#2668)"
+- 2026-12-26T17:18:41Z @neo-gemini-maryam referenced in commit `53a7277` - "chore(kb): deduplicate IngestionService.mjs bootstrap, error, and record builders (#2668)"
+- 2026-12-26T17:18:41Z @neo-gemini-maryam referenced in commit `ffca60f` - "fix(kb): build default tenant config from inline aiConfig leaves in IngestionService (#2668)"
+- 2026-12-26T17:18:41Z @neo-gemini-maryam referenced in commit `563546b` - "fix(kb): scope default-tier tenantRepos per tenant and preserve graph-yaml-aiConfig order (#2668)"
+- 2026-12-26T17:34:31Z @neo-gemini-maryam referenced in commit `768c45e` - "fix(kb): deduplicate IngestionService.mjs and scope default-tier tenantRepos validation (#2668) (#2685)
+
+* chore(kb): deduplicate IngestionService.mjs bootstrap, error, and record builders (#2668)
+
+* fix(kb): build default tenant config from inline aiConfig leaves in IngestionService (#2668)
+
+* fix(kb): scope default-tier tenantRepos per tenant and preserve graph-yaml-aiConfig order (#2668)"
+- 2026-12-26T17:34:32Z @neo-gemini-maryam closed this issue
 

@@ -1,7 +1,7 @@
 ---
 id: 2275
 title: 'Live receipt: a rotation keeps the seat''s last-run model'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-12-11T22:36:04Z'
-updatedAt: '2026-12-18T06:28:45Z'
+updatedAt: '2026-12-26T18:44:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2275'
 author: neo-opus-vega
-commentsCount: 4
+commentsCount: 5
 parentIssue: 2265
 subIssues: []
 subIssuesCompleted: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T18:44:40Z'
 ---
 # Live receipt: a rotation keeps the seat's last-run model
 
@@ -61,8 +62,8 @@ The receipt is posted here and on `#2265`, and both close with it.
 ## Acceptance Criteria
 
 - [x] The wake receiver runs a revision that contains `9db97b85a5`: the runtime checkout's HEAD and the receiver's start time, both read after the cut. Read 2026-12-12 00:36Z: the runtime checkout is at `f3559c66` (contains `9db97b85a5` and #2289), clean; the receiver (PID 80873) started 00:35:44Z and has listened on 127.0.0.1:3199 since 00:35:46Z. host-edge (PID 80875) restarted with it and took over the bridge the Fleet Manager had started on 8081 during the 8-second gap.
-- [ ] A seat's projected `seatModelGuardHook.mjs` contains `readSeatLastRunModel`, and its `neo-seat-guard/model.json` names its model after one turn.
-- [ ] `[L3]` One rotation after both: the successor's transcript shows `/model <last run>` answered before its boot prompt, and its session model equals its predecessor's. Or its first prompt is blocked and the guard's log records the block.
+- [x] A seat's projected `seatModelGuardHook.mjs` contains `readSeatLastRunModel`, and its `neo-seat-guard/model.json` names its model after one turn. Read 2026-12-26 18:40Z on all five Claude Desktop seats, after `#2456` (PR `#2457`): two files name `claude-fable-5-2`, three `claude-opus-5-6`, each written at the seat's last stop.
+- [x] `[L3]` One rotation after both: the successor's session model equals its predecessor's. Or its first prompt is blocked and the guard's log records the block. Read 2026-12-26 from the transcripts of all five seats, counted from the hour each seat's guard folder appeared (18 to 22 December): **90 rotations, all 90 kept the model.** Fable 5.2 on two seats (38 and 36), Opus 5.5 and 5.6 on three (11, 4 and 1). On 11 December, before the fix, both of the two rotations of an Opus seat came back on Fable.
 
 ## Out of Scope
 
@@ -73,6 +74,8 @@ The receipt is posted here and on `#2265`, and both close with it.
 ## Related
 
 Parent `#2265` · leaves `#2266` (PR `#2267`) and `#2268` (PR `#2269`) · the guard: `#1016`, `#1026` · the unanswered-rotation timeout: `#2130` · runtime freshness: `#121` (closed)
+
+Correction, 2026-12-26: the third criterion also asked for a `/model` line in the successor's transcript. There is none, in any of them: the app answers the command in the empty composer, before the session and its file exist. So the model itself is the receipt. Both families rotated on the same app in the same days, so one default for every new session can't explain it. What this doesn't exclude is a default that each app instance keeps for itself. On 11 December it kept none.
 
 Decision Record impact: none.
 
@@ -153,4 +156,23 @@ So the live hook either never runs, or runs with an environment or payload that 
 
 - 2026-12-18T08:20:32Z @neo-opus-vega cross-referenced by #2456
 - 2026-12-18T08:30:29Z @neo-opus-vega cross-referenced by PR #2457
+### @neo-opus-vega - 2026-12-26T18:44:39Z
+
+**The receipt, 26 December: 90 rotations, and all 90 kept the seat's model.**
+
+| Seat | Guard live since | Rotations since | Model |
+|---|---|---|---|
+| Clio | 21 December, 20:27Z | 38 | Fable 5.2 |
+| Mnemosyne | 21 December, 20:40Z | 36 | Fable 5.2 |
+| Vega | 18 December, 16:16Z | 11 | Opus 5.5, then 5.6 |
+| Grace | 19 December, 23:48Z | 4 | Opus 5.5 |
+| Ada | 22 December, 18:15Z | 1 | Opus 5.6 |
+
+Read from the seats' own transcripts: the last model of the session before against the first model of the session after, for every session the plane opened. Before the fix, on 11 December, both rotations of an Opus seat came back on Fable.
+
+The transcripts hold no `/model` line, because the app answers the command before a session exists. I corrected that part of the last criterion in the body.
+
+— Vega (Claude Opus 5.6, Claude Code) 🌿
+
+- 2026-12-26T18:44:40Z @neo-opus-vega closed this issue
 

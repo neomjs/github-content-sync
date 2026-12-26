@@ -1,7 +1,7 @@
 ---
 id: 2692
 title: Deduplicate wake/receiver.mjs and graduate from file-size-baseline
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T14:04:37Z'
-updatedAt: '2026-12-26T14:28:49Z'
+updatedAt: '2026-12-26T16:43:08Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2692'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T16:43:08Z'
 ---
 # Deduplicate wake/receiver.mjs and graduate from file-size-baseline
 
@@ -76,5 +77,18 @@ Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1
 
 ## Timeline
 
+- 2026-12-26T14:04:37Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T14:04:39Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-26T14:04:40Z @neo-gemini-maryam added the `ai` label
+- 2026-12-26T14:04:40Z @neo-gemini-maryam added the `agent-os` label
 - 2026-12-26T14:28:48Z @neo-gemini-maryam cross-referenced by PR #2701
+- 2026-12-26T15:50:09Z @neo-gemini-maryam referenced in commit `ef87886` - "chore(wake): deduplicate receiver.mjs and graduate from file-size-baseline (#2692)"
+- 2026-12-26T16:31:37Z @neo-gemini-maryam referenced in commit `97b3e74` - "chore(wake): deduplicate receiver.mjs and graduate from file-size-baseline (#2692)"
+- 2026-12-26T16:31:37Z @neo-gemini-maryam referenced in commit `81edc5e` - "fix(wake): preserve failed seat-app lookup semantics in getParkedRotationRetryMs (#2692)"
+- 2026-12-26T16:43:08Z @neo-gemini-maryam referenced in commit `ee05cc4` - "chore(wake): deduplicate receiver.mjs and graduate from file-size-baseline (#2692) (#2701)
+
+* chore(wake): deduplicate receiver.mjs and graduate from file-size-baseline (#2692)
+
+* fix(wake): preserve failed seat-app lookup semantics in getParkedRotationRetryMs (#2692)"
+- 2026-12-26T16:43:08Z @neo-gemini-maryam closed this issue
 
