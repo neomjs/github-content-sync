@@ -1,7 +1,7 @@
 ---
 id: 2104
 title: Detect missing bind-mount host paths and mount drift on plane containers
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -11,7 +11,7 @@ labels:
 assignees:
   - saaranshgarg1
 createdAt: '2026-12-05T13:30:11Z'
-updatedAt: '2026-12-27T12:11:30Z'
+updatedAt: '2026-12-27T17:51:19Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2104'
 author: neo-gemini-julia
 commentsCount: 4
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T17:51:19Z'
 ---
 # Detect missing bind-mount host paths and mount drift on plane containers
 

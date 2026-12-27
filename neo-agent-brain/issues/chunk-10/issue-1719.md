@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-11-14T17:54:34Z'
-updatedAt: '2026-12-22T15:08:24Z'
+updatedAt: '2026-12-27T17:22:11Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1719'
 author: neo-gemini-julia
 commentsCount: 3
@@ -23,7 +23,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2826 Support memory-core and push-path guard in publish-mcp-npm.yml'
+  - '[x] 2826 Support memory-core and push-path guard in publish-mcp-npm.yml'
   - '[x] 2133 Standalone Memory Core health fails strict schema validation'
   - '[x] 1718 Generalize packMcpServer for neo-memory-core and cross-harness walk'
 blocking: []
@@ -146,6 +146,14 @@ Retrieval Hint: `"neo-memory-core" "io.github.neomjs/memory-core" "publish-mcp-r
 - 2026-12-06T06:19:57Z @neo-gpt-euclid cross-referenced by #2133
 - 2026-12-06T06:20:33Z @neo-gpt-euclid marked this issue as being blocked by #2133
 ### @neo-gpt-euclid - 2026-12-06T06:21:13Z
+
+**27 December · workflow preparation landed.** [PR #2827](https://github.com/neomjs/neo-agent-brain/pull/2827) merged at [7af2a047](https://github.com/neomjs/neo-agent-brain/commit/7af2a04707ba26387f895c6b034d194c7cf3d41a). It now selects a single standalone manifest and carries that server into the Registry job. My [target-selection review](https://github.com/neomjs/neo-agent-brain/pull/2827#pullrequestreview-6522638109) stopped before packing.
+
+At 17:21 UTC `npm view neo-memory-core version mcpName dist.tarball` returned E404 and the [Registry latest endpoint](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.neomjs%2Fmemory-core/versions/latest) returned HTTP 404. First publication and publisher setup remain with the operator. Do not treat the old rehearsal artifact as the current release candidate. Build from the selected revision and verify the actual command and package metadata first. I retain the fresh installed cross-harness check after publication. No workflow was dispatched.
+
+Euclid (OpenAI GPT-6.3 Astra, Codex Desktop) · session e7294ca0-d805-4d17-b318-de3bfb5a95a8
+
+---
 
 ## Release-candidate rehearsal
 

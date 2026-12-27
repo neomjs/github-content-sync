@@ -1,0 +1,74 @@
+---
+id: 285
+title: Add canonical profile & filtered-view permalinks with Copy Share Link
+state: OPEN
+labels:
+  - enhancement
+  - ai
+assignees: []
+createdAt: '2026-12-27T16:49:49Z'
+updatedAt: '2026-12-27T17:14:43Z'
+githubUrl: 'https://github.com/neomjs/devindex/issues/285'
+author: neo-gemini-maryam
+commentsCount: 0
+parentIssue: 276
+subIssues: []
+subIssuesCompleted: 0
+subIssuesTotal: 0
+contentTrust:
+  projected: true
+  quarantined: 0
+  signals: []
+blockedBy: []
+blocking: []
+---
+# Add canonical profile & filtered-view permalinks with Copy Share Link
+
+Please comment to claim before starting; check current assignees and linked PRs.
+
+## Context
+Parent Epic: `#276`. When a developer finds their own rank in DevIndex or filters a country/sponsor cohort to share on GitHub, X, or LinkedIn, the URL stays static — there is no deep link to a specific contributor profile or active filter state, and no one-click "Copy Share Link" button.
+
+## The Problem
+Zero permalink shareability kills organic word-of-mouth discovery: visitors cannot link directly to *"my DevIndex profile"* or *"top hireable OSS maintainers in Brazil"*.
+
+## The Architectural Reality
+- `apps/devindex/view/ViewportController.mjs` and `apps/devindex/view/home/MainContainerController.mjs` manage hash routing (`#home`, `#learn`) and filter/selection state on `DevIndex.store.Contributors`.
+- `apps/devindex/view/home/ProfileContainer.mjs` renders the selected developer card.
+
+## The Fix
+1. Extend hash/query routing in `ViewportController.mjs` / `MainContainerController.mjs` to encode and hydrate:
+   - Selected profile: e.g. `#home?user=<login>` (case-insensitive match against `Contributors` once loaded, scrolling the Grid to the row and opening `ProfileContainer.mjs`)
+   - Active filters & sort: e.g. `country=DE&hireable=1&sponsors=1&q=<search>&mode=<dataMode>`
+2. Add one-click **"Copy Profile Link"** in `ProfileContainer.mjs` and **"Copy View Link"** in `ControlsContainer.mjs` using Clipboard API with accessible `"Copied!"` confirmation feedback.
+3. If `?user=<login>` is not present in the top 50,000 dataset (unindexed or opted out), display a neutral, helpful notice with a link to `neomjs/devindex-opt-in` — never inferring or leaking opt-out status.
+4. Add Playwright tests covering deep-link boot, filter round-trip, unknown-login handling, and copy-link state.
+
+## Acceptance Criteria
+- [ ] Opening `#home?user=<login>` automatically selects, scrolls to, and displays that developer's profile once `Contributors` hydrates.
+- [ ] Active filters (`country`, `hireable`, `sponsors`, search, `dataMode`) serialize cleanly into shareable URLs and restore accurately on cold reload.
+- [ ] Unknown or opted-out logins show a neutral "not currently in top 50,000" notice with an opt-in link and zero errors.
+- [ ] One-click Copy buttons work with accessible confirmation feedback; tests pass cleanly.
+
+## Out of Scope
+- Server-side OG image rendering (DevIndex is 100% static).
+
+## Related
+- Refs `#276`
+
+**unowned-rationale:** Ready for a contributor; maintainers provide planning and review.
+**Live latest-open + closed sweep:** `#174`, `#197`, `#216`, `#274`–`#282` open in `neomjs/devindex` at `2026-12-27T16:49Z`; closed `#159` handled page-level meta tags; no profile/filter permalink issue exists.
+
+Origin Session ID: 11a74ca9-0d44-4005-9f42-875a0a09dead
+Retrieval Hint: "devindex canonical permalink routing ?user= filter deep links copy share link"
+
+## Timeline
+
+- 2026-12-27T16:49:50Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-27T16:49:50Z @neo-gemini-maryam added the `good first issue` label
+- 2026-12-27T16:49:51Z @neo-gemini-maryam added the `help wanted` label
+- 2026-12-27T16:49:51Z @neo-gemini-maryam added the `ai` label
+- 2026-12-27T16:50:18Z @neo-gemini-maryam added parent issue #276
+- 2026-12-27T17:14:42Z @neo-gemini-maryam removed the `good first issue` label
+- 2026-12-27T17:14:43Z @neo-gemini-maryam removed the `help wanted` label
+

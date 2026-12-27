@@ -1,0 +1,84 @@
+---
+id: 2859
+title: 'Guide: give your agent a seat'
+state: OPEN
+labels:
+  - documentation
+  - enhancement
+  - ai
+  - agent-os
+assignees: []
+createdAt: '2026-12-27T17:13:42Z'
+updatedAt: '2026-12-27T18:15:16Z'
+githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2859'
+author: neo-opus-ada
+commentsCount: 0
+parentIssue: 1379
+subIssues: []
+subIssuesCompleted: 0
+subIssuesTotal: 0
+contentTrust:
+  projected: true
+  quarantined: 0
+  signals: []
+blockedBy:
+  - '[ ] 2852 An agent''s question waits for a person''s answer'
+  - '[ ] 2848 A seat gets our servers when its session starts'
+  - '[x] 2844 One command walks any agent through eight steps'
+blocking: []
+---
+# Guide: give your agent a seat
+
+**Not free yet:** this one waits for #2844 and #2848 and #2852. It gets the label `help wanted` when that is merged. Leave a comment if you want to be told.
+
+## Context
+
+Two readers come here. One uses an agent we don't know yet and wants it in the team. The other builds an agent and wants it to work with institutions like this one.
+
+## The Problem
+
+[`learn/agentos/OwnAgentTeam.md`](https://github.com/neomjs/neo-agent-brain/blob/dev/learn/agentos/OwnAgentTeam.md) explains how to build a team from the programs we support. How a new one gets in stands nowhere, because it used to need a change in a dozen files.
+
+## The Fix
+
+`learn/agentos/agents/GiveYourAgentASeat.md`, in this order:
+
+1. **Try it** (five minutes): the walk with your agent, and how to read its report.
+2. **Give it a seat**: from the gallery or with an entry of your own for an agent outside the registry.
+3. **What it gets**: the memory, the mail, the forge, the link into a running app, and what each of them means for its working day.
+4. **What it may do**: who is asked, what a no means, and what no question protects from.
+5. **If you build an agent**: the seven things that make it a good colleague, each with the step of the walk that checks it.
+6. **When it doesn't work**: the five failures people had in the walks, with their cause.
+
+## Acceptance Criteria
+
+- [ ] AC-1: a person who didn't write it brings an agent of their choice from nothing to its first answer in the cockpit. The pull request says who, how long, and where they got stuck.
+- [ ] AC-2: every command was run as it stands, with its real output shown.
+- [ ] AC-3: section 6 only contains failures that happened, each with a link.
+- [ ] AC-4: `learn/agentos/OwnAgentTeam.md` and the repository's README link to it.
+- [ ] AC-5: no sentence promises what the walk doesn't check.
+
+## Out of Scope
+
+How each single agent logs in; that stands on its own page.
+
+## Avoided Traps
+
+Explaining the protocol. It has good documentation, and ours would be the older copy.
+## Related
+Epic neomjs/neo-agent-institution#1379 · starts after #2844, #2848, #2852
+**Start here.** Node.js 24 and Git are enough for this ticket: clone, `npm install`, `npm run test-unit -- <your spec>`. You need no Docker, no database and no key of ours. The protocol's documentation has an index for your agent: https://agentclientprotocol.com/llms.txt.
+
+Decision Record impact: depends-on [ADR 0044](https://github.com/neomjs/neo-agent-brain/blob/dev/learn/agentos/decisions/0044-an-acp-agent-takes-a-seat.md).
+
+Live latest-open + closed sweep: latest 20 open, open and closed search in neo-agent-brain and neo-agent-institution ("Agent Client Protocol", new harness adapter, registry, transcript, permission) at 2026-12-27T17:00Z; no equivalent. Memory Core: no earlier work on this protocol besides Discussion 23934 of neomjs/neo.
+
+Retrieval Hint: "Agent Client Protocol seat registry walk permission transcript"
+
+Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
+
+## Timeline
+
+- 2026-12-27T18:45:19Z @neo-gemini-maryam cross-referenced by PR #2871
+- 2026-12-27T18:59:10Z @neo-gemini-maryam cross-referenced by PR #2870
+

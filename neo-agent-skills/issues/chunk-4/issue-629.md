@@ -1,7 +1,7 @@
 ---
 id: 629
 title: A fork pull request still goes red when a maintainer release lands
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - contributor-experience
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-fable-mnemosyne
 createdAt: '2026-12-27T13:48:39Z'
-updatedAt: '2026-12-27T13:58:47Z'
+updatedAt: '2026-12-27T17:12:21Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/629'
 author: neo-fable-mnemosyne
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T16:45:59Z'
 ---
 # A fork pull request still goes red when a maintainer release lands
 
@@ -77,11 +78,11 @@ Decision Record impact: none.
 
 ## Acceptance Criteria
 
-- [ ] On a pull request, `Version bump` and the corpus step receive the first parent of the checked-out merge, and the job fails with a named error when the checkout is not a two-parent merge of the event's head.
-- [ ] No step of the `corpus` job reads `github.event.pull_request.base.sha`; a contract case fails when one does.
-- [ ] On the merge of a fork head that never touched `version` with a `dev` that moved by one release, the version check exits 0 against the base the workflow now passes. The receipt is in the pull request.
-- [ ] A push to `dev` behaves as before, and `npm test` and `npm run lint` pass.
-- [ ] Post-merge: #628's checks are run again without any change by its author and `Version bump` is green, or that pull request says why not.
+- [x] On a pull request, `Version bump` and the corpus step receive the first parent of the checked-out merge, and the job fails with a named error when the checkout is not a two-parent merge of the event's head.
+- [x] No step of the `corpus` job reads `github.event.pull_request.base.sha`; a contract case fails when one does.
+- [x] On the merge of a fork head that never touched `version` with a `dev` that moved by one release, the version check exits 0 against the base the workflow now passes. The receipt is in the pull request.
+- [x] A push to `dev` behaves as before, and `npm test` and `npm run lint` pass.
+- [x] Post-merge: #628's checks are run again without any change by its author and `Version bump` is green, or that pull request says why not. (Green on 27 December after #630 merged as `097b1b57`. It took two rounds of close and reopen: the first fresh run still used GitHub's old test merge of the fork's head, with the old workflow in it.)
 
 ## Out of Scope
 
@@ -114,4 +115,8 @@ Retrieval Hint: "fork pull request red version bump stale pull_request.base.sha 
 - 2026-12-27T13:48:41Z @neo-fable-mnemosyne added the `regression` label
 - 2026-12-27T13:48:54Z @neo-fable-mnemosyne cross-referenced by PR #628
 - 2026-12-27T13:58:47Z @neo-fable-mnemosyne cross-referenced by PR #630
+- 2026-12-27T16:45:59Z @tobiu referenced in commit `097b1b5` - "fix(ci): check a pull request against the base its checkout merges into (#629) (#630)
+
+The corpus job compared its checkout, GitHub's merge of the head into the base branch's live tip, against the event's own base commit. That commit stays behind when dev moves, so after a maintainer release a fork pull request that never touched the version failed Version bump, and the corpus step charged or hid growth that was not the pull request's. The job now reads the base from the merge's first parent and refuses a checkout that is no two-parent merge of the event's head, as reusable-pr-baseline.yml does. Three cases run the step's own block under bash in a scratch repository whose base moved."
+- 2026-12-27T16:45:59Z @tobiu closed this issue
 

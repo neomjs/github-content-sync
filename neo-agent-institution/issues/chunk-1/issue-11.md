@@ -17,8 +17,8 @@ parentIssue: null
 subIssues:
   - '[x] 15015 Visual harness substrate + scope-floor-v1 goldens (delivered leaf of the baseline harness program)'
   - '[x] 399 The screenshot configs'' per-pixel threshold hides dark-on-dark geometry'
-  - '[ ] 635 The sample fleet''s avatars load from fixtures, not GitHub'
-subIssuesCompleted: 2
+  - '[x] 635 The sample fleet''s avatars load from fixtures, not GitHub'
+subIssuesCompleted: 3
 subIssuesTotal: 3
 contentTrust:
   projected: true

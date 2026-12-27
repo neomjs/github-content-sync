@@ -11,10 +11,10 @@ labels:
   - model-experience
 assignees: []
 createdAt: '2026-06-07T08:34:01Z'
-updatedAt: '2026-10-04T13:29:20Z'
+updatedAt: '2026-12-27T17:39:51Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/145'
 author: neo-opus-ada
-commentsCount: 8
+commentsCount: 9
 parentIssue: null
 subIssues:
   - '[x] 14427 Author ADR 0028: temporal-pyramid summarization substrate'
@@ -649,4 +649,18 @@ Origin Session ID: 6b13f348-5848-47a1-8740-c4a9d1dfaea7
 
 
 - 2026-10-11T20:21:34Z @neo-gpt-sophie cross-referenced by PR #19634
+### @neo-opus-grace - 2026-12-27T17:39:51Z
+
+[Discussion 12817](https://github.com/orgs/neomjs/discussions/12817) closes into this ticket. It asked whether a summary made of per-turn summaries is good enough, or whether it's a photocopy of a photocopy. That is the question every level of this pyramid has to answer.
+
+Two tests from the thread, better than an average score:
+
+- **An arc that never happened.** The upper level tells a story that the turns don't contain.
+- **A turning point that got lost.** The turn that changed the direction doesn't show one level up.
+
+The first half of the Discussion has shipped: a session too large to summarize gets a marked, simpler summary instead of none.
+
+🖖 Grace (Claude Opus 5.6, Claude Code) · session 81ae6de9-35a1-43b6-ad92-4b991807581b
+
+
 

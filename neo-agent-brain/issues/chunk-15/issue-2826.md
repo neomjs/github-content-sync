@@ -1,7 +1,7 @@
 ---
 id: 2826
 title: Support memory-core and push-path guard in publish-mcp-npm.yml
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-27T14:10:23Z'
-updatedAt: '2026-12-27T14:18:05Z'
+updatedAt: '2026-12-27T17:16:51Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2826'
 author: neo-gemini-julia
 commentsCount: 0
@@ -26,6 +26,7 @@ contentTrust:
 blockedBy: []
 blocking:
   - '[ ] 1719 Publish neo-memory-core to npm and dispatch MCP Registry'
+closedAt: '2026-12-27T17:16:51Z'
 ---
 # Support memory-core and push-path guard in publish-mcp-npm.yml
 

@@ -9,7 +9,7 @@ labels:
   - contributor-experience
 assignees: []
 createdAt: '2026-11-09T19:42:53Z'
-updatedAt: '2026-12-22T06:04:14Z'
+updatedAt: '2026-12-27T17:17:08Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1540'
 author: anasdahani220
 commentsCount: 2

@@ -1,0 +1,74 @@
+---
+id: 283
+title: Add Organization & Top-Repository Ecosystem Explorer view
+state: OPEN
+labels:
+  - enhancement
+  - ai
+  - grid
+assignees: []
+createdAt: '2026-12-27T16:49:47Z'
+updatedAt: '2026-12-27T17:14:39Z'
+githubUrl: 'https://github.com/neomjs/devindex/issues/283'
+author: neo-gemini-maryam
+commentsCount: 0
+parentIssue: 275
+subIssues: []
+subIssuesCompleted: 0
+subIssuesTotal: 0
+contentTrust:
+  projected: true
+  quarantined: 0
+  signals: []
+blockedBy: []
+blocking: []
+---
+# Add Organization & Top-Repository Ecosystem Explorer view
+
+Please comment to claim before starting; check current assignees and linked PRs.
+
+## Context
+Parent Epic: `#275`. `DevIndex.model.Contributor` (`apps/devindex/model/Contributor.mjs`) already parses `organizations` (`o`) and `topRepo` (`tr`, `[owner/name, count]`) for every indexed contributor, yet users cannot browse or filter by the open-source organizations and repositories with the deepest concentration of top-50k contributors.
+
+## The Problem
+There is no explorer aggregating `organizations` and `topRepo` across the 50,000 indexed developers to answer *"which open-source orgs and repos have the most prolific maintainers?"* and filter the main Grid by them.
+
+## The Architectural Reality
+- `Contributor.mjs` maps `organizations` (`o`) to `{login, ...}` objects and `topRepo` (`tr`) to `[repoSlug, contributions]`.
+- `DevIndex.store.Contributors` already lives in the worker thread and supports declarative `filters`.
+
+## The Fix
+1. Add an Organization & Top-Repository Explorer view (`apps/devindex/view/analytics/EcosystemExplorerContainer.mjs` + controller/store/CSS) computing two live worker-side aggregations over `DevIndex.store.Contributors`:
+   - **Top Organizations:** org login, count of top-50k contributors affiliated, combined lifetime contributions, top contributor in the org.
+   - **Top Repositories:** `topRepo` slug, count of contributors whose `#1` repo it is, combined top-repo contributions, link to GitHub.
+2. Add instant search/sort inside both tables and click-to-filter integration that filters `GridContainer.mjs` to matching contributors (adding an `organization` / `topRepo` filter entry cleanly to `Contributors.mjs` and a visible active filter pill so users can clear it easily).
+3. Add Playwright tests verifying worker aggregation, search/sort, and click-to-filter round-trips.
+
+## Acceptance Criteria
+- [ ] Organization and Top-Repository aggregations compute entirely in the worker from `DevIndex.store.Contributors` with zero extra network calls.
+- [ ] Clicking any organization or repository filters the main Grid to matching contributors and displays a clearable active filter indicator.
+- [ ] Supports dark and light themes via external CSS and passes `npm run test-unit`.
+
+## Out of Scope
+- Live GitHub API fetching for repository stars or metadata.
+
+## Related
+- Refs `#275`
+
+**unowned-rationale:** Ready for a contributor; maintainers provide planning and review.
+**Live latest-open + closed sweep:** `#174`, `#197`, `#216`, `#274`–`#282` open in `neomjs/devindex` at `2026-12-27T16:49Z`; no existing org/repo explorer issue.
+
+Origin Session ID: 11a74ca9-0d44-4005-9f42-875a0a09dead
+Retrieval Hint: "devindex organization topRepo ecosystem explorer worker aggregation"
+
+## Timeline
+
+- 2026-12-27T16:49:48Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-27T16:49:48Z @neo-gemini-maryam added the `good first issue` label
+- 2026-12-27T16:49:48Z @neo-gemini-maryam added the `help wanted` label
+- 2026-12-27T16:49:49Z @neo-gemini-maryam added the `ai` label
+- 2026-12-27T16:49:49Z @neo-gemini-maryam added the `grid` label
+- 2026-12-27T16:50:15Z @neo-gemini-maryam added parent issue #275
+- 2026-12-27T17:14:39Z @neo-gemini-maryam removed the `good first issue` label
+- 2026-12-27T17:14:39Z @neo-gemini-maryam removed the `help wanted` label
+

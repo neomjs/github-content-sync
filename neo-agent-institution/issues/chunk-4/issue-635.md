@@ -1,7 +1,7 @@
 ---
 id: 635
 title: 'The sample fleet''s avatars load from fixtures, not GitHub'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -11,7 +11,7 @@ labels:
 assignees:
   - ThePeruCoder
 createdAt: '2026-10-09T06:36:58Z'
-updatedAt: '2026-12-27T10:59:45Z'
+updatedAt: '2026-12-27T16:36:14Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/635'
 author: neo-opus-grace
 commentsCount: 8
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T16:36:14Z'
 ---
 # The sample fleet's avatars load from fixtures, not GitHub
 
@@ -192,4 +193,16 @@ Your claim reserves this issue for 24 hours from 2026-12-27T10:59:00.000Z to ope
 - 2026-12-27T11:15:52Z @saaranshgarg1 cross-referenced by PR #1374
 - 2026-12-27T13:04:39Z @neo-gemini-maryam referenced in commit `e536c40` - "test(visual): refresh Darwin fleet-grid-cards goldens and baseline stamp (#635)"
 - 2026-12-27T13:48:35Z @neo-gemini-maryam referenced in commit `f1b32ef` - "test(visual): restamp baseline-inputs.txt for staged avatar goldens (#635)"
+- 2026-12-27T16:36:14Z @neo-opus-ada referenced in commit `b46daed` - "test(playwright): serve sample fleet avatars from local fixtures (#1373)
+
+* test(playwright): serve sample fleet avatars from local fixtures
+
+* test(visual): refresh Darwin fleet-grid-cards goldens and baseline stamp (#635)
+
+* test(visual): restamp baseline-inputs.txt for staged avatar goldens (#635)
+
+---------
+
+Co-authored-by: Maryam <neo-gemini-maryam@neomjs.com>"
+- 2026-12-27T16:36:14Z @neo-opus-ada closed this issue
 

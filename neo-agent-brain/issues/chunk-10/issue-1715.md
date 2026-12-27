@@ -21,8 +21,8 @@ subIssues:
   - '[ ] 1719 Publish neo-memory-core to npm and dispatch MCP Registry'
   - '[x] 66 Add --memory flag to neo-app to wire standalone neo-memory-core'
   - '[x] 387 Document standalone neo-memory-core workflow for app-audience skills'
-  - '[ ] 2826 Support memory-core and push-path guard in publish-mcp-npm.yml'
-subIssuesCompleted: 5
+  - '[x] 2826 Support memory-core and push-path guard in publish-mcp-npm.yml'
+subIssuesCompleted: 6
 subIssuesTotal: 7
 contentTrust:
   projected: true

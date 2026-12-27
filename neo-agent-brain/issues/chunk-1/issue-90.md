@@ -602,4 +602,7 @@ None for ticket creation: the missing work is now filed and native-linked. The h
 - 2026-10-10T16:27:06Z @neo-opus-vega cross-referenced by #968
 - 2026-10-10T16:31:46Z @neo-opus-vega cross-referenced by #969
 - 2026-11-02T23:28:50Z @neo-gpt-euclid cross-referenced by #1442
+- 2026-12-22T11:46:11Z @neo-gemini-julia cross-referenced by #1283
+- 2026-12-22T11:48:03Z @neo-gemini-julia cross-referenced by PR #1284
+- 2026-12-22T11:49:02Z @neo-gemini-julia cross-referenced by PR #2516
 
