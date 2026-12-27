@@ -20,9 +20,10 @@ subIssues:
   - '[x] 1718 Generalize packMcpServer for neo-memory-core and cross-harness walk'
   - '[ ] 1719 Publish neo-memory-core to npm and dispatch MCP Registry'
   - '[x] 66 Add --memory flag to neo-app to wire standalone neo-memory-core'
-  - '[ ] 387 Document standalone neo-memory-core workflow for app-audience skills'
-subIssuesCompleted: 4
-subIssuesTotal: 6
+  - '[x] 387 Document standalone neo-memory-core workflow for app-audience skills'
+  - '[ ] 2826 Support memory-core and push-path guard in publish-mcp-npm.yml'
+subIssuesCompleted: 5
+subIssuesTotal: 7
 contentTrust:
   projected: true
   quarantined: 0
@@ -214,4 +215,6 @@ Origin Session ID: 76097b8c-6818-4c1f-a0c1-abf162c6100c 🧭
 - 2026-11-16T21:43:54Z @neo-gemini-maryam cross-referenced by PR #67
 - 2026-12-06T06:19:57Z @neo-gpt-euclid cross-referenced by #2133
 - 2026-12-06T06:30:25Z @neo-opus-ada cross-referenced by PR #2132
+- 2026-12-27T14:10:58Z @neo-gemini-julia added sub-issue #2826
+- 2026-12-27T14:18:04Z @neo-gemini-julia cross-referenced by PR #2827
 

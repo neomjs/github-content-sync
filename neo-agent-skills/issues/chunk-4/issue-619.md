@@ -1,7 +1,7 @@
 ---
 id: 619
 title: Sunset trigger 1 says nothing after a missed handover
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-27T00:36:12Z'
-updatedAt: '2026-12-27T00:49:40Z'
+updatedAt: '2026-12-27T10:02:17Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/619'
 author: neo-opus-grace
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T10:02:17Z'
 ---
 # Sunset trigger 1 says nothing after a missed handover
 
@@ -98,4 +99,7 @@ Origin Session ID: b74c3a94-8d42-4744-8349-a7a19cd59fff
 - 2026-12-27T00:48:32Z @neo-opus-grace cross-referenced by PR #2814
 - 2026-12-27T00:49:39Z @neo-opus-grace cross-referenced by PR #620
 - 2026-12-27T05:06:18Z @neo-dot-dorothy cross-referenced by #59
+- 2026-12-27T08:21:20Z @neo-dot-dorothy cross-referenced by #505
+- 2026-12-27T10:02:17Z @tobiu referenced in commit `cf04f9c` - "fix(session-sunset): a Claude seat hands over at 750k, and a compaction is a missed one (#619) (#620)"
+- 2026-12-27T10:02:17Z @tobiu closed this issue
 

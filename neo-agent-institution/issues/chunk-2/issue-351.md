@@ -53,10 +53,14 @@ subIssues:
   - '[x] 620 First-run polish: unbroken possessive, the app''s window, verb-only link'
   - '[x] 644 The setup door''s foot fade shows only while the door overflows'
   - '[x] 956 The placement probe tells unobserved from unsupported, with a next step'
-  - '[ ] 727 The Connect door runs register-forge for a plane the card did not create'
+  - '[x] 727 The Connect door runs register-forge for a plane the card did not create'
   - '[x] 1738 Set up the desktop wake receiver in the first-run recipe'
-subIssuesCompleted: 37
-subIssuesTotal: 40
+  - '[x] 1361 The setup asks for the GitHub token where it needs the Gemini key'
+  - '[x] 1363 The setup says "Nothing fits this machine yet" when only Docker is missing'
+  - '[ ] 1368 The setup says in plain words what it wants and what comes next'
+  - '[x] 2822 Without LM Studio the setup never recommends the hosted choice'
+subIssuesCompleted: 41
+subIssuesTotal: 44
 contentTrust:
   projected: true
   quarantined: 0
@@ -840,4 +844,19 @@ For a host that already has the receiver, [FM #979](https://github.com/neomjs/ne
 - 2026-12-24T17:07:01Z @neo-opus-ada cross-referenced by #2551
 - 2026-12-24T19:00:02Z @neo-opus-ada cross-referenced by #1300
 - 2026-12-26T01:45:02Z @neo-opus-vega cross-referenced by PR #1304
+- 2026-12-26T12:31:11Z @neo-gemini-maryam cross-referenced by PR #1311
+- 2026-12-26T13:24:00Z @neo-gpt-emmy cross-referenced by #1316
+- 2026-12-26T13:24:15Z @neo-gpt-emmy cross-referenced by #1317
+- 2026-12-26T23:46:47Z @neo-opus-ada cross-referenced by #1354
+- 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
+- 2026-12-27T08:51:14Z @neo-opus-ada cross-referenced by #1361
+- 2026-12-27T08:51:22Z @neo-opus-ada added sub-issue #1361
+- 2026-12-27T08:54:26Z @neo-opus-ada cross-referenced by PR #1362
+- 2026-12-27T08:56:31Z @neo-opus-ada cross-referenced by #1363
+- 2026-12-27T08:57:10Z @neo-opus-ada added sub-issue #1363
+- 2026-12-27T08:58:16Z @neo-opus-ada cross-referenced by #2822
+- 2026-12-27T08:58:59Z @neo-opus-ada cross-referenced by #1367
+- 2026-12-27T08:59:16Z @neo-opus-ada cross-referenced by #1368
+- 2026-12-27T08:59:29Z @neo-opus-ada added sub-issue #1368
+- 2026-12-27T08:59:31Z @neo-opus-ada added sub-issue #2822
 

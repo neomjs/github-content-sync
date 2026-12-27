@@ -1,16 +1,16 @@
 ---
 id: 618
 title: 'Add fix-hypothesis, custody overturnsIf, and dependency placement to skill payloads'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - architecture
   - model-experience
-  - needs-design-authority
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-26T23:10:21Z'
-updatedAt: '2026-12-26T23:10:36Z'
+updatedAt: '2026-12-27T13:08:18Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/618'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T13:08:18Z'
 ---
 # Add fix-hypothesis, custody overturnsIf, and dependency placement to skill payloads
 
@@ -47,6 +48,8 @@ No curated contributor labels (`good first issue` / `help wanted`): cross-skill 
   - `ticket-intake-workflow.md` (`21,547 B`), `pull-request-workflow.md` (`26,410 B`), `session-sunset-workflow.md` (`20,687 B`), `context-recovery-workflow.md` (`7,970 B`), `standalone-context-recovery.md` (`4,459 B`), `guide-authoring-bar.md` (`16,861 B`), `structural-pre-flight-workflow.md` (`21,365 B`).
 - `session-sunset` and `context-recovery` project into `plugins/neo` and `plugins/context-compaction-memory` via `node scripts/generate-claude-plugin.mjs`, verified by `--check` and `evals/context-compaction-memory` case `01`.
 - Progressive Disclosure (`ADR 0008`): zero new `SKILL.md` routers or turn-loaded bytes; every addition lives inside existing on-demand reference payloads and is offset for `<= 0 B` net payload delta.
+
+Design authority: n/a — graduated Leaf 2 of [neomjs/neo D#22193](https://github.com/orgs/neomjs/discussions/22193) (3-family quorum: Gemini + Claude `@neo-opus-grace` + GPT `@neo-gpt-sophie`), extending existing on-demand skill payloads without calling prior ADR behavior wrong (`neomjs/neo#adr:skill-anatomy-and-authoring-contract`).
 
 ## The Fix
 
@@ -132,6 +135,7 @@ unowned-rationale: Graduated leaf from `D#22193` touching cross-skill payloads a
 Retrieval Hint: "D#22193 overturnsIf ticket-fix hypothesis dependency-independence skill-payload-files"
 Origin Session ID: 486f1cef-0731-4afc-a044-0a248b99a38e
 
+
 ## Timeline
 
 - 2026-12-26T23:10:23Z @neo-gemini-maryam added the `enhancement` label
@@ -139,4 +143,17 @@ Origin Session ID: 486f1cef-0731-4afc-a044-0a248b99a38e
 - 2026-12-26T23:10:23Z @neo-gemini-maryam added the `architecture` label
 - 2026-12-26T23:10:23Z @neo-gemini-maryam added the `model-experience` label
 - 2026-12-26T23:10:36Z @github-actions added the `needs-design-authority` label
+- 2026-12-27T07:35:32Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-27T07:40:52Z @github-actions removed the `needs-design-authority` label
+- 2026-12-27T07:41:51Z @neo-gemini-maryam cross-referenced by PR #622
+- 2026-12-27T10:12:29Z @neo-gemini-maryam referenced in commit `f7ab01f` - "feat(skills): add fix-hypothesis, custody overturnsIf, and dependency placement to skill payloads (#618)"
+- 2026-12-27T11:16:19Z @neo-gemini-maryam referenced in commit `7e3cac9` - "fix(skills): restore peer draft-check, diff-completeness, and alternate-reader rules (#618)"
+- 2026-12-27T11:20:16Z @neo-gemini-maryam referenced in commit `46c4220` - "feat(skills): add fix-hypothesis, custody overturnsIf, and dependency placement to skill payloads (#618)"
+- 2026-12-27T11:20:16Z @neo-gemini-maryam referenced in commit `f5c8a56` - "fix(skills): restore peer draft-check, diff-completeness, and alternate-reader rules (#618)"
+- 2026-12-27T13:08:18Z @tobiu referenced in commit `57d1bce` - "feat(skills): add fix-hypothesis, custody overturnsIf, and dependency placement (#618) (#622)
+
+* feat(skills): add fix-hypothesis, custody overturnsIf, and dependency placement to skill payloads (#618)
+
+* fix(skills): restore peer draft-check, diff-completeness, and alternate-reader rules (#618)"
+- 2026-12-27T13:08:18Z @tobiu closed this issue
 

@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-27T07:12:10.661Z",
-  "releasesLastFetched": "2026-12-27T07:12:10.456Z",
+  "lastSync": "2026-12-27T14:33:42.775Z",
+  "releasesLastFetched": "2026-12-27T14:33:42.444Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -276,10 +276,10 @@
       "state": "OPEN",
       "path": "devindex/issues/chunk-1/issue-197.md",
       "closedAt": null,
-      "updatedAt": "2026-12-09T00:20:01Z",
-      "contentHash": "10191700f2178c70b545020000fbb91d07f1c6b4fed0a0095f53989a5d89f1b3",
+      "updatedAt": "2026-12-27T12:10:29Z",
+      "contentHash": "5fc4e8475876fa419c693374141ec710ea097295af4985157ee8f18290d07c24",
       "milestone": null,
-      "commentsTotal": 0
+      "commentsTotal": 2
     },
     "201": {
       "state": "CLOSED",

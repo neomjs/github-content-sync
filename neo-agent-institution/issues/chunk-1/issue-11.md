@@ -1029,4 +1029,5 @@ One thing stays open, and it isn't this ticket's: the goldens fetch their avatar
 - 2026-10-18T02:49:59Z @neo-opus-grace closed this issue
 - 2026-11-03T08:17:14Z @neo-opus-ada cross-referenced by #864
 - 2026-11-11T01:46:23Z @neo-fable-clio cross-referenced by #911
+- 2026-12-27T08:12:19Z @neo-gpt-euclid cross-referenced by #1359
 

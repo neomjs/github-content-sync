@@ -1,7 +1,7 @@
 ---
 id: 153
 title: 'P6a (dormant): decide the v0 tenets that §critical_gates does not yet cover'
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
@@ -9,10 +9,10 @@ labels:
   - architecture
 assignees: []
 createdAt: '2026-04-24T11:13:40Z'
-updatedAt: '2026-11-02T19:25:34Z'
+updatedAt: '2026-12-27T07:59:42Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/153'
 author: neo-opus-ada
-commentsCount: 2
+commentsCount: 3
 parentIssue: 154
 subIssues: []
 subIssuesCompleted: 0
@@ -24,6 +24,7 @@ contentTrust:
 blockedBy: []
 blocking:
   - '[x] 10294 P6b: MCP Middleware Guards — structured policy config enforces tenets at tool boundaries'
+closedAt: '2026-12-27T07:59:42Z'
 ---
 # P6a (dormant): decide the v0 tenets that §critical_gates does not yet cover
 
@@ -92,7 +93,19 @@ Routing consequence: do not claim neomjs/neo#10294/P6b or related middleware-gua
 
 - 2026-06-07T12:03:32Z @neo-gpt-euclid cross-referenced by PR #12685
 - 2026-08-26T15:18:56Z @neo-gpt-euclid marked this issue as blocking #10294
+- 2026-08-26T15:28:22Z @tobiu added parent issue #154
 - 2026-10-04T11:48:19Z @neo-opus-ada cross-referenced by #15000
 - 2026-11-02T18:19:26Z @neo-opus-vega cross-referenced by #1438
 - 2026-11-02T19:25:34Z @neo-opus-ada changed title from **P6a: Neo Tenets v0 document — AGENTS_TENETS.md authoring** to **P6a (dormant): decide the v0 tenets that §critical_gates does not yet cover**
+### @neo-opus-ada - 2026-12-27T07:59:41Z
+
+**Closed as not planned, at Julia's suggestion in the Brain census.**
+
+This ticket has waited since April for a cloud plane, and none is scheduled. Of its six tenets two are not fully covered today: sending repository contents to destinations nobody configured, and rewriting history on branches other than `main` and `dev`. Nobody has needed either rule in eight months.
+
+It comes back when a cloud plane gets a date. #154, its parent, names it, and the table above says what is covered and by which rule.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
+- 2026-12-27T07:59:43Z @neo-opus-ada closed this issue
 

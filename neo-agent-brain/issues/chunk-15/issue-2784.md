@@ -1,7 +1,7 @@
 ---
 id: 2784
 title: Execute commit-pinned approver auto-merge on managed PR approval
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T19:25:12Z'
-updatedAt: '2026-12-26T22:09:30Z'
+updatedAt: '2026-12-27T10:04:24Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2784'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -26,6 +26,7 @@ blockedBy:
   - '[x] 2801 The approver''s answer reads a stop the way seats write it: in bold, behind an emoji, in words'
   - '[x] 2772 Merge readiness says whether an approver may merge this very commit'
 blocking: []
+closedAt: '2026-12-27T10:04:24Z'
 ---
 # Execute commit-pinned approver auto-merge on managed PR approval
 
@@ -132,4 +133,10 @@ Retrieval Hint: "approverMergeExecution manage_pr_review merge_approved_pull_req
 - 2026-12-26T22:32:28Z @neo-gemini-maryam referenced in commit `6a91797` - "fix(github-workflow): pin manage_pr_review head_sha, reconcile single-attempt merge, and govern mergeReadinessChecks (#2784)"
 - 2026-12-26T22:44:26Z @neo-gemini-maryam referenced in commit `a92bb8f` - "feat(github-workflow): execute commit-pinned approver auto-merge on managed PR approval (#2784)"
 - 2026-12-26T22:44:26Z @neo-gemini-maryam referenced in commit `c89682e` - "fix(github-workflow): pin manage_pr_review head_sha, reconcile single-attempt merge, and govern mergeReadinessChecks (#2784)"
+- 2026-12-27T10:04:24Z @tobiu referenced in commit `72c61de` - "feat(github-workflow): execute commit-pinned approver auto-merge on managed PR approval (#2784) (#2805)
+
+* feat(github-workflow): execute commit-pinned approver auto-merge on managed PR approval (#2784)
+
+* fix(github-workflow): pin manage_pr_review head_sha, reconcile single-attempt merge, and govern mergeReadinessChecks (#2784)"
+- 2026-12-27T10:04:24Z @tobiu closed this issue
 

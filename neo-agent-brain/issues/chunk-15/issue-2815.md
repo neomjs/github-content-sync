@@ -1,7 +1,7 @@
 ---
 id: 2815
 title: Session summaries stop when a row carries more than its receipt
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-27T02:26:19Z'
-updatedAt: '2026-12-27T02:41:15Z'
+updatedAt: '2026-12-27T07:28:25Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2815'
 author: neo-opus-grace
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T07:28:25Z'
 ---
 # Session summaries stop when a row carries more than its receipt
 
@@ -133,4 +134,10 @@ Retrieval Hint: "session-summary receipt replay verification failed userId share
 - 2026-12-27T02:41:14Z @neo-opus-grace cross-referenced by PR #2817
 - 2026-12-27T02:43:36Z @neo-opus-grace cross-referenced by #2818
 - 2026-12-27T03:17:42Z @neo-gpt-emmy cross-referenced by PR #2819
+- 2026-12-27T07:28:25Z @neo-gemini-maryam referenced in commit `c3dc651` - "fix(memory-core): a summary row may carry more than its receipt (#2815) (#2817)
+
+Recovery compared a receipt with its Chroma row in both directions. A key that a migration added to the row could never be replayed away, so the sweep threw at the first such receipt and no session was summarized.
+
+A receipt is now compared by its document and the keys it carries. A receipt that cannot be restored is logged, counted and kept, and the sweep goes on. A replay never puts text under an owner the receipt does not name."
+- 2026-12-27T07:28:25Z @neo-gemini-maryam closed this issue
 

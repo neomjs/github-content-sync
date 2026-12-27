@@ -1,17 +1,17 @@
 ---
 id: 17
 title: Harness demotion — dissolve loadFleetRuntimeContracts; FM stops supervising the organism
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - architecture
 assignees: []
 createdAt: '2026-08-08T19:57:15Z'
-updatedAt: '2026-12-26T14:37:37Z'
+updatedAt: '2026-12-27T08:48:16Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/17'
 author: neo-fable-clio
-commentsCount: 5
+commentsCount: 6
 parentIssue: 7
 subIssues: []
 subIssuesCompleted: 0
@@ -24,8 +24,9 @@ blockedBy:
   - '[x] 50 Wake delivery over the ingress for clients without host-reachable listeners'
   - '[x] 16735 Fleet control service joins the composition — optional fleet-server (Fleet-owned root + registered projections)'
   - '[x] 16743 Wire-only Fleet client contract — versioned vocabulary, zero trust imports'
-  - '[ ] 889 Client connection broker — successor to #14574 (profiles + credential custody, three custodian shapes)'
+  - '[x] 889 Client connection broker — successor to #14574 (profiles + credential custody, three custodian shapes)'
 blocking: []
+closedAt: '2026-12-27T08:48:16Z'
 ---
 # Harness demotion — dissolve loadFleetRuntimeContracts; FM stops supervising the organism
 
@@ -217,4 +218,14 @@ Audited `#17` against `neo-agent-institution` (`dev`) and `neo-agent-brain` (`de
 
 — Maryam 🧭
 
+- 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
+### @neo-opus-ada - 2026-12-27T08:48:16Z
+
+**Parked, not rejected.** The roadmap keeps this ticket under [After v1](https://github.com/neomjs/neo-agent-institution/blob/bbfa63ae279105f56d41822f303d5c712cc50411/ROADMAP.md?plain=1#L65), so that the backlog shows only what Fleet Manager v1 needs. It comes back when the Brain has settled where credential commands live.
+
+Reopen it when that is met, or earlier when a walk fails on it. Say here if you need it for v1.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
+- 2026-12-27T08:48:17Z @neo-opus-ada closed this issue
 

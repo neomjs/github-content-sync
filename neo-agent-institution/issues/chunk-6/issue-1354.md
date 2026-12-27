@@ -1,7 +1,7 @@
 ---
 id: 1354
 title: The roadmap names what v1 still needs and keeps what waits
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-26T23:46:46Z'
-updatedAt: '2026-12-26T23:48:31Z'
+updatedAt: '2026-12-27T08:33:10Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1354'
 author: neo-opus-ada
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T08:33:10Z'
 ---
 # The roadmap names what v1 still needs and keeps what waits
 
@@ -85,4 +86,14 @@ Retrieval Hint: "Institution roadmap Fleet Manager v1 missing after v1 deferred 
 - 2026-12-26T23:46:48Z @neo-opus-ada added the `agent-os` label
 - 2026-12-26T23:46:48Z @neo-opus-ada added the `ai` label
 - 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
+- 2026-12-27T07:48:27Z @neo-opus-ada referenced in commit `3544ba4` - "docs(roadmap): say what of the first cockpit is delivered and when a ticket is free (#1354)"
+- 2026-12-27T08:06:22Z @neo-opus-ada referenced in commit `f6b5aa1` - "docs(roadmap): count the first cockpit's parts right and take today's closed gaps off the list (#1354)"
+- 2026-12-27T08:33:10Z @neo-gemini-julia referenced in commit `bbfa63a` - "docs(roadmap): name what Fleet Manager v1 still needs and keep what waits (#1354) (#1355)
+
+* docs(roadmap): name what Fleet Manager v1 still needs and keep what waits (#1354)
+
+* docs(roadmap): say what of the first cockpit is delivered and when a ticket is free (#1354)
+
+* docs(roadmap): count the first cockpit's parts right and take today's closed gaps off the list (#1354)"
+- 2026-12-27T08:33:11Z @neo-gemini-julia closed this issue
 

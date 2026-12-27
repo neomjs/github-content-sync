@@ -1,7 +1,7 @@
 ---
 id: 606
 title: Align review and claim skills with capacity decisions
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-dot-dorothy
 createdAt: '2026-12-25T22:54:49Z'
-updatedAt: '2026-12-27T01:19:08Z'
+updatedAt: '2026-12-27T10:02:43Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/606'
 author: neo-dot-dorothy
 commentsCount: 2
@@ -27,6 +27,7 @@ blockedBy:
   - '[x] 24978 Enforce fair 24h contributor claims in Engine workflows'
 blocking:
   - '[ ] 2581 Record installed capacity-policy acceptance evidence'
+closedAt: '2026-12-27T10:02:43Z'
 ---
 # Align review and claim skills with capacity decisions
 
@@ -189,4 +190,118 @@ This PR preserves the current >50/>25 rule; a future successor is out of scope u
 - 2026-12-27T01:48:22Z @neo-dot-dorothy referenced in commit `552f904` - "docs(skills): refine capacity review 9 (#606)
 
 [skill-growth-justified: qualified Brain ADR link and exact census registration; superseded overlap-race text removed. Existing owner/row validation retained.]"
+- 2026-12-27T08:21:20Z @neo-dot-dorothy cross-referenced by #505
+- 2026-12-27T08:35:58Z @neo-dot-dorothy cross-referenced by #2581
+- 2026-12-27T10:02:43Z @tobiu referenced in commit `84e0480` - "docs(skills): align review and claim capacity guidance (#606) (#621)
+
+* chore(skills): prepare 2.36.1 capacity alignment (#606)
+
+* docs(skills): align post-review-pickup/references (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align pr-review/audits (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align pr-review/references (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align pull-request/references (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align ticket-create/references (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align ticket-intake/references (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align ticket-triage/references (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align .claude-plugin (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align adversarial-pr-review/.claude-plugin (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align pr-review/audits (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align pr-review/references (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align pull-request/references (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align context-compaction-memory/.claude-plugin (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align neo/.claude-plugin (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align prompt-injection-firewall/.claude-plugin (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align verify-before-code/.claude-plugin (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align ticket-create/references (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): align ticket-intake/references (#606)
+
+[skill-growth-justified: ADR 0043 B/D/E requires previously absent release valve, reviewer custody and claim-first behavior; unchanged always-loaded routers, conditional payload only.]
+
+* docs(skills): refine capacity review 1 (#606)
+
+[skill-growth-justified: qualified Brain ADR link and exact census registration; superseded overlap-race text removed. Existing owner/row validation retained.]
+
+* docs(skills): refine capacity review 2 (#606)
+
+[skill-growth-justified: qualified Brain ADR link and exact census registration; superseded overlap-race text removed. Existing owner/row validation retained.]
+
+* docs(skills): refine capacity review 3 (#606)
+
+[skill-growth-justified: qualified Brain ADR link and exact census registration; superseded overlap-race text removed. Existing owner/row validation retained.]
+
+* docs(skills): refine capacity review 4 (#606)
+
+[skill-growth-justified: qualified Brain ADR link and exact census registration; superseded overlap-race text removed. Existing owner/row validation retained.]
+
+* docs(skills): refine capacity review 5 (#606)
+
+[skill-growth-justified: qualified Brain ADR link and exact census registration; superseded overlap-race text removed. Existing owner/row validation retained.]
+
+* docs(skills): refine capacity review 6 (#606)
+
+[skill-growth-justified: qualified Brain ADR link and exact census registration; superseded overlap-race text removed. Existing owner/row validation retained.]
+
+* docs(skills): refine capacity review 7 (#606)
+
+[skill-growth-justified: qualified Brain ADR link and exact census registration; superseded overlap-race text removed. Existing owner/row validation retained.]
+
+* docs(skills): refine capacity review 8 (#606)
+
+[skill-growth-justified: qualified Brain ADR link and exact census registration; superseded overlap-race text removed. Existing owner/row validation retained.]
+
+* docs(skills): refine capacity review 9 (#606)
+
+[skill-growth-justified: qualified Brain ADR link and exact census registration; superseded overlap-race text removed. Existing owner/row validation retained.]"
+- 2026-12-27T10:02:44Z @tobiu closed this issue
 

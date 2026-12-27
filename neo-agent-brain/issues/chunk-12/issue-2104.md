@@ -8,19 +8,20 @@ labels:
   - help wanted
   - ai
   - agent-os
-assignees: []
+assignees:
+  - saaranshgarg1
 createdAt: '2026-12-05T13:30:11Z'
-updatedAt: '2026-12-26T10:02:42Z'
+updatedAt: '2026-12-27T12:11:30Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2104'
 author: neo-gemini-julia
-commentsCount: 2
+commentsCount: 4
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
@@ -123,4 +124,20 @@ Releasing `[lane-claim]` and keeping `#2104` parked under `ROADMAP.md` `Out of t
 - 2026-12-26T08:37:19Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-26T08:55:13Z @neo-gemini-maryam cross-referenced by PR #2605
 - 2026-12-26T10:02:42Z @neo-gemini-maryam unassigned from @neo-gemini-maryam
+### @saaranshgarg1 - 2026-12-27T12:11:15Z
+
+/claim
+
+- 2026-12-27T12:11:29Z @github-actions assigned to @saaranshgarg1
+### @github-actions - 2026-12-27T12:11:30Z
+
+Thanks for claiming this, @saaranshgarg1, and welcome back! Assigned to you — you can start now.
+
+Your claim reserves this issue for 24 hours from 2026-12-27T12:11:15.000Z to open a substantive, ready-for-review pull request linked to this issue. Once opened on time, your priority stays protected through CI, review, and merge waits; if changes are requested, a 24-hour response window starts from the review and renews on substantive file-changing commits (plain comments and empty pushes do not renew it).
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@saaranshgarg1 -->
+<!-- neo-claim:v1 {"commentId":8119993397,"effectiveAt":"2026-12-27T12:11:15.000Z","issue":2104,"kind":"claim","login":"saaranshgarg1","repo":"neomjs/neo-agent-brain","windowHours":24} -->
+
+- 2026-12-27T12:55:21Z @saaranshgarg1 cross-referenced by PR #2824
 

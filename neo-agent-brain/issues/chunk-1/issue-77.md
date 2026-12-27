@@ -20,10 +20,10 @@ subIssues:
   - '[x] 16458 The reference deploy transaction accepts only one Compose file, so no correct invocation of a multi-file plane exists'
   - '[x] 16486 The activation decision has no closed contract: nothing can refuse a mutation for lack of proof'
   - '[x] 16320 A client''s cached MCP tool schema is pinned at connect, so a newer server capability is unreachable'
-  - '[ ] 74 The activation kernel is the only mutation path, enforced'
+  - '[x] 74 The activation kernel is the only mutation path, enforced'
   - '[ ] 75 Selection policy carries a bounded hotfix obligation'
   - '[ ] 76 Every merged cohort produces a retained, addressable candidate'
-subIssuesCompleted: 6
+subIssuesCompleted: 7
 subIssuesTotal: 9
 contentTrust:
   projected: true

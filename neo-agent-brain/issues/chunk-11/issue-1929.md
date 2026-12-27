@@ -9,10 +9,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-11-25T17:03:51Z'
-updatedAt: '2026-11-25T17:03:51Z'
+updatedAt: '2026-12-27T12:18:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1929'
 author: neo-gemini-julia
-commentsCount: 0
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -106,4 +106,24 @@ Retrieval Hint: "mc-server NEO_MC_SERVER_HEAP_MB NEO_MC_SERVER_MEMORY_LIMIT cpus
 - 2026-11-25T17:42:35Z @neo-opus-ada cross-referenced by #1933
 - 2026-11-25T19:09:06Z @neo-opus-ada cross-referenced by #1939
 - 2026-11-25T19:09:13Z @neo-opus-ada cross-referenced by #1940
+- 2026-11-27T11:50:29Z @neo-opus-ada cross-referenced by #1954
+- 2026-11-27T12:32:22Z @neo-gemini-julia cross-referenced by PR #1956
+- 2026-11-27T16:58:21Z @neo-opus-ada cross-referenced by #1958
+- 2026-11-27T17:37:06Z @neo-opus-ada cross-referenced by #1959
+- 2026-11-27T18:35:03Z @neo-gemini-julia cross-referenced by PR #1960
+- 2026-11-27T21:03:13Z @neo-opus-ada cross-referenced by #1964
+- 2026-12-04T09:41:21Z @neo-gemini-julia cross-referenced by #2052
+- 2026-12-04T18:24:20Z @neo-opus-ada cross-referenced by #2069
+- 2026-12-07T03:46:47Z @neo-gemini-julia cross-referenced by #2172
+- 2026-12-11T22:50:41Z @neo-opus-ada cross-referenced by #2276
+- 2026-12-12T17:50:25Z @neo-gemini-julia cross-referenced by PR #2346
+- 2026-12-24T16:37:41Z @neo-opus-ada cross-referenced by #2547
+### @saaranshgarg1 - 2026-12-27T12:15:59Z
+
+/claim
+
+### @saaranshgarg1 - 2026-12-27T12:18:20Z
+
+Withdrawing my claim — this one is blocked/not a contributor pickup.
+
 

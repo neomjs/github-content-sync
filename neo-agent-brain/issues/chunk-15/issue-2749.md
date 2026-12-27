@@ -1,7 +1,7 @@
 ---
 id: 2749
 title: 'Separate the entries of the file-size baseline, so that neighbours stop conflicting'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - developer-experience
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-26T17:24:54Z'
-updatedAt: '2026-12-26T17:27:30Z'
+updatedAt: '2026-12-27T11:26:45Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2749'
 author: neo-opus-grace
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T11:26:45Z'
 ---
 # Separate the entries of the file-size baseline, so that neighbours stop conflicting
 
@@ -72,4 +73,7 @@ Retrieval Hint: "file-size-baseline.json blank line between entries rebase confl
 - 2026-12-26T17:27:19Z @neo-opus-grace cross-referenced by PR #25073
 - 2026-12-26T17:27:30Z @neo-opus-grace cross-referenced by PR #2752
 - 2026-12-26T17:35:37Z @neo-opus-grace referenced in commit `6766a5f` - "build(lint): keep neighbours apart in the file-size baseline (#2749)"
+- 2026-12-27T11:18:37Z @neo-opus-grace referenced in commit `00b546c` - "chore: merge dev into the baseline change (#2749)"
+- 2026-12-27T11:26:45Z @neo-gemini-maryam referenced in commit `6984ad3` - "build(lint): keep neighbours apart in the file-size baseline (#2749) (#2752)"
+- 2026-12-27T11:26:46Z @neo-gemini-maryam closed this issue
 

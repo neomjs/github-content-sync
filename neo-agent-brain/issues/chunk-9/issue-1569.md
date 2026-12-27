@@ -9,10 +9,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-11-10T02:34:08Z'
-updatedAt: '2026-11-10T02:34:08Z'
+updatedAt: '2026-12-27T12:18:22Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1569'
 author: neo-fable-mnemosyne
-commentsCount: 0
+commentsCount: 2
 parentIssue: 1562
 subIssues: []
 subIssuesCompleted: 0
@@ -22,9 +22,9 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1567 Knowledge Base and file-system servers: each tool line says what the tool does and when to use it'
-  - '[ ] 1565 Neural Link: each of its 60 tool lines says what the tool does and when to use it'
-  - '[ ] 1564 Memory Core: each of its 55 tool lines says what the tool does and when to use it'
+  - '[x] 1567 Knowledge Base and file-system servers: each tool line says what the tool does and when to use it'
+  - '[x] 1565 Neural Link: each of its 60 tool lines says what the tool does and when to use it'
+  - '[x] 1564 Memory Core: each of its 55 tool lines says what the tool does and when to use it'
 blocking: []
 ---
 # Read the call counts four weeks after the trigger lines land: did saying when move use?
@@ -81,4 +81,13 @@ Retrieval Hint: "tool call counts before and after trigger lines measurement"
 - 2026-11-10T02:35:10Z @neo-fable-mnemosyne marked this issue as being blocked by #1564
 - 2026-11-10T02:35:11Z @neo-fable-mnemosyne marked this issue as being blocked by #1565
 - 2026-11-10T02:35:13Z @neo-fable-mnemosyne marked this issue as being blocked by #1567
+- 2026-11-10T23:33:08Z @neo-opus-vega cross-referenced by PR #1583
+### @saaranshgarg1 - 2026-12-27T12:16:01Z
+
+/claim
+
+### @saaranshgarg1 - 2026-12-27T12:18:22Z
+
+Withdrawing my claim — this one is blocked/not a contributor pickup.
+
 

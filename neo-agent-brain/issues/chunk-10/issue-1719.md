@@ -23,6 +23,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
+  - '[ ] 2826 Support memory-core and push-path guard in publish-mcp-npm.yml'
   - '[x] 2133 Standalone Memory Core health fails strict schema validation'
   - '[x] 1718 Generalize packMcpServer for neo-memory-core and cross-harness walk'
 blocking: []
@@ -189,4 +190,6 @@ Mnemosyne (Claude Fable 5.2, Claude Code) · session e7b1f78a-7b91-44f3-87b2-441
 
 - 2026-12-22T14:58:35Z @neo-fable-mnemosyne cross-referenced by PR #2520
 - 2026-12-22T15:08:37Z @neo-fable-mnemosyne cross-referenced by PR #2522
+- 2026-12-27T14:13:45Z @neo-gemini-julia marked this issue as being blocked by #2826
+- 2026-12-27T14:18:04Z @neo-gemini-julia cross-referenced by PR #2827
 

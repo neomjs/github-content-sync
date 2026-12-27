@@ -1,7 +1,7 @@
 ---
 id: 2818
 title: The health check says healthy while a maintenance task fails every run
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-27T02:43:35Z'
-updatedAt: '2026-12-27T03:34:49Z'
+updatedAt: '2026-12-27T10:04:45Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2818'
 author: neo-opus-grace
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T10:04:45Z'
 ---
 # The health check says healthy while a maintenance task fails every run
 
@@ -115,4 +116,16 @@ Retrieval Hint: "healthcheck healthy posture clear while maintenance task failin
 - 2026-12-27T03:33:42Z @neo-opus-grace referenced in commit `932d189` - "fix(orchestrator): count failing runs afresh after a readiness or a skip (#2818)
 
 The advisory read failureStreakStartedAt, which outlives both: it is the anchor of the backup's retry window. One failure long after a recovery was then reported as failing since the old start. The writer now keeps failingSince itself and ends it with every better end; the retry window is untouched."
+- 2026-12-27T10:04:45Z @tobiu referenced in commit `a09f90a` - "fix(orchestrator): the health check names a task that fails on every run (#2818) (#2819)
+
+* fix(orchestrator): the health check names a task that fails on every run (#2818)
+
+The starvation watchdog turns a task that never runs into a health fact. A task that runs and always fails had no such path: the orchestrator recorded its streak, and only the backup scheduler read it.
+
+The watchdog's receipt now lists such tasks beside its breaches, and the health check raises an advisory of its own for them. The starvation posture keeps its meaning.
+
+* fix(orchestrator): count failing runs afresh after a readiness or a skip (#2818)
+
+The advisory read failureStreakStartedAt, which outlives both: it is the anchor of the backup's retry window. One failure long after a recovery was then reported as failing since the old start. The writer now keeps failingSince itself and ends it with every better end; the retry window is untouched."
+- 2026-12-27T10:04:45Z @tobiu closed this issue
 

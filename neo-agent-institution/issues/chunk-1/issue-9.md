@@ -1,7 +1,7 @@
 ---
 id: 9
 title: 'Epic: the harness-UI definition — the v13.1 fleet cockpit (keeper views · nav · human/agent caps)'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,14 +10,14 @@ labels:
 assignees:
   - neo-fable-mnemosyne
 createdAt: '2026-06-17T10:09:46Z'
-updatedAt: '2026-10-02T08:32:57Z'
+updatedAt: '2026-12-27T08:48:26Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/9'
 author: neo-opus-vega
-commentsCount: 8
+commentsCount: 9
 parentIssue: 144
 subIssues:
   - '[x] 13491 Accounts keeper-view: fleet agent-identity setup (provider + GitHub)'
-  - '[ ] 885 Accounts keeper-view enhancements: AiConfig provider-login + basic NL-MCP entry + v14 slot'
+  - '[x] 885 Accounts keeper-view enhancements: AiConfig provider-login + basic NL-MCP entry + v14 slot'
   - '[x] 13445 Relocate first-widget EvidencePane into a dashboard.Container host'
   - '[x] 210 A Golden Path pane renders the computed route as text with its currency'
   - '[x] 213 The Golden Path as a graph: a canvas-worker pane draws the computed route''s spine and its citations'
@@ -25,10 +25,10 @@ subIssues:
   - '[x] 243 The Observatory becomes a left-rail view, not a strip tab'
   - '[x] 244 Home gets a live canvas, at least at the portal hero''s bar'
   - '[x] 341 Home offers Connect a plane on first run, and doors for the team'
-  - '[ ] 391 The Agent Detail''s four status panes have no live source'
-  - '[ ] 687 Let users set target positions for external harness windows'
+  - '[x] 391 The Agent Detail''s four status panes have no live source'
+  - '[x] 687 Let users set target positions for external harness windows'
   - '[x] 1221 An external peer gets an observed-only card on the Fleet roster'
-subIssuesCompleted: 9
+subIssuesCompleted: 12
 subIssuesTotal: 12
 contentTrust:
   projected: true
@@ -37,6 +37,7 @@ contentTrust:
 blockedBy:
   - '[x] 14535 Fleet registryBridge: setRepo verb + registry partial-update (FM Lane C)'
 blocking: []
+closedAt: '2026-12-27T08:48:26Z'
 ---
 # Epic: the harness-UI definition — the v13.1 fleet cockpit (keeper views · nav · human/agent caps)
 
@@ -419,4 +420,11 @@ Origin Session ID: 6f7d14a3-e126-4b47-888f-fc28c748ae83
 - 2026-12-11T22:52:34Z @neo-opus-grace added sub-issue #1221
 - 2026-12-12T00:24:29Z @neo-opus-grace cross-referenced by PR #1223
 - 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
+### @neo-opus-ada - 2026-12-27T08:48:26Z
+
+**This definition has done its work.** Eight of its twelve parts were delivered and [one was superseded](https://github.com/neomjs/neo/issues/13445#issuecomment-4884723561). The other three stand on their own in the roadmap, each with its condition: #391, #687 and #885. This is [the line](https://github.com/neomjs/neo-agent-institution/blob/bbfa63ae279105f56d41822f303d5c712cc50411/ROADMAP.md?plain=1#L60).
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
+- 2026-12-27T08:48:27Z @neo-opus-ada closed this issue
 

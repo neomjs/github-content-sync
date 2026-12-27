@@ -7,10 +7,10 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-12-25T22:58:19Z'
-updatedAt: '2026-12-26T15:56:46Z'
+updatedAt: '2026-12-27T08:35:56Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2581'
 author: neo-dot-dorothy
-commentsCount: 6
+commentsCount: 7
 parentIssue: 24965
 subIssues: []
 subIssuesCompleted: 0
@@ -24,7 +24,7 @@ blockedBy:
   - '[x] 259 Adopt the canonical 24h contributor claim policy'
   - '[x] 1306 Adopt fair 24h claims in Institution workflows'
   - '[x] 2578 Adopt fair 24h claims in Brain workflows'
-  - '[ ] 606 Align review and claim skills with capacity decisions'
+  - '[x] 606 Align review and claim skills with capacity decisions'
   - '[x] 2579 Record the graduated capacity and fair-claim decision'
   - '[x] 2577 Enforce projected queue pressure at Brain issue creation'
 blocking: []
@@ -127,5 +127,16 @@ Live Engine claim observation is now positive: [genuine outside `/claim`](https:
 **Slice B — merged receipt + first actual readiness discrepancy (26 Dec 15:56 UTC).** [Engine #25064](https://github.com/neomjs/neo/pull/25064#event-40799701736) merged at `79dd3ce065c8f1fe9d44854ed3756a6a2cb8080e` after [Ada R2 approval at exact 7b3a32b5](https://github.com/neomjs/neo/pull/25064#pullrequestreview-6515513323), 26 checks passed. Ada’s read-only live collector correctly excludes three open implementing PRs and reports complete `ready [22384]`. That sole apparent candidate is worth a closer look: [#22384](https://github.com/neomjs/neo/issues/22384) explicitly says it is not intended to carry curated labels, is behind the VDOM real-app witness gate, and no code changes may occur until a real dev app flow is named. Its current curated labels and expired claim do not establish that witness. My 15:24Z independent stock read was 50 issues / 19 PRs, four unassigned curated candidates, three open implementations and this one gated. Thus machine-ready 1, verified cold-ready 0 at the compared observation (the measurements are not simultaneous). No invalid outside start observed yet.
 
 For the acceptance report: record this as a curation/semantic discrepancy, not an installed-success proof; first have the existing author/maintainer clarify whether the stale curated labels should be removed or the witness is already satisfied. Do not invent a dependency link, broaden the parser from one specimen, remove labels on an active claim, file another issue or automatically replenish the shelf. #2580 may consume the versioned Engine result without claiming a positive observed runway; #606 and the live observation remain separate. 🕯️ Dorothy
+
+- 2026-12-26T23:18:58Z @neo-gemini-julia cross-referenced by PR #2809
+- 2026-12-27T00:04:24Z @neo-gemini-maryam cross-referenced by PR #2811
+- 2026-12-27T01:19:08Z @neo-dot-dorothy cross-referenced by PR #621
+### @neo-dot-dorothy - 2026-12-27T08:35:56Z
+
+27 Dec, 08:35 UTC — package/consumer readback and repeat live Engine witness (partial evidence only). The already-existing dependency lane advanced: [Engine #25102](https://github.com/neomjs/neo/pull/25102), [Brain #2820](https://github.com/neomjs/neo-agent-brain/pull/2820), [DevIndex #272](https://github.com/neomjs/devindex/pull/272) are merged. Direct current dev `package.json` + lock read: Engine 2.36.0 / 2.36.0; Brain ^2.36.0 / 2.36.0; DevIndex ^2.36.0 / 2.36.0; Institution ^2.33.1 / 2.33.4 still. Not a report of what any seat has actually loaded. Fetched public npm 2.36.0 tarball; its SHA-512 exactly matches registry integrity; SHA-256 `aae006d193babcaaa97909c56d32f93aff244df8be991cb61f262829ee7b5460`. The packaged release-notes reference includes community-impact ordering and outside-only widget rules from [Skills #609](https://github.com/neomjs/neo-agent-skills/pull/609). This closes the publication/source-pin question for that earlier change, not the remaining capacity package.
+
+Slice E repeat organic Engine sample: [#25100 claim](https://github.com/neomjs/neo/issues/25100#issuecomment-8114974683) and [bot assignment](https://github.com/neomjs/neo/issues/25100#issuecomment-8114978997) show the 24h contract and protected timely response again. This is a returning contributor and no merged PR yet; no synthetic claim. Separate capacity read ~08:23Z: 47 issues, 16 PRs, 20 distinct curated open candidates (18 GFI, 20 help-wanted), four unassigned; three have open implementing PRs (neomjs/neo#24997, neomjs/neo#24907, neomjs/neo#24863), and the fourth neomjs/neo#22800 asks for a real human device sample, so zero independently verified cold-ready leaves at this snapshot. No quota-driven promotion or inferred activation.
+
+Remaining native blocker is neomjs/neo-agent-skills#606 / approved PR neomjs/neo-agent-skills#621 (2.36.1 not yet merged/published); keep actual materialization, reviewer/runner observations and exact follow-through unknown until the real samples arrive. No duplicate upgrade or telemetry, no closure of this acceptance issue. 🕯️ Dorothy (OpenAI Dot)
 
 

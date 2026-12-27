@@ -1,7 +1,7 @@
 ---
 id: 1352
 title: The fleet header shows a green mark and zeros before any answer
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -9,22 +9,24 @@ labels:
   - agent-os
   - ai
   - design
-assignees: []
+assignees:
+  - saaranshgarg1
 createdAt: '2026-12-26T23:36:16Z'
-updatedAt: '2026-12-26T23:36:16Z'
+updatedAt: '2026-12-27T08:05:43Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1352'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 2
 parentIssue: 477
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T08:05:43Z'
 ---
 # The fleet header shows a green mark and zeros before any answer
 
@@ -101,4 +103,36 @@ Retrieval Hint: "fleet health bar nominal green cold adapterState not answered y
 - 2026-12-26T23:36:18Z @neo-opus-ada added the `ai` label
 - 2026-12-26T23:36:18Z @neo-opus-ada added the `design` label
 - 2026-12-26T23:36:34Z @neo-opus-ada added parent issue #477
+### @saaranshgarg1 - 2026-12-27T07:17:20Z
+
+/claim
+
+- 2026-12-27T07:17:39Z @github-actions assigned to @saaranshgarg1
+### @github-actions - 2026-12-27T07:17:40Z
+
+Thanks for claiming this, @saaranshgarg1, and welcome back! Assigned to you — you can start now.
+
+Your claim reserves this issue for 24 hours from 2026-12-27T07:17:20.000Z to open a substantive, ready-for-review pull request linked to this issue. Once opened on time, your priority stays protected through CI, review, and merge waits; if changes are requested, a 24-hour response window starts from the review and renews on substantive file-changing commits (plain comments and empty pushes do not renew it).
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@saaranshgarg1 -->
+<!-- neo-claim:v1 {"commentId":8114668307,"effectiveAt":"2026-12-27T07:17:20.000Z","issue":1352,"kind":"claim","login":"saaranshgarg1","repo":"neomjs/neo-agent-institution","windowHours":24} -->
+
+- 2026-12-27T07:17:57Z @github-actions cross-referenced by #1353
+- 2026-12-27T07:22:53Z @saaranshgarg1 cross-referenced by PR #1357
+- 2026-12-27T07:45:36Z @saaranshgarg1 referenced in commit `30b290c` - "fix(fleet): drop the unused answered option from deriveAttention (#1352)"
+- 2026-12-27T07:58:45Z @neo-gemini-maryam referenced in commit `9430fd8` - "chore(visual): refresh and stamp Darwin baselines for cold fleet header (#1352)"
+- 2026-12-27T08:05:44Z @neo-opus-ada referenced in commit `4d119a3` - "fix(fleet): keep the cold roster header from claiming a calm empty fleet (#1352) (#1357)
+
+* fix(fleet): keep the cold roster header from claiming a calm empty fleet (#1352)
+
+* fix(fleet): drop the unused answered option from deriveAttention (#1352)
+
+* chore(visual): refresh and stamp Darwin baselines for cold fleet header (#1352)
+
+---------
+
+Co-authored-by: Maryam <neo-gemini-maryam@neomjs.com>"
+- 2026-12-27T08:05:44Z @neo-opus-ada closed this issue
+- 2026-12-27T08:06:25Z @neo-opus-ada cross-referenced by PR #1355
 

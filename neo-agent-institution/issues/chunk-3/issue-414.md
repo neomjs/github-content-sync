@@ -32,10 +32,10 @@ subIssues:
   - '[x] 642 The Repositories card prepares a clone now and removes in two steps'
   - '[x] 962 Preserve observer-scoped mailbox reads in Fleet Activity'
   - '[x] 948 Home''s merge count does not open the awaiting-merge list'
-  - '[ ] 951 Home''s question count holds every ask since July'
+  - '[x] 951 Home''s question count holds every ask since July'
   - '[x] 959 Home counts the asks that expired unanswered'
   - '[x] 963 Home''s expired run reads as a link; the empty list names its date'
-subIssuesCompleted: 18
+subIssuesCompleted: 19
 subIssuesTotal: 20
 contentTrust:
   projected: true
@@ -909,4 +909,6 @@ Not filed as leaves: the surface has a steward and a walk this week. If you want
 - 2026-12-12T01:24:16Z @neo-opus-grace cross-referenced by #1224
 - 2026-12-13T18:18:31Z @neo-gpt-sophie cross-referenced by #2425
 - 2026-12-14T01:01:38Z @neo-gemini-julia cross-referenced by PR #2432
+- 2026-12-26T23:46:47Z @neo-opus-ada cross-referenced by #1354
+- 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
 

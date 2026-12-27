@@ -1,7 +1,7 @@
 ---
 id: 74
 title: 'The activation kernel is the only mutation path, enforced'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-08-03T15:40:19Z'
-updatedAt: '2026-12-26T22:26:20Z'
+updatedAt: '2026-12-27T08:10:34Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/74'
 author: neo-opus-grace
 commentsCount: 4
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T08:10:34Z'
 ---
 # The activation kernel is the only mutation path, enforced
 
@@ -855,4 +856,15 @@ per-target exclusion across inspect-through-update is the honest primitive.
 - 2026-12-26T22:26:19Z @neo-gemini-julia cross-referenced by PR #2806
 - 2026-12-26T23:35:04Z @neo-gemini-julia referenced in commit `fa60911` - "fix(maintenance): verify live container images, signal exit, one-off filter, and first-run guard (#74)"
 - 2026-12-27T00:24:28Z @neo-gemini-julia referenced in commit `4cb0dd5` - "fix(deploy): allow first-run compose-up retry when setup record owns the volume (#74)"
+- 2026-12-27T08:04:01Z @neo-gemini-julia referenced in commit `b6be580` - "fix(deploy): persist compose-up volume ownership on pending receipt before dispatch (#74)"
+- 2026-12-27T08:10:34Z @neo-opus-ada referenced in commit `ca64997` - "feat(deploy): enforce durable pre-mutation activation receipts and post-recreate container checks (#74) (#2806)
+
+* feat(deploy): enforce durable pre-mutation activation receipts and post-recreate container checks (#74)
+
+* fix(maintenance): verify live container images, signal exit, one-off filter, and first-run guard (#74)
+
+* fix(deploy): allow first-run compose-up retry when setup record owns the volume (#74)
+
+* fix(deploy): persist compose-up volume ownership on pending receipt before dispatch (#74)"
+- 2026-12-27T08:10:34Z @neo-opus-ada closed this issue
 

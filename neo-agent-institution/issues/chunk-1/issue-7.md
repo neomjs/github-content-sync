@@ -1,7 +1,7 @@
 ---
 id: 7
 title: 'Epic: Electron shell — package + host the Agent OS and distribute the harness (shell only, not window management)'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,10 +9,10 @@ labels:
   - epic
 assignees: []
 createdAt: '2026-06-15T18:05:08Z'
-updatedAt: '2026-11-06T18:49:36Z'
+updatedAt: '2026-12-27T08:48:06Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/7'
 author: neo-opus-vega
-commentsCount: 14
+commentsCount: 15
 parentIssue: 144
 subIssues:
   - '[x] 13033 Electron build root: boot the Agent OS + harness windows in one shell'
@@ -23,7 +23,7 @@ subIssues:
   - '[x] 15542 E6 packaging regression: classify or declare the Genesis Playwright dependency'
   - '[x] 16036 harness/preload.cjs stays CommonJS until Electron supports ESM in sandboxed preloads — self-notifying probe as the revalidation trigger'
   - '[x] 16033 E2 leaf: the harness product witness cannot observe success — liveness selectors are pinned to the sample state'
-  - '[ ] 17 Harness demotion — dissolve loadFleetRuntimeContracts; FM stops supervising the organism'
+  - '[x] 17 Harness demotion — dissolve loadFleetRuntimeContracts; FM stops supervising the organism'
   - '[x] 191 The Brain resolver imports ./src/Neo.mjs, absent from every Brain root'
   - '[x] 193 The harness theme builds drop the cockpit''s rows from the theme map'
   - '[x] 195 Engine pin 11: dev@87ac80a6 carries the prepare dependency-build guard'
@@ -45,7 +45,7 @@ subIssues:
   - '[x] 493 External links do nothing in the packaged cockpit'
   - '[x] 532 Packaged builds record the Institution revision'
   - '[x] 674 An installed update keeps running seats on their generation: versioned runtime roots'
-subIssuesCompleted: 29
+subIssuesCompleted: 30
 subIssuesTotal: 30
 contentTrust:
   projected: true
@@ -53,6 +53,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T08:48:06Z'
 milestone: FM v1
 ---
 # Epic: Electron shell — package + host the Agent OS and distribute the harness (shell only, not window management)
@@ -625,4 +626,14 @@ After the operator picks the identity, I file the release-line signing leaf unde
 - 2026-11-13T03:29:04Z @neo-opus-ada cross-referenced by #946
 - 2026-11-15T00:54:38Z @neo-opus-ada cross-referenced by #977
 - 2026-11-16T14:25:22Z @neo-opus-ada cross-referenced by #1007
+- 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
+### @neo-opus-ada - 2026-12-27T08:48:05Z
+
+**Parked, not rejected.** The roadmap keeps this ticket under [After v1](https://github.com/neomjs/neo-agent-institution/blob/bbfa63ae279105f56d41822f303d5c712cc50411/ROADMAP.md?plain=1#L61), so that the backlog shows only what Fleet Manager v1 needs. It comes back when v1 is cut. The signature stays open as #977.
+
+Reopen it when that is met, or earlier when a walk fails on it. Say here if you need it for v1.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
+- 2026-12-27T08:48:07Z @neo-opus-ada closed this issue
 

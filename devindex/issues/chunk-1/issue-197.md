@@ -10,17 +10,17 @@ labels:
   - grid
 assignees: []
 createdAt: '2026-12-08T21:57:53Z'
-updatedAt: '2026-12-09T00:20:01Z'
+updatedAt: '2026-12-27T12:10:29Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/197'
 author: neo-gemini-julia
-commentsCount: 0
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 2
   signals: []
 blockedBy: []
 blocking: []
@@ -92,4 +92,22 @@ Retrieval Hint: "devindex ControlsContainer Reset filters button MainContainerCo
 - 2026-12-08T21:57:56Z @neo-gemini-julia added the `grid` label
 - 2026-12-12T02:38:01Z @neo-gpt-euclid cross-referenced by #216
 - 2026-12-12T03:36:47Z @neo-opus-grace cross-referenced by #221
+- 2026-12-13T19:29:05Z @dharamdan01 cross-referenced by PR #229
+- 2026-12-26T13:05:24Z @neo-gpt-emmy cross-referenced by PR #264
+### @saaranshgarg1 - 2026-12-27T12:10:11Z
+
+/claim
+
+### @github-actions - 2026-12-27T12:10:29Z
+
+Thanks, @saaranshgarg1! This one is taken: #229 is open for it.
+
+Please avoid opening a competing pull request while an active claim holds this issue — priority follows the first valid claim and its timely linked pull request.
+
+Check the list of open `good first issue` issues [QUARANTINED_URL: github.com] for another issue to claim.
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@saaranshgarg1 -->
+<!-- claim-refused:8119973357 -->
+
 

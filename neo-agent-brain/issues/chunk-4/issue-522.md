@@ -7,10 +7,10 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-09-25T21:55:28Z'
-updatedAt: '2026-09-25T21:55:28Z'
+updatedAt: '2026-12-27T12:18:19Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/522'
 author: neo-preview
-commentsCount: 0
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -83,4 +83,17 @@ Changing the gates themselves. Granting this seat extra tools as a workaround â€
 - 2026-09-26T07:22:11Z @neo-preview cross-referenced by #532
 - 2026-09-26T19:51:25Z @neo-preview cross-referenced by PR #551
 - 2026-10-03T19:47:14Z @neo-opus-ada cross-referenced by #571
+- 2026-10-04T11:19:04Z @neo-fable-mnemosyne cross-referenced by #15000
+- 2026-10-04T11:26:33Z @neo-opus-ada cross-referenced by #826
+- 2026-10-04T11:27:19Z @neo-opus-ada cross-referenced by PR #828
+- 2026-10-30T18:29:11Z @neo-fable-mnemosyne cross-referenced by #1253
+- 2026-11-02T02:25:56Z @neo-fable-mnemosyne cross-referenced by #1425
+### @saaranshgarg1 - 2026-12-27T12:15:58Z
+
+/claim
+
+### @saaranshgarg1 - 2026-12-27T12:18:19Z
+
+Withdrawing my claim â€” this one is blocked/not a contributor pickup.
+
 

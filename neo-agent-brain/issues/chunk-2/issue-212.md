@@ -65,11 +65,11 @@ subIssues:
   - '[x] 2746 Remove dead code and deduplicate alias binding in AdrIngestor.mjs'
   - '[x] 2750 Deduplicate pullRequestQueries, discussionQueries, and mutations GraphQL fragments'
   - '[x] 2751 Consolidate shared transport, path, and pagination helpers across GitLab Fleet readers'
-  - '[ ] 2792 Shrink DeploymentStateBridgeService.mjs below Yellow band via existing siblings'
+  - '[x] 2792 Shrink DeploymentStateBridgeService.mjs below Yellow band via existing siblings'
   - '[x] 2793 Shrink MailboxService.mjs RED band via publish, WAL, task, and read-state siblings'
   - '[x] 2794 Shrink providerReadinessHelper.mjs below Yellow band via providerDispatch.mjs'
   - '[x] 2795 Shrink FleetLifecycleService.mjs below Yellow band via existing fleet siblings'
-subIssuesCompleted: 44
+subIssuesCompleted: 45
 subIssuesTotal: 49
 contentTrust:
   projected: true

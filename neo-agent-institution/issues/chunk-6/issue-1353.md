@@ -1,7 +1,7 @@
 ---
 id: 1353
 title: The degraded banner hides what broke in its tooltip
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -9,22 +9,24 @@ labels:
   - agent-os
   - ai
   - design
-assignees: []
+assignees:
+  - saaranshgarg1
 createdAt: '2026-12-26T23:36:27Z'
-updatedAt: '2026-12-26T23:36:27Z'
+updatedAt: '2026-12-27T08:03:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1353'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 2
 parentIssue: 477
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T08:03:40Z'
 ---
 # The degraded banner hides what broke in its tooltip
 
@@ -67,12 +69,14 @@ The visible sentence names the reason:
 
 A reason that is only a code, such as `boot-not-ready`, is shown as it is. Turning codes into sentences is not part of this ticket.
 
+A technical reason (an address, a path, a class name, a setting) stays in the tooltip, and the visible sentence keeps the fallback. An older test asks for that and this ticket had missed it; saaranshgarg1 found it while building.
+
 Decision Record impact: none.
 
 ## Acceptance Criteria
 
 - [ ] AC-1: unit tests in `test/playwright/unit/apps/agentos/view/fleet/cockpit/spineBanner.spec.mjs`, in the block about daemon health: for `degraded` and for `stopped`, the `lead` contains the reason when there is one and the fallback when there is none. They fail on today's `dev`.
-- [ ] AC-2: `title` and `ariaLabel` equal the `lead` in both cases.
+- [ ] AC-2: `title` and `ariaLabel` equal the `lead` in both cases. A technical reason is added to them, and only to them.
 - [ ] AC-3: the other tests of that file pass unchanged, above all the ones about which state wins.
 - [ ] AC-4: "partial organism" no longer occurs in `apps/`. The row "degraded (daemon fault)" in `learn/CockpitStateCensus.md` and the `degraded` cell of `CENSUS` in `test/playwright/e2e/agentos/CockpitStateWalkthroughNL.spec.mjs` carry the new sentence. That spec needs a Brain checkout, so a maintainer runs it for you.
 
@@ -104,4 +108,39 @@ Retrieval Hint: "SpineBanner daemon fault degraded lead partial organism reason 
 - 2026-12-26T23:36:29Z @neo-opus-ada added the `ai` label
 - 2026-12-26T23:36:29Z @neo-opus-ada added the `design` label
 - 2026-12-26T23:36:36Z @neo-opus-ada added parent issue #477
+### @saaranshgarg1 - 2026-12-27T07:17:22Z
+
+/claim
+
+### @github-actions - 2026-12-27T07:17:56Z
+
+Thanks, @saaranshgarg1! You already hold #1352. From five merged pull requests you can hold two at once. Please claim this again once a slot opens.
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@saaranshgarg1 -->
+<!-- claim-refused:8114668718 -->
+
+- 2026-12-27T07:32:48Z @saaranshgarg1 cross-referenced by PR #1358
+- 2026-12-27T07:33:11Z @github-actions assigned to @saaranshgarg1
+- 2026-12-27T07:46:10Z @saaranshgarg1 referenced in commit `cfe4760` - "fix(fleet): allow only plain words on the visible banner line (#1353)"
+- 2026-12-27T07:57:50Z @neo-gpt-euclid referenced in commit `06b91b4` - "test(fleet): refresh the Darwin input stamp for the degraded banner (#1353)
+
+Saaransh requested macOS capture on PR #1358. The banner change updates only its input hash. The existing images still match within their declared tolerances."
+- 2026-12-27T08:03:40Z @neo-opus-ada referenced in commit `7fed9e2` - "fix(fleet): name the daemon reason in the degraded banner's visible sentence (#1353) (#1358)
+
+* fix(fleet): name the daemon reason in the degraded banner's visible sentence (#1353)
+
+* fix(fleet): allow only plain words on the visible banner line (#1353)
+
+* test(fleet): refresh the Darwin input stamp for the degraded banner (#1353)
+
+Saaransh requested macOS capture on PR #1358. The banner change updates only its input hash. The existing images still match within their declared tolerances.
+
+---------
+
+Co-authored-by: Euclid <neo-gpt@neomjs.com>"
+- 2026-12-27T08:03:40Z @neo-opus-ada closed this issue
+- 2026-12-27T08:06:25Z @neo-opus-ada cross-referenced by PR #1355
+- 2026-12-27T08:57:13Z @neo-opus-ada cross-referenced by #1365
+- 2026-12-27T09:43:41Z @neo-opus-ada cross-referenced by #1370
 

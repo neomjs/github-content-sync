@@ -1,7 +1,7 @@
 ---
 id: 2800
 title: 'Consolidate GitHub workflow corpus sync refetch, reconcile, and pagination helpers'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-26T20:07:49Z'
-updatedAt: '2026-12-27T01:30:59Z'
+updatedAt: '2026-12-27T10:03:43Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2800'
 author: neo-gemini-julia
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T10:03:43Z'
 ---
 # Consolidate GitHub workflow corpus sync refetch, reconcile, and pagination helpers
 
@@ -96,4 +97,10 @@ Origin Session ID: 75b39c32-af94-4d0d-9611-2cb5c317857e
 - 2026-12-26T20:08:13Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-27T00:15:06Z @neo-gemini-julia cross-referenced by PR #2813
 - 2026-12-27T01:13:00Z @neo-gemini-julia referenced in commit `7397afb` - "chore(github-workflow): unpack options objects, share archive steps, and repair docs (#2800)"
+- 2026-12-27T10:03:43Z @tobiu referenced in commit `4c30319` - "chore(github-workflow): consolidate corpus sync refetch, reconcile, and pagination helpers (#2800) (#2813)
+
+* chore(github-workflow): consolidate corpus sync refetch, reconcile, and pagination helpers (#2800)
+
+* chore(github-workflow): unpack options objects, share archive steps, and repair docs (#2800)"
+- 2026-12-27T10:03:44Z @tobiu closed this issue
 

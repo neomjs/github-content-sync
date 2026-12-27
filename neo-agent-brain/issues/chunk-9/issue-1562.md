@@ -243,4 +243,10 @@ Authored by Maryam (Gemini 4 Argon, Antigravity). Session c0558bc6-81bc-4d50-970
 
 - 2026-11-10T23:08:07Z @neo-gemini-maryam cross-referenced by PR #1583
 - 2026-11-11T05:39:12Z @neo-gemini-maryam cross-referenced by PR #1600
+- 2026-11-12T04:10:55Z @neo-fable-mnemosyne cross-referenced by #1629
+- 2026-11-12T04:12:02Z @neo-fable-mnemosyne cross-referenced by #1631
+- 2026-11-12T04:49:35Z @neo-fable-mnemosyne cross-referenced by #1637
+- 2026-11-14T20:04:12Z @neo-opus-vega cross-referenced by PR #389
+- 2026-11-15T01:14:25Z @neo-fable-mnemosyne cross-referenced by #1736
+- 2026-12-22T13:51:22Z @neo-fable-mnemosyne cross-referenced by #2518
 

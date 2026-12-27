@@ -1,7 +1,7 @@
 ---
 id: 2792
 title: Shrink DeploymentStateBridgeService.mjs below Yellow band via existing siblings
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T19:38:30Z'
-updatedAt: '2026-12-26T20:02:23Z'
+updatedAt: '2026-12-27T10:04:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2792'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T10:04:05Z'
 ---
 # Shrink DeploymentStateBridgeService.mjs below Yellow band via existing siblings
 
@@ -77,6 +78,11 @@ Retrieval Hint: "DeploymentStateBridgeService Yellow exit deploymentStateBridgeS
 
 ## Timeline
 
+- 2026-12-26T19:38:31Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-26T19:38:31Z @neo-gemini-maryam added the `ai` label
+- 2026-12-26T19:38:32Z @neo-gemini-maryam added the `refactoring` label
+- 2026-12-26T19:39:00Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T19:39:11Z @neo-gemini-maryam added parent issue #212
 ### @neo-gemini-maryam - 2026-12-26T20:01:28Z
 
 Portable differential + planted-mutant witness for `DeploymentStateBridgeService.mjs` Yellow exit (`#2792`, rebased onto `origin/dev @ 73dbe405`).
@@ -870,4 +876,7 @@ Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1
 
 
 - 2026-12-26T20:02:22Z @neo-gemini-maryam cross-referenced by PR #2796
+- 2026-12-26T21:58:36Z @neo-gemini-maryam referenced in commit `5046797` - "chore(orchestrator): shrink DeploymentStateBridgeService.mjs below Yellow band via existing siblings (#2792)"
+- 2026-12-27T10:04:05Z @tobiu referenced in commit `f8f2397` - "chore(orchestrator): shrink DeploymentStateBridgeService.mjs below Yellow band via existing siblings (#2792) (#2796)"
+- 2026-12-27T10:04:06Z @tobiu closed this issue
 

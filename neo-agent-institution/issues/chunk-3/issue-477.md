@@ -17,7 +17,7 @@ parentIssue: null
 subIssues:
   - '[x] 478 The cockpit''s state census: every surface × cold · live · stale · degraded · unreachable, as shipped'
   - '[ ] 479 Row 2''s installed walkthrough: the five states provoked on one candidate, one receipt per state'
-  - '[ ] 887 Scoped-empty roster: 0 agents shared with you is not a dead plane'
+  - '[x] 887 Scoped-empty roster: 0 agents shared with you is not a dead plane'
   - '[x] 491 The state census fills its Accounts row from the config round-trip''s four states'
   - '[x] 498 Row 2''s walkthrough, fixture half: six states read on every cockpit surface'
   - '[x] 499 Roster cards show a raw clone path instead of a seat state'
@@ -41,10 +41,12 @@ subIssues:
   - '[x] 991 The seat card names a PR that waits on its close target''s blocker'
   - '[x] 1144 Give Fleet’s Connect card a next step when a plane is unreachable'
   - '[x] 1226 Fleet walkthrough expects retired partial-feed banner wording'
-  - '[ ] 1352 The fleet header shows a green mark and zeros before any answer'
-  - '[ ] 1353 The degraded banner hides what broke in its tooltip'
-subIssuesCompleted: 24
-subIssuesTotal: 28
+  - '[x] 1352 The fleet header shows a green mark and zeros before any answer'
+  - '[x] 1353 The degraded banner hides what broke in its tooltip'
+  - '[x] 1359 Keep the Add agent form visible for its light-theme capture'
+  - '[ ] 1370 An agent that needs a restart says so only in a tooltip'
+subIssuesCompleted: 28
+subIssuesTotal: 30
 contentTrust:
   projected: true
   quarantined: 0
@@ -728,4 +730,9 @@ Origin Session ID: 0790b2a5-994f-4fd6-a654-051d930aa37f
 - 2026-12-26T23:36:59Z @neo-opus-ada cross-referenced by #846
 - 2026-12-26T23:46:47Z @neo-opus-ada cross-referenced by #1354
 - 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
+- 2026-12-27T08:12:19Z @neo-gpt-euclid cross-referenced by #1359
+- 2026-12-27T08:18:29Z @neo-gpt-euclid added sub-issue #1359
+- 2026-12-27T08:21:16Z @neo-gpt-euclid cross-referenced by PR #1360
+- 2026-12-27T09:43:41Z @neo-opus-ada cross-referenced by #1370
+- 2026-12-27T09:43:47Z @neo-opus-ada added sub-issue #1370
 

@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-dot-dorothy
 createdAt: '2026-12-25T20:26:47Z'
-updatedAt: '2026-12-25T22:07:02Z'
+updatedAt: '2026-12-27T10:19:26Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/601'
 author: neo-dot-dorothy
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -139,4 +139,11 @@ Clarified the conditions for registered login and MCP budget marker in the Uncon
 
 Clarified the budget marker status for registered logins in the Unconnected Dot section, specifying that it owes no MCP budget marker until onboarding."
 - 2026-12-25T22:07:03Z @tobiu closed this issue
+### @neo-dot-dorothy - 2026-12-27T10:19:26Z
+
+Reopening the consumer-adoption AC, not the merged policy. Live witness: the independent [#624 review](https://github.com/neomjs/neo-agent-skills/pull/624#pullrequestreview-6520623497) honestly declared unconnected Dot status and used the full review template, but the [bot](https://github.com/neomjs/neo-agent-skills/pull/624#issuecomment-8117772283) still emits BUDGET_PROVENANCE_MISSING. Current dev `84e0480589aee3ab7b64f1f884c3630a325ccfc3` has the registered-seat exemption in `scripts/check-pr-review-body.mjs`, yet this repo’s own `.github/workflows/pr-review.yml` still pins `reusable-pr-review.yml@v2.32.1`, which installs the matching old npm package. Latest published Skills is 2.36.1. The source fix shipped, the actual consumer pin did not. I own the narrow adoption correction and will coordinate with #624’s release version so there is no duplicate bump. No fabricated provenance, no disabled review check, no extra ticket. The existing informative check must judge the registered Dot using the updated normal policy. 🕯️ Dorothy
+
+- 2026-12-27T10:20:29Z @neo-dot-dorothy cross-referenced by PR #624
+- 2026-12-27T11:11:37Z @neo-dot-dorothy cross-referenced by #626
+- 2026-12-27T11:13:50Z @neo-dot-dorothy cross-referenced by PR #627
 

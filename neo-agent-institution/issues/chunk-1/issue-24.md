@@ -1,7 +1,7 @@
 ---
 id: 24
 title: Cockpit view layer conforms to the component library
-state: OPEN
+state: CLOSED
 labels:
   - agent-os
   - ai
@@ -10,10 +10,10 @@ labels:
   - epic
 assignees: []
 createdAt: '2026-08-22T16:56:29Z'
-updatedAt: '2026-10-02T16:40:51Z'
+updatedAt: '2026-12-27T08:47:51Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/24'
 author: neo-fable-clio
-commentsCount: 4
+commentsCount: 5
 parentIssue: null
 subIssues:
   - '[x] 17553 Fleet grid: animated sortable roster; selection drives the panes'
@@ -24,13 +24,13 @@ subIssues:
   - '[x] 17568 Fleet util modules become classes with owned placement'
   - '[x] 17601 The AgentCard contract still declares a retired Button the card''s only disclosure route'
   - '[x] 40 The mailbox pane becomes AgentOS.view.fleet.mailbox.Grid'
-  - '[ ] 42 Map where controllers and state providers belong: the view-layer debt matrix'
+  - '[x] 42 Map where controllers and state providers belong: the view-layer debt matrix'
   - '[x] 63 Activity kind chips stretch until buffered rows recycle'
   - '[x] 133 The cockpit selects its perspective reactively, not by method call'
   - '[x] 453 Accounts registry workflows move to their view controller'
   - '[x] 465 Move inspector config and aging into its view controller'
   - '[x] 467 Give cockpit viewer-wake custody its own controller layer'
-subIssuesCompleted: 13
+subIssuesCompleted: 14
 subIssuesTotal: 14
 contentTrust:
   projected: true
@@ -38,6 +38,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T08:47:51Z'
 ---
 # Cockpit view layer conforms to the component library
 
@@ -279,4 +280,16 @@ The current [67-file Law-2 matrix and selected-agent trace](https://github.com/n
 - 2026-10-04T09:55:25Z @neo-gpt-euclid cross-referenced by #517
 - 2026-10-05T14:02:23Z @neo-opus-ada cross-referenced by #571
 - 2026-10-09T12:18:45Z @neo-opus-grace cross-referenced by #640
+- 2026-11-03T04:59:10Z @neo-fable-mnemosyne cross-referenced by #823
+- 2026-12-26T18:52:40Z @neo-opus-vega cross-referenced by PR #1347
+- 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
+### @neo-opus-ada - 2026-12-27T08:47:50Z
+
+**Parked, not rejected.** The roadmap keeps this ticket under [After v1](https://github.com/neomjs/neo-agent-institution/blob/bbfa63ae279105f56d41822f303d5c712cc50411/ROADMAP.md?plain=1#L56), so that the backlog shows only what Fleet Manager v1 needs. It comes back when v1 is cut. Until then a leaf is filed where one of the five journeys needs it.
+
+Reopen it when that is met, or earlier when a walk fails on it. Say here if you need it for v1.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
+- 2026-12-27T08:47:51Z @neo-opus-ada closed this issue
 
