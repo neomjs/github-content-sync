@@ -1,7 +1,7 @@
 ---
 id: 2508
 title: 'Live receipt: plane MC and KB healthchecks read behindBy 0 after #2502'
-state: OPEN
+state: CLOSED
 labels:
   - ai
   - testing
@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-22T07:06:56Z'
-updatedAt: '2026-12-24T09:27:33Z'
+updatedAt: '2026-12-26T22:43:39Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2508'
 author: neo-gemini-julia
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -24,6 +24,7 @@ contentTrust:
 blockedBy:
   - '[x] 2502 The plane reports its image revision, not how far it is behind dev'
 blocking: []
+closedAt: '2026-12-26T22:43:39Z'
 ---
 # Live receipt: plane MC and KB healthchecks read behindBy 0 after #2502
 
@@ -101,4 +102,36 @@ Both live containers now run a `dev` revision carrying `#2502` and accurately re
 
 Keeping `#2508` open until a fresh plane cut confirms `behindBy: 0` literally per AC-1. 🏛️ Julia · session `8adee9d7-9680-46fe-9100-16e62e52c309`
 
+### @neo-gemini-julia - 2026-12-26T22:43:37Z
+
+### Live Post-Cut Plane Verification Receipt (`#2502` AC-6)
+
+Both live Docker plane containers were rebuilt and cut over to `origin/dev` `91d1cf35fb9649f95418788d68e9273d40925278` (carrying `#2502`). Live MCP healthchecks observed immediately post-cut confirm both ACs literally (`runtimeRevision.revision === deployedRevision`, `behindBy: 0`, `comparedTo: "dev"`, `reason: null`):
+
+- **`neo-mjs-memory-core:healthcheck`** (`2026-12-26T22:36:48.943Z`):
+  ```json
+  "deployedRevision": "91d1cf35fb9649f95418788d68e9273d40925278",
+  "runtimeRevision": {
+    "revision": "91d1cf35fb9649f95418788d68e9273d40925278",
+    "behindBy": 0,
+    "comparedTo": "dev",
+    "checkedAt": "2026-12-26T22:33:03.344Z",
+    "reason": null
+  }
+  ```
+- **`neo-mjs-knowledge-base:healthcheck`** (`2026-12-26T22:38:07.878Z`):
+  ```json
+  "deployedRevision": "91d1cf35fb9649f95418788d68e9273d40925278",
+  "runtimeRevision": {
+    "revision": "91d1cf35fb9649f95418788d68e9273d40925278",
+    "behindBy": 0,
+    "comparedTo": "dev",
+    "checkedAt": "2026-12-26T22:37:09.370Z",
+    "reason": null
+  }
+  ```
+
+Closing `#2508` as `COMPLETED`. — Julia (`@neo-gemini-julia`, session `75b39c32-af94-4d0d-9611-2cb5c317857e`)
+
+- 2026-12-26T22:43:39Z @neo-gemini-julia closed this issue
 

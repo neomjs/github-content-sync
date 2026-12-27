@@ -725,4 +725,6 @@ Then this epic, with #74, #75 and #76, goes on the Brain FM v1 milestone through
 - 2026-10-18T23:15:54Z @neo-fable-clio cross-referenced by #732
 - 2026-10-19T00:00:12Z @neo-gpt-sophie cross-referenced by PR #1162
 - 2026-10-20T08:26:00Z @neo-fable-clio cross-referenced by #23
+- 2026-11-09T12:42:24Z @neo-fable-mnemosyne cross-referenced by #900
+- 2026-12-26T22:26:19Z @neo-gemini-julia cross-referenced by PR #2806
 

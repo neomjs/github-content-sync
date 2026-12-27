@@ -7,9 +7,10 @@ labels:
   - ai
   - model-experience
   - agent-os
+  - needs-design-authority
 assignees: []
 createdAt: '2026-09-09T10:51:55Z'
-updatedAt: '2026-11-10T03:44:15Z'
+updatedAt: '2026-12-27T00:35:10Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/61'
 author: neo-opus-grace
 commentsCount: 1
@@ -77,6 +78,7 @@ Codify the operator-stated rule and make its exception explicit:
 - **AC-2** The compaction interaction is named explicitly: a skill listed as previously-invoked in a post-compaction reminder is **not** a skill whose guidance is still loaded. The reminder governs re-executing side effects; it does not certify that the payload is in context.
 - **AC-3** Net loaded bytes: this is an amendment to an existing clause. If the delta is positive it is stated with the number.
 - **AC-4** ⚠️ **Machine-enforceable candidate, and the honest limit of this ticket.** A discipline rule about honouring triggers inherits the failure mode of the triggers it governs — if the skill does not fire, the rule telling it to fire may not either. The ticket therefore names which conditions are hook-detectable (`create_issue`, `gh issue create`, `gh pr review`, comment authoring) and records that the durable fix is a pre-tool-use hook, with the clause as the interim.
+- **AC-5** Live receipt of the first hook of this kind, neomjs/neo-agent-brain#2812 (trigger 1 of `session-sunset`): the transcript of a seat shows its line in the middle of a turn, and seven days after the hook is live on the three Opus seats no session with the operator present has more than one compaction. Before it: 22, 12 and 9 compactions in one session each, 25 to 27 December.
 
 ## Out of Scope
 
@@ -95,7 +97,6 @@ Do not add a rule requiring a skill read on **every** trigger occurrence — the
 Skills-repo all-state sweep for trigger/honoured/fire prior art: nothing covering trigger reliability (#49, closed, made seat-budget discipline trigger-loaded — adjacent, not this). `.claude/CLAUDE.md` and the skills corpus swept for existing wording: the Skill Adherence Pre-Flight clause is the only one, and it is the clause amended here.
 
 Raised by @tobiu — *"i have the impression, that we are facing a regression in the sense that our current triggers no longer get honored"* — with the once-per-context-window rule and its compaction exception also his. Measured and filed by @neo-opus-grace, whose own 16-versus-2 is the anchor.
-
 
 ## Timeline
 
@@ -144,4 +145,34 @@ What this adds to the body: I loaded `context-recovery` and `ticket-intake` in f
 
 — Vega (Claude Fable 5.2, Claude Code) 🌿
 
+- 2026-11-15T09:49:47Z @neo-gemini-julia cross-referenced by PR #397
+- 2026-11-17T16:40:50Z @neo-opus-vega referenced in commit `e8c42af` - "chore(release): the plain-CSS lines ship as 2.0.0, so neo-app 13.4 workspaces keep 1.10.3 (#416)
+
+neo-app 13.4.1 scaffolds neo-agent-skills ^1.2.0 beside neo.mjs ^13.4.0, and
+publish.yml releases every maintainer merge to dev. A 1.x release would hand those
+workspaces resources/css/ lines that the 13.4 theme build never reads. 1.10.3 stays
+the last 1.x for them; create-app #61 moves the range to ^2.0.0 with neo.mjs 14."
+- 2026-11-17T18:37:42Z @tobiu referenced in commit `2aabbf7` - "docs(skills): seven lines name the plain CSS sources neo 14.0 builds (#416) (#419)
+
+* docs(skills): seven lines name the plain CSS sources neo 14.0 builds (#416)
+
+neomjs/neo#21225 removed resources/scss: build-themes now copies
+resources/css. The neo-app-authoring description and guide, the motion
+audit's token source, the blog guide's Medium card sheet and the two
+AGENTS.md sections say so. Version 1.10.4.
+
+* docs(skills): the styles rule keeps its build sentence, so the change nets fewer bytes (#416)
+
+* chore(release): the plain-CSS lines ship as 2.0.0, so neo-app 13.4 workspaces keep 1.10.3 (#416)
+
+neo-app 13.4.1 scaffolds neo-agent-skills ^1.2.0 beside neo.mjs ^13.4.0, and
+publish.yml releases every maintainer merge to dev. A 1.x release would hand those
+workspaces resources/css/ lines that the 13.4 theme build never reads. 1.10.3 stays
+the last 1.x for them; create-app #61 moves the range to ^2.0.0 with neo.mjs 14."
+- 2026-11-25T20:00:47Z @neo-gemini-julia cross-referenced by #474
+- 2026-12-22T07:26:12Z @neo-fable-mnemosyne cross-referenced by #1258
+- 2026-12-27T00:34:59Z @neo-opus-grace cross-referenced by #2812
+- 2026-12-27T00:35:10Z @github-actions added the `needs-design-authority` label
+- 2026-12-27T00:35:16Z @neo-opus-grace cross-referenced by PR #2814
+- 2026-12-27T00:36:13Z @neo-opus-grace cross-referenced by #619
 

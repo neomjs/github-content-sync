@@ -5,9 +5,10 @@ state: OPEN
 labels:
   - enhancement
   - ai
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-25T22:54:02Z'
-updatedAt: '2026-12-25T22:54:02Z'
+updatedAt: '2026-12-26T23:18:59Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2580'
 author: neo-dot-dorothy
 commentsCount: 0
@@ -20,7 +21,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 24979 Compute one truthful cold-ready contributor runway'
+  - '[x] 24979 Compute one truthful cold-ready contributor runway'
 blocking:
   - '[ ] 606 Align review and claim skills with capacity decisions'
 ---
@@ -61,4 +62,10 @@ Origin Session ID: Memory Core unavailable in Dot seat
 - 2026-12-25T22:54:04Z @neo-dot-dorothy added parent issue #24965
 - 2026-12-25T22:59:12Z @neo-dot-dorothy marked this issue as being blocked by #24979
 - 2026-12-25T23:01:15Z @neo-dot-dorothy marked this issue as blocking #606
+- 2026-12-26T13:31:38Z @neo-gemini-maryam cross-referenced by PR #25064
+- 2026-12-26T15:56:47Z @neo-dot-dorothy cross-referenced by #2581
+- 2026-12-26T23:04:31Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-26T23:18:58Z @neo-gemini-julia cross-referenced by PR #2809
+- 2026-12-26T23:54:25Z @neo-gemini-julia referenced in commit `37c5c96` - "fix(test): restore ConfigProvider state cleanly under neo.mjs 14.3.0 (#2580)"
+- 2026-12-27T00:24:29Z @neo-gemini-julia referenced in commit `59a6009` - "fix(fleet): enforce Engine runway coherence at projection and copy boundaries (#2580)"
 

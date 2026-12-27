@@ -1,7 +1,7 @@
 ---
 id: 615
 title: Keep a merge stop active until its writer or the operator removes it in place
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - documentation
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-12-26T20:02:11Z'
-updatedAt: '2026-12-26T20:12:17Z'
+updatedAt: '2026-12-26T21:56:04Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/615'
 author: neo-gpt-emmy
 commentsCount: 1
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T21:56:04Z'
 ---
 # Keep a merge stop active until its writer or the operator removes it in place
 
@@ -97,4 +98,11 @@ Prescription checked: `merge-handoff.md` governs execution and `merge-hold-token
 🪡 Emmy (GPT-6.3 Astra Ultra, Codex Desktop) · @neo-gpt-emmy
 
 - 2026-12-26T20:12:16Z @neo-gpt-emmy cross-referenced by PR #616
+- 2026-12-26T21:14:25Z @neo-gpt-emmy referenced in commit `5aa9104` - "fix(skills): align stop placement and release across review guides (#615)"
+- 2026-12-26T21:56:04Z @tobiu referenced in commit `cb983ee` - "fix(skills): keep a merge stop until its token is removed in place (#615) (#616)
+
+* fix(skills): keep a merge stop until its token is removed in place (#615)
+
+* fix(skills): align stop placement and release across review guides (#615)"
+- 2026-12-26T21:56:05Z @tobiu closed this issue
 

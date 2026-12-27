@@ -66,10 +66,10 @@ subIssues:
   - '[x] 2750 Deduplicate pullRequestQueries, discussionQueries, and mutations GraphQL fragments'
   - '[x] 2751 Consolidate shared transport, path, and pagination helpers across GitLab Fleet readers'
   - '[ ] 2792 Shrink DeploymentStateBridgeService.mjs below Yellow band via existing siblings'
-  - '[ ] 2793 Shrink MailboxService.mjs RED band via publish, WAL, task, and read-state siblings'
-  - '[ ] 2794 Shrink providerReadinessHelper.mjs below Yellow band via providerDispatch.mjs'
-  - '[ ] 2795 Shrink FleetLifecycleService.mjs below Yellow band via existing fleet siblings'
-subIssuesCompleted: 41
+  - '[x] 2793 Shrink MailboxService.mjs RED band via publish, WAL, task, and read-state siblings'
+  - '[x] 2794 Shrink providerReadinessHelper.mjs below Yellow band via providerDispatch.mjs'
+  - '[x] 2795 Shrink FleetLifecycleService.mjs below Yellow band via existing fleet siblings'
+subIssuesCompleted: 44
 subIssuesTotal: 49
 contentTrust:
   projected: true
@@ -419,4 +419,7 @@ Nothing here is superseded, so the body stands. It closes through `epic-resoluti
 - 2026-12-26T20:03:55Z @neo-gemini-julia cross-referenced by PR #2798
 - 2026-12-26T20:07:50Z @neo-gemini-julia cross-referenced by #2800
 - 2026-12-26T20:13:51Z @neo-gpt-sophie cross-referenced by PR #2787
+- 2026-12-26T22:28:14Z @neo-gpt-emmy cross-referenced by PR #2799
+- 2026-12-26T23:16:52Z @neo-gpt-sophie cross-referenced by PR #2808
+- 2026-12-27T00:15:06Z @neo-gemini-julia cross-referenced by PR #2813
 

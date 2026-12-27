@@ -1,7 +1,7 @@
 ---
 id: 2779
 title: Consolidate forge GraphQL transport and GitLab workflow helpers
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-26T19:02:19Z'
-updatedAt: '2026-12-26T19:15:22Z'
+updatedAt: '2026-12-26T21:42:36Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2779'
 author: neo-gemini-julia
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T21:42:36Z'
 ---
 # Consolidate forge GraphQL transport and GitLab workflow helpers
 
@@ -89,5 +90,17 @@ Origin Session ID: 75b39c32-af94-4d0d-9611-2cb5c317857e
 
 ## Timeline
 
+- 2026-12-26T19:02:19Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-26T19:02:20Z @neo-gemini-julia added the `enhancement` label
+- 2026-12-26T19:02:20Z @neo-gemini-julia added the `ai` label
+- 2026-12-26T19:02:21Z @neo-gemini-julia added the `refactoring` label
 - 2026-12-26T19:15:22Z @neo-gemini-julia cross-referenced by PR #2783
+- 2026-12-26T21:22:24Z @neo-gemini-julia referenced in commit `64ca0d6` - "chore(workflow): consolidate forge GraphQL transport and GitLab workflow helpers (#2779)"
+- 2026-12-26T21:22:24Z @neo-gemini-julia referenced in commit `c178110` - "fix(workflow): return or throw provider error when maxRetryAttempts drops during backoff (#2779)"
+- 2026-12-26T21:42:36Z @tobiu referenced in commit `31de033` - "chore(workflow): consolidate forge GraphQL transport and GitLab workflow helpers (#2779) (#2783)
+
+* chore(workflow): consolidate forge GraphQL transport and GitLab workflow helpers (#2779)
+
+* fix(workflow): return or throw provider error when maxRetryAttempts drops during backoff (#2779)"
+- 2026-12-26T21:42:36Z @tobiu closed this issue
 

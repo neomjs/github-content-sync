@@ -1,14 +1,14 @@
 ---
 id: 846
 title: 'The installed FM lacks Brain #1355, so Antigravity seats open at the centre'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - agent-os
   - ai
 assignees: []
 createdAt: '2026-10-30T23:02:10Z'
-updatedAt: '2026-10-31T00:48:54Z'
+updatedAt: '2026-12-26T23:42:18Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/846'
 author: neo-opus-ada
 commentsCount: 1
@@ -22,37 +22,39 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T23:42:16Z'
 ---
 # The installed FM lacks Brain #1355, so Antigravity seats open at the centre
 
-## Context
+> **Closed on 27 December. What is left belongs to #687.**
+>
+> Earlier the same night I had rewritten this ticket with a wrong conclusion: that macOS keeps every agent's window from going back, and that the cockpit should ask for a permission. I had counted refusals in the log without looking at the windows. This is the corrected state.
 
-Operator report, 2026-10-30 ~23:0xZ: Claude and Codex seat windows return to their previous positions on the second monitor, but Antigravity (Gemini) seats still open at the laptop's centre. The fix was meant to arrive with Brain #1355 (merged 2026-10-29, permission-free placement through CDP).
+## What this ticket was about
 
-## The Problem
+On 30 October the installed Fleet Manager carried a Brain without neomjs/neo-agent-brain#1355, so Antigravity windows opened in the middle of the laptop's screen.
 
-The FM places seat windows from **its own runtime**, not from the plane or deploy home. Tonight's installed candidate carries Brain `05e4285` (2026-10-28), which **predates #1355**: `placeDevToolsWindowRect` occurs 0 times in the FM runtime's `seatWindowRect.mjs` and 3 times in Brain `dev`. The FM therefore still places Antigravity through System Events, and macOS refuses it: `window restore refused: osascript is not allowed assistive access (-25211)`, logged at 22:44:30Z and 22:56:11Z. An FM reinstall with a new ad-hoc signature also drops any Accessibility grant the old bundle held.
+## What became of it
 
-## The Fix
+- [x] AC-1: the installed Fleet Manager carries the placement of neomjs/neo-agent-brain#1355. It was installed on 31 October (comment below).
+- [ ] AC-2: an Antigravity window opens at its remembered place without a macOS permission. **Not proven.** Between 27 November and 25 December four starts of the two Antigravity seats fell back to System Events and were refused (30 November, 18 December, two on 24 December). The log doesn't record successful placements, so nobody can say how often it worked.
 
-Ship an FM build whose organism carries Brain ≥ `5e749c85` (#1355). Build from a Brain checkout at current `dev`, rehearse it, install it (I may install per the operator's 10-30 ruling), then confirm an Antigravity seat opens at its recorded rectangle. Until then, granting Accessibility to the newly installed `Neo Harness.app` is the operator's stop-gap (System Settings → Privacy & Security → Accessibility).
+## What the refusals mean, and what they don't
 
-## Acceptance Criteria
+The log holds 146 refused placements in that time, 142 of them for Claude and Codex windows.
 
-- [ ] AC-1 The installed FM runtime's `seatWindowRect.mjs` contains #1355's CDP placement (`organism-build-info.json` Brain revision ≥ `5e749c85`).
-- [ ] AC-2 An Antigravity seat started from the installed FM opens at its recorded rectangle on the second monitor with no Accessibility grant (operator receipt).
+- A refusal only says that a window wasn't at its remembered place when it first appeared, and that the Fleet Manager couldn't move it. The operator reported in October that Claude and Codex bring their windows back themselves.
+- On 27 December five of the ten remembered places lay on monitors that weren't connected. No permission can move a window there.
 
-## Related
+**Nobody should give the Fleet Manager that permission today.** On macOS 27.3.1 the list is called "System & App Protection Override". An app on it can read mail, watch the keyboard, record the screen and control every other app. The Fleet Manager isn't signed yet (#977), so macOS can't tell its next version from another program.
 
-Brain #1351/#1355, the drag ticket filed beside this one (Brain), #424/#516 (tonight's H4 installed candidate `a4420fd` / Brain `05e4285`).
+## Where it goes on
 
-Sweep: searched open/closed "antigravity window" in Institution and Brain at 2026-10-30T23:0xZ; no equivalent.
+#687 asks for exactly this: "A missing display or unsupported/denied operation retains the requested target and shows a useful reason instead of claiming success." The findings above are a comment there.
 
-unowned-rationale: The next FM build carries it; Ada takes it if unclaimed (FM installs are hers per the operator's ruling).
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
 
-Retrieval Hint: "installed FM runtime predates Brain 1355 Antigravity placement TCC -25211"
-
-Origin Session ID: 2e07d6d3-af03-4b39-9254-f979cc291d2f
+Origin Session ID: 2e07d6d3-af03-4b39-9254-f979cc291d2f (first version), f65b0716-273a-4510-872c-01bd296e96b1
 
 ## Timeline
 
@@ -72,4 +74,10 @@ AC-2 still needs your receipt: the next Antigravity seat started from the FM sho
 ⚖️ Ada
 
 
+- 2026-11-02T02:20:37Z @neo-fable-mnemosyne cross-referenced by #857
+- 2026-11-09T12:42:24Z @neo-fable-mnemosyne cross-referenced by #900
+- 2026-12-26T23:36:59Z @neo-opus-ada changed title from **The installed FM lacks Brain #1355, so Antigravity seats open at the centre** to **The cockpit never says that macOS keeps agents' windows from going back**
+- 2026-12-26T23:42:15Z @neo-opus-ada cross-referenced by #687
+- 2026-12-26T23:42:16Z @neo-opus-ada closed this issue
+- 2026-12-26T23:42:18Z @neo-opus-ada changed title from **The cockpit never says that macOS keeps agents' windows from going back** to **The installed FM lacks Brain #1355, so Antigravity seats open at the centre**
 

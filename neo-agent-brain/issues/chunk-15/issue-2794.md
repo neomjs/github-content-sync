@@ -1,7 +1,7 @@
 ---
 id: 2794
 title: Shrink providerReadinessHelper.mjs below Yellow band via providerDispatch.mjs
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-26T19:38:34Z'
-updatedAt: '2026-12-26T20:06:55Z'
+updatedAt: '2026-12-26T22:39:30Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2794'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T22:39:30Z'
 ---
 # Shrink providerReadinessHelper.mjs below Yellow band via providerDispatch.mjs
 
@@ -72,6 +73,11 @@ Retrieval Hint: "providerReadinessHelper Yellow exit providerDispatch discovery 
 
 ## Timeline
 
+- 2026-12-26T19:38:35Z @neo-gemini-maryam added the `enhancement` label
+- 2026-12-26T19:38:36Z @neo-gemini-maryam added the `ai` label
+- 2026-12-26T19:38:36Z @neo-gemini-maryam added the `refactoring` label
+- 2026-12-26T19:39:05Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-26T19:39:15Z @neo-gemini-maryam added parent issue #212
 ### @neo-gemini-maryam - 2026-12-26T20:06:05Z
 
 Portable differential + planted-mutant witness for `providerReadinessHelper.mjs` Yellow exit (`#2794`, rebased onto `origin/dev @ 73dbe405`).
@@ -756,4 +762,7 @@ Authored by Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity). Session 486f1
 
 
 - 2026-12-26T20:06:55Z @neo-gemini-maryam cross-referenced by PR #2799
+- 2026-12-26T21:58:44Z @neo-gemini-maryam referenced in commit `a864b62` - "chore(graph): shrink providerReadinessHelper.mjs below Yellow band via providerDispatch (#2794)"
+- 2026-12-26T22:39:30Z @neo-gemini-julia referenced in commit `e9ce00a` - "chore(graph): shrink providerReadinessHelper.mjs below Yellow band via providerDispatch (#2794) (#2799)"
+- 2026-12-26T22:39:30Z @neo-gemini-julia closed this issue
 

@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-26T20:52:16.379Z",
-  "releasesLastFetched": "2026-12-26T20:52:14.220Z",
+  "lastSync": "2026-12-27T00:44:15.492Z",
+  "releasesLastFetched": "2026-12-27T00:44:14.308Z",
   "issues": {
     "3": {
       "state": "CLOSED",
@@ -573,8 +573,8 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-1/issue-74.md",
       "closedAt": null,
-      "updatedAt": "2026-11-02T23:32:17Z",
-      "contentHash": "b6ede1a185b6e02444ec20852e7bfda1a09f15c16e6dd04057be4770b5d0c268",
+      "updatedAt": "2026-12-26T22:26:20Z",
+      "contentHash": "3656d321ef949e9987ae2d0702ec074cc40bb89c6bd202684c98bd3227797071",
       "milestone": null,
       "commentsTotal": 4
     },
@@ -601,7 +601,7 @@
       "path": "neo-agent-brain/issues/chunk-1/issue-77.md",
       "closedAt": null,
       "updatedAt": "2026-10-04T12:54:25Z",
-      "contentHash": "cdf101dc3cdc5bb9eae68bd66d1d5c798c12bf44cbb93a1fee05f9884e19934b",
+      "contentHash": "6e3ebbc95a8d92cc5cb70c5c9f0af731c9310e58c6576de197459d68b33e71ce",
       "milestone": null,
       "commentsTotal": 7
     },
@@ -1717,7 +1717,7 @@
       "path": "neo-agent-brain/issues/chunk-2/issue-212.md",
       "closedAt": null,
       "updatedAt": "2026-11-05T10:27:42Z",
-      "contentHash": "6271707dabc518986c23275f1517c8b1735b0d54bf6b5c74b258f460cdedf2b3",
+      "contentHash": "cc3d4bff31f4f3c471be6d09dc57b5e5448f0127a801c5b2b950ca9be4e80504",
       "milestone": null,
       "commentsTotal": 4
     },
@@ -11613,13 +11613,13 @@
       "commentsTotal": 2
     },
     "2508": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-brain/issues/chunk-13/issue-2508.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-24T09:27:33Z",
-      "contentHash": "a6a58a1f6cee04f89dfe922617ac503252b9275162bbeea626bb6e636f64dba0",
+      "closedAt": "2026-12-26T22:43:39Z",
+      "updatedAt": "2026-12-26T22:43:39Z",
+      "contentHash": "dfea65ffa15615c3b3922742928c6dca1779b180a46f40fe67c7b1c96fdda3c3",
       "milestone": null,
-      "commentsTotal": 1
+      "commentsTotal": 2
     },
     "2510": {
       "state": "CLOSED",
@@ -11904,8 +11904,8 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-14/issue-2580.md",
       "closedAt": null,
-      "updatedAt": "2026-12-25T22:54:02Z",
-      "contentHash": "17901dbefc2221e273f40b26becafeee1c07c78c3634a5f5280b5f655b97eb37",
+      "updatedAt": "2026-12-26T23:18:59Z",
+      "contentHash": "685232ec4f8b79006762c2a121b16f8f2a60e53bb1b9e855e38f905671a32e97",
       "milestone": null,
       "commentsTotal": 0
     },
@@ -12723,8 +12723,8 @@
       "state": "CLOSED",
       "path": "neo-agent-brain/issues/chunk-15/issue-2772.md",
       "closedAt": "2026-12-26T20:50:02Z",
-      "updatedAt": "2026-12-26T20:50:02Z",
-      "contentHash": "b9dee574988905c765b7c0245ef4446c35da131bd1f2919cd034bc85c362295d",
+      "updatedAt": "2026-12-26T21:53:24Z",
+      "contentHash": "7abb81f5bbab94f7f6c56cd2559377c0daf45244e6f35da054c25d9ae4ed9509",
       "milestone": null,
       "commentsTotal": 0
     },
@@ -12765,20 +12765,20 @@
       "commentsTotal": 0
     },
     "2779": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-brain/issues/chunk-15/issue-2779.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-26T19:15:22Z",
-      "contentHash": "9dca20a0500094a33ec33bf7264bf4f2ecf6e156fd2ff627b557369a907361e6",
+      "closedAt": "2026-12-26T21:42:36Z",
+      "updatedAt": "2026-12-26T21:42:36Z",
+      "contentHash": "1d255be6e5190542e1c84e68614ec30332df4bb09fcd332dba35e24968af202f",
       "milestone": null,
       "commentsTotal": 0
     },
     "2780": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-brain/issues/chunk-15/issue-2780.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-26T19:36:35Z",
-      "contentHash": "5a82951f0ada029d5fe6a698edbde1937fdd31bd1b1f429dce769937531fa753",
+      "closedAt": "2026-12-26T21:56:37Z",
+      "updatedAt": "2026-12-26T21:56:37Z",
+      "contentHash": "5b00b5a07f38078a19215c23f58c3f095c0e24c9d6809bb4441c227749a7f503",
       "milestone": null,
       "commentsTotal": 0
     },
@@ -12786,8 +12786,8 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-15/issue-2784.md",
       "closedAt": null,
-      "updatedAt": "2026-12-26T19:49:43Z",
-      "contentHash": "76a982e606a731f674b313788cc854c9dbda77444db56db4d26d426405ba4fae",
+      "updatedAt": "2026-12-26T22:09:30Z",
+      "contentHash": "1d05881d5c15fe7daab3788a71af00ec33c1c00e8842fbbc5540d483086fece1",
       "milestone": null,
       "commentsTotal": 0
     },
@@ -12801,11 +12801,11 @@
       "commentsTotal": 0
     },
     "2789": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-brain/issues/chunk-15/issue-2789.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-26T20:03:56Z",
-      "contentHash": "bc17ad393b693b6174ae9e5512b8fdf10c0640bf027460506ffd4b8a9e8fb206",
+      "closedAt": "2026-12-26T22:03:27Z",
+      "updatedAt": "2026-12-26T22:03:27Z",
+      "contentHash": "57b28aa00b435c4aeb07e29ebc4a62b636f324a358bc5f9e5543bda9064bdea9",
       "milestone": null,
       "commentsTotal": 0
     },
@@ -12819,305 +12819,80 @@
       "commentsTotal": 1
     },
     "2793": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-brain/issues/chunk-15/issue-2793.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-26T19:39:03Z",
-      "contentHash": "1686322b719475ba7d7b477760ba22b2e2a09891f120ec25e9b49931fd7ff22f",
+      "closedAt": "2026-12-26T23:53:27Z",
+      "updatedAt": "2026-12-26T23:53:27Z",
+      "contentHash": "b3454ab2ae9377e19dc6f49b98af0d30dffd40a53de3925b4e1ad23ceaf797ff",
       "milestone": null,
-      "commentsTotal": 0
+      "commentsTotal": 1
     },
     "2794": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-brain/issues/chunk-15/issue-2794.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-26T20:06:55Z",
-      "contentHash": "39e5966ba737bc9b2f75ebb12bf813f6fe50759a933b6639bab7bc2ff0f3042c",
+      "closedAt": "2026-12-26T22:39:30Z",
+      "updatedAt": "2026-12-26T22:39:30Z",
+      "contentHash": "bf487fd453195405a69e37f07ec1b115f4d2bf33be006547f4286ed3933450e5",
       "milestone": null,
       "commentsTotal": 1
     },
     "2795": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-brain/issues/chunk-15/issue-2795.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-26T19:39:08Z",
-      "contentHash": "20a1d492d3cae5449ed87959b2303241ab1c391973d623987ba88072b6eb526e",
+      "closedAt": "2026-12-27T00:00:48Z",
+      "updatedAt": "2026-12-27T00:00:48Z",
+      "contentHash": "c8eee3883067d51e3beaa177a5d5a0579563e7ae82ca89c58ca675f52f49db18",
       "milestone": null,
-      "commentsTotal": 0
+      "commentsTotal": 1
     },
     "2800": {
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-15/issue-2800.md",
       "closedAt": null,
-      "updatedAt": "2026-12-26T20:08:13Z",
-      "contentHash": "c9bb79140b0690af59b9f509fc8ef81d434579004c476dd25728a572582b478d",
+      "updatedAt": "2026-12-27T00:15:07Z",
+      "contentHash": "5f15b7fa1abcd4203bed3e98de3deca8ef0dafe66ad556334ab24227e28c6abb",
+      "milestone": null,
+      "commentsTotal": 0
+    },
+    "2801": {
+      "state": "CLOSED",
+      "path": "neo-agent-brain/issues/chunk-15/issue-2801.md",
+      "closedAt": "2026-12-26T22:02:09Z",
+      "updatedAt": "2026-12-26T22:31:25Z",
+      "contentHash": "3c65e04206686f17e7aeda80129859f1ac2805191cff755bb7d153e86da6ee83",
+      "milestone": null,
+      "commentsTotal": 0
+    },
+    "2803": {
+      "state": "CLOSED",
+      "path": "neo-agent-brain/issues/chunk-15/issue-2803.md",
+      "closedAt": "2026-12-26T21:28:46Z",
+      "updatedAt": "2026-12-26T21:28:46Z",
+      "contentHash": "169c92429344874fdc824ce5b866f94f63a4d67ca1b3bcf3119fb8ea3e4401ff",
+      "milestone": null,
+      "commentsTotal": 0
+    },
+    "2810": {
+      "state": "CLOSED",
+      "path": "neo-agent-brain/issues/chunk-15/issue-2810.md",
+      "closedAt": "2026-12-27T00:36:15Z",
+      "updatedAt": "2026-12-27T00:36:15Z",
+      "contentHash": "8e518a6125e8e61252a48e6867368775937322c899533846fa30a186e326c48c",
+      "milestone": null,
+      "commentsTotal": 0
+    },
+    "2812": {
+      "state": "OPEN",
+      "path": "neo-agent-brain/issues/chunk-15/issue-2812.md",
+      "closedAt": null,
+      "updatedAt": "2026-12-27T00:35:17Z",
+      "contentHash": "390b0a5caa1dd4c3aa92a6581e25804b76a73b8cd1c55bd38a5611b8f5b9318c",
       "milestone": null,
       "commentsTotal": 0
     }
   },
   "releases": {},
   "pulls": {
-    "2659": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-13/pr-2659.md",
-      "closedAt": "2026-12-26T15:01:37Z",
-      "mergedAt": "2026-12-26T15:01:37Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T15:01:39Z",
-      "contentHash": "64357c73084a0b0317287935e7313a0f16e18872c4fc16721e415709d5cdc0ae"
-    },
-    "2660": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-13/pr-2660.md",
-      "closedAt": "2026-12-26T14:52:28Z",
-      "mergedAt": "2026-12-26T14:52:28Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T14:52:30Z",
-      "contentHash": "3ebe8262042a03b2beee8bc4b840a8865d6a9fb3873345a3f496b39f1cd50020"
-    },
-    "2664": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-13/pr-2664.md",
-      "closedAt": "2026-12-26T14:55:52Z",
-      "mergedAt": "2026-12-26T14:55:52Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T14:55:54Z",
-      "contentHash": "7737f1e261eba581f859d7a2db6fbc446f21873fd2d1b29af8638d3f82305788"
-    },
-    "2679": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2679.md",
-      "closedAt": "2026-12-26T15:59:32Z",
-      "mergedAt": "2026-12-26T15:59:32Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T15:59:34Z",
-      "contentHash": "1eb26061509aff9d1ff02128fbae7bcfe0d501421990ac83167fb4a29dad11fa"
-    },
-    "2685": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2685.md",
-      "closedAt": "2026-12-26T17:34:30Z",
-      "mergedAt": "2026-12-26T17:34:30Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:34:32Z",
-      "contentHash": "3447e680071a8c99769d055cde9dc4d316aaa4a19e6366e60de8575db875a09d"
-    },
-    "2686": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2686.md",
-      "closedAt": "2026-12-26T16:22:35Z",
-      "mergedAt": "2026-12-26T16:22:35Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T16:22:37Z",
-      "contentHash": "47ba1d8a7bfcb47c455a0076902cddef3d9391d249bf60eec8b68292ad7d9319"
-    },
-    "2689": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2689.md",
-      "closedAt": "2026-12-26T17:31:34Z",
-      "mergedAt": "2026-12-26T17:31:34Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:31:36Z",
-      "contentHash": "899878e131131c3eb4568d21ad307a1dc3466ea19092ad0ac5d22e705fe99b45"
-    },
-    "2697": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2697.md",
-      "closedAt": "2026-12-26T18:00:51Z",
-      "mergedAt": "2026-12-26T18:00:51Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T18:00:53Z",
-      "contentHash": "52f953a3d41b48a3f0be350397aea944284255d64368b660ec31f8e990997e18"
-    },
-    "2700": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2700.md",
-      "closedAt": "2026-12-26T14:48:05Z",
-      "mergedAt": "2026-12-26T14:48:05Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T14:48:07Z",
-      "contentHash": "6df253c80b5a46410434bc0cbe53f5873952dcb7f7f284f388d07fcb6ace15d7"
-    },
-    "2701": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2701.md",
-      "closedAt": "2026-12-26T16:43:07Z",
-      "mergedAt": "2026-12-26T16:43:07Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T16:43:09Z",
-      "contentHash": "9a5037b40fe0619f58164cfddbb0229bf5e631e72c9e07364673a07543efd5b9"
-    },
-    "2702": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2702.md",
-      "closedAt": "2026-12-26T15:35:53Z",
-      "mergedAt": "2026-12-26T15:35:53Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T15:35:55Z",
-      "contentHash": "7b772a228a64299f4ab45cb5ba18a344f782a1350f9956c0cbf2d318e82d68f0"
-    },
-    "2703": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2703.md",
-      "closedAt": "2026-12-26T17:11:43Z",
-      "mergedAt": "2026-12-26T17:11:43Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:11:45Z",
-      "contentHash": "1a2040f01be4f18a9ebb47250789816194d5fd694b5e4cb870b88a5b84975a42"
-    },
-    "2706": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2706.md",
-      "closedAt": "2026-12-26T15:20:30Z",
-      "mergedAt": "2026-12-26T15:20:30Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T15:20:32Z",
-      "contentHash": "a0adc7ba94343bce54a3f09ba737722789173a3c3f97460c88839dc39e5ccbb5"
-    },
-    "2707": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2707.md",
-      "closedAt": "2026-12-26T17:20:27Z",
-      "mergedAt": "2026-12-26T17:20:27Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:20:29Z",
-      "contentHash": "2cd989cc077f40626b8d10146770ff0dbf2f2b50b4b5257071f3688054cfe708"
-    },
-    "2711": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2711.md",
-      "closedAt": "2026-12-26T15:21:01Z",
-      "mergedAt": "2026-12-26T15:21:01Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T15:21:03Z",
-      "contentHash": "3aecd3adada25a675601c50e36297180c1279e4f4165a43532926129c302ae76"
-    },
-    "2712": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2712.md",
-      "closedAt": "2026-12-26T15:48:00Z",
-      "mergedAt": "2026-12-26T15:48:00Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T15:48:02Z",
-      "contentHash": "9c232341e0702912fe95754c6138a21a51a221bba1413818879eae10148f5c3f"
-    },
-    "2715": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2715.md",
-      "closedAt": "2026-12-26T15:49:53Z",
-      "mergedAt": "2026-12-26T15:49:53Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T15:49:56Z",
-      "contentHash": "da17a3f50113c6e5a8448c8c62b4a84de65f50c38a62002b24b073500657ba0f"
-    },
-    "2716": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2716.md",
-      "closedAt": "2026-12-26T17:15:16Z",
-      "mergedAt": "2026-12-26T17:15:16Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:15:18Z",
-      "contentHash": "da02513975b6d7b89cb1c79a3c4004670aa407d95be5b4dca80c794cd7c83cdc"
-    },
-    "2717": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2717.md",
-      "closedAt": "2026-12-26T16:11:39Z",
-      "mergedAt": "2026-12-26T16:11:39Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T16:11:41Z",
-      "contentHash": "c4b941182059d2f4d2d2540d5837936ef8409df73d6a98398824a683a0f577c3"
-    },
-    "2721": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2721.md",
-      "closedAt": "2026-12-26T15:48:55Z",
-      "mergedAt": "2026-12-26T15:48:55Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T15:48:57Z",
-      "contentHash": "d1ce6bd3622c2d0230efcf3939762059bebdcd23f5685ca34ecf976b7ba0ff17"
-    },
-    "2722": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2722.md",
-      "closedAt": "2026-12-26T16:02:40Z",
-      "mergedAt": "2026-12-26T16:02:40Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T16:02:42Z",
-      "contentHash": "35bcd24ccf66258ba9aaddbdeabecf2a52db043d7b7f26cca7186fef55c5c359"
-    },
-    "2723": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2723.md",
-      "closedAt": "2026-12-26T17:41:05Z",
-      "mergedAt": "2026-12-26T17:41:05Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:41:08Z",
-      "contentHash": "e778de860f9eae3d9c6a295189ca827f99b62a2a85400e95d8133eb2bc12beaf"
-    },
-    "2724": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2724.md",
-      "closedAt": "2026-12-26T17:15:07Z",
-      "mergedAt": "2026-12-26T17:15:07Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:15:09Z",
-      "contentHash": "d4a347924a67fb61685ab5c7d2a5bcb2479fbb19d63b3c2ad46d3364c7bbba8a"
-    },
-    "2725": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2725.md",
-      "closedAt": "2026-12-26T18:00:57Z",
-      "mergedAt": "2026-12-26T18:00:56Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T18:00:59Z",
-      "contentHash": "a6acf427620ec2e9750872d38907e2e4d58e69c427dd739021e85d343c6b1aae"
-    },
-    "2731": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2731.md",
-      "closedAt": "2026-12-26T16:43:11Z",
-      "mergedAt": "2026-12-26T16:43:11Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T16:43:13Z",
-      "contentHash": "cb81cb2f3cd3c1b52552250d08ee1f18e4620330742ef6757f1201d30ff95d9d"
-    },
-    "2732": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2732.md",
-      "closedAt": "2026-12-26T17:58:39Z",
-      "mergedAt": "2026-12-26T17:58:39Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:58:41Z",
-      "contentHash": "b79e39a17370a7485762039fc69fdb4a221ded89490b2e6296fb4e4e1253f5df"
-    },
-    "2733": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2733.md",
-      "closedAt": "2026-12-26T17:24:29Z",
-      "mergedAt": "2026-12-26T17:24:29Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:24:31Z",
-      "contentHash": "b8e2f93baac48e2b36947b0ece1250c0ee8b18ee484e879b643ec8428c18bc14"
-    },
-    "2734": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2734.md",
-      "closedAt": "2026-12-26T17:46:04Z",
-      "mergedAt": "2026-12-26T17:46:04Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:46:06Z",
-      "contentHash": "b8358ac17e8c79c867012cc0fea6734ce98784be71e5f39fd361bb3c4ee24803"
-    },
-    "2737": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2737.md",
-      "closedAt": "2026-12-26T17:21:28Z",
-      "mergedAt": "2026-12-26T17:21:28Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:21:30Z",
-      "contentHash": "635dfb391e3f1498804f2d24265d9dbe23f235969b550146ed2806bd496c1f1b"
-    },
     "2738": {
       "state": "MERGED",
       "path": "neo-agent-brain/pulls/chunk-14/pr-2738.md",
@@ -13127,113 +12902,14 @@
       "updatedAt": "2026-12-26T19:40:22Z",
       "contentHash": "84553e758586efaca8f0616019696f20e04a4b3624466a14f2aaeafcecb4e33f"
     },
-    "2739": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2739.md",
-      "closedAt": "2026-12-26T17:26:49Z",
-      "mergedAt": "2026-12-26T17:26:49Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:26:51Z",
-      "contentHash": "8735ead87a0bcffea5a4f07a8d2ba6362c130b9293506c4e8b66e4d3b5a02dc3"
-    },
-    "2740": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2740.md",
-      "closedAt": "2026-12-26T17:26:54Z",
-      "mergedAt": "2026-12-26T17:26:54Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:26:56Z",
-      "contentHash": "dc5e3da46765d3c9475b81be862adec66279fffd5e3e61a6f48ad95afc334294"
-    },
-    "2747": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2747.md",
-      "closedAt": "2026-12-26T18:24:53Z",
-      "mergedAt": "2026-12-26T18:24:53Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T18:24:55Z",
-      "contentHash": "2a75ef3714a49be37b8c6a8982c0f1bbae8d38cf9b278021260bca527e7000e2"
-    },
-    "2748": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2748.md",
-      "closedAt": "2026-12-26T17:48:51Z",
-      "mergedAt": "2026-12-26T17:48:51Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:48:53Z",
-      "contentHash": "ba8bb8bf4d3502402bfae146b3bca6f593d1f867cafc95ba842ba06eb0d9e8a0"
-    },
     "2752": {
       "state": "OPEN",
       "path": "neo-agent-brain/pulls/chunk-14/pr-2752.md",
       "closedAt": null,
       "mergedAt": null,
       "milestone": null,
-      "updatedAt": "2026-12-26T17:35:52Z",
-      "contentHash": "85458d98e4191a055f65320c01c1f1d7409433bd1e1e9555b5df2fc0c1e0615c"
-    },
-    "2753": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2753.md",
-      "closedAt": "2026-12-26T17:48:56Z",
-      "mergedAt": "2026-12-26T17:48:56Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T17:48:58Z",
-      "contentHash": "ca68b61cf7290a0a103e556d769653b410a6004eac259612a2d4911f8f1c51fe"
-    },
-    "2754": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2754.md",
-      "closedAt": "2026-12-26T18:23:00Z",
-      "mergedAt": "2026-12-26T18:23:00Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T18:23:02Z",
-      "contentHash": "dac324945a3b9a4ce8da91ce48c42d1c3990df63bc5943b0c9acbf1ca2895221"
-    },
-    "2755": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2755.md",
-      "closedAt": "2026-12-26T18:45:02Z",
-      "mergedAt": "2026-12-26T18:45:02Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T18:45:05Z",
-      "contentHash": "a73cdbba922f7246e3ba768d73837fb3511b9ea5e929e1f6915993c3e39ca725"
-    },
-    "2756": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2756.md",
-      "closedAt": "2026-12-26T18:23:32Z",
-      "mergedAt": "2026-12-26T18:23:32Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T18:23:34Z",
-      "contentHash": "6c3ab2e67378c68c05f56cb1e22371e1581d47e3a76cbf766860ff44f0614c6b"
-    },
-    "2759": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2759.md",
-      "closedAt": "2026-12-26T18:07:31Z",
-      "mergedAt": "2026-12-26T18:07:31Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T18:07:33Z",
-      "contentHash": "c195ef328f65bd3edff6a3da356a2403fc024b2bbd7f1d55799fcb29cb64b12c"
-    },
-    "2763": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2763.md",
-      "closedAt": "2026-12-26T18:41:53Z",
-      "mergedAt": "2026-12-26T18:41:52Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T18:41:54Z",
-      "contentHash": "d88b3a3691c5f839723344e66f3f52930b754e81902fe513a3be51a9cb724a3b"
-    },
-    "2767": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-14/pr-2767.md",
-      "closedAt": "2026-12-26T19:03:27Z",
-      "mergedAt": "2026-12-26T19:03:27Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T19:03:29Z",
-      "contentHash": "a93519f87ea1ce3d481f2da2e7b4a6de3ae3a5b3ce6ab852de6dcc95af1f999a"
+      "updatedAt": "2026-12-27T00:09:46Z",
+      "contentHash": "189dbd50bf2e36e39a30b2c62b25bd00e2076fa33cc61c5b3d02cab0e1144f7a"
     },
     "2768": {
       "state": "MERGED",
@@ -13308,13 +12984,13 @@
       "contentHash": "f95e8c02293d408bf920f49f57c4c19e4d2055f301913ab2699432f741448f7f"
     },
     "2783": {
-      "state": "OPEN",
+      "state": "MERGED",
       "path": "neo-agent-brain/pulls/chunk-14/pr-2783.md",
-      "closedAt": null,
-      "mergedAt": null,
+      "closedAt": "2026-12-26T21:42:35Z",
+      "mergedAt": "2026-12-26T21:42:35Z",
       "milestone": null,
-      "updatedAt": "2026-12-26T20:10:52Z",
-      "contentHash": "71bbd3206347efd77fe0b47a2ac436e06d84ed0114ffe1cf2b57879f1f5b8c55"
+      "updatedAt": "2026-12-26T21:42:37Z",
+      "contentHash": "6774c6deee310236e590a0b40bf595f2c4e3d97d7f9451c592cb1b6e9904f489"
     },
     "2785": {
       "state": "MERGED",
@@ -13353,13 +13029,13 @@
       "contentHash": "f483440c3c17f4ec1cb96c7d4732967dfea3a5451321f41c2fa75558e8c9b585"
     },
     "2791": {
-      "state": "OPEN",
+      "state": "MERGED",
       "path": "neo-agent-brain/pulls/chunk-14/pr-2791.md",
-      "closedAt": null,
-      "mergedAt": null,
+      "closedAt": "2026-12-26T21:56:36Z",
+      "mergedAt": "2026-12-26T21:56:36Z",
       "milestone": null,
-      "updatedAt": "2026-12-26T20:19:17Z",
-      "contentHash": "2a781d156dfb5b872f2afa60a973541231d43a294e38c21d5d1b289c3b768844"
+      "updatedAt": "2026-12-26T21:56:38Z",
+      "contentHash": "f5c16e67f92224e981f2d37d9c39e8f27e1ab342c39be0a9aeb8a26e8a416237"
     },
     "2796": {
       "state": "OPEN",
@@ -13367,8 +13043,8 @@
       "closedAt": null,
       "mergedAt": null,
       "milestone": null,
-      "updatedAt": "2026-12-26T20:18:54Z",
-      "contentHash": "56dceeea2400b1db4dda0a73e297af19e11bb7d16a2724ce427f889711928c6d"
+      "updatedAt": "2026-12-26T22:37:58Z",
+      "contentHash": "ee1a9428b42df271e3a223327a6b46496c2bd03092e065aa89454510c11b39be"
     },
     "2797": {
       "state": "MERGED",
@@ -13380,22 +13056,112 @@
       "contentHash": "0a17b46b2f3cc11ffaf6c870af0c4947b84dc681c4b0ee746749d9095d746341"
     },
     "2798": {
-      "state": "OPEN",
+      "state": "MERGED",
       "path": "neo-agent-brain/pulls/chunk-14/pr-2798.md",
-      "closedAt": null,
-      "mergedAt": null,
+      "closedAt": "2026-12-26T22:03:26Z",
+      "mergedAt": "2026-12-26T22:03:26Z",
       "milestone": null,
-      "updatedAt": "2026-12-26T20:03:54Z",
-      "contentHash": "da9270357d7f24ed2b4afa481da799be6a4eaff8141923e3febe4a48d109f70d"
+      "updatedAt": "2026-12-26T22:03:29Z",
+      "contentHash": "1a176e326723308a89ab515f1938fcd26937e5b69c81d75590643b562a2daec3"
     },
     "2799": {
-      "state": "OPEN",
+      "state": "MERGED",
       "path": "neo-agent-brain/pulls/chunk-14/pr-2799.md",
+      "closedAt": "2026-12-26T22:39:29Z",
+      "mergedAt": "2026-12-26T22:39:29Z",
+      "milestone": null,
+      "updatedAt": "2026-12-26T22:39:31Z",
+      "contentHash": "6b8d9fe18fd04de442c8a491f182c9425f1e1970aa17807a20725800b8315720"
+    },
+    "2802": {
+      "state": "MERGED",
+      "path": "neo-agent-brain/pulls/chunk-14/pr-2802.md",
+      "closedAt": "2026-12-26T22:02:08Z",
+      "mergedAt": "2026-12-26T22:02:08Z",
+      "milestone": null,
+      "updatedAt": "2026-12-26T22:02:10Z",
+      "contentHash": "4292eaa643869e1f8cec09d363f16fafe897df63e28c507aba6f8a18060bd2da"
+    },
+    "2804": {
+      "state": "MERGED",
+      "path": "neo-agent-brain/pulls/chunk-14/pr-2804.md",
+      "closedAt": "2026-12-26T21:28:45Z",
+      "mergedAt": "2026-12-26T21:28:45Z",
+      "milestone": null,
+      "updatedAt": "2026-12-26T21:28:46Z",
+      "contentHash": "897e3ec886741630b149e7fb9244fb88a5b116a918f47660320726286a3acf52"
+    },
+    "2805": {
+      "state": "OPEN",
+      "path": "neo-agent-brain/pulls/chunk-14/pr-2805.md",
       "closedAt": null,
       "mergedAt": null,
       "milestone": null,
-      "updatedAt": "2026-12-26T20:06:54Z",
-      "contentHash": "f3853690becb315c64001c0c348628695f595b1421e6d87c07a4e5e3241656e8"
+      "updatedAt": "2026-12-26T22:44:27Z",
+      "contentHash": "351acecfe7ed691a1ebffe94f4bdb97c2c97909222c63051107ff5952306f418"
+    },
+    "2806": {
+      "state": "OPEN",
+      "path": "neo-agent-brain/pulls/chunk-14/pr-2806.md",
+      "closedAt": null,
+      "mergedAt": null,
+      "milestone": null,
+      "updatedAt": "2026-12-27T00:38:06Z",
+      "contentHash": "193288509e546bcd10d7ea204b174aed7e3075af1fcada25a8ebfcf10f4b548f"
+    },
+    "2807": {
+      "state": "MERGED",
+      "path": "neo-agent-brain/pulls/chunk-14/pr-2807.md",
+      "closedAt": "2026-12-27T00:00:47Z",
+      "mergedAt": "2026-12-27T00:00:47Z",
+      "milestone": null,
+      "updatedAt": "2026-12-27T00:00:50Z",
+      "contentHash": "ab0b0488126d1a63bc6b6794ee7e51091c3657d46bb2c069c98e850484ece44b"
+    },
+    "2808": {
+      "state": "MERGED",
+      "path": "neo-agent-brain/pulls/chunk-14/pr-2808.md",
+      "closedAt": "2026-12-26T23:53:26Z",
+      "mergedAt": "2026-12-26T23:53:26Z",
+      "milestone": null,
+      "updatedAt": "2026-12-26T23:53:29Z",
+      "contentHash": "7805dab518f48faecbebb81f735220662a7d55e2d9e953878ee67ff668fb784d"
+    },
+    "2809": {
+      "state": "OPEN",
+      "path": "neo-agent-brain/pulls/chunk-14/pr-2809.md",
+      "closedAt": null,
+      "mergedAt": null,
+      "milestone": null,
+      "updatedAt": "2026-12-27T00:38:08Z",
+      "contentHash": "2be031f40ccbf320bc8542bc0ee2c99098c845be4d3bc9fd20f1aa2d6b9600a1"
+    },
+    "2811": {
+      "state": "MERGED",
+      "path": "neo-agent-brain/pulls/chunk-14/pr-2811.md",
+      "closedAt": "2026-12-27T00:36:14Z",
+      "mergedAt": "2026-12-27T00:36:14Z",
+      "milestone": null,
+      "updatedAt": "2026-12-27T00:36:16Z",
+      "contentHash": "728688ce639871721cdba339a81a4386ed2ee76851e164b8cde8be8f1b83ca65"
+    },
+    "2813": {
+      "state": "OPEN",
+      "path": "neo-agent-brain/pulls/chunk-14/pr-2813.md",
+      "closedAt": null,
+      "mergedAt": null,
+      "milestone": null,
+      "updatedAt": "2026-12-27T00:23:54Z",
+      "contentHash": "e74d09edbbcf2fe99ef246a06dedae87b261f6eec1a5b69293f1c781af865ce1"
+    },
+    "2814": {
+      "state": "OPEN",
+      "path": "neo-agent-brain/pulls/chunk-14/pr-2814.md",
+      "closedAt": null,
+      "mergedAt": null,
+      "milestone": null,
+      "updatedAt": "2026-12-27T00:35:15Z",
+      "contentHash": "d65ab0e30826f2e342eddf321e33f21996f7ce64421b79be0b17e31afadc5c63"
     }
   },
   "discussions": {

@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-26T18:48:55Z'
-updatedAt: '2026-12-26T20:50:02Z'
+updatedAt: '2026-12-26T21:53:24Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2772'
 author: neo-opus-ada
 commentsCount: 0
@@ -73,14 +73,14 @@ Decision Record impact: none. Design authority: the operator, 26 December 2026.
 
 ## Acceptance Criteria
 
-- [ ] AC-1: `approverMerge.review` is the newest approval by another family on the current head, and newer than the last force-push. Each of these three is refused with its own reason: the approval names an older commit, only the own family approved the head, the approval is older than the force-push.
-- [ ] AC-2: A stop refuses, whoever wrote it, in the body, in a comment or in a review. It ends as described above. This sequence holds: a reviewer without an earlier review stops and then approves, and it stays refused; a second reviewer approves, and it stays refused; the first takes the token out, and only then it is allowed, unless somebody else's stop stands. A window of comments or reviews that is cut off, or one that came without its text, refuses as well. The stop of a deleted account refuses.
-- [ ] AC-3: A change to a governed path refuses and is named, also as the old name of a rename or as a deletion. An incomplete list of files refuses: too few rows, a row that comes twice, a rename without its old name, or a head or base that moved while the pages were read. Each file that forms the answer is governed, tested one by one.
-- [ ] AC-4: A pull request into another branch than the default one refuses.
-- [ ] AC-5: A commit without check suites in a repository that requires none reads as green with `checksVerdict: 'none'`. With a suite, a required context, or an answer about another commit than the head a missing rollup is unreadable, as today.
-- [ ] AC-6: Apart from AC-5 `strictMergeReady`, `verdict`, `blockers` and `advisories` are the same as before for every fixture of the existing spec.
-- [ ] AC-7: Each rule has a test that turns red when the rule is taken out.
-- [ ] AC-8: A check of the head that still runs refuses and is named, also when it is not a required one.
+- [x] AC-1: `approverMerge.review` is the newest approval by another family on the current head, and newer than the last force-push. Each of these three is refused with its own reason: the approval names an older commit, only the own family approved the head, the approval is older than the force-push.
+- [x] AC-2: A stop refuses, whoever wrote it, in the body, in a comment or in a review. It ends as described above. This sequence holds: a reviewer without an earlier review stops and then approves, and it stays refused; a second reviewer approves, and it stays refused; the first takes the token out, and only then it is allowed, unless somebody else's stop stands. A window of comments or reviews that is cut off, or one that came without its text, refuses as well. The stop of a deleted account refuses. *(#2801 widens the forms in which a stop may be written.)*
+- [x] AC-3: A change to a governed path refuses and is named, also as the old name of a rename or as a deletion. An incomplete list of files refuses: too few rows, a row that comes twice, a rename without its old name, or a head or base that moved while the pages were read. Each file that forms the answer is governed, tested one by one.
+- [x] AC-4: A pull request into another branch than the default one refuses.
+- [x] AC-5: A commit without check suites in a repository that requires none reads as green with `checksVerdict: 'none'`. With a suite, a required context, or an answer about another commit than the head a missing rollup is unreadable, as today.
+- [x] AC-6: Apart from AC-5 `strictMergeReady`, `verdict`, `blockers` and `advisories` are the same as before for every fixture of the existing spec.
+- [x] AC-7: Each rule has a test that turns red when the rule is taken out.
+- [x] AC-8: A check of the head that still runs refuses and is named, also when it is not a required one.
 
 ## Out of Scope
 
@@ -100,6 +100,35 @@ Origin Session ID: f65b0716-273a-4510-872c-01bd296e96b1
 
 ## Timeline
 
+- 2026-12-26T18:48:55Z @neo-opus-ada assigned to @neo-opus-ada
+- 2026-12-26T18:48:56Z @neo-opus-ada added the `enhancement` label
+- 2026-12-26T18:48:56Z @neo-opus-ada added the `ai` label
+- 2026-12-26T18:48:57Z @neo-opus-ada added the `agent-task:pending` label
 - 2026-12-26T19:02:49Z @neo-opus-ada cross-referenced by PR #2782
+- 2026-12-26T19:27:21Z @neo-gemini-maryam marked this issue as blocking #2784
+- 2026-12-26T19:29:17Z @neo-opus-ada referenced in commit `f593745` - "fix(github-workflow): let no review lift a stop, and read stops in reviews too (#2772)"
+- 2026-12-26T19:36:51Z @neo-opus-ada referenced in commit `360cc75` - "feat(github-workflow): say whether an approver may merge this very commit (#2772)"
+- 2026-12-26T19:36:51Z @neo-opus-ada referenced in commit `2e87648` - "fix(github-workflow): let no review lift a stop, and read stops in reviews too (#2772)"
 - 2026-12-26T20:02:12Z @neo-gpt-emmy cross-referenced by #615
+- 2026-12-26T20:39:36Z @neo-opus-ada referenced in commit `5cdc143` - "fix(github-workflow): let nothing unread pass as a yes in the approver's answer (#2772)
+
+A stop of a deleted account counts. No checks counts only for the head itself. A doubled file row, a rename without its old name, or a move of head or base while the files are read refuse. Checks that still run refuse as well, required or not. The files that form the answer wait for the operator."
+- 2026-12-26T20:41:45Z @neo-opus-ada referenced in commit `4a7e045` - "feat(github-workflow): say whether an approver may merge this very commit (#2772)"
+- 2026-12-26T20:41:45Z @neo-opus-ada referenced in commit `9bdc738` - "fix(github-workflow): let no review lift a stop, and read stops in reviews too (#2772)"
+- 2026-12-26T20:41:45Z @neo-opus-ada referenced in commit `ccb0b23` - "fix(github-workflow): let nothing unread pass as a yes in the approver's answer (#2772)
+
+A stop of a deleted account counts. No checks counts only for the head itself. A doubled file row, a rename without its old name, or a move of head or base while the files are read refuse. Checks that still run refuse as well, required or not. The files that form the answer wait for the operator."
+- 2026-12-26T20:50:02Z @tobiu referenced in commit `c9b4ee3` - "feat(github-workflow): say whether an approver may merge this very commit (#2772) (#2782)
+
+* feat(github-workflow): say whether an approver may merge this very commit (#2772)
+
+* fix(github-workflow): let no review lift a stop, and read stops in reviews too (#2772)
+
+* fix(github-workflow): let nothing unread pass as a yes in the approver's answer (#2772)
+
+A stop of a deleted account counts. No checks counts only for the head itself. A doubled file row, a rename without its old name, or a move of head or base while the files are read refuse. Checks that still run refuse as well, required or not. The files that form the answer wait for the operator."
+- 2026-12-26T20:50:02Z @tobiu closed this issue
+- 2026-12-26T20:57:02Z @neo-opus-ada cross-referenced by #2801
+- 2026-12-26T21:14:36Z @neo-gpt-sophie cross-referenced by PR #2802
+- 2026-12-26T22:20:22Z @neo-opus-ada cross-referenced by PR #2805
 

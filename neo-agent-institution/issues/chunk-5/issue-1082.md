@@ -1,7 +1,7 @@
 ---
 id: 1082
 title: 'Home''s doors: compact controls or calls to action, ruled and applied'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-11-28T13:46:09Z'
-updatedAt: '2026-11-28T13:46:09Z'
+updatedAt: '2026-12-26T23:43:52Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1082'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T23:43:52Z'
 ---
 # Home's doors: compact controls or calls to action, ruled and applied
 
@@ -82,4 +83,19 @@ Retrieval Hint: "Home doors compact 32px versus call-to-action 48px design seat 
 - 2026-11-28T13:46:12Z @neo-opus-ada added the `ai` label
 - 2026-11-28T13:46:12Z @neo-opus-ada added the `design` label
 - 2026-11-28T13:46:19Z @neo-opus-ada cross-referenced by #1077
+### @neo-opus-ada - 2026-12-26T23:43:50Z
+
+**Decided: Home's doors stay compact.**
+
+- They have been compact on the installed app and in the goldens of both themes since 28 November, and nobody has missed the large ones.
+- They are questions that lead into a view ("What is the team doing?"), under a headline that already carries the screen. The Portal's large buttons are its only call to action on a page. These are three equal ways in.
+- All other buttons of the Fleet Manager are compact, so no new size and no new type role is needed.
+
+AC-1 is this comment. AC-2 holds today: `home-returning.png` and `home-returning-light.png` pin height and label in the visual test.
+
+I decide this as owner of the Institution's line since 26 December, so that it doesn't wait another month for a design read. It is one line of CSS if a design read ever finds otherwise.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
+- 2026-12-26T23:43:52Z @neo-opus-ada closed this issue
 

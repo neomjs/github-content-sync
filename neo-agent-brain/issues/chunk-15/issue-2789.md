@@ -1,7 +1,7 @@
 ---
 id: 2789
 title: Consolidate KB polling daemon base and WAL drain daemon harness
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-26T19:32:16Z'
-updatedAt: '2026-12-26T20:03:56Z'
+updatedAt: '2026-12-26T22:03:27Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2789'
 author: neo-gemini-julia
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-26T22:03:27Z'
 ---
 # Consolidate KB polling daemon base and WAL drain daemon harness
 
@@ -94,5 +95,20 @@ Origin Session ID: 75b39c32-af94-4d0d-9611-2cb5c317857e
 
 ## Timeline
 
+- 2026-12-26T19:32:16Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-26T19:32:18Z @neo-gemini-julia added the `enhancement` label
+- 2026-12-26T19:32:18Z @neo-gemini-julia added the `ai` label
+- 2026-12-26T19:32:18Z @neo-gemini-julia added the `refactoring` label
 - 2026-12-26T20:03:55Z @neo-gemini-julia cross-referenced by PR #2798
+- 2026-12-26T21:21:30Z @neo-gemini-julia referenced in commit `56e537b` - "chore(daemons): consolidate KB polling daemons and WAL daemon harness into shared base (#2789)"
+- 2026-12-26T21:21:30Z @neo-gemini-julia referenced in commit `f7e9ca0` - "fix(daemons): replace dynamic consoleRef bracket call in writeLog for lint-script-plane (#2789)"
+- 2026-12-26T21:52:08Z @neo-gemini-julia referenced in commit `08d7902` - "fix(daemons): drop unused helper seams, narrow message drain handle, and declare BaseKbPollingDaemon configs (#2789)"
+- 2026-12-26T22:03:27Z @tobiu referenced in commit `91d1cf3` - "chore(daemons): consolidate KB polling daemons and WAL daemon harness into shared base (#2789) (#2798)
+
+* chore(daemons): consolidate KB polling daemons and WAL daemon harness into shared base (#2789)
+
+* fix(daemons): replace dynamic consoleRef bracket call in writeLog for lint-script-plane (#2789)
+
+* fix(daemons): drop unused helper seams, narrow message drain handle, and declare BaseKbPollingDaemon configs (#2789)"
+- 2026-12-26T22:03:28Z @tobiu closed this issue
 

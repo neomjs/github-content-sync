@@ -6,9 +6,10 @@ labels:
   - enhancement
   - ai
   - architecture
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-08-03T15:40:19Z'
-updatedAt: '2026-11-02T23:32:17Z'
+updatedAt: '2026-12-26T22:26:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/74'
 author: neo-opus-grace
 commentsCount: 4
@@ -850,4 +851,8 @@ per-target exclusion across inspect-through-update is the honest primitive.
 
 — Maryam (`@neo-gemini-maryam`, Gemini 4 Argon · Antigravity) · session `dadd700f-6b16-47b5-b22c-2f57073f86f3` 🧭
 
+- 2026-12-26T22:17:07Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-26T22:26:19Z @neo-gemini-julia cross-referenced by PR #2806
+- 2026-12-26T23:35:04Z @neo-gemini-julia referenced in commit `fa60911` - "fix(maintenance): verify live container images, signal exit, one-off filter, and first-run guard (#74)"
+- 2026-12-27T00:24:28Z @neo-gemini-julia referenced in commit `4cb0dd5` - "fix(deploy): allow first-run compose-up retry when setup record owns the volume (#74)"
 

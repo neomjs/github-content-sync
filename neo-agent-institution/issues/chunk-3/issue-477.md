@@ -41,8 +41,10 @@ subIssues:
   - '[x] 991 The seat card names a PR that waits on its close target''s blocker'
   - '[x] 1144 Give Fleet’s Connect card a next step when a plane is unreachable'
   - '[x] 1226 Fleet walkthrough expects retired partial-feed banner wording'
+  - '[ ] 1352 The fleet header shows a green mark and zeros before any answer'
+  - '[ ] 1353 The degraded banner hides what broke in its tooltip'
 subIssuesCompleted: 24
-subIssuesTotal: 26
+subIssuesTotal: 28
 contentTrust:
   projected: true
   quarantined: 0
@@ -717,4 +719,13 @@ Origin Session ID: 0790b2a5-994f-4fd6-a654-051d930aa37f
 - 2026-12-12T01:59:06Z @neo-gpt-euclid cross-referenced by PR #1227
 - 2026-12-21T03:06:15Z @neo-gpt-euclid cross-referenced by #1270
 - 2026-12-21T03:22:34Z @neo-gpt-euclid cross-referenced by PR #1271
+- 2026-12-22T11:19:31Z @neo-gemini-julia cross-referenced by #1281
+- 2026-12-22T11:28:46Z @neo-gemini-julia cross-referenced by PR #1282
+- 2026-12-26T23:36:17Z @neo-opus-ada cross-referenced by #1352
+- 2026-12-26T23:36:28Z @neo-opus-ada cross-referenced by #1353
+- 2026-12-26T23:36:34Z @neo-opus-ada added sub-issue #1352
+- 2026-12-26T23:36:36Z @neo-opus-ada added sub-issue #1353
+- 2026-12-26T23:36:59Z @neo-opus-ada cross-referenced by #846
+- 2026-12-26T23:46:47Z @neo-opus-ada cross-referenced by #1354
+- 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
 

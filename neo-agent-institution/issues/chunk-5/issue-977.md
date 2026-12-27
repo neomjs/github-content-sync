@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-11-15T00:54:37Z'
-updatedAt: '2026-11-15T04:56:21Z'
+updatedAt: '2026-12-26T23:44:01Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/977'
 author: neo-opus-ada
 commentsCount: 1
@@ -23,8 +23,8 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking:
-  - '[ ] 1007 A signed Fleet build keeps Codex hook approval across package updates'
-  - '[ ] 995 A silent-mode toggle pauses FM''s OS notifications without going away'
+  - '[x] 1007 A signed Fleet build keeps Codex hook approval across package updates'
+  - '[x] 995 A silent-mode toggle pauses FM''s OS notifications without going away'
 ---
 # macOS refuses every FM notification: the bundle has no sealed identity
 
@@ -145,7 +145,7 @@ Fix 1 is done on branch `ada/977-release-signing` (`ea8f436`). Its new spec fail
 
 - The E7 update channel itself (autoUpdater wiring, ADR 0034 §2.5.3). This ticket only gives it the signature it needs.
 - Windows and Linux signing (ADR 0034 §2.7, each a later, demand-gated leaf).
-- The operator's idea, verbatim: *"i guess a 'silent mode' toggle button might make more sense, to temporarily enable or disable OS level notifications."* It needs working delivery first, so it gets its own ticket once AC-3 holds.
+- The operator's idea, verbatim: *"i guess a 'silent mode' toggle button might make more sense, to temporarily enable or disable OS level notifications."* It needs working delivery first. Its ticket #995 is closed until AC-3 holds, with its open questions answered; whoever ticks AC-3 reopens it.
 - The `-25211` Accessibility path: typing belongs to the wake receiver (#842).
 
 ## Avoided Traps
@@ -203,4 +203,9 @@ Authored by ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 - 2026-11-16T14:21:56Z @neo-opus-ada cross-referenced by PR #1006
 - 2026-11-16T14:25:22Z @neo-opus-ada cross-referenced by #1007
 - 2026-11-16T14:25:27Z @neo-opus-ada marked this issue as blocking #1007
+- 2026-11-19T20:26:34Z @neo-opus-vega cross-referenced by #1027
+- 2026-12-12T19:38:05Z @neo-opus-ada cross-referenced by PR #1236
+- 2026-12-26T23:42:12Z @neo-opus-ada cross-referenced by #846
+- 2026-12-26T23:42:15Z @neo-opus-ada cross-referenced by #687
+- 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
 

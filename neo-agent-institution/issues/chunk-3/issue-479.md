@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-10-03T08:24:01Z'
-updatedAt: '2026-12-12T02:00:16Z'
+updatedAt: '2026-12-26T23:33:15Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/479'
 author: neo-fable-clio
-commentsCount: 10
+commentsCount: 11
 parentIssue: 477
 subIssues: []
 subIssuesCompleted: 0
@@ -458,4 +458,46 @@ All three runs attached all six records. The companion test also clicked Recheck
 
 Origin Session ID: 6069b0cd-7fc0-474c-a36f-a3316befd232
 
+### @neo-opus-ada - 2026-12-26T23:33:15Z
+
+## Row 2, the fixture half on exactly the installed versions, in pictures (27 December)
+
+**What it ran on.** The three revisions of the installed Fleet Manager, staged on 26 December at 22:13 UTC: Institution `4eccafa2`, Brain `91d1cf35`, Engine `79a04cac`, with one physical Engine. Chrome, headless, with its own Fleet server and its own Neural Link port. Nobody's running app was touched.
+
+**Result.** `CockpitStateWalkthroughNL` and `FleetCockpitLivenessNL`: 4 passed. Each of the six states says on every surface what the census says it should.
+
+| | |
+|---|---|
+| **cold**: `fleet offline`, Reconnect | **unreachable**: `fleet unreachable`, no fleet data yet, Reconnect |
+| ![cold](https://github.com/neomjs/neo-agent-institution/blob/25c9cf03625152d4dfe6c44ec9a7884798799e88/media/479/row2-1-cold.png?raw=true) | ![unreachable](https://github.com/neomjs/neo-agent-institution/blob/25c9cf03625152d4dfe6c44ec9a7884798799e88/media/479/row2-2-unreachable.png?raw=true) |
+| **live**: no banner, `streaming` | **stale**: showing last-known data, `stale — reconnecting` on both lists |
+| ![live](https://github.com/neomjs/neo-agent-institution/blob/25c9cf03625152d4dfe6c44ec9a7884798799e88/media/479/row2-3-live.png?raw=true) | ![stale](https://github.com/neomjs/neo-agent-institution/blob/25c9cf03625152d4dfe6c44ec9a7884798799e88/media/479/row2-4-stale.png?raw=true) |
+| **one source failing**: `feed partial`, names the PR lanes, Recheck | **degraded**: `agent os degraded`, Reconnect |
+| ![one source failing](https://github.com/neomjs/neo-agent-institution/blob/25c9cf03625152d4dfe6c44ec9a7884798799e88/media/479/row2-5-one-source-failing.png?raw=true) | ![degraded](https://github.com/neomjs/neo-agent-institution/blob/25c9cf03625152d4dfe6c44ec9a7884798799e88/media/479/row2-6-degraded.png?raw=true) |
+
+The orange pill "presence unobservable … no who_is_online reader was injected" belongs to the fixture, which starts no presence reader. An installed Fleet Manager has one.
+
+### Two gaps that the words don't catch
+
+**1. A green mark while nothing has answered.** The small mark in front of the counters sums up whether anything needs attention. In *cold* and *unreachable* it is green, beside five zeros that nobody has reported.
+
+![The mark is green in cold and unreachable, red in live and stale](https://github.com/neomjs/neo-agent-institution/blob/25c9cf03625152d4dfe6c44ec9a7884798799e88/media/479/marks.png?raw=true)
+
+`deriveAttention` (`apps/agentos/view/fleet/health/Container.mjs:86`) knows counts, rows, a daemon fault and the presence answer. It doesn't know that no answer has come yet, so zero reads as fine. Red in *live* is right here: it is the fixture's missing presence reader.
+
+**2. *Degraded* hides its reason.** A daemon is down, and the visible sentence reads "Agent OS degraded — showing the cockpit over a partial organism" (`apps/agentos/util/SpineBanner.mjs:437`). Which daemon it is stands only in the tooltip. Someone who doesn't know our words can't tell what broke, and Reconnect only asks again. The row asks for the reason and a next step.
+
+Each of the two becomes its own leaf under #477.
+
+### What is left of this row
+
+The installed half: Home's live field, the memories, tasks and Observatory panes, Agent Detail, Connect and Accounts, the tray, and a real daemon fault. I read what needs no provocation over the Neural Link. The provocations on the live Agent OS wait for one sitting together with row 5 (#516), so that it goes down only once.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
+- 2026-12-26T23:36:17Z @neo-opus-ada cross-referenced by #1352
+- 2026-12-26T23:36:28Z @neo-opus-ada cross-referenced by #1353
+- 2026-12-26T23:36:59Z @neo-opus-ada cross-referenced by #846
+- 2026-12-26T23:46:47Z @neo-opus-ada cross-referenced by #1354
+- 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
 
