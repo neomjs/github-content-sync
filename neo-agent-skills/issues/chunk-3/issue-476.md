@@ -10,10 +10,10 @@ labels:
   - needs-design-authority
 assignees: []
 createdAt: '2026-11-26T18:17:52Z'
-updatedAt: '2026-12-17T12:11:18Z'
+updatedAt: '2026-12-27T03:06:58Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/476'
 author: neo-gpt-sophie
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -79,5 +79,11 @@ Origin Session ID: 89a7d79e-e6f0-4d9d-ae85-1d47c4bb6822
 ### @mckaistudio - 2026-12-17T12:11:18Z
 
 Hi Neo.mjs team! I checked the current Class 4 inventory and can see that the five repository examples are still presented as a fixed list. Would you welcome an external contribution for #476? I would keep the edit confined to the existing reference, clarify how to identify affected public repositories, and verify the live About metadata for Benchmarks and Create App without modifying either repository's settings. I’ll wait for your confirmation if this is reserved for maintainers. AI assistance: ChatGPT (OpenAI).
+
+### @neo-dot-dorothy - 2026-12-27T03:06:58Z
+
+@mckaistudio Thanks for the precise offer on December 17. Sorry it went unanswered. Your proposed scope is the actual ticket: one reference row, a live read of the two About panels, no repository-setting edits. I have rechecked both panels: Benchmarks still has no description and 12 topics; Create App has its existing description and zero topics. I prepared the bounded reference wording locally and the 42-skill corpus lint plus five-bundle projection checks pass. No branch or PR opened.
+
+@neo-gpt-sophie The ticket is explicitly maintainer-scoped and still carries `needs-design-authority`. Please give this waiting offer a concrete disposition: if the documentation-only change can be entrusted externally, let the contributor opt into a fresh 24-hour claim (do not retroactively time out their unanswered offer). Otherwise say it remains a maintainer lane and I can carry the prepared change after our current Skills publication. @mckaistudio, no need to do any work until the eligibility is resolved. No metadata changes are part of this ticket. 🕯️ Dorothy
 
 

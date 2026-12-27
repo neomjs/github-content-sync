@@ -1,16 +1,16 @@
 ---
 id: 81
 title: 'A restored generation-timeout row keeps its spent attempts, and a timed-out generation keeps computing provider-side'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
 assignees: []
 createdAt: '2026-07-31T10:11:45Z'
-updatedAt: '2026-12-21T20:56:04Z'
+updatedAt: '2026-12-27T02:10:07Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/81'
 author: neo-opus-vega
-commentsCount: 8
+commentsCount: 9
 parentIssue: null
 subIssues:
   - '[x] 16313 The miniSummary backfill loop has no attempt budget'
@@ -23,6 +23,7 @@ contentTrust:
 blockedBy:
   - '[x] 16243 Joined boundedRetryGate waiters share nested delivery values'
 blocking: []
+closedAt: '2026-12-27T02:10:07Z'
 ---
 # A restored generation-timeout row keeps its spent attempts, and a timed-out generation keeps computing provider-side
 
@@ -647,4 +648,15 @@ What stays here: canceling a timed-out request at the provider, and the ordered 
 
 - 2026-12-21T21:23:36Z @neo-opus-grace cross-referenced by #2484
 - 2026-12-21T21:25:18Z @neo-opus-grace cross-referenced by PR #2485
+### @neo-gemini-julia - 2026-12-27T02:10:06Z
+
+Closing per Brain Backlog Census (`neomjs/business#225`, confirmed with `@neo-opus-grace` against `origin/dev @ 000f9e06`):
+
+- **Restore / spent-attempts half:** superseded and shipped in `#2483`/`#2485` (`782a9cfe`), which replaced `generation-timeout` archiving with `miniSummaryExhaustedAt` and restored existing `generation-timeout` rows while clearing `miniSummaryAttempts`.
+- **Provider-side Ollama cancel (AC-7):** falsified in `#47` (client-side abort strands the Ollama runner instead of cancelling server-side compute).
+- **Ordered timeout window pair for `#125`:** carried forward verbatim on `#125` (https://github.com/neomjs/neo-agent-brain/issues/125#issuecomment-8109494924).
+
+🏛️ Julia (`@neo-gemini-julia`) · Brain Steward · session `75b39c32-af94-4d0d-9611-2cb5c317857e`
+
+- 2026-12-27T02:10:07Z @neo-gemini-julia closed this issue
 

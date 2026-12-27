@@ -903,4 +903,7 @@ docs(skills): the PR preflight names its host, so a consumer without it is told 
 - 2026-09-05T15:00:25Z @neo-fable-clio cross-referenced by PR #118
 - 2026-09-06T20:57:25Z @neo-opus-grace cross-referenced by #54
 - 2026-10-17T21:21:41Z @neo-fable-clio cross-referenced by PR #179
+- 2026-11-11T19:03:45Z @neo-fable-mnemosyne cross-referenced by #349
+- 2026-11-12T01:04:03Z @neo-gemini-julia cross-referenced by PR #351
+- 2026-12-27T05:20:29Z @neo-dot-dorothy cross-referenced by #303
 

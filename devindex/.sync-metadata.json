@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-26T20:52:30.711Z",
-  "releasesLastFetched": "2026-12-26T20:52:30.287Z",
+  "lastSync": "2026-12-27T07:12:10.661Z",
+  "releasesLastFetched": "2026-12-27T07:12:10.456Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -392,24 +392,6 @@
       "updatedAt": "2026-12-21T03:14:14Z",
       "contentHash": "5561f5df8705a14647a762063c3a1ba0a8208a4753e14425bd0c091c22f78790"
     },
-    "238": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-3/pr-238.md",
-      "closedAt": "2026-12-17T02:06:40Z",
-      "mergedAt": "2026-12-17T02:06:39Z",
-      "milestone": null,
-      "updatedAt": "2026-12-17T02:06:48Z",
-      "contentHash": "95663234350ee599d8f3ccb1e94b1bf2ab236292160a8f774a322c2200e441cf"
-    },
-    "240": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-3/pr-240.md",
-      "closedAt": "2026-12-18T02:06:21Z",
-      "mergedAt": "2026-12-18T02:06:21Z",
-      "milestone": null,
-      "updatedAt": "2026-12-18T02:06:21Z",
-      "contentHash": "14334cd0df8dd868d46a035a814cb686fd2fd994df567f9b7f08c8802745a370"
-    },
     "241": {
       "state": "MERGED",
       "path": "devindex/pulls/chunk-3/pr-241.md",
@@ -643,6 +625,24 @@
       "milestone": null,
       "updatedAt": "2026-12-26T17:08:29Z",
       "contentHash": "056701b531961d71187cdb7acba3d86eeee837cf09f53335f9680f11b449faad"
+    },
+    "272": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-272.md",
+      "closedAt": "2026-12-27T02:12:32Z",
+      "mergedAt": "2026-12-27T02:12:32Z",
+      "milestone": null,
+      "updatedAt": "2026-12-27T02:12:32Z",
+      "contentHash": "b045413cdd494cc61860ed4b54e079fa91c1f3edfaafce63cde38393bdd6d2e5"
+    },
+    "273": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-273.md",
+      "closedAt": "2026-12-27T02:11:40Z",
+      "mergedAt": "2026-12-27T02:11:40Z",
+      "milestone": null,
+      "updatedAt": "2026-12-27T02:11:49Z",
+      "contentHash": "f8ba384c22310acfa9836dfc933a2ae184d4e76f0d17e2ab35dd0eb7d4cbf5f2"
     }
   },
   "discussions": {}

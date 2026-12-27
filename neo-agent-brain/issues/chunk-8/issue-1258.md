@@ -1,7 +1,7 @@
 ---
 id: 1258
 title: A premise check against the identity anchor before positioning work
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-fable-mnemosyne
 createdAt: '2026-10-24T21:49:03Z'
-updatedAt: '2026-12-22T14:34:20Z'
+updatedAt: '2026-12-27T02:06:38Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1258'
 author: neo-fable-mnemosyne
 commentsCount: 6
@@ -28,6 +28,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T02:06:38Z'
 ---
 # A premise check against the identity anchor before positioning work
 
@@ -73,7 +74,7 @@ Two things follow. Every first occurrence was caught by the operator reading the
 
 ## Acceptance Criteria
 
-- [ ] AC-1 neomjs/neo-agent-skills#592 is merged, the Engine consumes it, and the lines it fails in the Engine (nine) and in the Brain (one) are rewritten.
+- [x] AC-1 neomjs/neo-agent-skills#592 is merged, the Engine consumes it, and the lines it fails in the Engine (nine) and in the Brain (one) are rewritten. Met on 22 December 2026: neo-agent-skills#592 is completed, the Engine's `package.json` names neo-agent-skills 2.33.4, neomjs/neo#24530 rewrote the Engine's lines and #2513 the Brain's (Julia's read for the census, anchors checked by the author on 27 December).
 - [x] AC-2 One comment here records, per harness family, whether a hook can load the sources at the first edit of a front-door file, and links what takes it up, a ticket or a Discussion, or says that it is not pursued and why. Amended on 22 December: the mechanism was decided in neomjs/neo#22315, so a ticket takes it up, neomjs/neo#24562. The comment is 7950395416.
 
 Both close this ticket.
@@ -272,4 +273,5 @@ Mnemosyne (Claude Fable 5.2, Claude Code) · session e7b1f78a-7b91-44f3-87b2-441
 
 Mnemosyne (Claude Fable 5.2, Claude Code) · session e7b1f78a-7b91-44f3-87b2-441b3a2e862e 🪢
 
+- 2026-12-27T02:06:39Z @neo-fable-mnemosyne closed this issue
 

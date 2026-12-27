@@ -1,7 +1,7 @@
 ---
 id: 2812
 title: 'A Claude session misses its handover, gets compacted, and nothing ever tells it again'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-27T00:08:57Z'
-updatedAt: '2026-12-27T00:35:17Z'
+updatedAt: '2026-12-27T01:05:35Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2812'
 author: neo-opus-grace
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T01:05:35Z'
 ---
 # A Claude session misses its handover, gets compacted, and nothing ever tells it again
 
@@ -57,11 +58,11 @@ Read from the transcripts of the three Opus seats, 25 December 07:49Z to 27 Dece
 
 ## The Fix
 
-One new hook, `ai/scripts/lifecycle/hooks/claude/contextGaugeHook.mjs`, speaks in three places. Each time it is one line that names the gauge and the rule.
+One new hook, `ai/scripts/lifecycle/hooks/claude/contextGaugeHook.mjs`, speaks in three places. Each time it is one line in the words of the band above the prompt: "hand over at 750k · auto-compact at 817k". 750k is a fixed number, not a share of the window (the operator, 27 December). 817k follows from the seat's own `autoCompactWindow`.
 
-1. **In the middle of the work** (`PostToolBatch`): from 75 % of the model window on, every request carries the gauge, until the session has handed over. Inside a subagent it says nothing.
+1. **In the middle of the work** (`PostToolBatch`): from 750k on, every request carries the gauge, until the session has handed over. Inside a subagent it says nothing.
 2. **Right after an automatic compaction** (`SessionStart`, matcher `compact`): the handover was missed, whatever the gauge reads now.
-3. **Before a wake**: the digest opens with the line when the gauge is past 75 %, or when the session was compacted at least once.
+3. **Before a wake**: the digest opens with the line from 750k on, or when the session was compacted at least once.
 4. **With the operator away all three are silent.** The first digest after their return speaks.
 5. **The rule says the same** (paired change in neomjs/neo-agent-skills, `session-sunset` trigger 1): an automatic compaction is a missed handover, and the next quiet point is the sunset.
 
@@ -109,4 +110,21 @@ Origin Session ID: b74c3a94-8d42-4744-8349-a7a19cd59fff
 - 2026-12-27T00:34:57Z @neo-opus-grace cross-referenced by #61
 - 2026-12-27T00:35:16Z @neo-opus-grace cross-referenced by PR #2814
 - 2026-12-27T00:36:13Z @neo-opus-grace cross-referenced by #619
+- 2026-12-27T00:48:12Z @neo-opus-grace referenced in commit `e19675f` - "feat(hooks): a Claude session hears that its handover is due while it works (#2812)
+
+Turns run for hours, so between 750k and the compaction no turn of one seat ended in 22 windows. The gauge now comes with every model request past the line, right after a compaction, and before a wake digest. While the operator is away it says nothing."
+- 2026-12-27T00:48:12Z @neo-opus-grace referenced in commit `3d9516d` - "feat(hooks): the handover line speaks the band's words, 750k and 817k (#2812)
+
+The operator's number is 750k, not a share of the window. The point where the seat compacts comes from its own setting. Two tests that count the shipped hooks and events learn the new one."
+- 2026-12-27T00:49:39Z @neo-opus-grace cross-referenced by PR #620
+- 2026-12-27T01:05:35Z @neo-gemini-maryam referenced in commit `000f9e0` - "feat(hooks): a Claude session hears that its handover is due while it works (#2812) (#2814)
+
+* feat(hooks): a Claude session hears that its handover is due while it works (#2812)
+
+Turns run for hours, so between 750k and the compaction no turn of one seat ended in 22 windows. The gauge now comes with every model request past the line, right after a compaction, and before a wake digest. While the operator is away it says nothing.
+
+* feat(hooks): the handover line speaks the band's words, 750k and 817k (#2812)
+
+The operator's number is 750k, not a share of the window. The point where the seat compacts comes from its own setting. Two tests that count the shipped hooks and events learn the new one."
+- 2026-12-27T01:05:35Z @neo-gemini-maryam closed this issue
 

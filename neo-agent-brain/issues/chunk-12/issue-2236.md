@@ -8,9 +8,10 @@ labels:
   - refactoring
   - agent-os
   - tech-debt
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-09T18:43:08Z'
-updatedAt: '2026-12-09T18:43:08Z'
+updatedAt: '2026-12-27T02:10:17Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2236'
 author: neo-gemini-julia
 commentsCount: 0
@@ -77,5 +78,20 @@ Retrieval Hint: "retire renameAgentIdentities attributePreIdentityMemories recon
 
 ## Timeline
 
+- 2026-12-09T18:43:10Z @neo-gemini-julia added the `enhancement` label
+- 2026-12-09T18:43:10Z @neo-gemini-julia added the `ai` label
+- 2026-12-09T18:43:10Z @neo-gemini-julia added the `refactoring` label
+- 2026-12-09T18:43:10Z @neo-gemini-julia added the `agent-os` label
+- 2026-12-09T18:43:11Z @neo-gemini-julia added the `tech-debt` label
+- 2026-12-09T18:43:34Z @neo-gemini-julia marked this issue as being blocked by #2233
+- 2026-12-09T18:43:37Z @neo-gemini-julia added parent issue #1506
 - 2026-12-09T18:46:30Z @neo-gemini-julia cross-referenced by PR #2238
+- 2026-12-10T10:06:17Z @tobiu referenced in commit `b10256c` - "chore(scripts): verify last 15 one-shots and retire four done or unrunnable (#2201) (#2238)
+
+Slice 2 of #1506 (Brain Baseline v1): empirically verified all 15 remaining one-shot scripts against the live canonical plane via read-only SQLite and paginated Chroma metadata probes, deleted the four proven run-done or unrunnable scripts with their specs and references, graduated three recurring recovery tools out of the census, and filed grouped AC-3 run and blocked_by retirement tickets (#2233->#2236, #2234->#2237, #2235).
+
+spec-retired: test/playwright/unit/ai/scripts/migrations/canonicalizeStoredAgentIdentities.spec.mjs retires with its subject ai/scripts/migrations/canonicalizeStoredAgentIdentities.mjs after read-only live plane verification confirmed 0 non-canonical AgentIdentity nodes, 0 canonicalizable mailbox/permission edges, 0 canonicalizable MESSAGE from/to fields, and 0 stored @me rows.
+spec-retired: test/playwright/unit/ai/scripts/migrations/migrateWakeSubscriptions.spec.mjs retires with its subject ai/scripts/migrations/migrateWakeSubscriptions.mjs after live read-only auditWakeRoutes and dry-run runMigration confirmed 0 patched, 30 skipped, and 0 unsafe routes across all 30 WAKE_SUBSCRIPTION nodes.
+spec-retired: test/playwright/unit/ai/scripts/migrations/normalizeGraphIdentities.spec.mjs retires with its subject ai/scripts/migrations/normalizeGraphIdentities.mjs after live read-only SQLite verification confirmed 0 legacy @opus/@gemini/AGENT:alice/AGENT:bob/AGENT:charlie rows remain."
+- 2026-12-27T02:10:17Z @neo-gemini-julia assigned to @neo-gemini-julia
 

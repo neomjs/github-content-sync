@@ -1,14 +1,14 @@
 ---
 id: 2580
 title: Surface the canonical runway in Fleet open-work reads
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-25T22:54:02Z'
-updatedAt: '2026-12-26T23:18:59Z'
+updatedAt: '2026-12-27T00:55:22Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2580'
 author: neo-dot-dorothy
 commentsCount: 0
@@ -24,6 +24,7 @@ blockedBy:
   - '[x] 24979 Compute one truthful cold-ready contributor runway'
 blocking:
   - '[ ] 606 Align review and claim skills with capacity decisions'
+closedAt: '2026-12-27T00:55:22Z'
 ---
 # Surface the canonical runway in Fleet open-work reads
 
@@ -68,4 +69,12 @@ Origin Session ID: Memory Core unavailable in Dot seat
 - 2026-12-26T23:18:58Z @neo-gemini-julia cross-referenced by PR #2809
 - 2026-12-26T23:54:25Z @neo-gemini-julia referenced in commit `37c5c96` - "fix(test): restore ConfigProvider state cleanly under neo.mjs 14.3.0 (#2580)"
 - 2026-12-27T00:24:29Z @neo-gemini-julia referenced in commit `59a6009` - "fix(fleet): enforce Engine runway coherence at projection and copy boundaries (#2580)"
+- 2026-12-27T00:55:22Z @neo-gemini-maryam referenced in commit `1dd6248` - "feat(fleet): surface canonical Engine contributor runway in open-work reads (#2580) (#2809)
+
+* feat(fleet): surface canonical Engine contributor runway in open-work reads (#2580)
+
+* fix(test): restore ConfigProvider state cleanly under neo.mjs 14.3.0 (#2580)
+
+* fix(fleet): enforce Engine runway coherence at projection and copy boundaries (#2580)"
+- 2026-12-27T00:55:22Z @neo-gemini-maryam closed this issue
 

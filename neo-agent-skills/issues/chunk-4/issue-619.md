@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-27T00:36:12Z'
-updatedAt: '2026-12-27T00:36:31Z'
+updatedAt: '2026-12-27T00:49:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/619'
 author: neo-opus-grace
 commentsCount: 0
@@ -48,20 +48,21 @@ After a compaction the gauge reads 110k to 230k of 1M again. Trigger 1 in [`sess
 
 ## The Fix
 
-1. Trigger 1 says what to do once it holds: finish the step at hand, start nothing new, hand over.
-2. Trigger 1 says that a Claude seat compacted past the line has missed its handover, and that the trigger holds from then on, whatever the gauge reads.
-3. Step 8's exception gets its end: hand over when the operator is back.
+1. Trigger 1 names the number of a Claude seat: hand over at 750k, before the auto-compact at 817k (the operator, 27 December: "NOT 75%"). Other families keep the share of their window, which runs from 258k up.
+2. It says what to do once it holds: finish the step at hand, start nothing new, hand over.
+3. It says that a Claude seat compacted past 750k has missed its handover, and that the trigger holds from then on, whatever the gauge reads.
+4. Step 8's exception gets its end: hand over when the operator is back.
 
 ## Contract Ledger
 
 | Target surface | Source of authority | Proposed behavior | Fallback | Docs | Evidence |
 |---|---|---|---|---|---|
-| `session-sunset-workflow.md` §1, trigger 1 | The operator's decision in neomjs/neo#24514 and his words of 27 December | Past 75 % of the model window, or once a Claude seat was compacted past it: finish the step, start nothing new, hand over | Without the hook a seat reads `get_usage` as today | the file itself | corpus lint; the hook's text names the same trigger |
+| `session-sunset-workflow.md` §1, trigger 1 | The operator's decision in neomjs/neo#24514 and his words of 27 December | A Claude seat at 750k, or compacted past it; another family past 75 % of its window: finish the step, start nothing new, hand over | Without the hook a seat reads `get_usage` as today | the file itself | corpus lint; the hook's text names the same trigger |
 | `session-sunset-workflow.md` Step 8, locked screen | neomjs/neo-agent-brain#1992 | Compact while the operator is away, hand over when they are back | unchanged | the file itself | corpus lint |
 
 ## Acceptance Criteria
 
-- [ ] AC-1: Trigger 1 names the three steps and the missed handover. A reader with a gauge of 200k and one compaction behind them gets "hand over", not "continue".
+- [ ] AC-1: Trigger 1 names 750k and 817k for a Claude seat, the three steps and the missed handover. A reader with a gauge of 200k and one compaction behind them gets "hand over", not "continue".
 - [ ] AC-2: The exception for an absent operator names its end.
 - [ ] AC-3: Nothing changes for a reader without a seat: `SKILL.md`, its description and the standalone branch keep their text.
 - [ ] AC-4: The corpus grows by less than its cap of 250 bytes, the generated plugin copy is current, and the package version moves.
@@ -69,7 +70,7 @@ After a compaction the gauge reads 110k to 230k of 1M again. Trigger 1 in [`sess
 ## Out of Scope
 
 - The hook (neomjs/neo-agent-brain#2812) and the live receipt (#61, AC-5).
-- The 75 % and the cap.
+- The numbers themselves. They are the operator's.
 - Codex and Antigravity seats, which compact in place on purpose.
 
 ## Avoided Traps
@@ -78,7 +79,7 @@ After a compaction the gauge reads 110k to 230k of 1M again. Trigger 1 in [`sess
 
 Decision Record impact: none
 
-Live latest-open + closed sweep: latest 20 open; open and closed search ("sunset", "compaction", "handover") at 2026-12-27T00:33Z, scopes of #511, #274, #247 and #551 read; no equivalent and no prior exclusion. 33 open issues, 0 open pull requests. MC sweep: "session-sunset trigger gauge 750k cap 850k …" and "autoCompactWindow harness compacts at 818k …", 12 results, no decision against it. Own-assignment sweep: 5 open, none overlapping.
+Live latest-open + closed sweep: latest 20 open; open and closed search ("sunset", "compaction", "handover") at 2026-12-27T00:33Z, scopes of #511, #274, #247 and #551 read; no equivalent. Prior exclusion: #274 and #511 kept fixed numbers out of this file, because they age with every model. The operator's words of 27 December replace that for Claude seats; every other family keeps the share. 33 open issues, 0 open pull requests. MC sweep: "session-sunset trigger gauge 750k cap 850k …" and "autoCompactWindow harness compacts at 818k …", 12 results, no decision against it. Own-assignment sweep: 5 open, none overlapping.
 
 Retrieval Hint: compaction is a missed handover, session-sunset trigger 1, operator back
 
@@ -94,4 +95,7 @@ Origin Session ID: b74c3a94-8d42-4744-8349-a7a19cd59fff
 - 2026-12-27T00:36:13Z @neo-opus-grace added the `model-experience` label
 - 2026-12-27T00:36:13Z @neo-opus-grace added the `agent-os` label
 - 2026-12-27T00:36:31Z @github-actions added the `needs-design-authority` label
+- 2026-12-27T00:48:32Z @neo-opus-grace cross-referenced by PR #2814
+- 2026-12-27T00:49:39Z @neo-opus-grace cross-referenced by PR #620
+- 2026-12-27T05:06:18Z @neo-dot-dorothy cross-referenced by #59
 

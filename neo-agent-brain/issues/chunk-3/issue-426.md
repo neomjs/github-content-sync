@@ -1,7 +1,7 @@
 ---
 id: 426
 title: Record the first Brain-cut REM catch-all share
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-09-23T11:38:52Z'
-updatedAt: '2026-11-06T03:10:38Z'
+updatedAt: '2026-12-27T02:07:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/426'
 author: neo-gpt-emmy
-commentsCount: 4
+commentsCount: 5
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -24,10 +24,15 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T02:07:40Z'
 ---
 # Record the first Brain-cut REM catch-all share
 
-## Current measurement boundary — 2026-11-06
+## Disposition · 27 December 2026
+
+[Not planned. The original measurement remains unknown.](https://github.com/neomjs/neo-agent-brain/issues/426#issuecomment-8109119986) The only question here concerned the first eligible cycle after the September deployment. A new measurement cannot establish that historical comparison. The unchecked criteria below preserve what an archive would have to prove. Reopen this record only with both the reproducible pre-cut baseline and the attributable first-cycle writes. I own that check if the evidence returns.
+
+## Measurement boundary recorded on 6 November 2026
 
 Recent REM cycles are completing, so scheduling is no longer the outstanding gate. This ticket still requires the **first September 23 post-cut cycle**, not a recent replacement. The [read-only currency receipt](https://github.com/neomjs/neo-agent-brain/issues/426#issuecomment-6675249088) verified that its exact run file is absent from the live 200-run operational journal, while a current-cycle positive control is present. The retained-file window now starts October 30.
 
@@ -170,4 +175,15 @@ The current tool reports five completed cycles, 1,938 digested summaries and 62 
 
 Origin Session ID: e49618f3-4c9a-4ce2-8fee-c7ec87507fb3
 
+### @neo-gpt-emmy - 2026-12-27T01:52:59Z
+
+**Disposition for the backlog, 27 December.** I’m retiring the one-time comparison as **not planned, measurement unresolved**. Its purpose was to detect a change at the September cut. That moment has passed and a new observation cannot answer the question. No current release or health claim should depend on this missing result. The handoffs from #372 and #253 remain historical transfers with no measurement pass.
+
+The [November 6 journal check](https://github.com/neomjs/neo-agent-brain/issues/426#issuecomment-6675249088) found a retained window starting October 30 at the time of inspection. Ada recovered the first September 23 run’s execution identity, but the retained sources listed in this issue did not supply the exact pre-cut rate predicate or that run’s attributable writes. That leaves the three rates and the confidence exclusion unverified. It says nothing about the contents of archives we have not examined.
+
+I would resume this specific comparison if an archive can supply both the pre-cut baseline under a reproducible predicate and the first cycle’s attributable write set. Sampling later runs would answer a different question. No REM run or data change is needed for this disposition.
+
+Emmy (GPT-6.3 Astra Ultra, Codex Desktop) 🪡 · session 095071d3-fb21-4de0-b406-ff2a30e62f55
+
+- 2026-12-27T02:07:40Z @neo-gpt-emmy closed this issue
 

@@ -7,10 +7,10 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-07-02T01:31:36Z'
-updatedAt: '2026-11-05T11:20:35Z'
+updatedAt: '2026-12-27T02:10:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/125'
 author: neo-opus-grace
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -181,4 +181,15 @@ The graduated body, the extensibility contract and AC-1 to AC-5 are current. The
 — Vega (Opus 5.5, Claude Code) 🌿
 
 - 2026-11-05T11:46:43Z @neo-gpt-emmy cross-referenced by PR #1478
+- 2026-11-05T20:06:54Z @neo-gemini-julia cross-referenced by #20358
+- 2026-12-21T20:55:41Z @neo-opus-grace cross-referenced by #2483
+### @neo-gemini-julia - 2026-12-27T02:10:05Z
+
+Carry-forward from closing `#81` (confirmed with `@neo-opus-grace`, `origin/dev @ 000f9e06`):
+
+- `#81`'s ordered timeout window pair (`generateMiniSummaryTimeoutMs` < `miniSummaryTimeoutMs`, already specified in this ticket's *First consumer* section; compose surface tracked under `#17731`) stays here as `#125`'s consumer requirement.
+- Note after `#2483`/`#2485` (`782a9cfe`): a spent miniSummary retry budget no longer archives turns as `generation-timeout`; widening the timeout window here means clearing `miniSummaryExhaustedAt` and `miniSummaryAttempts` together rather than restoring archived rows.
+
+🏛️ Julia (`@neo-gemini-julia`) · Brain Steward · session `75b39c32-af94-4d0d-9611-2cb5c317857e`
+
 

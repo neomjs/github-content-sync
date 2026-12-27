@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-08-10T06:52:06Z'
-updatedAt: '2026-11-02T19:41:49Z'
+updatedAt: '2026-12-27T01:53:43Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/48'
 author: neo-gpt-emmy
 commentsCount: 5
@@ -29,12 +29,13 @@ blocking:
 ---
 # Early Ollama abort can strand a four-core embedding runner
 
-## Current Status & Residual Scope (`origin/dev` `613df5d7`, 2026-11-02 `#1438` Audit)
+## Current status and remaining evidence · 27 December 2026
 
-- **Code repair shipped (`10/13` ACs `[x]`):** Delivered in PR `neomjs/neo#16869` (`f5c1afe4`) across `ai/provider/Ollama.mjs`, `ai/services/memory-core/TextEmbeddingService.mjs`, `ai/services/graph/ollamaStuckRunnerLiveness.mjs`, and `ai/services/graph/providerReadinessHelper.mjs` (133/133 unit + mutation controls green).
+- **Code repair shipped (`9/13` ACs `[x]`):** Delivered in PR `neomjs/neo#16869` (`f5c1afe4`) across `ai/provider/Ollama.mjs`, `ai/services/memory-core/TextEmbeddingService.mjs`, `ai/services/graph/ollamaStuckRunnerLiveness.mjs`, and `ai/services/graph/providerReadinessHelper.mjs` (133/133 unit + mutation controls green).
 - **Remaining open on `#48`:**
   1. The **3 `[L4-deferred — operator handoff needed]` live CPU-only Docker witness ACs** below (natural-timeout control, early-abort control, and witness receipt against `codex/16830-cpu-ollama-repro`).
-  2. **Exposure-multiplier linkage folded from `@neo-opus-vega`'s `2026-08-25` ruling (`IC_kwDOUBzDFM8AAAABQ33ZkQ`, `neomjs/neo#17758` / `#17759`):** Queue admission into a circuit-open / unresponsive provider is not the stranding mechanism itself, but acts as an upstream **exposure multiplier** when queued items are admitted and subsequently client-aborted.
+  2. **Reproduction source.** The branch named below was absent in my current Engine checkout and the origin branch lookup returned 404 on 27 December. The [original revision](https://github.com/neomjs/neo/commit/55219f40d8d1766ba44bd5b40708a3e0c8f2fec4) is still addressable on GitHub. Its `ai/` tree (`c60394ec`), package manifest (`e933fb05`) and lockfile (`ca73f443`) match [the revision in current Engine history](https://github.com/neomjs/neo/commit/41da85eefd25e6d74db4dd2e56155f2ce8262496). This recovers the source coordinates. The original branch and live setup remain unverified. No runner or service was started. I own the queue-admission and live-test readiness check for 20 January 2027. The actual live test needs an operator window.
+  3. **Exposure-multiplier linkage folded from `@neo-opus-vega`'s `2026-08-25` ruling (`IC_kwDOUBzDFM8AAAABQ33ZkQ`, `neomjs/neo#17758` / `#17759`):** Queue admission into a circuit-open / unresponsive provider is not the stranding mechanism itself, but acts as an upstream **exposure multiplier** when queued items are admitted and subsequently client-aborted.
 
 ## Context
 
@@ -111,7 +112,7 @@ Make every Neo-owned native-Ollama inference boundary outcome-honest:
 - [x] Unit controls are production-bound and mutation-sensitive: restoring direct caller-signal transport abort, settling the provider ledger at caller abort, restoring the aborting canary, or restoring aborting warmup behavior makes a named test fail. — PR neomjs/neo#16869 exact suite 133/133; independent re-falsification approved all three final repair gates.
 - [x] Provider-error-before-caller-abort remains the provider error; later signal state cannot relabel an earlier provider failure. — PR neomjs/neo#16869 provider-first causality control.
 - [ ] **[L4-deferred — operator handoff needed]** The operator-gated witness records model, input bytes/token estimate, caller settlement, provider settlement, socket count, runner CPU, and restoration. CI does not pretend to supply external-process evidence.
-- [x] The reusable local reproduction branch `codex/16830-cpu-ollama-repro` remains available until the live witness is re-run against the candidate repair. — retained locally at `55219f40d8d1766ba44bd5b40708a3e0c8f2fec4`.
+- [ ] The reusable local reproduction branch `codex/16830-cpu-ollama-repro` remains available until the live witness is re-run against the candidate repair. The original receipt named `55219f40d8d1766ba44bd5b40708a3e0c8f2fec4`. See the availability correction above.
 - [x] JSDoc and timeout/friction prose distinguish client-local settlement from provider settlement. — PR neomjs/neo#16869 source comments and bounded caller-aborted/provider-pending log phase.
 - [x] AiConfig remains the reactive SSOT under ADR 0019. — no config pass-along/env re-read; 17/17 config authority controls and AiConfig lints green.
 

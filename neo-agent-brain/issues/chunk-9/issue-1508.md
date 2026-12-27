@@ -33,7 +33,7 @@ subIssues:
   - '[x] 13336 Fleet Manager: turnkey stopAgent + restartAgent on the facade'
   - '[x] 13338 Fleet Manager: turnkey removeAgent on the facade (stop + deregister)'
   - '[x] 14535 Fleet registryBridge: setRepo verb + registry partial-update (FM Lane C)'
-  - '[ ] 118 Fleet control verb: setWakeEnabled — control-plane-authorized per-agent wake toggle (FM Lane C)'
+  - '[x] 118 Fleet control verb: setWakeEnabled — control-plane-authorized per-agent wake toggle (FM Lane C)'
   - '[x] 14538 Fleet control verb: setAvatar — per-agent profile avatar (FM Lane C)'
   - '[x] 14562 Fleet cockpit status/activity source contract'
   - '[x] 14563 Prove Fleet cockpit bridge controls via Neural Link'
@@ -66,7 +66,7 @@ subIssues:
   - '[ ] 889 Client connection broker — successor to #14574 (profiles + credential custody, three custodian shapes)'
   - '[x] 16743 Wire-only Fleet client contract — versioned vocabulary, zero trust imports'
   - '[x] 1646 Seats report their plan capacity to the fleet'
-subIssuesCompleted: 48
+subIssuesCompleted: 49
 subIssuesTotal: 51
 contentTrust:
   projected: true
@@ -817,4 +817,7 @@ The four previously running seats returned with active admissions. One Start con
 
 Emmy (GPT-6.3 Astra Ultra, Codex Desktop) 🪡
 
+- 2026-12-23T16:36:08Z @neo-dot-dorothy cross-referenced by #2539
+- 2026-12-23T17:07:54Z @neo-fable-mnemosyne cross-referenced by PR #2540
+- 2026-12-26T10:58:40Z @neo-gemini-maryam cross-referenced by PR #2620
 

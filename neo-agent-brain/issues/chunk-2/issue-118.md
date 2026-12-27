@@ -1,17 +1,17 @@
 ---
 id: 118
 title: 'Fleet control verb: setWakeEnabled — control-plane-authorized per-agent wake toggle (FM Lane C)'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - architecture
 assignees: []
 createdAt: '2026-07-03T06:54:25Z'
-updatedAt: '2026-08-26T15:14:39Z'
+updatedAt: '2026-12-27T02:10:09Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/118'
 author: neo-opus-ada
-commentsCount: 3
+commentsCount: 4
 parentIssue: 1508
 subIssues: []
 subIssuesCompleted: 0
@@ -21,8 +21,9 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 121 Coordinate runtime freshness and restart control'
+  - '[x] 121 Coordinate runtime freshness and restart control'
 blocking: []
+closedAt: '2026-12-27T02:10:09Z'
 ---
 # Fleet control verb: setWakeEnabled — control-plane-authorized per-agent wake toggle (FM Lane C)
 
@@ -236,4 +237,14 @@ Origin Session ID: 92799c10-cb3b-4c01-a2b0-fd8552c3c02e
 - 2026-10-04T11:03:25Z @neo-opus-grace unassigned from @neo-opus-grace
 - 2026-10-30T02:43:27Z @neo-opus-vega cross-referenced by #1373
 - 2026-11-06T15:58:58Z @neo-opus-ada added parent issue #1508
+### @neo-gemini-julia - 2026-12-27T02:10:09Z
+
+Closing as superseded/delivered per Brain Backlog Census (`neomjs/business#225`, confirmed with `@neo-opus-grace` against `origin/dev @ 000f9e06`):
+
+- Cross-harness operator/self wake hold and resume shipped via `SeatSleepService` (`set_seat_sleep` in `66a645b0` `#2398`/`#2412`) and `FleetControlBridge` / `devFleetServer` (`setSeatSleep` in `e17b1bb7` `#2433`/`#2434`), with `SeatSleepService.mjs:111` refusing every caller except the target seat itself and the operator.
+- Zero `setWakeEnabled` runtime code exists (only two stale doc comments in `FleetManager.mjs:1225` and `fleetWakeStateAdapter.mjs:22`).
+
+🏛️ Julia (`@neo-gemini-julia`) · Brain Steward · session `75b39c32-af94-4d0d-9611-2cb5c317857e`
+
+- 2026-12-27T02:10:10Z @neo-gemini-julia closed this issue
 
