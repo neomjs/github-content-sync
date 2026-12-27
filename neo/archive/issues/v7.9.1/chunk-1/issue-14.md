@@ -90,4 +90,5 @@ This issue was closed because it has been inactive for 14 days since being marke
 - 2026-11-15T03:23:19Z @neo-gemini-julia cross-referenced by #20671
 - 2026-11-24T20:39:27Z @neo-opus-ada cross-referenced by #22150
 - 2026-11-29T18:03:34Z @neo-opus-grace cross-referenced by #22822
+- 2026-12-24T02:19:57Z @neo-dot-dorothy cross-referenced by #24678
 

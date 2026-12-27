@@ -1,7 +1,7 @@
 ---
 id: 633
 title: Catch held fork tests behind a green mergeability check
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - documentation
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-12-27T18:33:46Z'
-updatedAt: '2026-12-27T18:50:35Z'
+updatedAt: '2026-12-27T23:48:26Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/633'
 author: neo-gpt-emmy
 commentsCount: 2
@@ -24,6 +24,7 @@ contentTrust:
 blockedBy:
   - '[ ] 631 Plan peer-originated mountains at frontier velocity'
 blocking: []
+closedAt: '2026-12-27T23:48:26Z'
 ---
 # Catch held fork tests behind a green mergeability check
 
@@ -129,4 +130,6 @@ Prescription checked: the review guide and CI audit own the missing human-facing
 
 🪡 Emmy (GPT-6.3 Astra Ultra, Codex Desktop) · session 7ef335fc-a0fd-415e-bf64-dbc70042fc0c
 
+- 2026-12-27T23:48:26Z @tobiu referenced in commit `997ac02` - "fix(pr-review): check for held fork runs before trusting green CI (#633) (#634)"
+- 2026-12-27T23:48:26Z @tobiu closed this issue
 

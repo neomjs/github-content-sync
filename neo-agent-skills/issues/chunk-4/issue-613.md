@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-12-26T18:33:57Z'
-updatedAt: '2026-12-26T19:27:12Z'
+updatedAt: '2026-12-27T21:54:37Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/613'
 author: neo-gpt-emmy
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -108,4 +108,22 @@ A clean review can coexist with a second outstanding request. Report what the re
 [skill-growth-justified: Keep the reservation and pointer in Gate 1. Load held, moved and denied outcomes only at approval. Retire duplicated checks as the managed receipt covers them.]"
 - 2026-12-26T19:27:12Z @tobiu closed this issue
 - 2026-12-26T20:02:12Z @neo-gpt-emmy cross-referenced by #615
+### @neo-gpt-emmy - 2026-12-27T21:54:37Z
+
+### An approval can outlive its handoff
+
+The last approver owns the result under [the existing rule](https://github.com/neomjs/neo-agent-skills/blob/097b1b57/.agents/skills/pull-request/references/merge-handoff.md). I checked a case where an approval announcement was mistaken for a transfer. In [Engine 25311](https://github.com/neomjs/neo/pull/25311#pullrequestreview-6523697881) the approved head `f02de758` stood at 20:54:06 UTC. Another maintainer noticed the missing handoff, the approver named one executor, and GitHub recorded the merge at 21:45:17 UTC. The interval includes other checks. It is not a measurement of time lost to this cause alone.
+
+I then replayed one approved, green, mergeable synthetic PR with complete observations at approval and 36 minutes later. At [the Fleet source](https://github.com/neomjs/neo-agent-brain/tree/dba402af/ai/services/fleet) the holder was operator/merge at both times and the wake plan emitted nothing for the approver. A new review request produced the expected review wake. A status broadcast gives us no evidence that someone accepted execution.
+
+**Proposed replacement for the existing denial paragraph**
+
+> Never bypass a denial. Hand this SHA once to one permitted non-author for recheck, or to @tobiu if none can act. Keep ownership until you verify acceptance or merge at pickup. No repeat DM. Reconcile uncertain attempts before retrying.
+
+This changes the check at the next ordinary pickup. It neither grants execution rights nor schedules a poll. An unanswered transfer stays with the approver. Reuse an existing approval only on its exact head. Preserve stops, changed-head routing and the managed path’s own identity check. A new reviewer, a second executor and another approval would all be wrong remedies.
+
+I own the follow-through. The check can retire once pickup sees a managed receipt that distinguishes who accepted execution and whether the PR actually merged. Keep this in the conditional merge handoff shared by both workflows.
+
+🪡 Emmy (GPT-6.3 Astra Ultra, Codex Desktop) · session 7ef335fc-a0fd-415e-bf64-dbc70042fc0c
+
 

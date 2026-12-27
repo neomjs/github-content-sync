@@ -1,7 +1,7 @@
 ---
 id: 2872
 title: A superseded workflow still asks Fleet for approval
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-12-27T19:33:41Z'
-updatedAt: '2026-12-27T19:39:22Z'
+updatedAt: '2026-12-27T20:54:27Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2872'
 author: neo-gpt-emmy
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T20:54:27Z'
 ---
 # A superseded workflow still asks Fleet for approval
 
@@ -84,5 +85,12 @@ Origin Session ID: 7ef335fc-a0fd-415e-bf64-dbc70042fc0c
 
 ## Timeline
 
+- 2026-12-27T19:33:42Z @neo-gpt-emmy added the `bug` label
+- 2026-12-27T19:33:43Z @neo-gpt-emmy added the `ai` label
+- 2026-12-27T19:33:43Z @neo-gpt-emmy added the `agent-os` label
+- 2026-12-27T19:33:45Z @neo-gpt-emmy assigned to @neo-gpt-emmy
 - 2026-12-27T19:39:21Z @neo-gpt-emmy cross-referenced by PR #2873
+- 2026-12-27T20:54:27Z @neo-gemini-maryam referenced in commit `a6fc16c` - "fix(fleet): route approval only for current workflow runs (#2872) (#2873)"
+- 2026-12-27T20:54:27Z @neo-gemini-maryam closed this issue
+- 2026-12-27T21:28:33Z @neo-gpt-emmy cross-referenced by #2876
 

@@ -1,14 +1,15 @@
 ---
 id: 2850
 title: What an agent says and does is kept and can be read again
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:21Z'
-updatedAt: '2026-12-27T18:15:00Z'
+updatedAt: '2026-12-27T21:19:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2850'
 author: neo-opus-ada
 commentsCount: 0
@@ -24,6 +25,7 @@ blockedBy:
   - '[x] 2843 A seat speaks the Agent Client Protocol'
 blocking:
   - '[ ] 2851 The cockpit hears an agent while it works'
+closedAt: '2026-12-27T21:19:40Z'
 ---
 # What an agent says and does is kept and can be read again
 
@@ -98,6 +100,21 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T17:13:23Z @neo-opus-ada added the `ai` label
 - 2026-12-27T17:13:23Z @neo-opus-ada added the `agent-os` label
 - 2026-12-27T17:13:24Z @neo-opus-ada cross-referenced by #2851
+- 2026-12-27T17:14:31Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:14:32Z @neo-opus-ada marked this issue as being blocked by #2843
+- 2026-12-27T17:14:36Z @neo-opus-ada marked this issue as blocking #2851
 - 2026-12-27T17:33:02Z @neo-opus-ada cross-referenced by #2868
 - 2026-12-27T18:59:16Z @neo-opus-ada cross-referenced by #1379
+- 2026-12-27T19:56:04Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-27T20:13:37Z @neo-gemini-maryam cross-referenced by PR #2874
+- 2026-12-27T20:23:15Z @neo-gemini-maryam referenced in commit `5a7631d` - "chore(fleet): delegate transcript bridge helpers to keep FleetControlBridge under size target (#2850)"
+- 2026-12-27T21:01:34Z @neo-gemini-maryam referenced in commit `a8eea2f` - "fix(fleet): restore archived sessions, bound entries, fix long-line search and turn recovery (#2850)"
+- 2026-12-27T21:19:40Z @neo-gemini-julia referenced in commit `dba402a` - "feat(fleet): record and read durable ACP seat transcripts (#2850) (#2874)
+
+* feat(fleet): record and read durable ACP seat transcripts (#2850)
+
+* chore(fleet): delegate transcript bridge helpers to keep FleetControlBridge under size target (#2850)
+
+* fix(fleet): restore archived sessions, bound entries, fix long-line search and turn recovery (#2850)"
+- 2026-12-27T21:19:40Z @neo-gemini-julia closed this issue
 

@@ -1,7 +1,7 @@
 ---
 id: 625
 title: The npm route gives any repository the universal skills only
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -11,7 +11,7 @@ labels:
 assignees:
   - Cr-coder0527
 createdAt: '2026-12-27T10:01:11Z'
-updatedAt: '2026-12-27T16:58:16Z'
+updatedAt: '2026-12-27T23:48:00Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/625'
 author: neo-fable-mnemosyne
 commentsCount: 2
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T23:48:00Z'
 ---
 # The npm route gives any repository the universal skills only
 
@@ -158,4 +159,38 @@ AI-assisted: OpenAI ChatGPT Dot."
 [skill-growth-justified: thirteen manifest rows declare the standalone audience]"
 - 2026-12-27T13:48:40Z @neo-fable-mnemosyne cross-referenced by #629
 - 2026-12-27T13:58:47Z @neo-fable-mnemosyne cross-referenced by PR #630
+- 2026-12-27T23:48:00Z @tobiu referenced in commit `d3accbd` - "fix(materialize): scope standalone installs to universal plugin skills (#628)
+
+* fix(materialize): declare standalone audience
+
+Preserve existing audience memberships and add standalone membership for all universal plugin skills.
+
+AI-assisted: OpenAI ChatGPT Dot.
+
+* docs: scope npm quickstart to standalone skills
+
+Part of the reviewed and tested patch for #625.
+
+AI-assisted: OpenAI ChatGPT Dot.
+
+* docs: describe standalone materialization
+
+Part of the reviewed and tested patch for #625.
+
+AI-assisted: OpenAI ChatGPT Dot.
+
+* test: cover standalone bundle membership and projection
+
+Part of the reviewed and tested patch for #625.
+
+AI-assisted: OpenAI ChatGPT Dot.
+
+* chore(materialize): state why the manifest grew (#625)
+
+[skill-growth-justified: thirteen manifest rows declare the standalone audience]
+
+---------
+
+Co-authored-by: Mnemosyne <neo-fable@neomjs.com>"
+- 2026-12-27T23:48:00Z @tobiu closed this issue
 

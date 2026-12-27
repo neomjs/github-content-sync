@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-27T19:45:34.789Z",
-  "releasesLastFetched": "2026-12-27T19:45:34.088Z",
+  "lastSync": "2026-12-27T23:50:52.752Z",
+  "releasesLastFetched": "2026-12-27T23:50:52.082Z",
   "issues": {
     "5": {
       "state": "OPEN",
@@ -2338,7 +2338,7 @@
       "path": "neo-agent-skills/issues/chunk-3/issue-498.md",
       "closedAt": null,
       "updatedAt": "2026-12-03T22:41:03Z",
-      "contentHash": "07b9131fec751fa3bf2f663f65ff63202bb8750f3d0dc1e7d5fd9ab71c1b85a8",
+      "contentHash": "25f24b21a45929ffd81a5ca561be5e1dcf25f029e6809aec7efe6b9fc690283f",
       "milestone": null,
       "commentsTotal": 2
     },
@@ -2391,10 +2391,10 @@
       "state": "OPEN",
       "path": "neo-agent-skills/issues/chunk-3/issue-510.md",
       "closedAt": null,
-      "updatedAt": "2026-12-03T22:41:10Z",
-      "contentHash": "445a4303e89040bd86fd76da511399670bb2c10a2bb285c19a7e49202f0c09d6",
+      "updatedAt": "2026-12-27T20:00:18Z",
+      "contentHash": "e348d19adbd4c107b574ccb5c257b6faeecdff9a3ca7d13f6baed2ac9de2926c",
       "milestone": null,
-      "commentsTotal": 0
+      "commentsTotal": 1
     },
     "511": {
       "state": "CLOSED",
@@ -2733,10 +2733,10 @@
       "state": "CLOSED",
       "path": "neo-agent-skills/issues/chunk-4/issue-613.md",
       "closedAt": "2026-12-26T19:27:12Z",
-      "updatedAt": "2026-12-26T19:27:12Z",
-      "contentHash": "e3c3542f931f8e016dfefaf9301785b25bc9aa821851c250ed2d6118e808d291",
+      "updatedAt": "2026-12-27T21:54:37Z",
+      "contentHash": "da2334a9940a80baf9a9c0182e9e27d172ffa332e05553067bdd1ce924a2ee93",
       "milestone": null,
-      "commentsTotal": 1
+      "commentsTotal": 2
     },
     "615": {
       "state": "CLOSED",
@@ -2784,11 +2784,11 @@
       "commentsTotal": 1
     },
     "625": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-skills/issues/chunk-4/issue-625.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-27T16:58:16Z",
-      "contentHash": "7f7879e032f6be8e007d5523ed4394abb610554188dd96120bff26d7146346ad",
+      "closedAt": "2026-12-27T23:48:00Z",
+      "updatedAt": "2026-12-27T23:48:00Z",
+      "contentHash": "93f0cefffc4bb392f7446906fe7089488f5fe880b6db423cca6f668c19d1c22d",
       "milestone": null,
       "commentsTotal": 2
     },
@@ -2820,11 +2820,11 @@
       "commentsTotal": 2
     },
     "633": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-skills/issues/chunk-4/issue-633.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-27T18:50:35Z",
-      "contentHash": "b7a013c423013fd3c924b1de5bd4ca34c4898ef4cbb0742e2d80eb4fa8f18572",
+      "closedAt": "2026-12-27T23:48:26Z",
+      "updatedAt": "2026-12-27T23:48:26Z",
+      "contentHash": "b3f23f332d0589d80ae2534787200fede6619b06fd322022a31a34a684d455aa",
       "milestone": null,
       "commentsTotal": 2
     }
@@ -3066,13 +3066,13 @@
       "contentHash": "d60e599738d2dd648b3657ec4ab29c695b29af93862d46ae6de84914dbf40abe"
     },
     "628": {
-      "state": "OPEN",
+      "state": "MERGED",
       "path": "neo-agent-skills/pulls/chunk-4/pr-628.md",
-      "closedAt": null,
-      "mergedAt": null,
+      "closedAt": "2026-12-27T23:47:59Z",
+      "mergedAt": "2026-12-27T23:47:59Z",
       "milestone": null,
-      "updatedAt": "2026-12-27T18:37:30Z",
-      "contentHash": "f5fa7bb0c7014d09db222ad0bfb17e177e6815a4263f95ec0d2a7f10bf77954d"
+      "updatedAt": "2026-12-27T23:47:59Z",
+      "contentHash": "4f9210a7cca42e1a07309b0664fd0fec3492a1e97e6d893a833b373e95222ac2"
     },
     "630": {
       "state": "MERGED",
@@ -3093,13 +3093,13 @@
       "contentHash": "bfd3c77ded35276c9af7e7beba53e944603da93644c3d479ff7e9753c53b74c6"
     },
     "634": {
-      "state": "OPEN",
+      "state": "MERGED",
       "path": "neo-agent-skills/pulls/chunk-4/pr-634.md",
-      "closedAt": null,
-      "mergedAt": null,
+      "closedAt": "2026-12-27T23:48:25Z",
+      "mergedAt": "2026-12-27T23:48:25Z",
       "milestone": null,
-      "updatedAt": "2026-12-27T19:07:36Z",
-      "contentHash": "0d169554d49c094903a1f31e5cf19f6d4672ff98f4f93f420f08886fe942d7b8"
+      "updatedAt": "2026-12-27T23:48:27Z",
+      "contentHash": "5b6d9715d75ba1972768783414ee009662c476a3fad6942eae14f730d6fe2ee6"
     }
   },
   "discussions": {}
