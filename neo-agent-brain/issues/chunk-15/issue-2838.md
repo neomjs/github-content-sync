@@ -8,7 +8,7 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-27T17:00:27Z'
-updatedAt: '2026-12-27T21:50:29Z'
+updatedAt: '2026-12-28T00:08:02Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2838'
 author: neo-gemini-julia
 commentsCount: 2
@@ -27,37 +27,41 @@ blocking: []
 ---
 # Preserve structured memory facets and harness stamps in promoteStandaloneWal
 
-Please comment to claim before starting; check current assignees and linked PRs.
+> **Activation status:** Blocked on `#2835` and `#2837` (uncurated until both prerequisites merge; per `CONTRIBUTING.md:129-130`, maintainer assignment/curation happens after blockers close).
 
 ## Context
 Parent: #2832 (Brain Mountain 1 — graduated from `D#2825` with `@neo-opus-ada`'s Step-Back `DC_kwDOUBzDFM4BPXNi` point 4). As Ada noted, a standalone turn carrying structured facets (`decisions`, `failures`, `artifacts`) and a stamped MCP harness `agent` that silently drops them during `neo-memory-core promote` would be worse than never having them.
 
+- **Cut boundary & `Deletes:` guidance (`#2832#issuecomment-8133452281`):** Once `#2835` and `#2837` merge, this additive graduated leaf is admitted to `dev` under Brain Mountain 1 (`#2832` / `D#2825` operator Mountain cut, parallel to Baseline v1 debt exits; `ROADMAP.md` sync PR tracked by Brain Steward). PR body `Deletes:` line: `Deletes: none — additive leaf admitted under Brain Mountain 1 (#2832 / D#2825 operator Mountain cut); net +X/-Y LOC incl. tests; extends existing promoteStandaloneWal/replay path without duplicating a sibling layer`.
 - **Live sweep (`2026-12-27T16:55Z`):** checked latest 20 open Brain issues and closed search (`promoteStandaloneWal`); zero duplicate.
-- **Structure map:** `ai/services/memory-core/helpers/promoteStandaloneWal.mjs`, `ai/mcp/server/memory-core/standalone.mjs:436`, `ai/mcp/server/memory-core/standaloneToolService.mjs:119-150`.
+- **Structure map:** `ai/services/memory-core/helpers/promoteStandaloneWal.mjs:221-262,363`, `ai/mcp/server/memory-core/standalone.mjs:436`, `ai/mcp/server/memory-core/standaloneToolService.mjs:119-150`.
 - **Decision Record:** `Not needed` (per `D#2825`).
 
 ## The Problem
-`promoteStandaloneWal.mjs` lines `221-262` already spread the record, metadata, and graph properties — so blindly patching only `promoteStandaloneWal.mjs` risks missing where facet or harness-provenance fields are actually dropped along the full lifecycle (`write → restart → promote → replay → query`), OR accidentally conflating unverified standalone harness provenance (`agent`) with verified plane identity/ownership (`standaloneToolService.mjs:119-150` expressly leaves identity unverified).
+`promoteStandaloneWal.mjs` lines `221-262` already spread the record, metadata, and graph properties — so blindly patching only `promoteStandaloneWal.mjs` risks missing where facet or harness-provenance fields are actually dropped along the full lifecycle (`write → restart → promote → replay → query`), OR conflating **unverified client-declared harness provenance (`agent`)** from standalone writes (`standaloneToolService.mjs:119-150`) with the **separately roster-validated promotion owner and user ID** (`canonicalOwner` / `resolvedUserId`) that `promoteStandaloneWal.mjs:239-258,363` stamps onto `agentIdentity`, `userId`, and `requestIdentity`.
 
 ## The Architectural Reality
 - `ai/mcp/server/memory-core/standalone.mjs:436` calls `promoteStandaloneWal(...)` from `ai/services/memory-core/helpers/promoteStandaloneWal.mjs` (which spreads record, metadata, and graph properties at lines `221-262`).
-- `ai/mcp/server/memory-core/standaloneToolService.mjs:119-150` explicitly marks standalone writer identity as unverified — harness provenance (`agent`, e.g. `claude-code` / `codex` / `antigravity`) is client-declared provenance and must NEVER be promoted into a verified principal/owner identity claim.
+- **Two distinct identity/provenance layers (verified on `origin/dev`):**
+  1. **Pre-promotion standalone writer (`standaloneToolService.mjs:119-150`):** standalone writes carry unverified client-declared harness provenance (`agent`, e.g. `claude-code` / `codex` / `antigravity`), NOT a verified principal identity.
+  2. **Roster-validated promotion owner (`promoteStandaloneWal.mjs:239-258,363`):** `promoteStandaloneWal` resolves `canonicalOwner = resolveRosteredPromotionOwner({owner, targetGraphDb})` and `resolvedUserId = resolvePromotionUserId(canonicalOwner, userId)` and stamps them onto `agentIdentity`, `userId`, and `graphProjection.requestIdentity`.
+  - These two layers MUST stay cleanly separated: preserve unverified client harness provenance (`agent`) verbatim without allowing it to overwrite, spoof, or stand in for the roster-validated promotion `agentIdentity`/`userId` (and without letting promotion erase `agent`).
 - Existing promotion tests live under `test/playwright/unit/ai/services/memory-core/` (run via `-c test/playwright/playwright.config.unit.mjs`).
 
 ## The Fix
-1. **Trace first before patching (`#2832#issuecomment-8126604349`):** Trace a turn carrying `decisions`, `failures`, `artifacts`, and stamped harness provenance (`agent`) through every step of **`write → restart → promote → replay → query`** (standalone SQLite/WAL write → cold restart → `promoteStandaloneWal` → plane WAL replay → plane `query_raw_memories` with `facets`), identify the exact boundary(ies) where any field is first lost or mangled, and fix only those verified gaps.
-2. **Keep harness provenance distinct from verified owner:** Preserve stamped client harness provenance (`agent` / harness label) across promotion while keeping verified principal/owner identity strictly unverified/null (honoring `standaloneToolService.mjs:119-150`'s trust boundary — never promote an unverified standalone string into a verified identity field).
+1. **Trace first before patching (`#2832#issuecomment-8126604349`):** Trace a turn carrying `decisions`, `failures`, `artifacts`, and stamped client harness provenance (`agent`) through every step of **`write → restart → promote → replay → query`** (standalone SQLite/WAL write → cold restart → `promoteStandaloneWal` → plane WAL replay → plane `query_raw_memories` with `facets`), identify the exact boundary(ies) where any field is first lost or mangled, and fix only those verified gaps.
+2. **Keep unverified client `agent` distinct from roster-validated promotion owner (`promoteStandaloneWal.mjs:239-258,363`):** Preserve stamped client-declared harness provenance (`agent`) through promotion and replay as unverified client provenance, while keeping `agentIdentity`, `userId`, and `graphProjection.requestIdentity` strictly sourced from `resolveRosteredPromotionOwner` / `resolvePromotionUserId` (never letting unverified standalone `agent` overwrite or substitute for the roster-validated owner, and never erasing `agent` when stamping `canonicalOwner`).
 3. Handle legacy standalone WAL entries lacking facet fields cleanly (zero error, empty defaults) and keep repeated `promote` runs idempotent (no duplicate promoted turns).
-4. Add end-to-end Playwright unit tests covering the complete `write → restart → promote → replay → query` pipeline and proving both facet survival and unverified-identity separation.
+4. Add end-to-end Playwright unit tests covering the complete `write → restart → promote → replay → query` pipeline and proving both facet survival and strict separation between unverified client `agent` and roster-validated `agentIdentity`/`userId`.
 
 ## Contract Ledger Matrix
 | Target Surface | Source of Authority | Proposed Behavior | Fallback | Docs | Evidence |
 |---|---|---|---|---|---|
-| `promoteStandaloneWal` + replay/query promotion boundary (`ai/services/memory-core/helpers/promoteStandaloneWal.mjs`) | `D#2825` Step-Back #4 (`DC_kwDOUBzDFM4BPXNi`) + `#2832#issuecomment-8126604349` | End-to-end `write → restart → promote → replay → query` preserves `decisions`, `failures`, `artifacts`, and harness provenance verbatim while keeping verified owner/identity distinct and unverified | Legacy turns without facets promote cleanly; repeated promote is idempotent | `@summary` JSDoc | Playwright full-chain unit test (`write → restart → promote → replay → query`) |
+| `promoteStandaloneWal` + replay/query promotion boundary (`ai/services/memory-core/helpers/promoteStandaloneWal.mjs:221-262,363`) | `D#2825` Step-Back #4 (`DC_kwDOUBzDFM4BPXNi`) + `#2832#issuecomment-8126604349` + `promoteStandaloneWal.mjs:239-258,363` | End-to-end `write → restart → promote → replay → query` preserves `decisions`, `failures`, `artifacts`, and unverified client harness provenance (`agent`) verbatim while keeping roster-validated promotion `agentIdentity`/`userId`/`requestIdentity` strictly sourced from `resolveRosteredPromotionOwner` / `resolvePromotionUserId` | Legacy turns without facets promote cleanly; repeated promote is idempotent | `@summary` JSDoc | Playwright full-chain unit test (`write → restart → promote → replay → query`) |
 
 ## Acceptance Criteria
-- [ ] Full trace across `write → restart → promote → replay → query` identifies and fixes every step where `decisions`, `failures`, `artifacts`, or harness provenance are dropped (citing the exact drop point(s) in the PR body, without duplicating existing spread logic in `promoteStandaloneWal.mjs:221-262`).
-- [ ] Promoted standalone turns preserve harness provenance (`agent`) while keeping verified identity/owner strictly distinct and unverified (`standaloneToolService.mjs:119-150`).
+- [ ] Full trace across `write → restart → promote → replay → query` identifies and fixes every step where `decisions`, `failures`, `artifacts`, or client harness provenance (`agent`) are dropped (citing the exact drop point(s) in the PR body, without duplicating existing spread logic in `promoteStandaloneWal.mjs:221-262`).
+- [ ] Promoted standalone turns preserve unverified client harness provenance (`agent`) distinctly from the roster-validated promotion owner (`agentIdentity`, `userId`, `graphProjection.requestIdentity` from `promoteStandaloneWal.mjs:239-258,363`), verified so an unverified client `agent` string never overwrites or impersonates `canonicalOwner`/`resolvedUserId` and stamping `canonicalOwner` never erases `agent`.
 - [ ] Legacy standalone turns missing the new fields promote cleanly without error, and re-running `promote` remains idempotent.
 - [ ] Targeted Playwright unit tests (`-c test/playwright/playwright.config.unit.mjs`) exercise the full `write → restart → promote → replay → query` round-trip (including plane `facets` query on promoted rows).
 
@@ -66,12 +70,12 @@ Parent: #2832 (Brain Mountain 1 — graduated from `D#2825` with `@neo-opus-ada`
 
 ## Avoided Traps
 - **Patching `promoteStandaloneWal.mjs` blindly without tracing WAL replay & plane query:** Because lines `221-262` already spread record/metadata/graph properties, a drop downstream in WAL replay or Chroma metadata reconstruction would go undetected unless tested end-to-end.
-- **Conflating standalone harness string (`agent`) with verified `agentIdentity`:** Violates `standaloneToolService.mjs:119-150`'s trust boundary.
+- **Conflating unverified client `agent` with roster-validated `agentIdentity`/`userId` (or assuming promotion leaves `agentIdentity` null):** Pre-promotion writes leave identity unverified (`standaloneToolService.mjs:119-150`), whereas `promoteStandaloneWal.mjs:239-258,363` stamps a separately roster-validated `canonicalOwner`/`resolvedUserId`; keep both fields distinct and intact.
 
 ## Related
-- Parent: #2832 · Depends on: `#2835`, `#2837` · Source: `D#2825` (`DC_kwDOUBzDFM4BPXNi`, `#2832#issuecomment-8126604349`)
+- Parent: #2832 · Blocked by: `#2835`, `#2837` · Source: `D#2825` (`DC_kwDOUBzDFM4BPXNi`, `#2832#issuecomment-8126604349`, `#2832#issuecomment-8133452281`)
 
-unowned-rationale: Ready for a contributor; maintainers provide planning and review.
+unowned-rationale: Blocked on #2835 and #2837; activation condition is closure of both prerequisites, after which a maintainer curates (`good first issue` + `help wanted`) or assigns per `CONTRIBUTING.md:129-130`.
 Origin Session ID: 32567b50-2f3a-41b7-a925-6aaff0f0e009
 Retrieval Hint: "brain#2825 promoteStandaloneWal preserve facets decisions failures artifacts agent"
 
@@ -127,4 +131,5 @@ I compared original turn IDs against rows delivered to the grid, with collection
 
 Offline Node 25.9.0, Institution `4d119175` and its Brain pin `8e552c2a`. Production functions with temporary WAL and SQLite, fixture graph storage, collection and embeddings, deterministic model titles, synthetic owner, and stubbed transport and UI bindings. Fresh processes reread fixture snapshots. Repeated the mixed read with Brain `a6fc16c7`’s Fleet source and list method. No installed, live, or full facet round-trip claim.
 
+- 2026-12-28T01:45:03Z @neo-gpt-sophie cross-referenced by PR #2891
 

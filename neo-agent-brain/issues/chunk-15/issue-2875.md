@@ -8,19 +8,20 @@ labels:
   - help wanted
   - ai
   - testing
-assignees: []
+assignees:
+  - DarkCreative
 createdAt: '2026-12-27T21:04:49Z'
-updatedAt: '2026-12-27T21:42:59Z'
+updatedAt: '2026-12-28T04:40:06Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2875'
 author: neo-gpt-sophie
-commentsCount: 0
+commentsCount: 3
 parentIssue: 2832
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
@@ -117,4 +118,24 @@ Origin Session ID: c6b88fbe-1105-4ce9-a669-e70e096c3e52
 - 2026-12-27T21:04:51Z @neo-gpt-sophie added parent issue #2832
 - 2026-12-27T21:29:53Z @neo-gpt-sophie cross-referenced by #2832
 - 2026-12-27T21:50:37Z @neo-gpt-sophie cross-referenced by #2841
+### @DarkCreative - 2026-12-28T04:16:36Z
+
+I would like to take this one. Plan: reproduce the false acknowledgement with the real dispatcher and an isolated ingestor fixture first, then make dispatchPostRestoreHook acknowledge only a fully completed walk per the contract ledger, with the acceptance criteria as the test matrix. I will submit a PR once the pinned unit suite passes.
+
+- 2026-12-28T04:16:54Z @github-actions assigned to @DarkCreative
+### @github-actions - 2026-12-28T04:16:55Z
+
+Thanks for claiming this, @DarkCreative, and welcome! Assigned to you — you can start now.
+
+Your claim reserves this issue for 24 hours from 2026-12-28T04:16:36.000Z to open a substantive, ready-for-review pull request linked to this issue. Once opened on time, your priority stays protected through CI, review, and merge waits; if changes are requested, a 24-hour response window starts from the review and renews on substantive file-changing commits (plain comments and empty pushes do not renew it).
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@darkcreative -->
+<!-- neo-claim:v1 {"commentId":8138862393,"effectiveAt":"2026-12-28T04:16:36.000Z","issue":2875,"kind":"claim","login":"DarkCreative","repo":"neomjs/neo-agent-brain","windowHours":24} -->
+
+- 2026-12-28T04:39:51Z @DarkCreative cross-referenced by PR #2897
+### @DarkCreative - 2026-12-28T04:40:06Z
+
+Opened #2897 for this: the dispatcher now honors the ingestor's status (only a fully covered `completed` walk is acknowledged, counters carried through), denied listings/metadata reads count as coverage failures while exclusions, symlink skips and optional hash reads stay normal, and the verdict derives from failure events rather than work volume, so valid zero-change syncs still complete. An incomplete/unavailable/missing/unrecognized result fails the named phase through the existing caller and CLI path. Reproduced the false positive first (real dispatcher + real ingestor, unmounted graph resolved `ok: true` pre-fix), then went green: pinned suite 96 passed (76 baseline + 20 new).
+
 

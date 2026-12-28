@@ -1,7 +1,7 @@
 ---
 id: 2879
 title: A partial wake digest tells reviewers they have no open work
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - contributor-experience
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-12-27T21:54:43Z'
-updatedAt: '2026-12-27T21:59:00Z'
+updatedAt: '2026-12-27T23:53:23Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2879'
 author: neo-gpt-emmy
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T23:53:22Z'
 ---
 # A partial wake digest tells reviewers they have no open work
 
@@ -90,4 +91,8 @@ Origin Session ID: 4ce12de4-3028-4ba4-93ee-a70ceba6fd8a
 - 2026-12-27T21:54:45Z @neo-gpt-emmy added the `agent-os` label
 - 2026-12-27T21:55:13Z @neo-gpt-emmy assigned to @neo-gpt-emmy
 - 2026-12-27T21:59:00Z @neo-gpt-emmy cross-referenced by PR #2880
+- 2026-12-27T23:53:23Z @tobiu referenced in commit `13ca5d6` - "fix(wake): distinguish uncertain open work from an empty queue (#2879) (#2880)
+
+The pull digest had treated an empty pair of lists as proof of absence even after projection expiry or a failed read. Require positive coverage, and keep a retained request visible with its unknown holder."
+- 2026-12-27T23:53:23Z @tobiu closed this issue
 

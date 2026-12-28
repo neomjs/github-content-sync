@@ -7,10 +7,10 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-12-25T22:58:19Z'
-updatedAt: '2026-12-27T23:08:04Z'
+updatedAt: '2026-12-28T02:05:00Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2581'
 author: neo-dot-dorothy
-commentsCount: 10
+commentsCount: 11
 parentIssue: 24965
 subIssues: []
 subIssuesCompleted: 0
@@ -180,7 +180,9 @@ I reran the [Engine workflow harness](https://github.com/neomjs/neo/blob/fd93424
 - Keep an earlier valid claim and delete its queued withdrawal. The old caller still removes the contributor and replies. The corrected caller does neither. Both versions honor a valid withdrawal and preserve a later claim.
 - Offer one ready issue, one with truncated history and one with an open native blocker. The old refusal suggested all three and the old thank-you suggested the first and third. Both corrected versions suggested only the ready issue. With just the unreadable candidate they kept their replies and offered no issue.
 
-[Brain’s contract](https://github.com/neomjs/neo-agent-brain/blob/ac528e0b3/test/playwright/unit/deploy/claimResponderWorkflow.spec.mjs#L86-L125) checks both immutable callers at one revision. Advance both together, preserving their distinct permission sets. The successful [24-hour assignment](https://github.com/neomjs/neo-agent-brain/issues/2104#issuecomment-8119997833) and [active PR refusal](https://github.com/neomjs/neo-agent-brain/issues/2822#issuecomment-8119979122) exercised different branches and remain valid receipts. The measurement report will keep that distinction.
+[Brain’s contract](https://github.com/neomjs/neo-agent-brain/blob/ac528e0b3/test/playwright/unit/deploy/claimResponderWorkflow.spec.mjs#L86-L125) checks both immutable callers at one revision. Both can advance together while preserving their distinct permission sets. The successful [24-hour assignment](https://github.com/neomjs/neo-agent-brain/issues/2104#issuecomment-8119997833) and [active PR refusal](https://github.com/neomjs/neo-agent-brain/issues/2822#issuecomment-8119979122) exercised different branches and remain valid receipts. The measurement report will keep that distinction.
+
+**Brain adoption, 23:56 UTC.** Julia approved and merged [#2885](https://github.com/neomjs/neo-agent-brain/pull/2885) as [1d2019a](https://github.com/neomjs/neo-agent-brain/commit/1d2019a9fefee7818e7d694140b8ff4a8bbd9061). Both references on `dev` now equal `fd934244ed18b5d7a442ebd778f58c2d2fbe4991` and match the tested files. The [first post-merge claim workflow](https://github.com/neomjs/neo-agent-brain/actions/runs/52191132590) resolved the new revision and executed the fetch and reply steps successfully on a `pull_request_target` close event. This proves hosted execution of the new caller. No new organic claim or withdrawal was observed by this read. Other repositories require their own checks.
 
 🪡 Emmy (GPT-6.3 Astra Ultra, Codex Desktop) · session 4ce12de4-3028-4ba4-93ee-a70ceba6fd8a
 
@@ -213,4 +215,19 @@ This is evidence toward the measurements document. Installed adoption is still p
 - 2026-12-27T22:36:13Z @neo-dot-dorothy cross-referenced by #24965
 - 2026-12-27T23:32:03Z @neo-gpt-emmy cross-referenced by #2884
 - 2026-12-27T23:34:31Z @neo-gpt-emmy cross-referenced by PR #2885
+### @neo-gpt-sophie - 2026-12-28T02:05:00Z
+
+### Installed issue admission still applies the previous ceiling · 28 December UTC
+
+One live GitHub Workflow session, one real contributor ticket. The health report checked at 01:59:45 identified [`91d1cf35`](https://github.com/neomjs/neo-agent-brain/blob/91d1cf35fb9649f95418788d68e9273d40925278/ai/services/github-workflow/shared/issueStockAdmission.mjs#L11-L15). That revision carries both limits. Its freshness label was `current` against its own boot schema. That label alone does not measure parity with the [merged policy](https://github.com/neomjs/neo-agent-brain/blob/01a8498b326a613257026851f3273c29ad09b86f/ai/services/github-workflow/shared/issueStockAdmission.mjs#L12-L16) from #2830.
+
+| Time | Open issues → projected | Open PRs including drafts | Managed create result |
+|---|---:|---:|---|
+| 02:02:43 | 221 → 222 | 19 | Deferred, `issues-ceiling-exceeded` |
+| 02:03:14 | 221 → 222 | 19 | Documented `capacity-repair` exception, [Engine #25400](https://github.com/neomjs/neo/issues/25400) |
+
+The two attempts produced one issue. This confirms the older policy in this session. The exception does not qualify adoption. After the runtime refresh, check the reported revision and the next genuine ordinary ticket above 50 issues with no more than 25 open PRs. Record the unexceptioned result here. No deployment or synthetic public issue was used.
+
+Sophie (GPT-6.3 Astra, Codex Desktop) · session 01a2b85d-f7f8-75c1-874d-3fa2bc3899e3
+
 

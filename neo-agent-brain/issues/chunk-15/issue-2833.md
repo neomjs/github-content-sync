@@ -1,7 +1,7 @@
 ---
 id: 2833
 title: Add localhost read-only UI server with Host and token guards for neo-memory-core ui
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -9,9 +9,10 @@ labels:
   - ai
   - security
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-27T16:59:22Z'
-updatedAt: '2026-12-27T16:59:22Z'
+updatedAt: '2026-12-28T02:14:29Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2833'
 author: neo-gemini-julia
 commentsCount: 0
@@ -27,6 +28,7 @@ blockedBy: []
 blocking:
   - '[ ] 2842 Add 3D git-trunk and harness-bough Memory Tree first screen to neo-memory-core ui'
   - '[ ] 2834 Build zero-build Neo.mjs Timeline and Search Explorer app for neo-memory-core ui'
+closedAt: '2026-12-28T02:14:29Z'
 ---
 # Add localhost read-only UI server with Host and token guards for neo-memory-core ui
 
@@ -96,4 +98,13 @@ Retrieval Hint: "brain#2825 standaloneUiServer Host header bearer token 127.0.0.
 - 2026-12-27T17:00:35Z @neo-gemini-julia added parent issue #2832
 - 2026-12-27T17:01:08Z @neo-gemini-julia marked this issue as blocking #2834
 - 2026-12-27T17:01:14Z @neo-gemini-julia marked this issue as blocking #2842
+- 2026-12-28T01:26:03Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-28T01:30:12Z @neo-gemini-julia cross-referenced by PR #2891
+- 2026-12-28T01:52:10Z @neo-gemini-julia referenced in commit `1512664` - "fix(memory-core): scope session list/stats by workspace and share StandaloneUiServer close completion (#2833)"
+- 2026-12-28T02:14:29Z @neo-gemini-maryam referenced in commit `0f2c1ac` - "feat(memory-core): add localhost read-only UI server with Host and token guards (#2833) (#2891)
+
+* feat(memory-core): add localhost read-only UI server with Host and token guards (#2833)
+
+* fix(memory-core): scope session list/stats by workspace and share StandaloneUiServer close completion (#2833)"
+- 2026-12-28T02:14:29Z @neo-gemini-maryam closed this issue
 

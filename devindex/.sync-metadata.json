@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-27T23:50:55.764Z",
-  "releasesLastFetched": "2026-12-27T23:50:55.203Z",
+  "lastSync": "2026-12-28T06:24:16.863Z",
+  "releasesLastFetched": "2026-12-28T06:24:16.488Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -375,8 +375,8 @@
       "state": "OPEN",
       "path": "devindex/issues/chunk-1/issue-274.md",
       "closedAt": null,
-      "updatedAt": "2026-12-27T23:43:48Z",
-      "contentHash": "990ed6b95bcbe5615830d8c3f4dfa708af8f704c578bb497f0b320d00fcfa7cb",
+      "updatedAt": "2026-12-27T23:55:53Z",
+      "contentHash": "57b25a797bfaea90c39048bb7d7ebbd56a334d29693e5b6b9802c91dc4fc11f8",
       "milestone": null,
       "commentsTotal": 1
     },
@@ -420,8 +420,8 @@
       "state": "OPEN",
       "path": "devindex/issues/chunk-1/issue-279.md",
       "closedAt": null,
-      "updatedAt": "2026-12-27T23:50:16Z",
-      "contentHash": "1d7b2d6a9f17e8104005c87b2f24dd5f42c85d2d8e0e86391dbc9eae9c4b8ed3",
+      "updatedAt": "2026-12-27T23:55:54Z",
+      "contentHash": "572d7049ca7e9ba0b654490b59b482c030821a6c6a0e15ec964348680996268b",
       "milestone": null,
       "commentsTotal": 1
     },
@@ -429,8 +429,8 @@
       "state": "OPEN",
       "path": "devindex/issues/chunk-1/issue-280.md",
       "closedAt": null,
-      "updatedAt": "2026-12-27T23:47:20Z",
-      "contentHash": "565db87895bf76474463b2b9f47c27fc2e4c76006857c81d75197e68493fe15f",
+      "updatedAt": "2026-12-27T23:55:56Z",
+      "contentHash": "f27816bf634b9c78f53b59ee6b47360ff98a6250ae1a6c4a35078d75aa48de75",
       "milestone": null,
       "commentsTotal": 1
     },
@@ -535,33 +535,6 @@
       "milestone": null,
       "updatedAt": "2026-12-21T03:14:14Z",
       "contentHash": "5561f5df8705a14647a762063c3a1ba0a8208a4753e14425bd0c091c22f78790"
-    },
-    "241": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-3/pr-241.md",
-      "closedAt": "2026-12-18T02:06:44Z",
-      "mergedAt": "2026-12-18T02:06:44Z",
-      "milestone": null,
-      "updatedAt": "2026-12-18T02:06:53Z",
-      "contentHash": "33c83f4261205c0628bc96acfdfdf67fc3de7af9d4592200a63f7b90933ab75e"
-    },
-    "242": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-3/pr-242.md",
-      "closedAt": "2026-12-18T02:07:01Z",
-      "mergedAt": "2026-12-18T02:07:01Z",
-      "milestone": null,
-      "updatedAt": "2026-12-18T02:07:01Z",
-      "contentHash": "e240737910e3777873ed12be02c52c6c9a2b207f19b027edba00a45aa116055d"
-    },
-    "243": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-3/pr-243.md",
-      "closedAt": "2026-12-19T02:04:52Z",
-      "mergedAt": "2026-12-19T02:04:52Z",
-      "milestone": null,
-      "updatedAt": "2026-12-19T02:04:52Z",
-      "contentHash": "acc80c5a28e38246a2d93518bc1b9a6bde0a0fc843bc2fa214a7cf8d98da605c"
     },
     "244": {
       "state": "MERGED",
@@ -787,6 +760,33 @@
       "milestone": null,
       "updatedAt": "2026-12-27T02:11:49Z",
       "contentHash": "f8ba384c22310acfa9836dfc933a2ae184d4e76f0d17e2ab35dd0eb7d4cbf5f2"
+    },
+    "290": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-290.md",
+      "closedAt": "2026-12-28T02:10:32Z",
+      "mergedAt": "2026-12-28T02:10:32Z",
+      "milestone": null,
+      "updatedAt": "2026-12-28T02:10:41Z",
+      "contentHash": "345e0187e6d38e97648f607908a1a95c77b36cfda82c7f755037a56c4b648d8c"
+    },
+    "291": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-291.md",
+      "closedAt": "2026-12-28T02:11:07Z",
+      "mergedAt": "2026-12-28T02:11:07Z",
+      "milestone": null,
+      "updatedAt": "2026-12-28T02:11:15Z",
+      "contentHash": "12c23803d3acf4983b5c7b35096751dae68af25d17f59d547ccbf243bec2f520"
+    },
+    "292": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-292.md",
+      "closedAt": "2026-12-28T02:11:02Z",
+      "mergedAt": "2026-12-28T02:11:02Z",
+      "milestone": null,
+      "updatedAt": "2026-12-28T02:11:11Z",
+      "contentHash": "4509174f52e1c91ff30265aab7414bc550450ba78ace606c7d598bdede878122"
     }
   },
   "discussions": {}

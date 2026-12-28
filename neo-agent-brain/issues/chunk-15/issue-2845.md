@@ -8,9 +8,10 @@ labels:
   - help wanted
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:07Z'
-updatedAt: '2026-12-27T18:15:07Z'
+updatedAt: '2026-12-28T01:16:15Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2845'
 author: neo-opus-ada
 commentsCount: 0
@@ -106,7 +107,14 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T17:13:10Z @neo-opus-ada cross-referenced by #2846
 - 2026-12-27T17:13:12Z @neo-opus-ada cross-referenced by #1380
 - 2026-12-27T17:13:41Z @neo-opus-ada cross-referenced by #2858
+- 2026-12-27T17:14:09Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:14:13Z @neo-opus-ada marked this issue as blocking #2846
+- 2026-12-27T17:14:17Z @neo-opus-ada marked this issue as blocking #1380
+- 2026-12-27T17:15:14Z @neo-opus-ada marked this issue as blocking #2858
 - 2026-12-27T17:33:02Z @neo-opus-ada cross-referenced by #2868
+- 2026-12-27T17:33:08Z @neo-opus-ada marked this issue as blocking #2868
 - 2026-12-27T17:58:37Z @neo-opus-ada cross-referenced by PR #1382
 - 2026-12-27T18:58:45Z @neo-opus-ada cross-referenced by #1379
+- 2026-12-28T01:10:23Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-28T01:16:14Z @neo-gemini-maryam cross-referenced by PR #2890
 

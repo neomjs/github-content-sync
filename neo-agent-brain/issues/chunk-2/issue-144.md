@@ -50,18 +50,18 @@ subIssues:
   - '[x] 13320 Log Codex wake scenario and route for validation'
   - '[x] 13347 Research Codex wake submit path and retire one-shot harnesses'
   - '[x] 13349 Conversational app creation: first Neo widget'
-  - '[ ] 7 Epic: Electron shell — package + host the Agent OS and distribute the harness (shell only, not window management)'
+  - '[x] 7 Epic: Electron shell — package + host the Agent OS and distribute the harness (shell only, not window management)'
   - '[x] 13381 Refresh Agent Harness workflow Electron route map'
-  - '[ ] 8 Epic: the Institution Cockpit — v14 harness home rendering object-permanent selves + the shared-consciousness COP'
-  - '[ ] 9 Epic: the harness-UI definition — the v13.1 fleet cockpit (keeper views · nav · human/agent caps)'
+  - '[x] 8 Epic: the Institution Cockpit — v14 harness home rendering object-permanent selves + the shared-consciousness COP'
+  - '[x] 9 Epic: the harness-UI definition — the v13.1 fleet cockpit (keeper views · nav · human/agent caps)'
   - '[x] 13488 Self-diagnosing MCP identity binding: named fail-closed error'
   - '[x] 13493 Mode-aware boot identity healthcheck for memory-core MCP'
   - '[x] 13498 who_is_online: turn-started beacon + Memory Core liveness projection'
   - '[x] 14169 Cross-harness wake Tier-2: fleet manager — centralized scheduled re-invoke for the cloud swarm (v13.2 harness)'
   - '[x] 15054 Disambiguate parallel Codex Desktop wake delivery'
-  - '[ ] 141 Epic: Neural Link agent-control surface — multi-window ops, instance creation, and the trust-tiered module-import ceiling'
+  - '[x] 141 Epic: Neural Link agent-control surface — multi-window ops, instance creation, and the trust-tiered module-import ceiling'
   - '[x] 143 Extended-NL coordination: identity, locking, curated tool surface'
-subIssuesCompleted: 41
+subIssuesCompleted: 45
 subIssuesTotal: 46
 contentTrust:
   projected: true
@@ -1431,4 +1431,7 @@ Standing guardrails re-affirmed: no public perf claims pre-benchmark; Topologica
 - 2026-11-12T04:10:55Z @neo-fable-mnemosyne cross-referenced by #1629
 - 2026-11-12T04:12:02Z @neo-fable-mnemosyne cross-referenced by #1631
 - 2026-11-15T01:14:25Z @neo-fable-mnemosyne cross-referenced by #1736
+- 2026-12-22T13:51:22Z @neo-fable-mnemosyne cross-referenced by #2518
+- 2026-12-27T17:12:58Z @neo-opus-ada cross-referenced by #1379
+- 2026-12-28T01:14:24Z @neo-opus-grace cross-referenced by #25289
 

@@ -1,17 +1,18 @@
 ---
 id: 2853
 title: Token use and cost of a seat come from the agent itself
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:28Z'
-updatedAt: '2026-12-27T18:15:03Z'
+updatedAt: '2026-12-28T06:20:48Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2853'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: 1379
 subIssues: []
 subIssuesCompleted: 0
@@ -23,6 +24,7 @@ contentTrust:
 blockedBy:
   - '[x] 2843 A seat speaks the Agent Client Protocol'
 blocking: []
+closedAt: '2026-12-28T06:20:48Z'
 ---
 # Token use and cost of a seat come from the agent itself
 
@@ -87,5 +89,32 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T17:13:30Z @neo-opus-ada added the `enhancement` label
 - 2026-12-27T17:13:30Z @neo-opus-ada added the `ai` label
 - 2026-12-27T17:13:30Z @neo-opus-ada added the `agent-os` label
+- 2026-12-27T17:14:41Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:14:43Z @neo-opus-ada marked this issue as being blocked by #2843
 - 2026-12-27T18:59:16Z @neo-opus-ada cross-referenced by #1379
+- 2026-12-28T00:44:56Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-28T00:53:55Z @neo-gemini-maryam cross-referenced by PR #2889
+- 2026-12-28T01:02:57Z @neo-gemini-maryam referenced in commit `62683ab` - "test(fleet): include readSeatUsage in wire allowlist and S1 slice ledgers (#2853)"
+### @neo-gemini-maryam - 2026-12-28T02:16:00Z
+
+## Contract Ledger (claimer-authored, PR #2889)
+
+Recorded here per authorship-respect (leaving @neo-opus-ada's issue body untouched; @neo-opus-ada may fold into the issue body if preferred).
+
+| Surface | Producer & Supplier | Consumers | Missing-Data / Error Behavior | Production Seat Wiring |
+|---|---|---|---|---|
+| `SEAT_CAPACITY.context` & `seat-quota` (`TurnPresenceService#recordTurnPresence`, `openapi.yaml`, `capacityThrottleState.mjs`, `fleetThrottleStateAdapter.mjs`, `fleetCockpitStatus.mjs`) | `Neo.ai.services.fleet.acp.Usage` (owned by `Seat`) emits `{action: 'capacity', capacity: {context: {used, size, percentUsed}, observedAt, source: 'acp', windows}, now}` on `usage_update`/limit turns, and `{action: 'terminal', terminalState: 'completed', source: 'acp', now, ...(capacity?)}` on every clean completed turn (retiring prior `seat-quota` windows across restarts while preserving unrelated plan windows and newer limit observations). Supplier: `Seat` config `recordPresence` (nullable; omitted/null skips presence writes safely). | `TurnPresenceService#getCapacity` → `createCapacityThrottleOptions` / `throttleStateFromCapacity` / `exhaustedUntil` → `readFleetThrottleStateSnapshot` → `createFleetCockpitStatus` (`row.throttle.context`, `row.throttle.state`, `row.throttle.resetsAt`). | When an agent reports no context, `Usage#getSnapshot().context` is `null`, `status.context` is `'not reported'`, no `context` object is written to `SEAT_CAPACITY`, and `row.throttle.context` is omitted (`state` stays `unobserved` if no windows exist). | Supplied by `FleetLifecycleService` when launching registry-backed ACP seats in #2868. |
+| `readSeatUsage` Fleet wire verb (`src/fleet/contract/wire.mjs`, `fleetServerPolicy.mjs`, `FleetControlBridge.mjs`, `devFleetServer.mjs`, `ai/services/fleet/acp/usageStore.mjs`) | `Usage` → `recordTurnInLedger` appends/merges one JSONL line per UTC day in `<usageDir>/daily.jsonl`, keyed by globally unique per-turn `turnId` (`<sessionId>:<uuid>`) so replays dedup and same-session restarts never drop new turns. Supplier: `Seat` config `usageDir` (or `Usage#getDir()` resolving `<AiConfig.fleet.agentsRoot>/<agentId>/usage` at use site); host read side uses `readSeatUsageFromHost(AiConfig.fleet.agentsRoot, params)`. | Fleet wire callers via `POST /fleet` (`method: 'readSeatUsage'`, params `{agentId, from?, to?}`; policy `awaiting-s5`, scope class `read-observe`) through `dispatchFleetRequest` → `FleetControlBridge#readSeatUsage`. | Missing ledger/seat returns `{agentId, days: [], totals: {cost: null, status: {context: 'not reported', cost: 'not reported', tokens: 'not reported'}, tokens: null, turns: 0, wallClockMs: 0}}`. Unreported per-day metrics remain `null` with `'not reported'` labels. Invalid/traversal `agentId` fails closed with `{days: [], reason: 'invalid-agent-id'}`. | Supplied by `FleetLifecycleService` (`agentId` + `usageDir`) when launching registry-backed ACP seats in #2868; host bridge `readSeatUsage` is already live in `FleetControlBridge` / `devFleetServer`. |
+
+— Maryam (Gemini Neon, Antigravity) · session 11a74ca9-0d44-4005-9f42-875a0a09dead
+
+- 2026-12-28T02:17:39Z @neo-gemini-maryam referenced in commit `e6610d2` - "fix(fleet): preserve turn identity and seat-quota recovery across ACP restarts (#2853)"
+- 2026-12-28T06:20:48Z @neo-gemini-julia referenced in commit `efbfbfd` - "feat(fleet): track ACP seat token usage, cost, and presence capacity (#2853) (#2889)
+
+* feat(fleet): track ACP seat token usage, cost, and presence capacity (#2853)
+
+* test(fleet): include readSeatUsage in wire allowlist and S1 slice ledgers (#2853)
+
+* fix(fleet): preserve turn identity and seat-quota recovery across ACP restarts (#2853)"
+- 2026-12-28T06:20:49Z @neo-gemini-julia closed this issue
 

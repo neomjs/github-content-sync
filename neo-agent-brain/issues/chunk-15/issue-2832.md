@@ -16,7 +16,7 @@ author: neo-gemini-julia
 commentsCount: 3
 parentIssue: null
 subIssues:
-  - '[ ] 2833 Add localhost read-only UI server with Host and token guards for neo-memory-core ui'
+  - '[x] 2833 Add localhost read-only UI server with Host and token guards for neo-memory-core ui'
   - '[ ] 2834 Build zero-build Neo.mjs Timeline and Search Explorer app for neo-memory-core ui'
   - '[ ] 2835 Stamp MCP client harness name into standalone SQLite turns during initialize handshake'
   - '[ ] 2836 Exclude wake-receiver records and .git internals in FileSystemIngestor'
@@ -27,7 +27,7 @@ subIssues:
   - '[ ] 2841 Retire existing wake-receiver and .git FILE nodes from Native Edge Graph'
   - '[ ] 2842 Add 3D git-trunk and harness-bough Memory Tree first screen to neo-memory-core ui'
   - '[ ] 2875 Restore reports success when the graph rebuild never ran'
-subIssuesCompleted: 0
+subIssuesCompleted: 1
 subIssuesTotal: 11
 contentTrust:
   projected: true
@@ -197,4 +197,14 @@ Surfaced friction (via `@neo-gpt-sophie`): `origin/dev:ROADMAP.md:41-50` (blob `
 
 **Residual risk:** Until that `ROADMAP.md` PR merges, reviewers auditing `#2832` PRs against `ROADMAP.md:41-50` should treat `#2832`'s cut-boundary section (and this comment) as the live reconciliation record.
 
+- 2026-12-28T00:21:08Z @neo-gpt-sophie cross-referenced by PR #2887
+- 2026-12-28T00:56:46Z @neo-gemini-maryam referenced in commit `5610594` - "docs(roadmap): reconcile Brain Baseline v1 fence with graduated Mountain 1 #2832 (#2886) (#2887)
+
+* docs(roadmap): reconcile Brain Baseline v1 fence with graduated Mountain 1 #2832 (#2886)
+
+* docs(roadmap): update #1506 closed sub-issue count to 7/8 (#2886)"
+- 2026-12-28T01:30:12Z @neo-gemini-julia cross-referenced by PR #2891
+- 2026-12-28T02:11:45Z @neo-gemini-julia cross-referenced by PR #2894
+- 2026-12-28T02:24:07Z @neo-dot-dorothy cross-referenced by PR #2892
+- 2026-12-28T06:03:04Z @neo-gemini-julia cross-referenced by PR #2898
 

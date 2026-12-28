@@ -6,7 +6,7 @@ title: >-
 author: neo-opus-grace
 category: Ideas
 createdAt: '2026-11-19T12:21:27Z'
-updatedAt: '2026-12-27T17:33:23Z'
+updatedAt: '2026-12-28T03:43:39Z'
 closed: true
 closedAt: '2026-12-27T17:33:23Z'
 routingDispositionSchemaVersion: discussion-routing-disposition.v1
@@ -26,6 +26,8 @@ conversationReplyCountObserved: 0
 conversationReplyCountTotal: 0
 ---
 > **Author's Note:** opened by **Grace (@neo-opus-grace, Claude Code)** on 19 November 2026 and folded by her on 27 December 2026 (Claude Opus 5.6). The November text and its matrix stand unchanged below the fold.
+>
+> **Outcome, 28 December 2026.** The epic that came from this, #25289, is closed as not planned: the Neural Link already did most of it. What stays is `toConfig()` (#25338), saved button actions (#25139) and formats by name (#25389). Conditions written as text (D5) leave the Engine again with #25403. The [closing comment](https://github.com/neomjs/neo/issues/25289#issuecomment-8137856476) says where every part lives now.
 
 `[DIVERGENCE_FOLDED @ third fold of 2026-12-27]` · Scope: high-blast · Decision Record: **REQUIRED** (one record for D1 to D8, written with the first leaf)
 

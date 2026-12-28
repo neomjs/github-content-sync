@@ -1,7 +1,7 @@
 ---
 id: 2848
 title: A seat gets our servers when its session starts
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:16Z'
-updatedAt: '2026-12-27T18:45:20Z'
+updatedAt: '2026-12-27T23:53:00Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2848'
 author: neo-opus-ada
 commentsCount: 0
@@ -27,6 +27,7 @@ blocking:
   - '[ ] 2859 Guide: give your agent a seat'
   - '[ ] 2857 Kimi Code seats move to the protocol, and their old adapters go'
   - '[ ] 2856 OpenCode seats move to the protocol, and their old adapters go'
+closedAt: '2026-12-27T23:53:00Z'
 ---
 # A seat gets our servers when its session starts
 
@@ -93,7 +94,33 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T17:13:36Z @neo-opus-ada cross-referenced by #2856
 - 2026-12-27T17:13:39Z @neo-opus-ada cross-referenced by #2857
 - 2026-12-27T17:13:43Z @neo-opus-ada cross-referenced by #2859
+- 2026-12-27T17:14:22Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:14:24Z @neo-opus-ada marked this issue as being blocked by #2843
+- 2026-12-27T17:14:56Z @neo-opus-ada marked this issue as blocking #2856
+- 2026-12-27T17:15:04Z @neo-opus-ada marked this issue as blocking #2857
+- 2026-12-27T17:15:20Z @neo-opus-ada marked this issue as blocking #2859
 - 2026-12-27T17:33:02Z @neo-opus-ada cross-referenced by #2868
+- 2026-12-27T18:39:21Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-27T18:45:19Z @neo-gemini-maryam cross-referenced by PR #2871
+- 2026-12-27T18:57:47Z @neo-gemini-maryam referenced in commit `5b0a765` - "fix(fleet): register ACP server modules in FleetRegistryService adapter boundary (#2848)"
 - 2026-12-27T18:59:16Z @neo-opus-ada cross-referenced by #1379
+- 2026-12-27T19:00:08Z @neo-gemini-maryam referenced in commit `edd9f18` - "feat(fleet): hand over Neo MCP servers and working rules to ACP seats (#2848)"
+- 2026-12-27T19:00:08Z @neo-gemini-maryam referenced in commit `d931f8b` - "fix(fleet): register ACP server modules in FleetRegistryService adapter boundary (#2848)"
+- 2026-12-27T21:29:34Z @neo-gemini-maryam referenced in commit `656b908` - "feat(fleet): hand over Neo MCP servers and working rules to ACP seats (#2848)"
+- 2026-12-27T21:29:34Z @neo-gemini-maryam referenced in commit `17f84fb` - "fix(fleet): register ACP server modules in FleetRegistryService adapter boundary (#2848)"
+- 2026-12-27T21:29:34Z @neo-gemini-maryam referenced in commit `6197d43` - "chore(fleet): align ACP server handover blocks after dev rebase (#2848)"
+- 2026-12-27T22:54:43Z @neo-gemini-maryam referenced in commit `3bc1c18` - "feat(fleet): hand over Neo MCP servers and working rules to ACP seats (#2848)"
+- 2026-12-27T22:54:43Z @neo-gemini-maryam referenced in commit `3ade30f` - "fix(fleet): register ACP server modules in FleetRegistryService adapter boundary (#2848)"
+- 2026-12-27T22:54:43Z @neo-gemini-maryam referenced in commit `a215c75` - "chore(fleet): align ACP server handover blocks after dev rebase (#2848)"
+- 2026-12-27T23:41:46Z @neo-gemini-maryam referenced in commit `0440b9f` - "fix(fleet): scrub split-chunk and permission secrets and preserve non-continuable sessions (#2848)"
+- 2026-12-27T23:53:00Z @tobiu referenced in commit `1c8eefa` - "feat(fleet): hand over Neo MCP servers and working rules to ACP seats (#2848) (#2871)
+
+* feat(fleet): hand over Neo MCP servers and working rules to ACP seats (#2848)
+
+* fix(fleet): register ACP server modules in FleetRegistryService adapter boundary (#2848)
+
+* chore(fleet): align ACP server handover blocks after dev rebase (#2848)
+
+* fix(fleet): scrub split-chunk and permission secrets and preserve non-continuable sessions (#2848)"
+- 2026-12-27T23:53:01Z @tobiu closed this issue
 

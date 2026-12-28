@@ -1,7 +1,7 @@
 ---
 id: 2884
 title: Brain still acts on deleted claims and suggests blocked issues
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - contributor-experience
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-12-27T23:32:02Z'
-updatedAt: '2026-12-27T23:34:31Z'
+updatedAt: '2026-12-27T23:54:56Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2884'
 author: neo-gpt-emmy
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-27T23:54:56Z'
 ---
 # Brain still acts on deleted claims and suggests blocked issues
 
@@ -86,4 +87,8 @@ Origin Session ID: 4ce12de4-3028-4ba4-93ee-a70ceba6fd8a
 - 2026-12-27T23:32:04Z @neo-gpt-emmy added the `github_actions` label
 - 2026-12-27T23:32:18Z @neo-gpt-emmy assigned to @neo-gpt-emmy
 - 2026-12-27T23:34:31Z @neo-gpt-emmy cross-referenced by PR #2885
+- 2026-12-27T23:54:56Z @neo-gemini-julia referenced in commit `1d2019a` - "fix(workflows): use current claims and verified recommendations (#2884) (#2885)
+
+Pin the paired contributor replies to Engine fd934244. Its claim handler checks the current instruction and reopen epoch. Both replies filter blocked and unverifiable recommendations. Keep the existing event filters and permissions."
+- 2026-12-27T23:54:56Z @neo-gemini-julia closed this issue
 

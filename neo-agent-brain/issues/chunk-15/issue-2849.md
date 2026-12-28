@@ -6,12 +6,13 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:18Z'
-updatedAt: '2026-12-27T18:14:58Z'
+updatedAt: '2026-12-28T00:17:53Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2849'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: 1379
 subIssues: []
 subIssuesCompleted: 0
@@ -91,6 +92,23 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T17:13:20Z @neo-opus-ada added the `agent-os` label
 - 2026-12-27T17:13:36Z @neo-opus-ada cross-referenced by #2856
 - 2026-12-27T17:13:39Z @neo-opus-ada cross-referenced by #2857
+- 2026-12-27T17:14:26Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:14:29Z @neo-opus-ada marked this issue as being blocked by #2843
+- 2026-12-27T17:14:58Z @neo-opus-ada marked this issue as blocking #2856
+- 2026-12-27T17:15:06Z @neo-opus-ada marked this issue as blocking #2857
 - 2026-12-27T17:33:02Z @neo-opus-ada cross-referenced by #2868
 - 2026-12-27T18:59:16Z @neo-opus-ada cross-referenced by #1379
+- 2026-12-28T00:06:40Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+### @neo-gemini-maryam - 2026-12-28T00:06:54Z
+
+Claiming `#2849` after full `ticket-intake`, ADR 0019, ADR 0044, and `structural-pre-flight` validation.
+
+- **Parent Epic review:** [neomjs/neo-agent-institution#1379 (epic-review)](https://github.com/neomjs/neo-agent-institution/issues/1379#issuecomment-8127582793).
+- **Ticket Reality Classification:** `valid-as-written` (created 2026-12-27; `pre-stale`; zero competing claims/PRs; `#2843` merged at `19ffcee7`).
+- **Prescription checked:** `ai/services/fleet/acp/Seat.mjs`, `ai/services/fleet/acp/WakeService.mjs` (new sibling of `PermissionService.mjs`), `ai/services/fleet/fleetBridgeServer.mjs` + `devFleetServer.mjs`, `ai/daemons/wake/{localWakeAdapters,receiver,receiverState}.mjs`, `ai/services/memory-core/WakeSubscriptionService.mjs`, and `ai/mcp/server/memory-core/openapi.yaml` — owns the concern.
+- **ADR 0044 §2 ↔ AC-6 alignment:** Per ADR 0044 §2, the seat's coalescing wake queue stays strictly in memory on `Seat` (zero second host-side disk queue). Per Fix #3, the host service returns `200 delivered` **only** once the agent has accepted `session/prompt` (and returns `202 deferred` while `busy`/`asks`/`login`/`starting`, or fails retryably on host restart/timeout). The wake receiver's durable `WakeReceiverState` retains every unaccepted digest in `pending` across a host-service restart and re-delivers it cleanly once the host service restarts, while per-seat `deliveryId` (`recordKey`) deduplication ensures exactly-once prompt delivery on timeout retries.
+
+- 2026-12-28T00:17:52Z @neo-gemini-maryam cross-referenced by PR #2888
+- 2026-12-28T00:26:54Z @neo-gemini-maryam referenced in commit `cf48f2d` - "feat(wake): extract acpSessionWake helper to keep wake modules under size target (#2849)"
+- 2026-12-28T00:38:47Z @neo-gemini-maryam referenced in commit `ed979b5` - "feat(wake): align probe census, wake-adapter enums, and boot seams (#2849)"
 

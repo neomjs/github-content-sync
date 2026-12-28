@@ -9,7 +9,7 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-12-27T16:48:56Z'
-updatedAt: '2026-12-27T23:47:20Z'
+updatedAt: '2026-12-27T23:55:56Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/280'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -29,38 +29,42 @@ blocking: []
 Please comment to claim before starting; check current assignees and linked PRs.
 
 ## Context
-Parent Epic: `#274` (pairs with `#278` worker IndexedDB cache). `apps/devindex/view/home/StatusToolbar.mjs` currently renders streaming progress (`Streaming Users:` + Progress + Stop button), which covers live streaming only. Once DevIndex hydrates from IndexedDB cache or loses connectivity, users need clear visibility into whether they are viewing live, cached, or offline data, when it was last refreshed, and a way to trigger a manual refresh.
+Parent Epic: `#274` (pairs with `#278` worker IndexedDB cache and `#289` root-scoped offline shell). `apps/devindex/view/home/StatusToolbar.mjs` currently renders streaming progress (`Streaming Users:` + Progress + Stop button), which covers live streaming only. Once DevIndex hydrates from IndexedDB cache or loses connectivity, users need clear visibility into whether they are viewing live, cached, or offline data, when it was last refreshed, and a way to trigger a manual refresh.
 
 ## The Problem
 Without explicit cache freshness, offline indicator, and manual refresh controls in `StatusToolbar.mjs`, users cannot distinguish a warm cache from a live network stream or force a fresh pull when reconnecting.
 
 ## The Architectural Reality
 - `apps/devindex/view/home/StatusToolbar.mjs` binds to `stores.contributors` and `dataMode`, using `hbox` layout with `reference`d labels/progress/buttons and `handler: 'up.on...'` delegation to `MainContainerController.mjs`.
-- **App-shell boundary (`#274#issuecomment-8133110837`, verified live):** `apps/devindex/` currently has **no** `ServiceWorker.mjs`, `apps/devindex/neo-config.json` does not enable `useServiceWorker`, and `buildScripts/assemblePagesSite.mjs:144-155` sets root `index.html`'s base to `./dist/production/`. Therefore this leaf covers **warm-tab offline & cache-freshness UI** (already-open tab losing connectivity + cached hydration status); cold offline navigation to the public root `/devindex/` after a full browser restart depends on the separate root-scoped app-shell deliverable under `#274`.
+- **App-shell boundary (`#274#issuecomment-8133110837`, verified live):** `apps/devindex/` currently has **no** `ServiceWorker.mjs`, `apps/devindex/neo-config.json` does not enable `useServiceWorker`, and `buildScripts/assemblePagesSite.mjs:144-155` sets root `index.html`'s base to `./dist/production/`. Therefore this leaf covers **warm-tab offline & cache-freshness UI** (already-open tab losing connectivity + cached hydration status); cold offline navigation to the public root `/devindex/` after a full browser restart is owned by `#289`.
+- **Online 503 vs cached 200 control (`#280#issuecomment-8133536905`):** Even while `navigator.onLine === true`, a manifest fetch can return HTTP 503 OR reject on a dropped connection (or, under a ServiceWorker, return a cached HTTP 200 copy of the old snapshot A). Refresh status must therefore track actual fresh-network verification vs cached fallback, never relying on `navigator.onLine` or HTTP 200 status alone.
 
 ## The Fix
 1. Extend `StatusToolbar.mjs` and `MainContainerController.mjs` to display:
-   - **Data Source & Freshness Pill:** shows `Live` vs `Cached (<relative time>)` vs `Offline (cached <date>)` based on `Contributors` cache/manifest metadata and browser `online`/`offline` state.
-   - **Refresh Index Button:** triggers an explicit background `manifest.json` check / cache re-sync with clean disabled/loading feedback and polite ARIA status updates (`aria-live="polite"`).
-   - **Automatic Reconnect Check:** when connectivity returns after an offline period, automatically checks `manifest.json` once and notifies the user if newer rankings are available.
+   - **Data Source & Freshness Pill:** shows `Live` vs `Cached (<relative time>)` vs `Offline (cached <date>)` based on `Contributors` cache/manifest metadata and browser `online`/`offline` state — keeping cached snapshot A usable across HTTP 503 and dropped-connection failures, never advancing its last-verified refresh timestamp on a fallback, marking newer snapshot B current ONLY after `#278` commits it, and never advertising cached rows after a failed request when no cache exists.
+   - **Refresh Index Button:** triggers an explicit background `manifest.json` check / cache re-sync with clean disabled/loading feedback and polite ARIA status updates (`aria-live="polite"`) kept strictly distinct from `#197`'s row-count status announcement.
+   - **Automatic Reconnect Check:** when connectivity returns after an offline period, automatically checks `manifest.json` once and coalesces/dedupes with any manual Refresh so concurrent manual refresh + reconnect never double-publish an older result.
 2. Style all new status badges in DevIndex's theme CSS stylesheets (supporting both `neo-theme-neo-dark` and `neo-theme-neo-light`).
-3. Add Playwright verification covering cached-fresh, warm-tab offline (connectivity removed while tab is open, sorting/filtering remains interactive), and reconnect-refresh UI states.
+3. Add split Playwright verification matching DevIndex's configured runners:
+   - **Unit tier (`test/playwright/playwright.config.unit.mjs` via `npm run test-unit`):** state-transition tests covering A served → 503 failure → dropped connection / cached-200 fallback (last-verified time unchanged, A kept usable) → B committed (only then marked current), failed fetch with empty cache, and concurrent manual refresh + reconnect deduplication.
+   - **Grid E2E tier (`test/playwright/playwright.config.e2e.mjs` `grid` project via `npm run test-e2e -- --project=chromium` with local prerequisites per `CONTRIBUTING.md:34-42`):** rendered status pill, keyboard activation, light/dark theme parity, warm-tab offline/reconnect behavior, and distinct ARIA announcements from `#197` row count.
 
 ## Acceptance Criteria
-- [ ] `StatusToolbar.mjs` accurately shows live, cached (with timestamp), and offline states with accessible labels and theme parity in both light and dark themes.
-- [ ] Clicking Refresh checks `manifest.json` / refreshes the store cleanly and handles network errors without throwing uncaught exceptions.
-- [ ] **Warm-tab offline control:** removing connectivity on an already-open cached tab displays the offline pill cleanly while keeping sorting and filtering interactive (passes independently even before the separate root-scoped ServiceWorker shell deliverable lands; cold offline navigation to `/devindex/` after browser restart is verified separately once that shell leaf lands under `#274`).
-- [ ] Playwright tests pass cleanly via `npm run test-unit`.
+- [ ] `StatusToolbar.mjs` accurately shows live, cached (with timestamp), and offline states with accessible labels (distinct from `#197` row-count announcements) and theme parity in both light and dark themes.
+- [ ] Clicking Refresh checks `manifest.json` / refreshes the store cleanly and handles network errors (HTTP 503, dropped connection, and empty-cache failure) without throwing uncaught exceptions or falsely advertising cached rows when no cache exists.
+- [ ] **Failure & fallback fidelity (`#280#issuecomment-8133536905`):** cached snapshot A remains usable through HTTP 503 and dropped-connection/cached-200 fallback without advancing its last-verified refresh time; newer snapshot B is marked current only after `#278` commits it; concurrent manual refresh and reconnect never double-publish an older result.
+- [ ] **Warm-tab offline control:** removing connectivity on an already-open cached tab displays the offline pill cleanly while keeping sorting and filtering interactive (cold offline navigation to `/devindex/` after browser restart is owned by `#289`).
+- [ ] State-transition unit tests pass via `npm run test-unit`, and rendered UI/keyboard/theme/reconnect checks pass in the `grid` E2E project via `npm run test-e2e -- --project=chromium`.
 
 ## Out of Scope
 - Rewriting the IndexedDB storage engine itself (`#278`).
-- Root-scoped ServiceWorker registration and `assemblePagesSite.mjs` offline app-shell delivery (tracked as a separate shell deliverable under `#274`).
+- Root-scoped ServiceWorker registration and `assemblePagesSite.mjs` offline app-shell delivery (`#289`).
 
 ## Related
-- Refs `#274`, `#278`, `#274#issuecomment-8133110837`
+- Refs `#274`, `#278`, `#289`, `#197`, `#274#issuecomment-8133110837`, `#280#issuecomment-8133536905`
 
 **unowned-rationale:** Ready for a contributor; maintainers provide planning and review.
-**Live latest-open + closed sweep:** `#174`, `#197`, `#216`, `#274`–`#276` open in `neomjs/devindex` at `2026-12-27T16:48Z`; `#197` adds Reset filters + row-count status; no offline/freshness status issue exists. App-shell boundary corrected `2026-12-27T23:41Z` per `@neo-gpt-sophie` (`#274#issuecomment-8133110837`).
+**Live latest-open + closed sweep:** `#174`, `#197`, `#216`, `#274`–`#276` open in `neomjs/devindex` at `2026-12-27T16:48Z`; `#197` adds Reset filters + row-count status; no offline/freshness status issue exists. App-shell boundary (`#289`), 503/cached-200 fallback fidelity, and unit+E2E split folded `2026-12-27T23:54Z` per `@neo-gpt-sophie` (`#280#issuecomment-8133536905`).
 
 Origin Session ID: 11a74ca9-0d44-4005-9f42-875a0a09dead
 Retrieval Hint: "devindex StatusToolbar offline indicator cache freshness refresh button"

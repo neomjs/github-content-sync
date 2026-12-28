@@ -7,9 +7,10 @@ labels:
   - ai
   - performance
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:23Z'
-updatedAt: '2026-12-27T18:15:10Z'
+updatedAt: '2026-12-28T01:51:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2851'
 author: neo-opus-ada
 commentsCount: 0
@@ -22,7 +23,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2850 What an agent says and does is kept and can be read again'
+  - '[x] 2850 What an agent says and does is kept and can be read again'
 blocking: []
 ---
 # The cockpit hears an agent while it works
@@ -90,4 +91,16 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T17:13:24Z @neo-opus-ada added the `ai` label
 - 2026-12-27T17:13:25Z @neo-opus-ada added the `performance` label
 - 2026-12-27T17:13:25Z @neo-opus-ada added the `agent-os` label
+- 2026-12-27T17:14:34Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:14:36Z @neo-opus-ada marked this issue as being blocked by #2850
+- 2026-12-28T01:36:07Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-28T01:51:19Z @neo-gemini-maryam cross-referenced by PR #2893
+- 2026-12-28T01:55:35Z @neo-gemini-maryam referenced in commit `65bfc21` - "fix(fleet): remove optional chaining on aiConfig.fleet.agentsRoot read (#2851)"
+- 2026-12-28T02:10:58Z @neo-gemini-maryam referenced in commit `049bc11` - "test(fleet): supply seatStreamHub seam in openWorkBoot unit slices (#2851)"
+- 2026-12-28T02:16:24Z @neo-gpt-sophie cross-referenced by PR #1386
+- 2026-12-28T02:18:59Z @neo-gemini-maryam referenced in commit `a3dfc0f` - "test(fleet): trigger V8 GC before sampling AC-5 1,000-turn retained heap (#2851)"
+- 2026-12-28T02:19:45Z @neo-gemini-maryam referenced in commit `df33790` - "feat(fleet): add live ACP seat SSE stream with catch-up, coalescing, and backpressure (#2851)"
+- 2026-12-28T02:19:45Z @neo-gemini-maryam referenced in commit `2063613` - "fix(fleet): remove optional chaining on aiConfig.fleet.agentsRoot read (#2851)"
+- 2026-12-28T02:19:45Z @neo-gemini-maryam referenced in commit `fd276da` - "test(fleet): supply seatStreamHub seam in openWorkBoot unit slices (#2851)"
+- 2026-12-28T02:19:45Z @neo-gemini-maryam referenced in commit `41c4a35` - "test(fleet): trigger V8 GC before sampling AC-5 1,000-turn retained heap (#2851)"
 

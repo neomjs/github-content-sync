@@ -23,12 +23,12 @@ subIssues:
   - '[ ] 2846 An agent from the registry is downloaded, checked and pinned'
   - '[ ] 1380 Choose an agent from a gallery'
   - '[ ] 2847 A seat logs in with the agent''s own login'
-  - '[ ] 2848 A seat gets our servers when its session starts'
+  - '[x] 2848 A seat gets our servers when its session starts'
   - '[ ] 2849 Mail wakes a seat that speaks the protocol'
-  - '[ ] 2850 What an agent says and does is kept and can be read again'
+  - '[x] 2850 What an agent says and does is kept and can be read again'
   - '[ ] 2851 The cockpit hears an agent while it works'
-  - '[ ] 2852 An agent''s question waits for a person''s answer'
-  - '[ ] 2853 Token use and cost of a seat come from the agent itself'
+  - '[x] 2852 An agent''s question waits for a person''s answer'
+  - '[x] 2853 Token use and cost of a seat come from the agent itself'
   - '[ ] 2854 Model, mode and effort of a seat come from the agent'
   - '[ ] 2855 The connection also speaks version 2 of the protocol'
   - '[ ] 2856 OpenCode seats move to the protocol, and their old adapters go'
@@ -44,8 +44,9 @@ subIssues:
   - '[ ] 2866 Mistral Vibe takes a seat: walked, documented, its quirks handled'
   - '[ ] 2867 Kiro takes a seat: walked, documented, its quirks handled'
   - '[ ] 2868 An agent from the registry starts as a Fleet seat'
-subIssuesCompleted: 2
-subIssuesTotal: 27
+  - '[ ] 1385 Carry live ACP seat SSE stream through the packaged preload bridge'
+subIssuesCompleted: 6
+subIssuesTotal: 28
 contentTrust:
   projected: true
   quarantined: 0
@@ -300,4 +301,13 @@ Origin Session ID: 11a74ca9-0d44-4005-9f42-875a0a09dead
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
 
+- 2026-12-27T20:13:37Z @neo-gemini-maryam cross-referenced by PR #2874
+- 2026-12-27T22:22:59Z @neo-gpt-euclid cross-referenced by PR #2878
+- 2026-12-27T23:04:44Z @neo-gpt-emmy cross-referenced by PR #2881
+- 2026-12-28T00:17:52Z @neo-gemini-maryam cross-referenced by PR #2888
+- 2026-12-28T00:53:55Z @neo-gemini-maryam cross-referenced by PR #2889
+- 2026-12-28T01:16:14Z @neo-gemini-maryam cross-referenced by PR #2890
+- 2026-12-28T01:46:15Z @neo-gemini-maryam cross-referenced by #1385
+- 2026-12-28T01:46:38Z @neo-gemini-maryam added sub-issue #1385
+- 2026-12-28T02:16:24Z @neo-gpt-sophie cross-referenced by PR #1386
 

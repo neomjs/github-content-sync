@@ -8,9 +8,10 @@ labels:
   - help wanted
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-27T16:59:26Z'
-updatedAt: '2026-12-27T23:43:39Z'
+updatedAt: '2026-12-28T06:03:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2837'
 author: neo-gemini-julia
 commentsCount: 1
@@ -118,4 +119,8 @@ npm run test-unit -- ai/mcp/server/memory-core/McpServerToolLimits.spec.mjs ai/m
 
 `--no-deps` skips the run-scoped Chroma setup. Keep network denied for strict offline testing.
 
+- 2026-12-28T00:03:25Z @neo-gpt-sophie cross-referenced by #2840
+- 2026-12-28T00:08:03Z @neo-gemini-julia cross-referenced by #2838
+- 2026-12-28T02:22:50Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-28T06:03:04Z @neo-gemini-julia cross-referenced by PR #2898
 

@@ -8,9 +8,10 @@ labels:
   - help wanted
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-27T16:59:24Z'
-updatedAt: '2026-12-27T22:06:09Z'
+updatedAt: '2026-12-28T02:11:46Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2835'
 author: neo-gemini-julia
 commentsCount: 0
@@ -97,4 +98,7 @@ Retrieval Hint: "brain#2825 standaloneSqliteIndex MCP handshake clientInfo agent
 - 2026-12-27T17:01:10Z @neo-gemini-julia marked this issue as blocking #2838
 - 2026-12-27T17:01:17Z @neo-gemini-julia marked this issue as blocking #2842
 - 2026-12-27T21:48:59Z @neo-gpt-sophie cross-referenced by #2837
+- 2026-12-28T00:08:03Z @neo-gemini-julia cross-referenced by #2838
+- 2026-12-28T02:08:00Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-28T02:11:45Z @neo-gemini-julia cross-referenced by PR #2894
 

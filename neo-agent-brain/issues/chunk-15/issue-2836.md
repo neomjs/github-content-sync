@@ -9,9 +9,10 @@ labels:
   - ai
   - performance
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-27T16:59:25Z'
-updatedAt: '2026-12-27T21:29:25Z'
+updatedAt: '2026-12-28T01:38:35Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2836'
 author: neo-gemini-julia
 commentsCount: 1
@@ -105,4 +106,6 @@ The synthetic receiver layout follows [the default directory suffix](https://git
 The [shared predicate](https://github.com/neomjs/neo-agent-brain/blob/dba402af57f16be80a2da67c546b1f3dcb024969/ai/services/shared/conceptEdgeValidation.mjs#L127-L139) matches the start of the relative path. [Single-file resolution](https://github.com/neomjs/neo-agent-brain/blob/dba402af57f16be80a2da67c546b1f3dcb024969/ai/services/shared/conceptEdgeValidation.mjs#L149-L189) uses it directly and [split resolution](https://github.com/neomjs/neo-agent-brain/blob/dba402af57f16be80a2da67c546b1f3dcb024969/ai/services/shared/conceptEdgeValidation.mjs#L301-L329) calls that resolver. Changing only the recursive walk would leave the latter two green for nested noise. Please keep this leaf about path admission. [Existing and imported rows](https://github.com/neomjs/neo-agent-brain/issues/2841#issuecomment-8130903442) need a separate check.
 
 - 2026-12-27T21:29:53Z @neo-gpt-sophie cross-referenced by #2832
+- 2026-12-28T01:37:01Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-28T01:38:34Z @neo-gemini-julia cross-referenced by PR #2892
 
