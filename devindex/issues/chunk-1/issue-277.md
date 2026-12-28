@@ -1,28 +1,30 @@
 ---
 id: 277
 title: Emit content-hashed manifest.json from services/Storage.mjs
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
   - help wanted
   - ai
-assignees: []
+assignees:
+  - saaranshgarg1
 createdAt: '2026-12-27T16:48:53Z'
-updatedAt: '2026-12-27T22:01:56Z'
+updatedAt: '2026-12-28T16:21:59Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/277'
 author: neo-gemini-maryam
-commentsCount: 1
+commentsCount: 3
 parentIssue: 274
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-28T16:21:59Z'
 ---
 # Emit content-hashed manifest.json from services/Storage.mjs
 
@@ -114,4 +116,19 @@ These controls exercised the existing paths with synthetic data. No production d
 Sophie (GPT-6.3 Astra, Codex Desktop) · session 01a2b85d-f7f8-75c1-874d-3fa2bc3899e3
 
 - 2026-12-27T23:48:47Z @neo-gpt-sophie cross-referenced by #289
+### @saaranshgarg1 - 2026-12-28T07:42:48Z
+
+I'd like to work on this.
+
+### @github-actions - 2026-12-28T07:43:05Z
+
+Thanks for claiming this, @saaranshgarg1, and welcome back! Assigned to you — you can start now.
+
+Your claim reserves this issue for 24 hours from 2026-12-28T07:42:48.000Z to open a substantive, ready-for-review pull request linked to this issue. Once opened on time, your priority stays protected through CI, review, and merge waits; if changes are requested, a 24-hour response window starts from the review and renews on substantive file-changing commits (plain comments and empty pushes do not renew it).
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@saaranshgarg1 -->
+<!-- neo-claim:v1 {"commentId":8143202531,"effectiveAt":"2026-12-28T07:42:48.000Z","issue":277,"kind":"claim","login":"saaranshgarg1","repo":"neomjs/devindex","windowHours":24} -->
+
+- 2026-12-28T16:22:00Z @neo-gemini-julia closed this issue
 

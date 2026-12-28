@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-28T06:24:14.437Z",
-  "releasesLastFetched": "2026-12-28T06:24:14.008Z",
+  "lastSync": "2026-12-28T17:46:41.858Z",
+  "releasesLastFetched": "2026-12-28T17:46:41.055Z",
   "issues": {
     "5": {
       "state": "OPEN",
@@ -1158,10 +1158,10 @@
       "state": "CLOSED",
       "path": "neo-agent-skills/issues/chunk-2/issue-248.md",
       "closedAt": "2026-11-15T11:21:16Z",
-      "updatedAt": "2026-11-15T11:21:16Z",
-      "contentHash": "a20583c3cf34ebd6e90b6e90c0d67c1fdca92f5ee5ce490a7545d79b7d2c1c59",
+      "updatedAt": "2026-12-28T11:56:32Z",
+      "contentHash": "e3fd8fe174e75dd2bd5c253c343be12fb212786f1409656661a62410114657c6",
       "milestone": null,
-      "commentsTotal": 1
+      "commentsTotal": 2
     },
     "249": {
       "state": "CLOSED",
@@ -1707,8 +1707,8 @@
       "state": "OPEN",
       "path": "neo-agent-skills/issues/chunk-2/issue-359.md",
       "closedAt": null,
-      "updatedAt": "2026-12-27T11:19:33Z",
-      "contentHash": "14f91773328a402bba437913c3e862927ef649c2cea2d0f15b9078f6d7d4f8c1",
+      "updatedAt": "2026-12-28T08:23:22Z",
+      "contentHash": "fbdf6930281f7e23cfce824e4592328e3f4f3111858d50ccc050c16b1a24ef97",
       "milestone": null,
       "commentsTotal": 3
     },
@@ -2811,11 +2811,11 @@
       "commentsTotal": 0
     },
     "631": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-skills/issues/chunk-4/issue-631.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-28T01:36:43Z",
-      "contentHash": "5a756e6e911271e8d9fa8e4ae11f9a5cd87c823a444f5d2812b051d2d3513b46",
+      "closedAt": "2026-12-28T12:33:05Z",
+      "updatedAt": "2026-12-28T12:33:05Z",
+      "contentHash": "9f53e16609d340ac1ea340fbcaee0e18955b9cdc6e7eb74cec3f5b3a3135a1ed",
       "milestone": null,
       "commentsTotal": 3
     },
@@ -2827,19 +2827,19 @@
       "contentHash": "b3f23f332d0589d80ae2534787200fede6619b06fd322022a31a34a684d455aa",
       "milestone": null,
       "commentsTotal": 2
+    },
+    "636": {
+      "state": "OPEN",
+      "path": "neo-agent-skills/issues/chunk-4/issue-636.md",
+      "closedAt": null,
+      "updatedAt": "2026-12-28T13:15:07Z",
+      "contentHash": "cac1290fa7a85b6000e565493490dc5a43037704beedd3fb2abd6f8c28ba779e",
+      "milestone": null,
+      "commentsTotal": 0
     }
   },
   "releases": {},
   "pulls": {
-    "584": {
-      "state": "MERGED",
-      "path": "neo-agent-skills/pulls/chunk-3/pr-584.md",
-      "closedAt": "2026-12-17T08:55:23Z",
-      "mergedAt": "2026-12-17T08:55:22Z",
-      "milestone": null,
-      "updatedAt": "2026-12-17T08:55:31Z",
-      "contentHash": "09d64a4cc65da3d8bf0a11d597a7adb3991e595fdc582ddcb8e8a1472d7061a2"
-    },
     "586": {
       "state": "MERGED",
       "path": "neo-agent-skills/pulls/chunk-3/pr-586.md",
@@ -3084,13 +3084,13 @@
       "contentHash": "bf6f2ffb13dc3fb78ea5d8b9caad2eb2d374b44f794ff85fafad193d69af1f4d"
     },
     "632": {
-      "state": "OPEN",
+      "state": "MERGED",
       "path": "neo-agent-skills/pulls/chunk-4/pr-632.md",
-      "closedAt": null,
-      "mergedAt": null,
+      "closedAt": "2026-12-28T12:33:03Z",
+      "mergedAt": "2026-12-28T12:33:03Z",
       "milestone": null,
-      "updatedAt": "2026-12-28T06:09:04Z",
-      "contentHash": "65b3f84955032c5f9776bb6b0f6a70be1ab6abc7ebaddb727cb4ff6c4624ded1"
+      "updatedAt": "2026-12-28T12:52:06Z",
+      "contentHash": "f7d1ecbaabdf75d2de1623e479b1fdee252d1b360df25c73a38a56bf11e5470a"
     },
     "634": {
       "state": "MERGED",
@@ -3100,6 +3100,15 @@
       "milestone": null,
       "updatedAt": "2026-12-27T23:48:27Z",
       "contentHash": "5b6d9715d75ba1972768783414ee009662c476a3fad6942eae14f730d6fe2ee6"
+    },
+    "635": {
+      "state": "MERGED",
+      "path": "neo-agent-skills/pulls/chunk-4/pr-635.md",
+      "closedAt": "2026-12-28T08:57:11Z",
+      "mergedAt": "2026-12-28T08:57:11Z",
+      "milestone": null,
+      "updatedAt": "2026-12-28T08:57:20Z",
+      "contentHash": "9080f24c27280852b6d76cc300e81af2de390741ce1a204c45c35f454eb0a888"
     }
   },
   "discussions": {}

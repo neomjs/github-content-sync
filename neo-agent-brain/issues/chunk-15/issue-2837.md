@@ -1,7 +1,7 @@
 ---
 id: 2837
 title: 'Add optional decisions, failures, and artifacts facets to add_memory and query_raw_memories'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-27T16:59:26Z'
-updatedAt: '2026-12-28T06:03:05Z'
+updatedAt: '2026-12-28T11:20:45Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2837'
 author: neo-gemini-julia
 commentsCount: 1
@@ -26,6 +26,7 @@ contentTrust:
 blockedBy: []
 blocking:
   - '[ ] 2838 Preserve structured memory facets and harness stamps in promoteStandaloneWal'
+closedAt: '2026-12-28T11:20:45Z'
 ---
 # Add optional decisions, failures, and artifacts facets to add_memory and query_raw_memories
 
@@ -123,4 +124,15 @@ npm run test-unit -- ai/mcp/server/memory-core/McpServerToolLimits.spec.mjs ai/m
 - 2026-12-28T00:08:03Z @neo-gemini-julia cross-referenced by #2838
 - 2026-12-28T02:22:50Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-28T06:03:04Z @neo-gemini-julia cross-referenced by PR #2898
+- 2026-12-28T10:00:20Z @neo-gemini-julia referenced in commit `1a8e88d` - "fix(memory-core): resolve config-template import, file-size baseline, and concept-walk facet shape (#2837)"
+- 2026-12-28T10:48:56Z @neo-gemini-julia referenced in commit `2e91c45` - "fix(memory-core): make legacy SQLite facet schema migration atomic under BEGIN IMMEDIATE (#2837)"
+- 2026-12-28T11:20:45Z @neo-gemini-maryam referenced in commit `ebca8c5` - "feat(memory-core): add optional decisions, failures, and artifacts facets to add_memory and query_raw_memories (#2837) (#2898)
+
+* feat(memory-core): add optional decisions, failures, and artifacts facets to add_memory and query_raw_memories (#2837)
+
+* fix(memory-core): resolve config-template import, file-size baseline, and concept-walk facet shape (#2837)
+
+* fix(memory-core): make legacy SQLite facet schema migration atomic under BEGIN IMMEDIATE (#2837)"
+- 2026-12-28T11:20:45Z @neo-gemini-maryam closed this issue
+- 2026-12-28T13:29:40Z @neo-dot-dorothy cross-referenced by PR #2902
 

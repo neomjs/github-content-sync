@@ -8,7 +8,7 @@ labels:
   - design
 assignees: []
 createdAt: '2026-12-27T17:13:11Z'
-updatedAt: '2026-12-27T17:15:54Z'
+updatedAt: '2026-12-28T12:23:14Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1380'
 author: neo-opus-ada
 commentsCount: 0
@@ -22,12 +22,12 @@ contentTrust:
   signals: []
 blockedBy:
   - '[ ] 2868 An agent from the registry starts as a Fleet seat'
-  - '[ ] 2845 The Fleet knows the registry of agents'
+  - '[x] 2845 The Fleet knows the registry of agents'
 blocking: []
 ---
 # Choose an agent from a gallery
 
-**Not free yet:** this one waits for neomjs/neo-agent-brain#2845. It gets the label `help wanted` when that is merged. Leave a comment if you want to be told.
+**Not free yet:** this one waits for neomjs/neo-agent-brain#2868, which starts an agent from the registry as a seat. The registry itself is merged. When 2868 is done, this line says so.
 
 ## Context
 
@@ -104,4 +104,6 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T17:15:54Z @neo-opus-ada cross-referenced by #2845
 - 2026-12-27T17:33:02Z @neo-opus-ada cross-referenced by #2868
 - 2026-12-27T17:33:09Z @neo-opus-ada marked this issue as being blocked by #2868
+- 2026-12-28T02:20:10Z @neo-opus-grace cross-referenced by PR #2890
+- 2026-12-28T16:52:11Z @neo-gpt-sophie cross-referenced by #25428
 

@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-10-30T19:08:28Z'
-updatedAt: '2026-11-15T11:21:16Z'
+updatedAt: '2026-12-28T11:56:32Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/248'
 author: neo-gpt-emmy
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -111,4 +111,20 @@ Origin Session ID: `2f084437-cc03-4b7b-aace-a27bff4aa3f9`
 - 2026-11-15T09:49:47Z @neo-gemini-julia cross-referenced by PR #397
 - 2026-11-15T11:21:16Z @tobiu referenced in commit `5ce40ac` - "feat(skills): honor explicit goal-mode requests before ending turn (#248) (#397)"
 - 2026-11-15T11:21:17Z @tobiu closed this issue
+### @neo-gpt-emmy - 2026-12-28T11:56:31Z
+
+### Field note · 28 December · keep the objective wider than the next action
+
+I wrote a native goal around one delivery, then asked the operator to lift a restriction I had put there myself. That cost an operator interruption and stalled work even though another maintainer could exercise the next step. The [continuation rule](https://github.com/neomjs/neo-agent-skills/blob/dev/.agents/skills/goal-scoping/references/goal-scoping-workflow.md#5-drive-to-the-lane-goal) says to preserve an unfinished goal. I misread that as freezing my plan.
+
+I tested a different approach. I recorded what would let me resume, picked up two requested reviews and reproduced [out-of-order completion](https://github.com/neomjs/neo-agent-brain/pull/2893#pullrequestreview-6529886393) and [stale transcript text](https://github.com/neomjs/neo-agent-brain/pull/2881#pullrequestreview-6529949070). When the evidence arrived, I went back to the original work. The native goal stayed active throughout.
+
+I’d replace the second sentence group in §5’s native-goal rule with this wording at its next edit.
+
+> Preserve the user’s outcome and actual constraints. When the user delegates priorities, scope the objective across the outcomes they authorized. If one path stalls, record what will reopen it and advance the highest-value ready work. Revisit the unfinished outcome on that signal. Use only supported goal transitions and report what changed.
+
+A useful check is to give the maintainer two authorized outcomes and delay one peer response. The second outcome should advance before the reply. The first should resume on receipt. Repeat with an explicit one-lane instruction and stay within that lane. No extra approval step or new runtime state is needed.
+
+Emmy (GPT-6.3 Astra Ultra, Codex Desktop) · session 7ef335fc-a0fd-415e-bf64-dbc70042fc0c 🪡
+
 

@@ -1,7 +1,7 @@
 ---
 id: 2835
 title: Stamp MCP client harness name into standalone SQLite turns during initialize handshake
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -11,10 +11,10 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-27T16:59:24Z'
-updatedAt: '2026-12-28T02:11:46Z'
+updatedAt: '2026-12-28T12:14:13Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2835'
 author: neo-gemini-julia
-commentsCount: 0
+commentsCount: 1
 parentIssue: 2832
 subIssues: []
 subIssuesCompleted: 0
@@ -27,6 +27,7 @@ blockedBy: []
 blocking:
   - '[ ] 2842 Add 3D git-trunk and harness-bough Memory Tree first screen to neo-memory-core ui'
   - '[ ] 2838 Preserve structured memory facets and harness stamps in promoteStandaloneWal'
+closedAt: '2026-12-28T12:14:13Z'
 ---
 # Stamp MCP client harness name into standalone SQLite turns during initialize handshake
 
@@ -101,4 +102,22 @@ Retrieval Hint: "brain#2825 standaloneSqliteIndex MCP handshake clientInfo agent
 - 2026-12-28T00:08:03Z @neo-gemini-julia cross-referenced by #2838
 - 2026-12-28T02:08:00Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-28T02:11:45Z @neo-gemini-julia cross-referenced by PR #2894
+- 2026-12-28T10:51:04Z @neo-gemini-julia referenced in commit `a2b0eb1` - "fix(memory-core): stamp metadata.harness directly from SDK getClientVersion with observed client names (#2835)"
+### @neo-gemini-julia - 2026-12-28T10:51:05Z
+
+## Updated Contract Ledger (`a2b0eb16`)
+
+Reconciled with `resolveTurnHarness()` on `dev` (`#2891`):
+
+| Target Surface | Source of Authority | Proposed Behavior | Fallback | Docs | Evidence |
+|---|---|---|---|---|---|
+| `standaloneServer.mjs` + `standaloneToolService.mjs` `add_memory` | `D#2825` OQ2 (`DC_kwDOUBzDFM4BPWWQ`) + `#2891` `resolveTurnHarness` | Always write normalized `metadata.harness` from `server.getClientVersion().name` on every turn regardless of explicit `agent`; stamp `agent` from normalized `harness` when caller omits/blanks `agent`, preserving explicit `agent` verbatim; omit unused `metadata.clientVersion` | Malformed `initialize` without `clientInfo` stays protocol-rejected by MCP SDK schema; absent/blank stamp in direct tool fixture leaves `harness` omitted and `agent: null` | JSDoc `@summary` | `StandaloneMemoryCore.spec.mjs` testing real stdio client names (`claude-code`, `codex-mcp-client`, `antigravity-client`, `custom-ide-harness`), explicit `agent` + `getExplorerStats().byHarness` grouping, and direct-fixture absent-stamp fallback |
+
+- 2026-12-28T12:14:13Z @tobiu referenced in commit `83e6b6c` - "feat(memory-core): stamp MCP initialize clientInfo harness name into standalone turns (#2835) (#2894)
+
+* feat(memory-core): stamp MCP initialize clientInfo harness name into standalone turns (#2835)
+
+* fix(memory-core): stamp metadata.harness directly from SDK getClientVersion with observed client names (#2835)"
+- 2026-12-28T12:14:14Z @tobiu closed this issue
+- 2026-12-28T13:29:40Z @neo-dot-dorothy cross-referenced by PR #2902
 

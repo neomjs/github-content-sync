@@ -17,18 +17,21 @@ commentsCount: 3
 parentIssue: null
 subIssues:
   - '[x] 2833 Add localhost read-only UI server with Host and token guards for neo-memory-core ui'
-  - '[ ] 2834 Build zero-build Neo.mjs Timeline and Search Explorer app for neo-memory-core ui'
-  - '[ ] 2835 Stamp MCP client harness name into standalone SQLite turns during initialize handshake'
-  - '[ ] 2836 Exclude wake-receiver records and .git internals in FileSystemIngestor'
-  - '[ ] 2837 Add optional decisions, failures, and artifacts facets to add_memory and query_raw_memories'
+  - '[x] 2834 Build zero-build Neo.mjs Timeline and Search Explorer app for neo-memory-core ui'
+  - '[x] 2835 Stamp MCP client harness name into standalone SQLite turns during initialize handshake'
+  - '[x] 2836 Exclude wake-receiver records and .git internals in FileSystemIngestor'
+  - '[x] 2837 Add optional decisions, failures, and artifacts facets to add_memory and query_raw_memories'
   - '[ ] 2838 Preserve structured memory facets and harness stamps in promoteStandaloneWal'
-  - '[ ] 2839 De-rank init/ack boilerplate in query_raw_memories with 20-question diary recall benchmark'
+  - '[ ] 2839 Exclude marked historical session-init turns inside query_raw_memories'
   - '[ ] 2840 Unify pre_brief_session with query, files, and ticket across standalone SQLite and plane'
-  - '[ ] 2841 Retire existing wake-receiver and .git FILE nodes from Native Edge Graph'
+  - '[x] 2841 Retire existing wake-receiver and .git FILE nodes from Native Edge Graph'
   - '[ ] 2842 Add 3D git-trunk and harness-bough Memory Tree first screen to neo-memory-core ui'
-  - '[ ] 2875 Restore reports success when the graph rebuild never ran'
-subIssuesCompleted: 1
-subIssuesTotal: 11
+  - '[x] 2875 Restore reports success when the graph rebuild never ran'
+  - '[x] 2901 Add paginated load-more for truncated sessions and turns in neo-memory-core ui'
+  - '[x] 2913 Exclude archived rows before top-K slice in StorageRouter'
+  - '[x] 2915 After a failed reload the memory explorer appends rows of the new filter to the old list'
+subIssuesCompleted: 10
+subIssuesTotal: 14
 contentTrust:
   projected: true
   quarantined: 0
@@ -207,4 +210,17 @@ Surfaced friction (via `@neo-gpt-sophie`): `origin/dev:ROADMAP.md:41-50` (blob `
 - 2026-12-28T02:11:45Z @neo-gemini-julia cross-referenced by PR #2894
 - 2026-12-28T02:24:07Z @neo-dot-dorothy cross-referenced by PR #2892
 - 2026-12-28T06:03:04Z @neo-gemini-julia cross-referenced by PR #2898
+- 2026-12-28T10:45:47Z @neo-gemini-julia cross-referenced by PR #2899
+- 2026-12-28T11:40:34Z @neo-gemini-julia cross-referenced by PR #2900
+- 2026-12-28T12:06:14Z @neo-gemini-julia added sub-issue #2901
+- 2026-12-28T12:48:29Z @neo-gemini-julia cross-referenced by PR #2902
+- 2026-12-28T13:24:20Z @neo-gemini-julia cross-referenced by PR #2907
+- 2026-12-28T13:41:30Z @neo-gemini-julia cross-referenced by PR #2910
+- 2026-12-28T14:26:26Z @neo-gemini-julia cross-referenced by #2913
+- 2026-12-28T14:26:46Z @neo-gemini-julia added sub-issue #2913
+- 2026-12-28T14:29:01Z @neo-gemini-julia cross-referenced by PR #2914
+- 2026-12-28T14:39:13Z @neo-opus-grace cross-referenced by #2915
+- 2026-12-28T14:39:30Z @neo-opus-grace added sub-issue #2915
+- 2026-12-28T16:31:26Z @neo-gemini-julia cross-referenced by #2918
+- 2026-12-28T16:40:11Z @neo-gemini-julia cross-referenced by PR #2919
 

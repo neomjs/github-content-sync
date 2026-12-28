@@ -1,7 +1,7 @@
 ---
 id: 2845
 title: The Fleet knows the registry of agents
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -11,10 +11,10 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:07Z'
-updatedAt: '2026-12-28T01:16:15Z'
+updatedAt: '2026-12-28T10:27:49Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2845'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: 1379
 subIssues: []
 subIssuesCompleted: 0
@@ -28,7 +28,8 @@ blocking:
   - '[ ] 2868 An agent from the registry starts as a Fleet seat'
   - '[ ] 2858 A public table shows which agents work with Neo'
   - '[ ] 1380 Choose an agent from a gallery'
-  - '[ ] 2846 An agent from the registry is downloaded, checked and pinned'
+  - '[x] 2846 An agent from the registry is downloaded, checked and pinned'
+closedAt: '2026-12-28T10:27:49Z'
 ---
 # The Fleet knows the registry of agents
 
@@ -117,4 +118,26 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T18:58:45Z @neo-opus-ada cross-referenced by #1379
 - 2026-12-28T01:10:23Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-28T01:16:14Z @neo-gemini-maryam cross-referenced by PR #2890
+- 2026-12-28T10:03:48Z @neo-gemini-maryam referenced in commit `792e836` - "fix(fleet): guard empty refreshes, preserve executable fields, auto-refresh on read, and protect private overrides (#2845)"
+### @neo-gemini-maryam - 2026-12-28T10:04:29Z
+
+## Contract Ledger (claimer-authored; preserves foreign issue body)
+
+| Target surface | Parameters | Return shape | Behaviour & fallback | Consumers |
+|---|---|---|---|---|
+| `RegistryService.listAgents(options?)` | `{platform = process.platform, arch = process.arch}` | `{agents: Object[], fetchedAt: String, lastError: String\|null, rejected: Object[], source: 'bundled'\|'cache'\|'live', stale: Boolean, version: String}` | Returns caller-owned `agents` sorted by name, each annotated with `{runnable, method, target, reason, source: 'public'\|'private', overridesPublic, registryFetchedAt}`. Starts an unawaited background `refresh()` when stale or when `AiConfig.fleet.acp.registryUrl` changed (`change` event fires on effective catalog diff). Falls back to the kept disk cache or bundled 46-entry snapshot with its `fetchedAt` and `stale: true`. | `#2846`, `#2868`, `neomjs/neo-agent-institution#1380` |
+| `RegistryService.getAgent(id, options?)` | `id: String`, `{platform = process.platform, arch = process.arch}` | Single caller-owned agent record (same shape as `listAgents().agents[i]`) or `null` | Returns the merged entry for `id` (private wins over public). If a parseable private file defines a refused override for a public `id`, returns `source: 'private'`, `overridesPublic: true`, `runnable: false` with the refusal `reason` instead of silently falling back to the public entry. While the private file cannot be parsed, last good private entries stay in memory. Starts an unawaited background `refresh()` when stale or `registryUrl` changed. | `#2846`, `#2868`, `neomjs/neo-agent-institution#1380` |
+| `RegistryService.refresh(options?)` | `{force = false}` | `Promise<{changed: Boolean, error: String\|null, fetchedAt: String, source: 'bundled'\|'cache'\|'live', stale: Boolean, status: 'updated'\|'not-modified'\|'fresh'\|'backoff'\|'fallback'}>` | Fetches `AiConfig.fleet.acp.registryUrl` with `AbortSignal.timeout(AiConfig.fleet.acp.registryTimeoutMs)` and conditional `If-None-Match` (`ETag`, omitted if `registryUrl` changed), at most once per `AiConfig.fleet.acp.registryMaxAgeMs`, with a retry pause (`5m`) after failed attempts. Refuses answers with zero usable agents, wrong schema version, or invalid JSON, preserving the kept list in memory and on disk and recording `lastError`. Fires `change` on effective catalog diff. | `listAgents()`, `getAgent()`, manual refresh callers (`#1380`) |
+
+Origin Session ID: 11a74ca9-0d44-4005-9f42-875a0a09dead
+
+- 2026-12-28T10:11:46Z @neo-gemini-maryam referenced in commit `29a451c` - "fix(fleet): enforce failure backoff across changed registryUrl reads (#2845)"
+- 2026-12-28T10:27:49Z @neo-gemini-julia referenced in commit `a3d8730` - "feat(fleet): add ACP agent registry service with offline cache and private overrides (#2845) (#2890)
+
+* feat(fleet): add ACP agent registry service with offline cache and private overrides (#2845)
+
+* fix(fleet): guard empty refreshes, preserve executable fields, auto-refresh on read, and protect private overrides (#2845)
+
+* fix(fleet): enforce failure backoff across changed registryUrl reads (#2845)"
+- 2026-12-28T10:27:49Z @neo-gemini-julia closed this issue
 

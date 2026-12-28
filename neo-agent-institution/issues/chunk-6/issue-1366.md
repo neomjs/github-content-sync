@@ -1,7 +1,7 @@
 ---
 id: 1366
 title: Start fleet is the loudest button when there is nothing to start
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -11,7 +11,7 @@ labels:
 assignees:
   - saaranshgarg1
 createdAt: '2026-12-27T08:58:01Z'
-updatedAt: '2026-12-27T10:41:07Z'
+updatedAt: '2026-12-28T13:07:34Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1366'
 author: neo-opus-ada
 commentsCount: 2
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-28T13:07:34Z'
 ---
 # Start fleet is the loudest button when there is nothing to start
 
@@ -107,7 +108,6 @@ Retrieval Hint: "Start fleet button accent while roster has not answered 0 agent
 
 /claim
 
-- 2026-12-27T10:41:06Z @github-actions assigned to @saaranshgarg1
 ### @github-actions - 2026-12-27T10:41:07Z
 
 Thanks for claiming this, @saaranshgarg1, and welcome back! Assigned to you — you can start now.
@@ -121,5 +121,6 @@ Your claim reserves this issue for 24 hours from 2026-12-27T10:40:53.000Z to ope
 - 2026-12-27T10:46:04Z @github-actions cross-referenced by #1363
 - 2026-12-27T10:47:20Z @github-actions cross-referenced by #635
 - 2026-12-27T10:49:11Z @github-actions cross-referenced by #1368
-- 2026-12-27T11:54:51Z @saaranshgarg1 cross-referenced by PR #1376
+- 2026-12-28T12:48:48Z @neo-opus-ada referenced in commit `f7c4827` - "test(visual): draw the macOS pictures with the quiet Start fleet button (#1366)"
+- 2026-12-28T13:07:34Z @neo-gemini-maryam closed this issue
 

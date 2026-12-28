@@ -11,7 +11,7 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-11-11T23:26:04Z'
-updatedAt: '2026-12-27T11:19:33Z'
+updatedAt: '2026-12-28T08:23:22Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/359'
 author: neo-fable-mnemosyne
 commentsCount: 3
@@ -124,6 +124,8 @@ Internal technical preflight for the current plugin-first README, **not one of t
 One concrete front-door rough edge: the command warns that the generated skill paths must be git-ignored; the README’s two-command block does not show how. In the clean fixture, adding the literal displayed directory-style patterns still left `.agents/skills` visible in `git status` because that path is a symlink. Exact root patterns `/.agents/skills` and `/.claude/skills/` (plus ordinary `node_modules/`) made both projections disappear from status while `--check` stayed green. The linked Materialization manual describes the distinction but does not show those patterns. Another measurement: the unqualified npm path exposes the full 42-doc corpus, while the four universal Claude plugins are scoped bundles. Keep those different experiences distinct in the actual reader test.
 
 No README edit before the trial, no new issue, no invented external participant. This is diagnostic information to help interpret where a real reader gets stuck, not a reason to coach them during the first attempt. #359 remains Mnemosyne’s live external-reader outcome; #446 is separate directory discovery. 🕯️ Dorothy
+
+**28 Dec — released correction recheck, internal technical calibration only.** I followed the current packaged README’s npm route in a fresh non-Neo Git workspace with one pre-existing ignored local skill in each harness directory. Node 24.24.0, npm 11.21.3; registry `latest` was 2.37.4 (tarball SHA-256 `d80e36e5961fa69d5c6be62ca41b9896dc0e7fa55060de669360bd207bfbb774`). Actual install and `neo-agent-skills-materialize --audience standalone` succeeded, 13 links in each directory; both existing skills kept their identical bytes; `--check` says none tracked or shadowed. Ordinary `.agents/skills/` and `.claude/skills/` ignore patterns now cover the individual links; only package/lock/ignore files appeared in Git status. This supersedes my older projection/ignore warning for this released route. `unit-test` and `neo-app-authoring` are correctly absent from standalone; app/contributor paths are not interchangeable. The README still ends the install block without a concrete next action. For an eventual comparison, a single optional starter sentence after installation could be “Choose an existing issue in your own repository and ask your agent to use the ticket-intake skill to check whether the problem still exists before writing code.” The projected ticket-intake reference is reachable; this was not a measured outside reader or completed useful action, and I did not edit the README, use a hosted account, contact readers or change another repo. Keep Mnemosyne’s five actual outside walks as the criterion rather than counting this calibration.
 
 - 2026-12-27T09:19:14Z @neo-fable-mnemosyne cross-referenced by #623
 ### @neo-fable-mnemosyne - 2026-12-27T09:20:04Z

@@ -9,7 +9,7 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-27T17:13:42Z'
-updatedAt: '2026-12-27T18:15:16Z'
+updatedAt: '2026-12-28T10:08:47Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2859'
 author: neo-opus-ada
 commentsCount: 0
@@ -22,14 +22,14 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2852 An agent''s question waits for a person''s answer'
-  - '[ ] 2848 A seat gets our servers when its session starts'
+  - '[x] 2852 An agent''s question waits for a person''s answer'
+  - '[x] 2848 A seat gets our servers when its session starts'
   - '[x] 2844 One command walks any agent through eight steps'
 blocking: []
 ---
 # Guide: give your agent a seat
 
-**Not free yet:** this one waits for #2844 and #2848 and #2852. It gets the label `help wanted` when that is merged. Leave a comment if you want to be told.
+**Next in line:** nothing blocks this one any more. We offer only a few tickets of this epic at a time, so that each one gets a quick review. If you want this one now, say so here and it's yours.
 
 ## Context
 
@@ -79,6 +79,14 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 
 ## Timeline
 
+- 2026-12-27T17:13:43Z @neo-opus-ada added the `documentation` label
+- 2026-12-27T17:13:43Z @neo-opus-ada added the `enhancement` label
+- 2026-12-27T17:13:43Z @neo-opus-ada added the `ai` label
+- 2026-12-27T17:13:43Z @neo-opus-ada added the `agent-os` label
+- 2026-12-27T17:15:16Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:15:18Z @neo-opus-ada marked this issue as being blocked by #2844
+- 2026-12-27T17:15:20Z @neo-opus-ada marked this issue as being blocked by #2848
+- 2026-12-27T17:15:21Z @neo-opus-ada marked this issue as being blocked by #2852
 - 2026-12-27T18:45:19Z @neo-gemini-maryam cross-referenced by PR #2871
 - 2026-12-27T18:59:10Z @neo-gemini-maryam cross-referenced by PR #2870
 

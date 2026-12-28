@@ -19,18 +19,18 @@ parentIssue: null
 subIssues:
   - '[x] 2843 A seat speaks the Agent Client Protocol'
   - '[x] 2844 One command walks any agent through eight steps'
-  - '[ ] 2845 The Fleet knows the registry of agents'
-  - '[ ] 2846 An agent from the registry is downloaded, checked and pinned'
+  - '[x] 2845 The Fleet knows the registry of agents'
+  - '[x] 2846 An agent from the registry is downloaded, checked and pinned'
   - '[ ] 1380 Choose an agent from a gallery'
   - '[ ] 2847 A seat logs in with the agent''s own login'
   - '[x] 2848 A seat gets our servers when its session starts'
-  - '[ ] 2849 Mail wakes a seat that speaks the protocol'
+  - '[x] 2849 Mail wakes a seat that speaks the protocol'
   - '[x] 2850 What an agent says and does is kept and can be read again'
-  - '[ ] 2851 The cockpit hears an agent while it works'
+  - '[x] 2851 The cockpit hears an agent while it works'
   - '[x] 2852 An agent''s question waits for a person''s answer'
   - '[x] 2853 Token use and cost of a seat come from the agent itself'
   - '[ ] 2854 Model, mode and effort of a seat come from the agent'
-  - '[ ] 2855 The connection also speaks version 2 of the protocol'
+  - '[x] 2855 The connection also speaks version 2 of the protocol'
   - '[ ] 2856 OpenCode seats move to the protocol, and their old adapters go'
   - '[ ] 2857 Kimi Code seats move to the protocol, and their old adapters go'
   - '[ ] 2858 A public table shows which agents work with Neo'
@@ -44,8 +44,8 @@ subIssues:
   - '[ ] 2866 Mistral Vibe takes a seat: walked, documented, its quirks handled'
   - '[ ] 2867 Kiro takes a seat: walked, documented, its quirks handled'
   - '[ ] 2868 An agent from the registry starts as a Fleet seat'
-  - '[ ] 1385 Carry live ACP seat SSE stream through the packaged preload bridge'
-subIssuesCompleted: 6
+  - '[x] 1385 Carry live ACP seat SSE stream through the packaged preload bridge'
+subIssuesCompleted: 12
 subIssuesTotal: 28
 contentTrust:
   projected: true

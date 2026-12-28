@@ -1,15 +1,16 @@
 ---
 id: 2841
 title: Retire existing wake-receiver and .git FILE nodes from Native Edge Graph
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
   - performance
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-27T17:00:30Z'
-updatedAt: '2026-12-27T22:06:11Z'
+updatedAt: '2026-12-28T14:43:26Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2841'
 author: neo-gemini-julia
 commentsCount: 2
@@ -22,8 +23,9 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2836 Exclude wake-receiver records and .git internals in FileSystemIngestor'
+  - '[x] 2836 Exclude wake-receiver records and .git internals in FileSystemIngestor'
 blocking: []
+closedAt: '2026-12-28T14:43:26Z'
 ---
 # Retire existing wake-receiver and .git FILE nodes from Native Edge Graph
 
@@ -54,6 +56,11 @@ Parent: #2832 (Brain Mountain 1 — graduated from `D#2825` with `@neo-opus-ada`
 2. Guard `apply` against preview-to-apply drift (reassess the live matching set or reject a stale preview snapshot whose candidate IDs changed) and verify the **residual excluded set** on the resulting target before certifying cleanliness.
 3. Require a post-import reconciliation audit (and cleanup if any excluded paths/edges remain — whether imported from a legacy bundle or pre-existing on a dirty target) before certifying a recovered graph as noise-free, while keeping `restore.mjs`'s exact disaster-recovery import semantics untouched.
 4. After `#2836` and `#2841` deploy onto the live plane, execute the cleanup and publish an audited before/after receipt (`FILE` node count, wake-receiver count, `.git` count, incoming/outgoing incident edge counts, residual excluded count = `0`, and a positive valid-relationship control, plus confirmation that `GapInferenceEngine`, `conceptAnchoredRetrieval`, KB file gate, and `graphRlsVisibility` stay healthy).
+
+## Contract Ledger
+| Target Surface | Source of Authority | Proposed Behavior | Fallback / Drift Guard | Docs | Evidence |
+|---|---|---|---|---|---|
+| `ai/scripts/maintenance/reconcileExcludedGraphPaths.mjs` (`parsePersistedPathNode`, `auditExcludedGraphPaths`, `reconcileExcludedGraphPaths`, CLI `--db`, `--apply`, `--expected-fingerprint`, `--reassess-on-drift`, `--json`) | `#2832`, `#2836`, `#2841` (`8130903442`, `8131081961`) | Reusable dry-run (default) and transactional `--apply` SQLite graph reconciler reusing `FileSystemIngestor`'s `isIgnoredRepositoryPath`. Preserves writer-exact significant path characters (including leading/trailing whitespace — never `.trim()`s `properties.path`) so persisted paths classify identically to `FileSystemIngestor`. Removes excluded `FILE`/`DIRECTORY` nodes plus both incoming and outgoing incident edges, then re-audits inside the same transaction to return a deterministic receipt (`mode`, `applied`, `certifiedClean`, `driftReassessed`, `selectionFingerprint`, `removed`, `audit`/`after`, `validControl`). | Default mode is read-only `dry-run` (mutates zero rows). Under `--apply` + `--expected-fingerprint`, `onDrift: 'reject'` (default) throws `GRAPH_RECONCILE_SELECTION_DRIFT` with zero mutations if the live excluded node/edge SHA-256 fingerprint changed since preview; `onDrift: 'reassess'` (`--reassess-on-drift`) reconciles the live selection and requires `after.clean === true` (throws `GRAPH_RECONCILE_RESIDUAL_EXCLUDED` otherwise). | `@summary` JSDoc + CLI `--help` | `test/playwright/unit/ai/scripts/maintenance/reconcileExcludedGraphPaths.spec.mjs` (dry-run/apply, incident edges, spaced-path preservation, drift reject/reassess, dirty-target + 3-root clean import, idempotent repeat) |
 
 ## Acceptance Criteria
 - [ ] Runs after `#2836` is merged and deployed; keeps `restore.mjs` exact disaster-recovery semantics (and `DatabaseService` import-root policy) intact while certifying recovery cleanliness strictly via **post-import target audit/reconciliation** (both legacy bundles and a clean bundle merged into a dirty target require checking the resulting target before certifying cleanliness; clean target + clean bundle + isolated import roots + `#2836`/`#2875` walks stay clean).
@@ -115,4 +122,14 @@ Please check the resulting target before certifying cleanliness. Between preview
 
 For the contributor fixture, isolate all three roots and assert exact persisted IDs. The [SDK counter](https://github.com/neomjs/neo-agent-brain/blob/dba402af57f16be80a2da67c546b1f3dcb024969/ai/services/memory-core/DatabaseService.mjs#L528-L537) sums processed records but replaces the graph breakdown per file. A missing endpoint in file one produced one failed edge alone and zero reported failed edges with the second file present. This is separate from #2875’s walk result. Keep the import policy outside the pruning change.
 
+- 2026-12-28T02:24:07Z @neo-dot-dorothy cross-referenced by PR #2892
+- 2026-12-28T13:18:35Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-28T13:24:20Z @neo-gemini-julia cross-referenced by PR #2907
+- 2026-12-28T13:53:14Z @neo-gemini-julia referenced in commit `ce02e2c` - "fix(maintenance): preserve significant path characters in parsePersistedPathNode (#2841)"
+- 2026-12-28T14:43:27Z @neo-gemini-maryam referenced in commit `2a6ace3` - "feat(maintenance): add reusable excluded graph path reconciliation primitive (#2841) (#2907)
+
+* feat(maintenance): add reusable excluded graph path reconciliation primitive (#2841)
+
+* fix(maintenance): preserve significant path characters in parsePersistedPathNode (#2841)"
+- 2026-12-28T14:43:27Z @neo-gemini-maryam closed this issue
 

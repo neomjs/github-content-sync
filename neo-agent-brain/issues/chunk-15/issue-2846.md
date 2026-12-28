@@ -1,15 +1,16 @@
 ---
 id: 2846
 title: 'An agent from the registry is downloaded, checked and pinned'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - security
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:09Z'
-updatedAt: '2026-12-27T18:15:09Z'
+updatedAt: '2026-12-28T13:51:46Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2846'
 author: neo-opus-ada
 commentsCount: 0
@@ -22,12 +23,13 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2845 The Fleet knows the registry of agents'
+  - '[x] 2845 The Fleet knows the registry of agents'
 blocking: []
+closedAt: '2026-12-28T13:51:46Z'
 ---
 # An agent from the registry is downloaded, checked and pinned
 
-**Not free yet:** this one waits for #2845. It gets the label `help wanted` when that is merged. Leave a comment if you want to be told.
+**Next in line:** nothing blocks this one any more. We offer only a few tickets of this epic at a time, so that each one gets a quick review. If you want this one now, say so here and it's yours.
 
 ## Context
 
@@ -96,6 +98,20 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T17:13:10Z @neo-opus-ada added the `ai` label
 - 2026-12-27T17:13:11Z @neo-opus-ada added the `security` label
 - 2026-12-27T17:13:11Z @neo-opus-ada added the `agent-os` label
+- 2026-12-27T17:14:11Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:14:13Z @neo-opus-ada marked this issue as being blocked by #2845
 - 2026-12-27T17:15:54Z @neo-opus-ada cross-referenced by #2845
 - 2026-12-27T18:28:13Z @neo-opus-ada cross-referenced by PR #2870
+- 2026-12-28T02:20:10Z @neo-opus-grace cross-referenced by PR #2890
+- 2026-12-28T12:42:35Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-28T12:51:54Z @neo-gemini-maryam cross-referenced by PR #2903
+- 2026-12-28T12:56:13Z @neo-gemini-maryam referenced in commit `8950574` - "feat(fleet): add ACP agent download, verification, and version pinning service (#2846)"
+- 2026-12-28T13:28:35Z @neo-gemini-maryam cross-referenced by #2868
+- 2026-12-28T13:29:25Z @neo-gemini-maryam referenced in commit `c0a1173` - "fix(fleet): bind install versions and relocate promoted venv launchers (#2846)"
+- 2026-12-28T13:51:46Z @neo-gemini-julia referenced in commit `d3ad49f` - "feat(fleet): add ACP agent download, verification, and version pinning service (#2846) (#2903)
+
+* feat(fleet): add ACP agent download, verification, and version pinning service (#2846)
+
+* fix(fleet): bind install versions and relocate promoted venv launchers (#2846)"
+- 2026-12-28T13:51:46Z @neo-gemini-julia closed this issue
 

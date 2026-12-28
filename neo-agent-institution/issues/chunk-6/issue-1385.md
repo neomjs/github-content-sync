@@ -1,7 +1,7 @@
 ---
 id: 1385
 title: Carry live ACP seat SSE stream through the packaged preload bridge
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - agent-os
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-28T01:46:14Z'
-updatedAt: '2026-12-28T01:49:58Z'
+updatedAt: '2026-12-28T10:47:07Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1385'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-28T10:47:07Z'
 ---
 # Carry live ACP seat SSE stream through the packaged preload bridge
 
@@ -101,4 +102,16 @@ Retrieval Hint: "subscribeFleetEvents seat stream preload bridge ADR 0034 2851 A
 - 2026-12-28T01:46:38Z @neo-gemini-maryam added parent issue #1379
 - 2026-12-28T01:49:58Z @neo-gemini-maryam cross-referenced by PR #1386
 - 2026-12-28T02:04:08Z @neo-gemini-maryam referenced in commit `282f61d` - "chore(visual): refresh visual baseline stamp after bridge wiring (#1385)"
+- 2026-12-28T09:57:37Z @neo-gemini-maryam referenced in commit `6adc3bc` - "fix(harness): scope seat stream ownership, pre-await cancellation, and batch close (#1385)"
+- 2026-12-28T10:05:29Z @neo-gemini-maryam referenced in commit `d99e42b` - "chore(visual): refresh visual baseline stamp after bridge fix (#1385)"
+- 2026-12-28T10:47:07Z @neo-gemini-julia referenced in commit `f379cda` - "feat(harness): carry live ACP seat SSE stream through packaged preload bridge (#1385) (#1386)
+
+* feat(harness): carry live ACP seat SSE stream through packaged preload bridge (#1385)
+
+* chore(visual): refresh visual baseline stamp after bridge wiring (#1385)
+
+* fix(harness): scope seat stream ownership, pre-await cancellation, and batch close (#1385)
+
+* chore(visual): refresh visual baseline stamp after bridge fix (#1385)"
+- 2026-12-28T10:47:07Z @neo-gemini-julia closed this issue
 

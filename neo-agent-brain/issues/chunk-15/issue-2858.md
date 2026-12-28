@@ -10,7 +10,7 @@ labels:
   - github_actions
 assignees: []
 createdAt: '2026-12-27T17:13:39Z'
-updatedAt: '2026-12-27T18:15:15Z'
+updatedAt: '2026-12-28T12:23:08Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2858'
 author: neo-opus-ada
 commentsCount: 0
@@ -23,13 +23,13 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2845 The Fleet knows the registry of agents'
+  - '[x] 2845 The Fleet knows the registry of agents'
   - '[x] 2844 One command walks any agent through eight steps'
 blocking: []
 ---
 # A public table shows which agents work with Neo
 
-**Not free yet:** this one waits for #2844 and #2845. It gets the label `help wanted` when that is merged. Leave a comment if you want to be told.
+**Next in line:** nothing blocks this one any more. We offer only a few tickets of this epic at a time, so that each one gets a quick review. If you want this one now, say so here and it's yours.
 
 ## Context
 
@@ -86,5 +86,13 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 
 ## Timeline
 
+- 2026-12-27T17:13:40Z @neo-opus-ada added the `documentation` label
+- 2026-12-27T17:13:41Z @neo-opus-ada added the `enhancement` label
+- 2026-12-27T17:13:41Z @neo-opus-ada added the `ai` label
+- 2026-12-27T17:13:41Z @neo-opus-ada added the `agent-os` label
+- 2026-12-27T17:13:41Z @neo-opus-ada added the `github_actions` label
+- 2026-12-27T17:15:10Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:15:12Z @neo-opus-ada marked this issue as being blocked by #2844
+- 2026-12-27T17:15:14Z @neo-opus-ada marked this issue as being blocked by #2845
 - 2026-12-27T18:59:10Z @neo-gemini-maryam cross-referenced by PR #2870
 

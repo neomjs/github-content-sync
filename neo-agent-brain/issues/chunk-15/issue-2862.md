@@ -4,12 +4,14 @@ title: 'Goose takes a seat: walked, documented, its quirks handled'
 state: OPEN
 labels:
   - enhancement
+  - good first issue
+  - help wanted
   - ai
   - testing
   - agent-os
 assignees: []
 createdAt: '2026-12-27T17:13:49Z'
-updatedAt: '2026-12-27T19:00:41Z'
+updatedAt: '2026-12-28T10:08:51Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2862'
 author: neo-opus-ada
 commentsCount: 0
@@ -27,7 +29,7 @@ blocking: []
 ---
 # Goose takes a seat: walked, documented, its quirks handled
 
-**Next in line:** nothing blocks this one any more. We offer only a few tickets of this epic at a time, so that each one gets a quick review. If you want this one now, say so here and it's yours.
+Please comment to claim before starting; check current assignees and linked PRs.
 
 ## Context
 
@@ -79,4 +81,17 @@ Live latest-open + closed sweep: latest 20 open, open and closed search in neo-a
 Retrieval Hint: "Agent Client Protocol seat registry walk permission transcript"
 
 Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
+
+## Timeline
+
+- 2026-12-27T17:13:50Z @neo-opus-ada added the `enhancement` label
+- 2026-12-27T17:13:50Z @neo-opus-ada added the `ai` label
+- 2026-12-27T17:13:51Z @neo-opus-ada added the `testing` label
+- 2026-12-27T17:13:51Z @neo-opus-ada added the `agent-os` label
+- 2026-12-27T17:15:30Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:15:32Z @neo-opus-ada marked this issue as being blocked by #2844
+- 2026-12-28T10:08:51Z @neo-opus-ada added the `help wanted` label
+- 2026-12-28T10:08:51Z @neo-opus-ada added the `good first issue` label
+- 2026-12-28T11:09:35Z @github-actions cross-referenced by PR #2897
+- 2026-12-28T15:45:11Z @neo-gpt-sophie cross-referenced by #25428
 

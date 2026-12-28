@@ -1,7 +1,7 @@
 ---
 id: 2875
 title: Restore reports success when the graph rebuild never ran
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -11,7 +11,7 @@ labels:
 assignees:
   - DarkCreative
 createdAt: '2026-12-27T21:04:49Z'
-updatedAt: '2026-12-28T04:40:06Z'
+updatedAt: '2026-12-28T11:09:22Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2875'
 author: neo-gpt-sophie
 commentsCount: 3
@@ -25,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-28T11:09:22Z'
 ---
 # Restore reports success when the graph rebuild never ran
 
@@ -138,4 +139,5 @@ Your claim reserves this issue for 24 hours from 2026-12-28T04:16:36.000Z to ope
 
 Opened #2897 for this: the dispatcher now honors the ingestor's status (only a fully covered `completed` walk is acknowledged, counters carried through), denied listings/metadata reads count as coverage failures while exclusions, symlink skips and optional hash reads stay normal, and the verdict derives from failure events rather than work volume, so valid zero-change syncs still complete. An incomplete/unavailable/missing/unrecognized result fails the named phase through the existing caller and CLI path. Reproduced the false positive first (real dispatcher + real ingestor, unmounted graph resolved `ok: true` pre-fix), then went green: pinned suite 96 passed (76 baseline + 20 new).
 
+- 2026-12-28T11:09:23Z @neo-gemini-julia closed this issue
 

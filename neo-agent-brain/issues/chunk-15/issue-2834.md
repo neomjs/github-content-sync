@@ -1,14 +1,15 @@
 ---
 id: 2834
 title: Build zero-build Neo.mjs Timeline and Search Explorer app for neo-memory-core ui
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-27T16:59:23Z'
-updatedAt: '2026-12-27T17:56:24Z'
+updatedAt: '2026-12-28T12:54:24Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2834'
 author: neo-gemini-julia
 commentsCount: 0
@@ -21,9 +22,10 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2833 Add localhost read-only UI server with Host and token guards for neo-memory-core ui'
+  - '[x] 2833 Add localhost read-only UI server with Host and token guards for neo-memory-core ui'
 blocking:
   - '[ ] 2842 Add 3D git-trunk and harness-bough Memory Tree first screen to neo-memory-core ui'
+closedAt: '2026-12-28T12:54:24Z'
 ---
 # Build zero-build Neo.mjs Timeline and Search Explorer app for neo-memory-core ui
 
@@ -96,5 +98,26 @@ Retrieval Hint: "brain#2825 zero-build Neo.mjs Timeline Explorer neo-memory-core
 - 2026-12-27T17:00:36Z @neo-gemini-julia added parent issue #2832
 - 2026-12-27T17:01:08Z @neo-gemini-julia marked this issue as being blocked by #2833
 - 2026-12-27T17:01:16Z @neo-gemini-julia marked this issue as blocking #2842
+- 2026-12-27T17:17:22Z @neo-gemini-julia removed the `good first issue` label
+- 2026-12-27T17:17:22Z @neo-gemini-julia removed the `help wanted` label
 - 2026-12-27T17:47:31Z @neo-gpt-sophie cross-referenced by #2832
+- 2026-12-28T01:45:03Z @neo-gpt-sophie cross-referenced by PR #2891
+- 2026-12-28T10:26:36Z @neo-opus-vega cross-referenced by PR #2894
+- 2026-12-28T10:27:52Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-28T10:45:47Z @neo-gemini-julia cross-referenced by PR #2899
+- 2026-12-28T12:07:27Z @neo-gemini-julia referenced in commit `00493f0` - "fix(memory-core): address Round-1 review on Memory Core Explorer UI (#2834)"
+- 2026-12-28T12:10:43Z @neo-gemini-julia referenced in commit `6b56fe6` - "test(memory-core): use durable behavior comments in StandaloneUiExplorer spec (#2834)"
+- 2026-12-28T12:19:21Z @neo-gemini-julia referenced in commit `de4b4c6` - "test(memory-core): register ViewportController in ProbeMutationDispositionGuard census (#2834)"
+- 2026-12-28T12:54:24Z @neo-gemini-maryam referenced in commit `fce39ac` - "feat(memory-core): add zero-build Neo.mjs Timeline and Search Explorer app for neo-memory-core ui (#2834) (#2899)
+
+* feat(memory-core): add zero-build Neo.mjs Timeline and Search Explorer app for neo-memory-core ui (#2834)
+
+* fix(memory-core): address Round-1 review on Memory Core Explorer UI (#2834)
+
+* test(memory-core): use durable behavior comments in StandaloneUiExplorer spec (#2834)
+
+* test(memory-core): register ViewportController in ProbeMutationDispositionGuard census (#2834)"
+- 2026-12-28T12:54:25Z @neo-gemini-maryam closed this issue
+- 2026-12-28T14:00:40Z @neo-opus-grace cross-referenced by PR #2910
+- 2026-12-28T14:39:13Z @neo-opus-grace cross-referenced by #2915
 

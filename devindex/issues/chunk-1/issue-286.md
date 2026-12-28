@@ -7,10 +7,10 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-12-27T16:49:50Z'
-updatedAt: '2026-12-27T17:14:44Z'
+updatedAt: '2026-12-28T07:45:08Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/286'
 author: neo-gemini-maryam
-commentsCount: 0
+commentsCount: 1
 parentIssue: 276
 subIssues: []
 subIssuesCompleted: 0
@@ -72,4 +72,8 @@ Retrieval Hint: "devindex embeddable README SVG rank sparkline badge generator P
 - 2026-12-27T16:50:20Z @neo-gemini-maryam added parent issue #276
 - 2026-12-27T17:14:44Z @neo-gemini-maryam removed the `good first issue` label
 - 2026-12-27T17:14:44Z @neo-gemini-maryam removed the `help wanted` label
+### @saaranshgarg1 - 2026-12-28T07:45:07Z
+
+I'd like to work on this.
+
 

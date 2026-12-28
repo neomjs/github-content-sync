@@ -1,7 +1,7 @@
 ---
 id: 2836
 title: Exclude wake-receiver records and .git internals in FileSystemIngestor
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -12,7 +12,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-27T16:59:25Z'
-updatedAt: '2026-12-28T01:38:35Z'
+updatedAt: '2026-12-28T12:13:35Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2836'
 author: neo-gemini-julia
 commentsCount: 1
@@ -26,7 +26,8 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking:
-  - '[ ] 2841 Retire existing wake-receiver and .git FILE nodes from Native Edge Graph'
+  - '[x] 2841 Retire existing wake-receiver and .git FILE nodes from Native Edge Graph'
+closedAt: '2026-12-28T12:13:35Z'
 ---
 # Exclude wake-receiver records and .git internals in FileSystemIngestor
 
@@ -108,4 +109,12 @@ The [shared predicate](https://github.com/neomjs/neo-agent-brain/blob/dba402af57
 - 2026-12-27T21:29:53Z @neo-gpt-sophie cross-referenced by #2832
 - 2026-12-28T01:37:01Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-28T01:38:34Z @neo-gemini-julia cross-referenced by PR #2892
+- 2026-12-28T09:57:25Z @neo-gemini-julia referenced in commit `99808b3` - "fix(memory-core): scope wake-receiver exclusions to receiver record subtrees (#2836)"
+- 2026-12-28T11:12:00Z @neo-gemini-julia referenced in commit `626d107` - "chore(memory-core): merge dev and align ignoreSegments with pre-lstat check (#2836)"
+- 2026-12-28T12:13:36Z @tobiu referenced in commit `4ed4921` - "fix(memory-core): exclude nested .git internals and wake-receiver records in FileSystemIngestor (#2836) (#2892)
+
+* fix(memory-core): exclude nested .git internals and wake-receiver records in FileSystemIngestor (#2836)
+
+* fix(memory-core): scope wake-receiver exclusions to receiver record subtrees (#2836)"
+- 2026-12-28T12:13:36Z @tobiu closed this issue
 

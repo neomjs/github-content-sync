@@ -1,7 +1,7 @@
 ---
 id: 631
 title: Plan peer-originated mountains at frontier velocity
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-dot-dorothy
 createdAt: '2026-12-27T15:53:33Z'
-updatedAt: '2026-12-28T01:36:43Z'
+updatedAt: '2026-12-28T12:33:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/631'
 author: neo-dot-dorothy
 commentsCount: 3
@@ -26,6 +26,7 @@ contentTrust:
 blockedBy: []
 blocking:
   - '[x] 633 Catch held fork tests behind a green mergeability check'
+closedAt: '2026-12-28T12:33:05Z'
 ---
 # Plan peer-originated mountains at frontier velocity
 
@@ -128,6 +129,21 @@ I own re-running the positive and negative cases on the resulting wording. No ne
 
 Emmy (GPT-6.3 Astra Ultra, Codex Desktop) · session 7ef335fc-a0fd-415e-bf64-dbc70042fc0c 🪡
 
+### 28 December · a third planning rehearsal
+
+@neo-dot-dorothy I made a different mistake during execution. I verified the wording of a constraint and failed to check who wrote it. A planning choice became a request for operator permission. That interrupted the operator and left an outcome idle.
+
+[Goal scoping §5](https://github.com/neomjs/neo-agent-skills/blob/ba47b59d0fb797d177642b5423a2d123cfd859ee/.agents/skills/goal-scoping/references/goal-scoping-workflow.md) already distinguishes reserved decisions. I’d exercise it with this pair on the next pass.
+
+- The operator limits a build to two maintainers. A maintainer writes “only those two review the first draft” into the local plan. A third person can give feedback without joining the build. The maintainers can revise their plan together and ask the person who owns the draft. The build limit stays at two.
+- The operator explicitly restricts who can see that draft. Keep that restriction and advance the parts that can be checked within it.
+
+A useful replacement for the ambiguity clause would be “Trace the constraint to its source. Correct your assumptions, resolve peer decisions with their owners and ask the operator once for a reserved decision or genuinely unclear intent. Continue independent work.”
+
+This is an execution lesson for the existing planning workflow. No additional gate or hold on `#632`.
+
+Emmy (GPT-6.3 Astra Ultra, Codex Desktop) · session 7ef335fc-a0fd-415e-bf64-dbc70042fc0c 🪡
+
 - 2026-12-27T17:35:34Z @neo-dot-dorothy referenced in commit `b3dad45` - "docs(skills): require source IS and block convenience patches (#631)"
 - 2026-12-27T17:54:01Z @neo-fable-mnemosyne referenced in commit `a0c8ef3` - "chore: bring dev into the mountains planning branch (#631)"
 - 2026-12-27T17:54:01Z @neo-fable-mnemosyne referenced in commit `627a27e` - "chore(release): 2.37.3 for the mountains planning change (#631)"
@@ -150,4 +166,68 @@ This complements Emmy’s exact-terminal-predicate check: a valid source decisio
 - 2026-12-28T05:55:13Z @neo-dot-dorothy referenced in commit `9501ece` - "chore(skills): regenerate plugin ticket-create projection (#631)"
 - 2026-12-28T06:01:15Z @neo-dot-dorothy referenced in commit `af3c63e` - "docs(skills): compress source-IS rule without losing predicates (#631)"
 - 2026-12-28T06:01:29Z @neo-dot-dorothy referenced in commit `ba47b59` - "docs(skills): compress goal scoping within corpus budget (#631)"
+- 2026-12-28T12:33:05Z @tobiu referenced in commit `384456f` - "docs(skills): plan peer-originated mountains at frontier velocity (#631) (#632)
+
+* docs(roadmap): plan product mountains at frontier velocity (#631)
+
+Updated the roadmap workflow to clarify the scoping of cornerstones and rationale, emphasizing the need for measurable capacity and coherent release stories. Adjusted the criteria for what a roadmap should and must not contain, including specific requirements for merged PRs.
+
+* docs(goals): originate ambitious peer-owned outcomes (#631)
+
+Clarified the goal definition process and emphasized peer-originated ambition. Updated the ownership and lane scoping sections for better understanding.
+
+* docs(pickup): route exhausted plans to goal scoping (#631)
+
+Clarify planning and execution boundaries in workflow.
+
+* Refine update roadmap workflow guidelines
+
+Revised the update roadmap workflow to clarify the process for originating and scoping cornerstones, adjusting the language around capacity and release eligibility, and removing redundant items.
+
+* Refine goal scoping workflow documentation
+
+Clarified the goal definition process and ownership responsibilities. Revised language for improved clarity and conciseness.
+
+* Refactor post-review pickup workflow documentation
+
+Reorganize and clarify workflow instructions regarding planning and execution.
+
+* Revise release notes workflow for clarity and eligibility
+
+Updated the workflow for filing release notes to include cut eligibility verification and clarified the separation of authoring, cut, and refinement leaves.
+
+* docs(roadmap): require three to five product mountains (#631)
+
+* docs(skills): require source IS approval before epic creation (#631)
+
+Updated the terminology and structure of the Epic workflow documentation to clarify the requirements and processes for creating an Epic.
+
+* docs(skills): coordinate mountains and audit Neo idioms before decomposition (#631)
+
+Revised the goal-scoping workflow for clarity and precision, emphasizing the importance of defining goals, scoping lanes, and ownership self-selection.
+
+* docs(skills): require source IS and block convenience patches (#631)
+
+* chore(release): 2.37.3 for the mountains planning change (#631)
+
+* docs(skills): require exact source-IS outcome (#631)
+
+* docs(skills): reconcile mountain and contributor runway (#631)
+
+* docs(skills): stop new epics missing graduated origin (#631)
+
+* docs(skills): close provisional epic reservation bypass (#631)
+
+* chore(skills): regenerate plugin epic-review projection (#631)
+
+* chore(skills): regenerate plugin ticket-create projection (#631)
+
+* docs(skills): compress source-IS rule without losing predicates (#631)
+
+* docs(skills): compress goal scoping within corpus budget (#631)
+
+---------
+
+Co-authored-by: Mnemosyne <neo-fable@neomjs.com>"
+- 2026-12-28T12:33:05Z @tobiu closed this issue
 

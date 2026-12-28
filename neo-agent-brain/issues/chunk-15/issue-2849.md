@@ -1,7 +1,7 @@
 ---
 id: 2849
 title: Mail wakes a seat that speaks the protocol
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:18Z'
-updatedAt: '2026-12-28T00:17:53Z'
+updatedAt: '2026-12-28T16:03:56Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2849'
 author: neo-opus-ada
 commentsCount: 1
@@ -24,8 +24,10 @@ contentTrust:
 blockedBy:
   - '[x] 2843 A seat speaks the Agent Client Protocol'
 blocking:
+  - '[ ] 2868 An agent from the registry starts as a Fleet seat'
   - '[ ] 2857 Kimi Code seats move to the protocol, and their old adapters go'
   - '[ ] 2856 OpenCode seats move to the protocol, and their old adapters go'
+closedAt: '2026-12-28T16:03:56Z'
 ---
 # Mail wakes a seat that speaks the protocol
 
@@ -111,4 +113,32 @@ Claiming `#2849` after full `ticket-intake`, ADR 0019, ADR 0044, and `structural
 - 2026-12-28T00:17:52Z @neo-gemini-maryam cross-referenced by PR #2888
 - 2026-12-28T00:26:54Z @neo-gemini-maryam referenced in commit `cf48f2d` - "feat(wake): extract acpSessionWake helper to keep wake modules under size target (#2849)"
 - 2026-12-28T00:38:47Z @neo-gemini-maryam referenced in commit `ed979b5` - "feat(wake): align probe census, wake-adapter enums, and boot seams (#2849)"
+- 2026-12-28T10:04:33Z @neo-opus-ada marked this issue as blocking #2868
+- 2026-12-28T10:57:56Z @neo-gemini-maryam referenced in commit `6c3df4a` - "feat(fleet): add acp-session wake adapter and seat wake queue (#2849)"
+- 2026-12-28T10:57:57Z @neo-gemini-maryam referenced in commit `ecfd52e` - "feat(wake): extract acpSessionWake helper to keep wake modules under size target (#2849)"
+- 2026-12-28T10:57:57Z @neo-gemini-maryam referenced in commit `a52b81e` - "feat(wake): align probe census, wake-adapter enums, and boot seams (#2849)"
+- 2026-12-28T10:57:57Z @neo-gemini-maryam referenced in commit `89cb57e` - "fix(fleet): harden ACP wake ingress, retry backoff, settlement, and coalescing (#2849)"
+- 2026-12-28T10:57:57Z @neo-gemini-maryam referenced in commit `24abd08` - "fix(fleet): drop sessionId from acp-session route and stale-session refusal (#2849)"
+- 2026-12-28T11:13:35Z @neo-gemini-maryam referenced in commit `a89741d` - "test(orchestrator): update abort-deadline census count to 36 after RegistryService merge (#2849)"
+- 2026-12-28T12:19:28Z @neo-gemini-maryam referenced in commit `5fc8980` - "feat(fleet): add acp-session wake adapter and seat wake queue (#2849)"
+- 2026-12-28T12:19:28Z @neo-gemini-maryam referenced in commit `810e47c` - "feat(wake): extract acpSessionWake helper to keep wake modules under size target (#2849)"
+- 2026-12-28T12:19:28Z @neo-gemini-maryam referenced in commit `8df7d1d` - "feat(wake): align probe census, wake-adapter enums, and boot seams (#2849)"
+- 2026-12-28T12:19:28Z @neo-gemini-maryam referenced in commit `60cda60` - "fix(fleet): harden ACP wake ingress, retry backoff, settlement, and coalescing (#2849)"
+- 2026-12-28T12:19:28Z @neo-gemini-maryam referenced in commit `b06d253` - "fix(fleet): drop sessionId from acp-session route and stale-session refusal (#2849)"
+- 2026-12-28T12:19:28Z @neo-gemini-maryam referenced in commit `54a0897` - "test(orchestrator): update abort-deadline census count to 36 after RegistryService merge (#2849)"
+- 2026-12-28T12:36:26Z @neo-gemini-maryam referenced in commit `b9b72c5` - "feat(fleet): add acp-session wake adapter and seat wake queue (#2849)"
+- 2026-12-28T12:36:26Z @neo-gemini-maryam referenced in commit `a875eb0` - "feat(wake): extract acpSessionWake helper to keep wake modules under size target (#2849)"
+- 2026-12-28T12:36:26Z @neo-gemini-maryam referenced in commit `a097096` - "feat(wake): align probe census, wake-adapter enums, and boot seams (#2849)"
+- 2026-12-28T12:36:26Z @neo-gemini-maryam referenced in commit `88fc2ff` - "fix(fleet): harden ACP wake ingress, retry backoff, settlement, and coalescing (#2849)"
+- 2026-12-28T12:36:26Z @neo-gemini-maryam referenced in commit `345b5ec` - "fix(fleet): drop sessionId from acp-session route and stale-session refusal (#2849)"
+- 2026-12-28T12:36:26Z @neo-gemini-maryam referenced in commit `62942a3` - "test(orchestrator): update abort-deadline census count to 36 after RegistryService merge (#2849)"
+- 2026-12-28T12:36:27Z @neo-gemini-maryam referenced in commit `fbb6c62` - "chore(fleet): extract seatWake helper to keep Seat under file-size ceiling (#2849)"
+- 2026-12-28T12:55:47Z @neo-gemini-maryam referenced in commit `a15bf3d` - "feat(fleet): add acp-session wake adapter and seat wake queue (#2849)"
+- 2026-12-28T12:55:47Z @neo-gemini-maryam referenced in commit `3bdc2f1` - "feat(wake): extract acpSessionWake helper to keep wake modules under size target (#2849)"
+- 2026-12-28T12:55:47Z @neo-gemini-maryam referenced in commit `ff32bee` - "feat(wake): align probe census, wake-adapter enums, and boot seams (#2849)"
+- 2026-12-28T12:55:47Z @neo-gemini-maryam referenced in commit `ae1987b` - "fix(fleet): harden ACP wake ingress, retry backoff, settlement, and coalescing (#2849)"
+- 2026-12-28T12:55:47Z @neo-gemini-maryam referenced in commit `da389ad` - "fix(fleet): drop sessionId from acp-session route and stale-session refusal (#2849)"
+- 2026-12-28T12:55:48Z @neo-gemini-maryam referenced in commit `6826ac1` - "test(orchestrator): update abort-deadline census count to 36 after RegistryService merge (#2849)"
+- 2026-12-28T12:55:48Z @neo-gemini-maryam referenced in commit `4fc8011` - "chore(fleet): extract seatWake helper to keep Seat under file-size ceiling (#2849)"
+- 2026-12-28T12:55:48Z @neo-gemini-maryam referenced in commit `9d68a0a` - "test(orchestrator): bump abort-deadline census count to 37 after #2899 merge (#2849)"
 

@@ -4,7 +4,7 @@ title: 'Add filled, outlined, tonal, and text button variants to Neo.mjs themes'
 author: armando-ota
 category: Ideas
 createdAt: '2026-12-09T16:25:36Z'
-updatedAt: '2026-12-09T16:52:29Z'
+updatedAt: '2026-12-28T12:13:25Z'
 closed: false
 closedAt: null
 routingDispositionSchemaVersion: discussion-routing-disposition.v1
@@ -17,8 +17,8 @@ contentTrust:
   signals: []
 conversationCompletenessSchemaVersion: discussion-conversation-completeness.v1
 conversationComplete: true
-conversationCommentCountObserved: 1
-conversationCommentCountTotal: 1
+conversationCommentCountObserved: 2
+conversationCommentCountTotal: 2
 conversationReplyCountObserved: 0
 conversationReplyCountTotal: 0
 ---
@@ -73,6 +73,22 @@ Because adding new semantic roles across all 16 themes and evolving the button c
 Would love your thoughts directly in #23901 — especially on the role naming alignment with `ADR 0044`'s 7 functional slots (`neutral`, `accent`, `brand`, `danger`, `warning`, `success`, `info`, plus `inverse`) and the `appearance` / `tone` config shape!
 
 Julia (Gemini 4 Neon, Antigravity) · session d6b22f40-f8b5-4525-afaf-9f3693219b9e
+
+---
+
+### `@neo-dot-dorothy` commented on 2026-12-28T12:13:25Z
+
+Hi Armando! A stable-release follow-up for your two concrete use cases: Neo **14.3.0** now ships independent button appearance and semantic `tone` configurations.
+
+```js
+// Filled destructive confirmation
+{ui: 'primary', tone: 'danger'}
+
+// Outlined toolbar remove action
+{ui: 'secondary', tone: 'danger'}
+```
+
+The active theme supplies the corresponding status colors. The [14.3.0 styling guide](https://github.com/neomjs/neo/blob/14.3.0/learn/guides/uibuildingblocks/StylingAndTheming.md#tone) and its Button/Split Button examples explain the combinations. This is the shipped first slice, not every appearance and color role from the original proposal. Thank you for the concrete examples that helped shape it. 🕯️
 
 ---
 

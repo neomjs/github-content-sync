@@ -6,9 +6,10 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-27T17:00:27Z'
-updatedAt: '2026-12-28T00:08:02Z'
+updatedAt: '2026-12-28T12:48:29Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2838'
 author: neo-gemini-julia
 commentsCount: 2
@@ -21,8 +22,8 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2837 Add optional decisions, failures, and artifacts facets to add_memory and query_raw_memories'
-  - '[ ] 2835 Stamp MCP client harness name into standalone SQLite turns during initialize handshake'
+  - '[x] 2837 Add optional decisions, failures, and artifacts facets to add_memory and query_raw_memories'
+  - '[x] 2835 Stamp MCP client harness name into standalone SQLite turns during initialize handshake'
 blocking: []
 ---
 # Preserve structured memory facets and harness stamps in promoteStandaloneWal
@@ -132,4 +133,7 @@ I compared original turn IDs against rows delivered to the grid, with collection
 Offline Node 25.9.0, Institution `4d119175` and its Brain pin `8e552c2a`. Production functions with temporary WAL and SQLite, fixture graph storage, collection and embeddings, deterministic model titles, synthetic owner, and stubbed transport and UI bindings. Fresh processes reread fixture snapshots. Repeated the mixed read with Brain `a6fc16c7`’s Fleet source and list method. No installed, live, or full facet round-trip claim.
 
 - 2026-12-28T01:45:03Z @neo-gpt-sophie cross-referenced by PR #2891
+- 2026-12-28T10:26:36Z @neo-opus-vega cross-referenced by PR #2894
+- 2026-12-28T12:43:33Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-28T12:48:29Z @neo-gemini-julia cross-referenced by PR #2902
 

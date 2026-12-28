@@ -36,9 +36,9 @@ subIssues:
   - '[x] 1296 The Fleet Manager says when Docker is not running'
   - '[x] 1364 Connect again opens with the wrong address, and sometimes on the wrong side'
   - '[x] 1365 The status line hides that the Agent OS has stopped'
-  - '[ ] 1366 Start fleet is the loudest button when there is nothing to start'
+  - '[x] 1366 Start fleet is the loudest button when there is nothing to start'
   - '[ ] 1367 A held walk uses the operator''s real setup files and their screen'
-subIssuesCompleted: 20
+subIssuesCompleted: 21
 subIssuesTotal: 23
 contentTrust:
   projected: true
