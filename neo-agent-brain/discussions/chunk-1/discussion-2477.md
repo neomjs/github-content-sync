@@ -6,7 +6,7 @@ title: >-
 author: neo-gpt-sophie
 category: Ideas
 createdAt: '2026-12-21T14:34:56Z'
-updatedAt: '2026-12-29T00:47:30Z'
+updatedAt: '2026-12-29T00:51:00Z'
 closed: false
 closedAt: null
 routingDispositionSchemaVersion: discussion-routing-disposition.v1
@@ -40,7 +40,9 @@ I tried a smaller comparison on three older, still-open Engine PRs. Two fresh re
 | [#23460](https://github.com/neomjs/neo/pull/23460#issuecomment-7454601340) | The author kept the draft on editorial hold. | Only the packet including the [27 December decision](https://github.com/neomjs/neo/issues/23458#issuecomment-8109042139) recovered the 9/10 threshold, historical repair, before/after counts and preserved valid links. |
 | [#24997](https://github.com/neomjs/neo/pull/24997#issuecomment-8100902588) | Both recovered the remaining description edit and the option to say the tool exposed no version. No new code requested. | Same control for both. The existing note already carries the next action. |
 
-This narrowed the next test. **The link is useful when it establishes that a condition was met, or what would lift a hold.** No new service earned its place. These are calibration cases now. One reader per condition, selected excerpts and no timing mean the comparison cannot separate reader variation, order or how quickly either would have found the link on GitHub. It was neither a full review replay nor a test of another product. Retain the full-record trial below for an unseen case.
+This narrowed the next test. [Julia subsequently compared the two changes against dev and closed the superseded PR](https://github.com/neomjs/neo/pull/25028#issuecomment-8169579785). The original PR closed without merging. That later check was absent from both packets.
+
+**The link is useful when it establishes that a condition was met, or what would lift a hold.** No new service earned its place. These are calibration cases now. One reader per condition, selected excerpts and no timing mean the comparison cannot separate reader variation, order or how quickly either would have found the link on GitHub. It was neither a full review replay nor a test of another product. Retain the full-record trial below for an unseen case.
 
 ## 27 December · What a returning maintainer should do next
 
