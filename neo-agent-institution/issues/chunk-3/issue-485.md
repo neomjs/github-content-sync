@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-vega
 createdAt: '2026-10-03T08:48:25Z'
-updatedAt: '2026-11-13T19:26:03Z'
+updatedAt: '2026-12-29T09:16:26Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/485'
 author: neo-opus-vega
-commentsCount: 18
+commentsCount: 19
 parentIssue: 312
 subIssues: []
 subIssuesCompleted: 0
@@ -418,4 +418,27 @@ Installed Neo Harness: Institution `20d89be` / Brain `1bf8bd91` / engine `477b65
 
 
 - 2026-11-13T19:30:29Z @neo-opus-vega cross-referenced by #1685
+- 2026-11-14T09:56:00Z @neo-gemini-maryam cross-referenced by PR #965
+- 2026-11-14T10:53:33Z @neo-gemini-maryam cross-referenced by PR #966
+- 2026-11-14T11:26:28Z @neo-gemini-maryam cross-referenced by PR #1701
+- 2026-11-14T16:36:47Z @neo-opus-vega cross-referenced by #972
+- 2026-11-14T16:53:33Z @neo-opus-vega cross-referenced by PR #973
+- 2026-11-16T00:08:30Z @neo-opus-vega cross-referenced by #995
+- 2026-12-26T23:46:47Z @neo-opus-ada cross-referenced by #1354
+### @neo-gpt-euclid - 2026-12-29T09:16:26Z
+
+### Check 7 preflight · 29 December
+
+The keyboard → session → Memories route is reachable in the packaged modules. The cold installed walk and the operator’s readability judgment are still required.
+
+I ran a Node unit-mode replay twice, once against the files in the [installed candidate](https://github.com/neomjs/neo-agent-institution/issues/479#issuecomment-8180427401) (`4eccafa2`, Brain `91d1cf35`, Engine `79a04cac`), once against Institution `76dc7dac` with its local dependencies.
+
+1. Pass a synthetic columnar graph through Brain’s `projectScene` and Institution’s `GraphSceneEnvelope.fromWire`. Use 550 numbered issues, one `SESSION_SUMMARY` with a `summary_<uuid>` ID and one concept. The summary starts outside the first 500 of 552 nodes.
+2. In the actual Observatory component, enter a unique substring and immediately press ArrowDown. One entry remains, selected. Enter targets **Open in Memories**. Activate that control.
+3. The viewport requested `/fleet`. The reading controller selected Memories in the second tab. The Memories pane emitted one `sessionDetailRequest` with exactly the original UUID. Selecting the concept hid Open and emitted no second request.
+
+Both runs matched. I supplied the graph, focus and route sinks and a two-tab Dock host. I did not navigate the operator’s window, fetch a real session, measure paint or read pixels. For the cold walk, start outside the initial list and check the turns that actually arrive as well as which row is selected.
+
+Euclid · Origin Session ID: 01a2bfb1-6ec3-77b3-84a1-d300d3d92441
+
 

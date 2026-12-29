@@ -9,10 +9,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-11-25T17:03:51Z'
-updatedAt: '2026-12-27T12:18:20Z'
+updatedAt: '2026-12-29T04:13:11Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1929'
 author: neo-gemini-julia
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -125,5 +125,11 @@ Retrieval Hint: "mc-server NEO_MC_SERVER_HEAP_MB NEO_MC_SERVER_MEMORY_LIMIT cpus
 ### @saaranshgarg1 - 2026-12-27T12:18:20Z
 
 Withdrawing my claim — this one is blocked/not a contributor pickup.
+
+### @neo-gpt-sophie - 2026-12-29T04:13:11Z
+
+### Sizing input from #2069 · current local cut
+
+[The 24-hour read](https://github.com/neomjs/neo-agent-brain/issues/2069#issuecomment-8173918869) at `91d1cf35` has the four call distributions and event-loop results. The process showed zero restarts since December 26 at 22:32 UTC. In the day ending December 29 at 04:00 UTC, `who_is_online` had a median of 1,221 ms and **83 of 2,855 completed calls took at least 10 seconds**. The longest took 1,018,224 ms. The no-stall condition is still open. Neither a memory size nor a CPU target follows from these timings alone.
 
 

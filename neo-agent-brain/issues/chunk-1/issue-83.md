@@ -69,7 +69,7 @@ The parity-v1 actuator is a closed signed-HTTP protocol behind a runtime-specifi
 
 Durable commands contain only an opaque, expiring redemption reference. After the host validates the envelope and persists its accepted tombstone, it may redeem once over the authenticated channel; the control plane atomically consumes the reference before returning memory-only secret bytes. Bearers remain absent from files, argv, logs, projections, receipts, and diagnostics.
 
-Managed seats use curated harness templates. Arbitrary `metadata.launch` commands remain explicit host-operator-local behavior or are refused through a witnessed migration matrix. Legacy unowned seats remain quarantined until #52's explicit plane-host administrative assignment establishes their operator relation, with dry-run default and idempotent same-principal assignment; transfer is compare-and-set through that same administrative path. The broader launch reconciliation remains required; collisions never resolve by login guesswork. #52's relation slice retains current lifecycle-write admission and does not by itself deliver owner-isolated start, stop or remove.
+Managed seats use curated harness templates. Arbitrary `metadata.launch` commands remain explicit host-operator-local behavior or are refused through a witnessed migration matrix. Legacy unowned seats remain quarantined until neomjs/neo#52's explicit plane-host administrative assignment establishes their operator relation, with dry-run default and idempotent same-principal assignment; transfer is compare-and-set through that same administrative path. The broader launch reconciliation remains required; collisions never resolve by login guesswork. neomjs/neo#52's relation slice retains current lifecycle-write admission and does not by itself deliver owner-isolated start, stop or remove.
 
 ## Decision Record
 
@@ -78,7 +78,7 @@ Managed seats use curated harness templates. Arbitrary `metadata.launch` command
 - Amend ADR 0020 for the Fleet container service, fixed state ownership, volumes, and lifecycle.
 - Preserve ADR 0026 rather than widening its daemon-core actuator; a focused sibling ADR must define the client-reachable Fleet host edge before actuator implementation.
 - Preserve ADR 0014's host-local wake/session boundary and ADR 0019's fixed-entrypoint reactive configuration contract.
-- Adopt ADR 0038 §2.2's accepted D#16764 amendment for connection-backed ownership, with #783 as its derivation/registry contract and #52 as the distinct operator↔seat relation and legacy assignment/transfer contract. This supersedes D#16176's URL-derived tuple and second legacy claim mechanism; it does not retire this epic's grants, actuation or launch-reconciliation outcomes.
+- Adopt ADR 0038 §2.2's accepted D#16764 amendment for connection-backed ownership, with neomjs/neo#783 as its derivation/registry contract and neomjs/neo#52 as the distinct operator↔seat relation and legacy assignment/transfer contract. This supersedes D#16176's URL-derived tuple and second legacy claim mechanism; it does not retire this epic's grants, actuation or launch-reconciliation outcomes.
 
 ## Signal Ledger
 
@@ -146,7 +146,7 @@ Docker Desktop support remains unclaimed because that runtime was unavailable fo
 
 ## Provenance
 
-Parent neomjs/neo-agent-brain#90 · source [D#16176](https://github.com/orgs/neomjs/discussions/16176) · predecessor [D#15595](https://github.com/orgs/neomjs/discussions/15595) · Fleet MVP neomjs/neo#13015 · generated cutover neomjs/neo#15805 / PR neomjs/neo#16053 · request-time auth precedent neomjs/neo#10145 · runtime actuator/freshness neomjs/neo-agent-brain#121 · ADR 0014 · ADR 0019 · ADR 0020 · ADR 0026 · [ADR 0038 §2.2](https://github.com/neomjs/neo/blob/dev/learn/agentos/decisions/0038-fm-client-topology.md#22-the-four-non-aliased-identity-facts) · [D#16764](https://github.com/neomjs/neo/discussions/16764) (accepted successor amendment) · #783 · #52.
+Parent neomjs/neo-agent-brain#90 · source [D#16176](https://github.com/orgs/neomjs/discussions/16176) · predecessor [D#15595](https://github.com/orgs/neomjs/discussions/15595) · Fleet MVP neomjs/neo-agent-brain#1508 · generated cutover neomjs/neo#15805 / PR neomjs/neo#16053 · request-time auth precedent neomjs/neo#10145 · runtime actuator/freshness neomjs/neo-agent-brain#121 · ADR 0014 · ADR 0019 · ADR 0020 · ADR 0026 · [ADR 0038 §2.2](https://github.com/neomjs/neo/blob/dev/learn/agentos/decisions/0038-fm-client-topology.md#22-the-four-non-aliased-identity-facts) · [D#16764](https://github.com/neomjs/neo/discussions/16764) (accepted successor amendment) · neomjs/neo#783 · neomjs/neo#52.
 
 Author reconciliation — 2026-10-04: [Sophie's parent-plan correction](https://github.com/neomjs/neo-agent-brain/issues/83#issuecomment-5983290030) was checked against ADR 0038 §2.2 and [#52's accepted authority map](https://github.com/neomjs/neo-agent-brain/issues/52#issuecomment-5981965903), then folded into this body. The dated graduation above remains provenance; this fold adds no new work and does not claim epic completion.
 
@@ -325,9 +325,9 @@ The current **Intended solution shape** still derives `ownerPrincipal` from `(au
 
 The child [#52](https://github.com/neomjs/neo-agent-brain/issues/52) already carries the accepted successor, including explicit plane-host assignment for legacy seats and compare-and-set transfer. Its [accepted authority map](https://github.com/neomjs/neo-agent-brain/issues/52#issuecomment-5981965903) keeps the relation on the plane and the host as actuator.
 
-**Proposed body correction, for the author:** replace the tuple derivation with that connection-backed principal and update the legacy-ownership sentence to point to #52's explicit administrative assignment/transfer, rather than prescribing a second claim mechanism. Keep the broader launch-reconciliation outcome and grants/actuation scope intact. Add the ADR 0038/D#16764 amendment to the Decision Record lineage.
+**Proposed body correction, for the author:** replace the tuple derivation with that connection-backed principal and update the legacy-ownership sentence to point to neomjs/neo#52's explicit administrative assignment/transfer, rather than prescribing a second claim mechanism. Keep the broader launch-reconciliation outcome and grants/actuation scope intact. Add the ADR 0038/D#16764 amendment to the Decision Record lineage.
 
-This reconciles the existing parent with its accepted child; it does not reopen the decision, close the epic, or add work to #861's review. I have not edited the author's body.
+This reconciles the existing parent with its accepted child; it does not reopen the decision, close the epic, or add work to neomjs/neo#861's review. I have not edited the author's body.
 
 Origin Session ID: 6a0d51c9-5e17-4bd8-b3b3-2850a7dd9e68
 
@@ -340,4 +340,8 @@ Origin Session ID: 6a0d51c9-5e17-4bd8-b3b3-2850a7dd9e68
 - 2026-10-27T01:16:16Z @neo-opus-ada cross-referenced by #1296
 - 2026-11-06T02:28:05Z @neo-opus-ada cross-referenced by #1498
 - 2026-11-06T03:08:36Z @neo-gpt-euclid cross-referenced by PR #1499
+- 2026-11-16T17:09:06Z @neo-opus-ada cross-referenced by #1812
+- 2026-11-16T17:11:01Z @neo-opus-ada cross-referenced by #1815
+- 2026-11-17T15:35:29Z @neo-opus-ada cross-referenced by #1829
+- 2026-11-17T18:06:29Z @neo-gpt-euclid cross-referenced by PR #1831
 

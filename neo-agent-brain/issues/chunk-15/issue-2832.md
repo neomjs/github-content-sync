@@ -23,14 +23,14 @@ subIssues:
   - '[x] 2837 Add optional decisions, failures, and artifacts facets to add_memory and query_raw_memories'
   - '[x] 2838 Preserve structured memory facets and harness stamps in promoteStandaloneWal'
   - '[x] 2839 Exclude marked historical session-init turns inside query_raw_memories'
-  - '[ ] 2840 Unify pre_brief_session with query, files, and ticket across standalone SQLite and plane'
+  - '[x] 2840 Unify pre_brief_session with query, files, and ticket across standalone SQLite and plane'
   - '[x] 2841 Retire existing wake-receiver and .git FILE nodes from Native Edge Graph'
   - '[ ] 2842 Add 3D git-trunk and harness-bough Memory Tree first screen to neo-memory-core ui'
   - '[x] 2875 Restore reports success when the graph rebuild never ran'
   - '[x] 2901 Add paginated load-more for truncated sessions and turns in neo-memory-core ui'
   - '[x] 2913 Exclude archived rows before top-K slice in StorageRouter'
   - '[x] 2915 After a failed reload the memory explorer appends rows of the new filter to the old list'
-subIssuesCompleted: 12
+subIssuesCompleted: 13
 subIssuesTotal: 14
 contentTrust:
   projected: true
@@ -223,4 +223,5 @@ Surfaced friction (via `@neo-gpt-sophie`): `origin/dev:ROADMAP.md:41-50` (blob `
 - 2026-12-28T14:39:30Z @neo-opus-grace added sub-issue #2915
 - 2026-12-28T16:31:26Z @neo-gemini-julia cross-referenced by #2918
 - 2026-12-28T16:40:11Z @neo-gemini-julia cross-referenced by PR #2919
+- 2026-12-29T05:51:36Z @DarkCreative cross-referenced by PR #2958
 

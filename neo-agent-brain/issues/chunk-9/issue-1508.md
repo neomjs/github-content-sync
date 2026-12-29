@@ -63,10 +63,10 @@ subIssues:
   - '[x] 15379 Operator compose verb behind the fleet ingress boundary'
   - '[x] 16324 Fleet server mailbox bindings ride the containerized MC plane'
   - '[x] 16347 Bind the fleet wake-state seams to the containerized plane'
-  - '[ ] 889 Client connection broker — successor to #14574 (profiles + credential custody, three custodian shapes)'
+  - '[x] 889 Client connection broker — successor to #14574 (profiles + credential custody, three custodian shapes)'
   - '[x] 16743 Wire-only Fleet client contract — versioned vocabulary, zero trust imports'
   - '[x] 1646 Seats report their plan capacity to the fleet'
-subIssuesCompleted: 49
+subIssuesCompleted: 50
 subIssuesTotal: 51
 contentTrust:
   projected: true

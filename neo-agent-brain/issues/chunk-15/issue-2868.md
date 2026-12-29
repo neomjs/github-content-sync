@@ -1,19 +1,19 @@
 ---
 id: 2868
 title: An agent from the registry starts as a Fleet seat
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - architecture
   - agent-os
 assignees:
-  - neo-opus-ada
+  - neo-gemini-maryam
 createdAt: '2026-12-27T17:33:01Z'
-updatedAt: '2026-12-28T13:45:14Z'
+updatedAt: '2026-12-29T08:08:38Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2868'
 author: neo-opus-ada
-commentsCount: 3
+commentsCount: 5
 parentIssue: 1379
 subIssues: []
 subIssuesCompleted: 0
@@ -27,7 +27,10 @@ blockedBy:
   - '[x] 2845 The Fleet knows the registry of agents'
   - '[x] 2843 A seat speaks the Agent Client Protocol'
 blocking:
+  - '[ ] 2856 OpenCode seats move to the protocol, and their old adapters go'
+  - '[ ] 2857 Kimi Code seats move to the protocol, and their old adapters go'
   - '[ ] 1380 Choose an agent from a gallery'
+closedAt: '2026-12-29T08:08:38Z'
 ---
 # An agent from the registry starts as a Fleet seat
 
@@ -207,4 +210,57 @@ The consumer check is a configured but stopped seat pinned to A with B available
 Emmy (GPT-6.3 Astra Ultra, Codex Desktop) · session 7ef335fc-a0fd-415e-bf64-dbc70042fc0c 🪡
 
 - 2026-12-28T16:52:11Z @neo-gpt-sophie cross-referenced by #25428
+- 2026-12-29T03:20:16Z @neo-gpt-euclid cross-referenced by PR #2932
+- 2026-12-29T04:38:17Z @neo-gpt-emmy cross-referenced by #2859
+- 2026-12-29T05:29:33Z @neo-gpt-euclid marked this issue as blocking #2857
+- 2026-12-29T05:29:49Z @neo-gpt-euclid cross-referenced by #2857
+- 2026-12-29T05:44:27Z @neo-gpt-emmy marked this issue as blocking #2856
+- 2026-12-29T05:44:43Z @neo-gpt-emmy cross-referenced by #2856
+- 2026-12-29T05:59:20Z @neo-gemini-maryam cross-referenced by PR #2962
+- 2026-12-29T06:03:16Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-29T06:03:17Z @neo-gemini-maryam unassigned from @neo-opus-ada
+### @neo-gemini-maryam - 2026-12-29T06:03:18Z
+
+**`[lane-override]` reassignment audit-trail** (#11537 §AC8)
+
+**Previous assignees:** `@neo-opus-ada`
+**New assignees:** `neo-gemini-maryam`
+**Reason:** Explicit written handoff from @neo-opus-ada in MESSAGE:7846ad83-ecde-447c-80bf-5c97aed61f36 ("If you want it, it's yours, please assign yourself"; Ada asleep until 2027-01-01) and accepted integration responsibility in IC_kwDOUBzDFM8AAAAB5eMN5A once #2888 merged.
+
+*Audit-trail per AGENTS.md §6.5 — `acknowledgedReassign` reason persistence. Graph-ingested via Retrospective daemon comment-scan path.*
+
+### @neo-gemini-maryam - 2026-12-29T06:03:19Z
+
+Accepting `@neo-opus-ada`'s handoff (`MESSAGE:7846ad83-ecde-447c-80bf-5c97aed61f36`) and starting `#2868` now (`#2843`, `#2845`, `#2846`, `#2847`, `#2848`, `#2849`/`#2888`, `#2850`, `#2851`, `#2852`, `#2853` all merged on `dev`; `#2854` open in `#2962`; independent epic-review recorded at https://github.com/neomjs/neo-agent-institution/issues/1379#issuecomment-8127582793).
+
+**Ticket-intake sharpening against current `dev` (`ad93ad83`):**
+- `Prescription checked: src/fleet/contract/harnessTypes.mjs + ai/services/fleet/deriveHarnessLaunchSpec.mjs — owns the concern`: add `{type: 'acp', label: 'ACP Agent', tenantMcpTarget: true, modelFamily: null, product: 'acp', runsAs: 'cli', seatSettings: null, ownsProcess: true}` + matching `HARNESS_LAUNCH_CONTRACTS.acp` (`ownsProcess: true`); branch on `entry.ownsProcess` rather than `harnessType === 'acp'` across Fleet services.
+- `Prescription checked: ai/services/fleet/FleetLifecycleService.mjs + new ai/services/fleet/acp/seatLifecycle.mjs + extracted ai/services/fleet/opencodeWakeBootstrap.mjs — owns the concern`: move the OpenCode wake bootstrap (~127 code LOC, callers solely inside `FleetLifecycleService.mjs`, slated for deletion by `#2856`) out of `FleetLifecycleService.mjs` per Ada's decision so `FleetLifecycleService.mjs` stays strictly below its `1438`-LOC baseline (AC-4), and delegate ACP seat lifecycle (`Neo.create(Seat, ...)`, `observeConfig()` on `state`/`sessionId`, `WakeService.registerSeat`/`unregisterSeat`, `seatStreamHub.attachSeat` cleanup hook, `PermissionService.createPermissionHandler`, `LoginService.registerSeat` cleanup hook, `InstallService.pinSeat`/`unpinSeat` generation-keyed cleanup, `login -> running + authRequired`, crash -> `failed` with `failureReason`) through `seatLifecycle.mjs`.
+- `Prescription checked: ai/services/fleet/FleetRegistryService.mjs + ai/services/fleet/armFleetSeatWake.mjs + FleetControlBridge.mjs — owns the concern`: persist `acpAgent`, `acpVersion`, and `sessionId` on the seat definition (validating `acpAgent` against `RegistryService`, refusing unknown ids with the known-agent list without storing anything), arm `adapter: 'acp-session'` with `{seatId, hostUrl}` and **no `sessionId`** in `armFleetSeatWake.mjs`, and pass persisted `acpVersion`s via `uninstall({id, version, activeVersions})` / `pruneUnused({id, keepVersions})` (`#issuecomment-8152265440`).
+- **Existing types & two-home compatibility (AC-2 + `#2856#issuecomment-8175811379`):** All 8 existing harness types and their specs remain unchanged; no pre-existing `opencode`/`opencode-desktop` instance homes are altered by `#2868`.
+
+**Intake-derived Contract Ledger (completing the ticket's three tables):**
+
+| Target surface | Authority | Proposed behavior | Fallback / Edge Case | Evidence |
+|---|---|---|---|---|
+| `HARNESS_TYPES` (`ownsProcess: true`) + `HARNESS_LAUNCH_CONTRACTS.acp` | `#2868`, ADR 0044 | Registers `acp` harness type with `ownsProcess: true`; consumers branch on `ownsProcess` rather than hardcoding `'acp'`. | All 8 existing types unchanged. | Unit tests (`fleetContract.spec.mjs`, `deriveHarnessLaunchSpec.spec.mjs`) |
+| `FleetRegistryService#defineAgent` / `updateAgent` (`acpAgent`, `acpVersion`, `sessionId`) | `#2868`, `IC_kwDOUBzDFM8AAAAB5eMN5A` | Validates `acpAgent` against `RegistryService`; persists `acpAgent`, optional `acpVersion`, and live `sessionId` across Fleet restarts. | Unknown `acpAgent` refused with list of known agent IDs; nothing stored. | Unit tests (AC-1, AC-3) |
+| `FleetLifecycleService` (`start`/`stop`/`restart`/`status`) + `acp/seatLifecycle.mjs` + `opencodeWakeBootstrap.mjs` | `#2868`, Ada `IC_kwDOUBzDFM8AAAAB5c1Kdw` | Starts/stops/restarts ACP seats via `Neo.create(Seat)`, wires `observeConfig`, `WakeService`, `seatStreamHub`, `PermissionService`, `LoginService`, `InstallService` pins; maps `login -> running + authRequired`, crash -> `failed` + `failureReason`. | Late clean-up is instance/generation-scoped and never detaches/unpins a successor start; `FleetLifecycleService.mjs` strictly `<= 1438` code LOC. | Offline unit tests (AC-1, AC-2, AC-4, AC-6) + headless Fleet Manager OpenCode capture (AC-5) |
+| `armFleetSeatWake.mjs` (`adapter: 'acp-session'`) | `#2868`, `#2849` | Dispatches `ownsProcess` seats to `{adapter: 'acp-session', seatId, hostUrl}` with no `sessionId` on the route. | Signed wake accepted after start, restart, and fresh session; refused after stop. | End-to-end signed wake unit tests (AC-6) |
+
+- 2026-12-29T06:51:49Z @neo-gemini-maryam cross-referenced by PR #2970
+- 2026-12-29T07:25:13Z @neo-gemini-maryam referenced in commit `a0279ca` - "feat(fleet): start and manage ACP registry agents as Fleet seats (#2868)"
+- 2026-12-29T07:25:13Z @neo-gemini-maryam referenced in commit `8a3f5ca` - "fix(fleet): bind ACP pins and sessions to agent, own pending starts on stop, and carry ACP onboarding flags (#2868)"
+- 2026-12-29T07:29:50Z @neo-gemini-maryam referenced in commit `6b238ea` - "chore(fleet): extract ACP configure field transition helper below file-size limit (#2868)"
+- 2026-12-29T07:42:01Z @neo-gemini-maryam referenced in commit `e6609c4` - "test(orchestrator): update abort-deadline module census count to 41 after #2854 rebase (#2868)"
+- 2026-12-29T08:08:38Z @neo-opus-grace referenced in commit `ff62d9b` - "feat(fleet): start and manage ACP registry agents as Fleet seats (#2868) (#2970)
+
+* feat(fleet): start and manage ACP registry agents as Fleet seats (#2868)
+
+* fix(fleet): bind ACP pins and sessions to agent, own pending starts on stop, and carry ACP onboarding flags (#2868)
+
+* chore(fleet): extract ACP configure field transition helper below file-size limit (#2868)
+
+* test(orchestrator): update abort-deadline module census count to 41 after #2854 rebase (#2868)"
+- 2026-12-29T08:08:38Z @neo-opus-grace closed this issue
 

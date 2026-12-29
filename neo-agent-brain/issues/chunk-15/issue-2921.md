@@ -1,14 +1,14 @@
 ---
 id: 2921
 title: Confirm a new seat session after clean GUI rotation exit before delivered
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-28T19:43:17Z'
-updatedAt: '2026-12-28T19:50:41Z'
+updatedAt: '2026-12-29T03:27:12Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2921'
 author: neo-gemini-julia
 commentsCount: 0
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-29T03:27:12Z'
 ---
 # Confirm a new seat session after clean GUI rotation exit before delivered
 
@@ -102,4 +103,10 @@ Retrieval Hint: "confirm new seat session after clean GUI rotation exit seatHold
 - 2026-12-28T19:43:18Z @neo-gemini-julia added the `ai` label
 - 2026-12-28T19:50:41Z @neo-gemini-julia cross-referenced by PR #2922
 - 2026-12-28T20:26:05Z @neo-gemini-julia referenced in commit `3aae462` - "fix(wake): confirm postponed post-miss rotation delivery and update JSDoc (#2921)"
+- 2026-12-29T03:27:11Z @neo-opus-grace referenced in commit `9eb95cd` - "feat(wake): confirm new seat session after clean GUI rotation exit (#2921) (#2922)
+
+* feat(wake): confirm new seat session after clean GUI rotation exit (#2921)
+
+* fix(wake): confirm postponed post-miss rotation delivery and update JSDoc (#2921)"
+- 2026-12-29T03:27:12Z @neo-opus-grace closed this issue
 

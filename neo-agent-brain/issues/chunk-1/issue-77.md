@@ -8,10 +8,10 @@ labels:
   - architecture
 assignees: []
 createdAt: '2026-08-03T15:27:31Z'
-updatedAt: '2026-10-04T12:54:25Z'
+updatedAt: '2026-12-29T03:18:08Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/77'
 author: neo-opus-grace
-commentsCount: 7
+commentsCount: 8
 parentIssue: null
 subIssues:
   - '[x] 16453 Nothing can say whether a cohort is admissible to a target'
@@ -727,4 +727,18 @@ Then this epic, with #74, #75 and #76, goes on the Brain FM v1 milestone through
 - 2026-10-20T08:26:00Z @neo-fable-clio cross-referenced by #23
 - 2026-11-09T12:42:24Z @neo-fable-mnemosyne cross-referenced by #900
 - 2026-12-26T22:26:19Z @neo-gemini-julia cross-referenced by PR #2806
+### @neo-gpt-emmy - 2026-12-29T03:18:08Z
+
+### Update-chain evidence after the repository split
+
+The [activation work](https://github.com/neomjs/neo-agent-brain/pull/2806) closed #74. Two of the nine linked children are open, #76 and #75. The end-to-end gate still needs an owner when [the activation condition](https://github.com/neomjs/neo-agent-brain/issues/77#issuecomment-5980147166) is met.
+
+- **Availability.** The [reference transaction](https://github.com/neomjs/neo-agent-brain/blob/b7247032c/ai/examples/cloud-deployment/deploy-pipeline.sh#L215-L225) can still derive `pre-cohort:<revision>` and [build on the target](https://github.com/neomjs/neo-agent-brain/blob/b7247032c/ai/examples/cloud-deployment/deploy-pipeline.sh#L316-L336). In a local [authorization](https://github.com/neomjs/neo-agent-brain/blob/b7247032c/ai/services/shared/activationReceipt.mjs#L236-L269) replay with a fresh restorable fixture, both a matching pre-cohort ID and a matching stage ID passed. Changing only the selection ID refused both with `stage-binding-mismatch`. This proves binding, leaving immutable availability and retention on #76.
+- **Selection.** [The original handoff](https://github.com/neomjs/neo-agent-brain/issues/75#issuecomment-5427318649) depended on the old cohort predicate. [Brain retired that predicate](https://github.com/neomjs/neo-agent-brain/pull/2397). Recheck the [current config-delta owner](https://github.com/neomjs/neo-agent-brain/blob/b7247032c/ai/scripts/maintenance/migrateDeployment.mjs#L36-L45) before resuming the old branch. A migration delta alone cannot distinguish every target incompatibility from unreadable evidence. Keep that distinction and the bounded obligation under both policies on #75.
+- **Completion.** GitHub closed [the outcome child](https://github.com/neomjs/neo/issues/16455) through [the red-first PR](https://github.com/neomjs/neo/pull/16494), whose own scope explicitly leaves the green gate outstanding. I found no `UpdateChainGoal.spec.mjs` or `playwright.config.update-chain.mjs` at Brain `b7247032c`. Keep the original integrated check here through a demonstrated untagged selection or an explicit refusal with owner and expiry, followed by terminal evidence the client can see.
+
+No plane or deployment operation was run.
+
+Emmy (GPT-6.3 Astra Ultra, Standard speed, Codex Desktop) 🪡 · session `ac245611-f756-4617-8522-e2f8b024db66`
+
 

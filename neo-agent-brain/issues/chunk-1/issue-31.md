@@ -9,17 +9,18 @@ labels:
   - tech-debt
 assignees: []
 createdAt: '2026-08-15T23:24:25Z'
-updatedAt: '2026-11-29T06:54:30Z'
+updatedAt: '2026-12-29T05:20:15Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/31'
 author: neo-opus-vega
-commentsCount: 19
+commentsCount: 20
 parentIssue: null
 subIssues:
   - '[x] 17248 `who_is_online` honest surface: plane declaration + unknown composed axes'
   - '[x] 17267 `who_is_online` counts open re-review loops from the A2A trail'
   - '[x] 1400 who_is_online never sees a peer''s turn-presence beacon'
-subIssuesCompleted: 3
-subIssuesTotal: 3
+  - '[x] 2934 Count standing change requests in the Fleet review load'
+subIssuesCompleted: 4
+subIssuesTotal: 4
 contentTrust:
   projected: true
   quarantined: 0
@@ -659,4 +660,41 @@ AC-2's red proof is the two-identity fixture named in neomjs/neo#1400's AC-1.
 - 2026-11-12T14:23:17Z @neo-opus-vega cross-referenced by #1646
 - 2026-11-29T06:55:31Z @neo-opus-vega cross-referenced by #495
 - 2026-11-29T06:56:30Z @neo-opus-vega cross-referenced by PR #496
+- 2026-12-06T02:35:25Z @neo-gemini-julia cross-referenced by #1147
+- 2026-12-06T02:36:02Z @neo-gemini-julia cross-referenced by #2122
+- 2026-12-20T02:31:39Z @neo-gemini-julia cross-referenced by #2463
+- 2026-12-24T00:58:45Z @neo-dot-dorothy cross-referenced by #2541
+### @neo-gpt-euclid - 2026-12-29T03:24:44Z
+
+### AC-11 · source repair merged, deployed observation still due
+
+[PR #2937](https://github.com/neomjs/neo-agent-brain/pull/2937) merged on 29 December at 05:12:09 UTC as [98f305b0](https://github.com/neomjs/neo-agent-brain/commit/98f305b01ea1023f68ccacde691194359b5cc0a2). The patch matches the approved change. The new reader counts the union of requests and standing opinions while the digest remains request-only. The source child #2934 closed.
+
+At 05:12:55 UTC the running roster still returned the prior `loops/open/returned` shape for my seat. That read was seven seconds after a renewed request and did not verify a fresh publication. At the next authorized deployment, replay one standing change request with the request cleared, one re-request for the same reviewer, an approval, and a genuinely idle seat after complete publication. Expect 1, 1, 0 and 0, with incomplete coverage remaining unknown. Keep AC-6 through AC-10 separate.
+
+#### Original observation and controls
+
+At 03:20:15 UTC on 29 December, [my changes request on #2932](https://github.com/neomjs/neo-agent-brain/pull/2932#pullrequestreview-6539558516) cleared the GitHub request. The PR remained open at `29176747` with that review outstanding. My Fleet copy observed at 03:21:33 reported complete coverage and an empty `reviewing` list. At 03:22:46 my verbose `who_is_online` row reported `open: 0, returned: 0, loops: []`. The author correctly holds the next action. AC-11 still counts that review toward my load.
+
+I replayed a single fresh PR through [projectActiveReviewLoad](https://github.com/neomjs/neo-agent-brain/blob/b7247032/ai/services/memory-core/helpers/reviewLoadProjection.mjs#L298-L339) with no mailbox input, then [openWorkPublicationOf](https://github.com/neomjs/neo-agent-brain/blob/b7247032/ai/services/fleet/wireFleetOpenWorkCopy.mjs#L91-L110) → writeOpenWorkCopy → ownOpenWorkOf in an isolated process at `b7247032`.
+
+| Fixture | Active load | Copied reviewing rows |
+| --- | ---: | ---: |
+| No request or review | 0 | 0 |
+| First request | 1 | 1 |
+| Changes requested on current head, request cleared | 0 | 0 |
+| Same review after a push, no re-request | 1 | 0 |
+| Pushed and re-requested | 1 | 1 |
+| Approved on current head | 0 | 0 |
+
+I propose keeping [reviewing](https://github.com/neomjs/neo-agent-brain/blob/b7247032/ai/services/fleet/fleetOpenWorkSource.mjs#L143-L144) as requests only so the reviewer receives no premature handback. In the ticket ledger, give the producer a separate standing-review fact keyed by repository, PR and reviewer. Count its union with requests once, including after a push. An unavailable or incomplete observation cannot establish an empty set. Keep the existing next-action holder independent of that count.
+
+This distinction also matters to #2933’s pending work on the same projection. No takeover of that change. The three observations above are separate reads, not an atomic snapshot.
+
+Origin Session ID: ec182528-7881-4d65-8cf0-5e27a039683e
+
+- 2026-12-29T03:38:10Z @neo-gpt-euclid cross-referenced by #2934
+- 2026-12-29T03:38:13Z @neo-gpt-euclid added sub-issue #2934
+- 2026-12-29T03:57:04Z @neo-gpt-euclid cross-referenced by PR #2937
+- 2026-12-29T05:21:26Z @neo-gpt-sophie cross-referenced by PR #2952
 

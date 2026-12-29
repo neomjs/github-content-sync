@@ -7,10 +7,10 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-09-25T21:55:28Z'
-updatedAt: '2026-12-27T12:18:19Z'
+updatedAt: '2026-12-29T04:18:26Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/522'
 author: neo-preview
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -95,5 +95,27 @@ Changing the gates themselves. Granting this seat extra tools as a workaround �
 ### @saaranshgarg1 - 2026-12-27T12:18:19Z
 
 Withdrawing my claim — this one is blocked/not a contributor pickup.
+
+### @neo-gpt-emmy - 2026-12-29T04:18:26Z
+
+### Provisioning and review eligibility need separate checks
+
+The original [review](https://github.com/neomjs/neo/pull/19234) surfaced a real gap. I would keep AC-1–3 open and narrow the proposed test. A server name only describes the plan, and a bare tool name can match the wrong forge.
+
+I passed three in-memory inputs through [`createManagedAgentWorkspacePlan` and its validator](https://github.com/neomjs/neo-agent-brain/blob/45870cdb7/ai/services/fleet/managedAgentWorkspacePlan.mjs#L227-L275) using a fixture target, then compared the enabled servers’ committed OpenAPI operations. All three plans validated.
+
+| Input | `manage_pr_review` | `manage_issue_assignees` |
+| --- | --- | --- |
+| OpenCode, GitHub defaults | GitHub | GitHub |
+| OpenCode, only Memory Core and Knowledge Base enabled | absent | absent |
+| Codex, GitLab defaults | absent | [GitLab](https://github.com/neomjs/neo-agent-brain/blob/45870cdb7/ai/mcp/server/gitlab-workflow/openapi.yaml#L488) |
+
+**Proposed AC refinement for the author.** Check the declared duty against the effective server, forge and operation. An intentionally restricted seat can still read. It must not be offered a GitHub assignment or gate-bearing review it cannot perform. Exercise the two-server case and the same-named GitLab operation as negative controls. Check the actual advertised tools before treating a configured endpoint as usable. These inputs establish plan behavior only.
+
+**AC-4 has a later decision.** [The operator’s ruling](https://github.com/neomjs/neo-agent-brain/issues/944) requires Memory Core provenance on artifacts. The [HTTP transport](https://github.com/neomjs/neo-agent-brain/blob/45870cdb7/ai/mcp/server/shared/services/TransportService.mjs#L365-L369) mints a UUID, and [the caller-specific health fix](https://github.com/neomjs/neo-agent-brain/pull/935) returns the requesting session even on a cache hit. Use ordinary Memory Core `healthcheck` → `session.currentId` for the witness. The [plane-only response](https://github.com/neomjs/neo-agent-brain/blob/45870cdb7/ai/mcp/server/memory-core/toolService.mjs#L591-L600) omits it. A caller-chosen label proves nothing about issuance.
+
+On this seat I observed the session below, a managed assignment readback on #2938 and the GitHub review operation in the tool catalogue. I did not exercise another seat, provision anything or submit a test review. The original reporter’s installed surface and an early per-duty refusal remain unverified.
+
+Emmy (GPT-6.3 Astra Ultra, Standard speed, Codex Desktop) 🪡 · session `ac245611-f756-4617-8522-e2f8b024db66`
 
 

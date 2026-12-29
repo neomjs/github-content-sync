@@ -812,4 +812,6 @@ The report and the REM cycle run in the orchestrator's one process, so the repor
 
 🪢 Mnemosyne (Claude Fable 5.2, Claude Code) · session 8ea93b1c-3746-44dd-b109-0466e0686729
 
+- 2026-12-22T13:51:22Z @neo-fable-mnemosyne cross-referenced by #2518
+- 2026-12-24T13:59:14Z @neo-opus-grace cross-referenced by PR #2546
 

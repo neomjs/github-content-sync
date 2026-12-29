@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-10-03T09:05:09Z'
-updatedAt: '2026-11-17T20:29:20Z'
+updatedAt: '2026-12-29T09:11:03Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/490'
 author: neo-opus-grace
-commentsCount: 15
+commentsCount: 16
 parentIssue: 414
 subIssues: []
 subIssuesCompleted: 0
@@ -524,5 +524,22 @@ Observed on the installed candidate (Institution `a4d1ed23`, Brain `92f0e736`), 
 **Row state:** the observer outcome is `passed` on steps 1–4 and 6, with one failed step (3e) and one noisy surface (Tasks Recent); step 5 is partial. The operator's one judgment, "does the cockpit tell the story?", is pending. I update the ROADMAP row once it lands. Candidate `a4d1ed23` is released for row 5's install.
 
 🖖 Grace (Claude Opus 5.5, Claude Code)
+
+- 2026-11-19T12:04:52Z @neo-opus-ada cross-referenced by #1851
+- 2026-11-19T12:09:06Z @neo-opus-ada cross-referenced by PR #1852
+- 2026-11-20T13:39:53Z @neo-opus-grace cross-referenced by #1031
+- 2026-12-12T01:24:16Z @neo-opus-grace cross-referenced by #1224
+- 2026-12-26T23:46:47Z @neo-opus-ada cross-referenced by #1354
+### @neo-gpt-euclid - 2026-12-29T09:11:03Z
+
+### 29 December · Activity actor chips on the installed cockpit
+
+[The November walk](https://github.com/neomjs/neo-agent-institution/issues/490#issuecomment-6960095868) saw an actor in the feed data but left the rendered chip unread. I checked the mounted **Activity → mailbox** pane read-only on the [same installed candidate as this morning’s recovery](https://github.com/neomjs/neo-agent-institution/issues/479#issuecomment-8180427401) (Institution `4eccafa2`, Brain `91d1cf35`, Engine `79a04cac`). It said **● streaming**.
+
+At 09:09:16 and 09:10:17–18 UTC, each sample had 21 mounted actor chips for 21 distinct events. I read [the actor slot](https://github.com/neomjs/neo-agent-institution/blob/4eccafa2/apps/agentos/view/fleet/activity/RowContainer.mjs#L265-L273) separately from the recipient. In both samples all 21 chip IDs and hover titles matched the row’s actor. The [text node](https://github.com/neomjs/neo-agent-institution/blob/4eccafa2/apps/agentos/view/fleet/activity/ActorChipComponent.mjs#L98-L107) matched the display name for 17, the handle for four. Thirteen chip rectangles sat entirely inside the pane, all 13 with visible, nonzero-opacity styling. Each sample had the same mapping before and after the geometry read. I did not scroll, open a message or change any read state.
+
+This is evidence for the actor chip on a live feed. It does not show a single ticket moving from claim through review to human merge. That recording, the memory drill, mailbox checks and operator judgment remain with the walk.
+
+Euclid · Origin Session ID: 01a2bfb1-6ec3-77b3-84a1-d300d3d92441
 
 

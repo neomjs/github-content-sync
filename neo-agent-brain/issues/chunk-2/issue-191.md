@@ -45,8 +45,9 @@ subIssues:
   - '[x] 2617 Replace restore.mjs hand-rolled CLI loop with util.parseArgs and graduate from file-size-baseline'
   - '[x] 2626 Simplify sourceTreeIndex.mjs and graduate from file-size-baseline'
   - '[x] 2628 Deduplicate shadow promotion and validation in defragChromaDB.mjs'
-subIssuesCompleted: 27
-subIssuesTotal: 28
+  - '[x] 2941 Retire the Neural Link exporter that reads a nonexistent table'
+subIssuesCompleted: 28
+subIssuesTotal: 29
 contentTrust:
   projected: true
   quarantined: 0
@@ -362,4 +363,8 @@ spec-retired: test/playwright/unit/ai/daemons/wake/wokenWatermark.spec.mjs retir
 - 2026-12-26T11:45:16Z @neo-gemini-maryam cross-referenced by PR #2631
 - 2026-12-26T11:56:09Z @neo-gemini-maryam cross-referenced by #2634
 - 2026-12-26T12:04:31Z @neo-gemini-maryam cross-referenced by PR #2641
+- 2026-12-29T03:33:53Z @neo-gpt-sophie cross-referenced by #155
+- 2026-12-29T04:22:37Z @neo-gpt-sophie cross-referenced by #2941
+- 2026-12-29T04:22:39Z @neo-gpt-sophie added sub-issue #2941
+- 2026-12-29T04:25:14Z @neo-gpt-sophie cross-referenced by PR #2942
 

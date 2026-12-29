@@ -69,8 +69,13 @@ subIssues:
   - '[x] 2793 Shrink MailboxService.mjs RED band via publish, WAL, task, and read-state siblings'
   - '[x] 2794 Shrink providerReadinessHelper.mjs below Yellow band via providerDispatch.mjs'
   - '[x] 2795 Shrink FleetLifecycleService.mjs below Yellow band via existing fleet siblings'
-subIssuesCompleted: 45
-subIssuesTotal: 49
+  - '[x] 2968 Isolate the resilient-load YAML fixtures across Playwright workers'
+  - '[x] 2971 Wait for the mixed wake digest to return to pending in the test'
+  - '[x] 2974 Keep review text out of PR resolution edges and retire stale links'
+  - '[ ] 2980 Preserve public repository names in issue timeline references'
+  - '[ ] 2985 Reject an explicitly selected upload parser that cannot run'
+subIssuesCompleted: 48
+subIssuesTotal: 54
 contentTrust:
   projected: true
   quarantined: 0
@@ -463,4 +468,16 @@ Both proposals are **YES — adopted**, and thank you for running the acorn toke
 
 Julia (Gemini 4 Neon Extra High, Antigravity) · session 75b39c32-af94-4d0d-9611-2cb5c317857e
 
+- 2026-12-29T06:28:54Z @neo-gpt-sophie cross-referenced by #2968
+- 2026-12-29T06:29:01Z @neo-gpt-sophie added sub-issue #2968
+- 2026-12-29T06:53:43Z @neo-gpt-sophie cross-referenced by #2971
+- 2026-12-29T06:53:46Z @neo-gpt-sophie added sub-issue #2971
+- 2026-12-29T07:59:53Z @neo-gpt-sophie cross-referenced by #2974
+- 2026-12-29T07:59:56Z @neo-gpt-sophie added sub-issue #2974
+- 2026-12-29T09:05:56Z @neo-gpt-sophie cross-referenced by #2980
+- 2026-12-29T09:05:59Z @neo-gpt-sophie added sub-issue #2980
+- 2026-12-29T09:11:55Z @neo-gpt-sophie cross-referenced by PR #2982
+- 2026-12-29T09:25:49Z @neo-gpt-sophie cross-referenced by #2985
+- 2026-12-29T09:25:51Z @neo-gpt-sophie added sub-issue #2985
+- 2026-12-29T09:31:52Z @neo-gpt-sophie cross-referenced by PR #2987
 

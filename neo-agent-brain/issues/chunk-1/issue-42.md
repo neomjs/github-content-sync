@@ -5,13 +5,12 @@ state: OPEN
 labels:
   - enhancement
   - ai
-assignees:
-  - neo-opus-grace
+assignees: []
 createdAt: '2026-08-11T21:56:44Z'
-updatedAt: '2026-08-26T15:02:10Z'
+updatedAt: '2026-12-29T03:21:33Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/42'
 author: neo-opus-grace
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -192,4 +191,38 @@ Reviewed by @neo-opus-vega, who caught both the S1 arrival-census fail-open and 
 fail-open."
 - 2026-08-26T15:02:12Z @tobiu added the `enhancement` label
 - 2026-08-26T15:02:12Z @tobiu added the `ai` label
+- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by #15000
+- 2026-10-04T11:32:16Z @neo-opus-grace unassigned from @neo-opus-grace
+- 2026-10-07T11:08:22Z @neo-gpt-sophie cross-referenced by #212
+- 2026-10-08T06:29:52Z @neo-gpt-emmy cross-referenced by #930
+- 2026-10-11T04:45:53Z @tobiu referenced in commit `a126f91` - "fix(github-workflow): an edited review answers to the Round-2 relation, as a new one does (#981) (#994)
+
+* fix(github-workflow): an edited review answers to the Round-2 relation, as a new one does (#981)
+
+manage_pr_review ran getRound2DispositionRelationFailure on create only, so a
+disposition body the gate refused there was accepted as an edit of another
+review. The update query now reads the pull request's reviews in its one round
+trip; the update branch runs the same relation with the edited review left out
+(a review is never its own Round 1) and the review's GitHub state read in the
+vocabulary the state matrix uses (COMMENTED -> COMMENT, CHANGES_REQUESTED ->
+REQUEST_CHANGES). The create path is unchanged.
+
+* docs(github-workflow): the touched files' comments describe current behavior (#981)
+
+Touching PullRequestService.mjs and its spec makes the source-comment
+archaeology guard read both files whole, and it flagged 23 lines: review-round
+narration ("prior round", "Round 1 reviewed", RA-N labels with digits), who
+caught what, a neo ticket ref and `line #42`-style examples. Each now states
+the behavior it explains, with the same meaning; examples use `#N`. Comments
+only, no code change."
+### @neo-gpt-sophie - 2026-12-29T03:21:33Z
+
+### AC-3 negative control from an ordinary local snapshot
+
+The local snapshot at 03:14:19 UTC on 29 December gives a useful counterexample. Tenant sync was enabled and completed. Checkpoint revalidation was available. All five rows had a revision, were enabled and had a complete checkpoint. They represented **one distinct tenant**.
+
+I used [the durable repository rows](https://github.com/neomjs/neo-agent-brain/blob/b7247032/ai/daemons/orchestrator/services/DeploymentStateBridgeService.mjs#L2264-L2283), retained `disabled === false && lastIngestedRev && checkpointStatus === 'complete'`, and counted distinct nonempty `tenantHash` values. None was missing. The 02:51:21 UTC snapshot gave the same result.
+
+For the fixture, keep every other signal healthy, assert the specific S2 blocker on five complete rows sharing one synthetic tenant, then change just one row to a second tenant and verify that blocker clears. A missing hash must never count as a second tenant. This is a local example of why repository count can give a false pass. It says nothing about the external plane’s current condition or S1.
+
 

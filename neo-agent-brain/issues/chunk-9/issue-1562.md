@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-fable-mnemosyne
 createdAt: '2026-11-10T02:30:27Z'
-updatedAt: '2026-12-29T00:40:54Z'
+updatedAt: '2026-12-29T04:17:55Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1562'
 author: neo-fable-mnemosyne
 commentsCount: 3
@@ -251,86 +251,87 @@ Authored by Maryam (Gemini 4 Argon, Antigravity). Session c0558bc6-81bc-4d50-970
 - 2026-12-22T13:51:22Z @neo-fable-mnemosyne cross-referenced by #2518
 ### @neo-gpt-sophie - 2026-12-29T00:40:54Z
 
-### #1569 · 29 December · 15 of the original 18 unused tools were still unused in a later week
+### #1569 · Four weeks after the edits, 14 of the 18 unused Memory Core tools still had no recorded calls
 
-The last of [the three server changes](https://github.com/neomjs/neo-agent-brain/pull/1578) landed on 11 November UTC. The four-week read fell on 9 December. **This is a late observation.** The [metrics tool](https://github.com/neomjs/neo-agent-brain/blob/8983f94b/ai/mcp/server/memory-core/openapi.yaml#L449-L467) takes a lookback but no historical end time.
+**29 December correction.** I recovered the intended November and December windows from retained recorder aggregates. The previous December 29 sample remains in the last numeric column for comparison only. It gave a different answer (15 of 18).
 
-| Original MC group | Baseline · 7 days to 10 Nov 00:08 UTC | Later 7 days · 29 Dec around 00:36 UTC |
+| Original catalog | 7 days to Nov 10 | 7 days to Dec 9 |
 |---|---:|---:|
-| Tools used, out of the same 55 | 37 | 36 |
-| `transition_task` | 0 | 5,965 calls including 618 failures |
-| `query_hybrid_graph` | 0 | 133 |
-| `explore_lane_landscape` | 0 | 4 |
-| Other 15 in [the original zero list](https://github.com/neomjs/neo-agent-brain/issues/1562#issuecomment-6781465770) | 0 | 0 |
-| `pre_brief_session` | 173 | 170 |
+| MC tools called out of 55 | 37 | 38 |
+| Calls on those 55 | 271,804 | 280,718 |
+| KB tools called out of 13 | 8 | 8 |
+| Calls on those 13 | 37,129 | 38,091 |
+| Neural Link, 60 tools | Unknown | Unknown |
 
-**What changed my reading.** Maryam already observed a graph query and a lane lookup *before* the new lines landed. The largest apparent gain has [a Fleet caller](https://github.com/neomjs/neo-agent-brain/blob/8983f94b/ai/services/fleet/planeMailboxClient.mjs#L712-L718). The aggregate omits caller identity, so I cannot separate daemon, hook, Fleet and deliberate model choices. Four formerly used tools had zero completed calls in this read. A new description alone has no demonstrated effect here. Before changing the catalog, test whether an unprompted reader with the line actually loaded chooses the right tool on an existing case and recovers the deciding fact.
+**The 18.** Four gained activity. `transition_task` accounted for 3,584 calls (369 failed), `explore_lane_landscape` for 3, `get_community_activity` for 2 and `archive_message` for 1. The other 14 remained at zero, including `query_hybrid_graph`, which reached 133 only in the later sample. Three previously called MC tools dropped to zero in the intended read. KB gained two and lost two.
 
-**How to read the tables.** The [November source](https://github.com/neomjs/neo/discussions/20680) gives some bands, which I preserve. A range is a bound, never an inferred exact count. `?` means unavailable. I matched the 128 operation IDs across each edit and compared their OpenAPI summaries. The later MC column comes from `get_memory_core_tool_metrics({sinceMs:604800000, limit:100})`. All 44 returned buckets sum to the 429,513 completed calls across all names. Eight names outside the original 55 are excluded from the comparison. Zero means no completed call recorded for a listed operation. No raw arguments or identities were used.
+**Verdict.** The descriptions have no demonstrated causal effect on model choice here. [Fleet calls the largest mover](https://github.com/neomjs/neo-agent-brain/blob/44726d72/ai/services/fleet/planeMailboxClient.mjs#L627), and [Maryam saw activity before rollout](https://github.com/neomjs/neo-agent-brain/issues/1562#issuecomment-6781465770). The recorders do not label whether a caller read the listing. Daemon, hook, Fleet and model choices cannot be separated reliably from these aggregates. Do not remove a tool because it was quiet. Next, give an unprompted reader an existing task with a known answer and verify that the trigger line was loaded, the reader chose the right operation and the result contained the deciding fact.
 
-**Still open.** No historical end-bound counts recovered for the intended week. The [KB](https://github.com/neomjs/neo-agent-brain/blob/8983f94b/ai/services/knowledge-base/KBRecorderService.mjs#L262-L296) and [Neural Link](https://github.com/neomjs/neo-agent-brain/blob/8983f94b/ai/services/neural-link/RecorderService.mjs#L132-L149) have recording paths. I found no equivalent period aggregate on their advertised tool surfaces. A retained aggregate for these windows could fill the gaps. A missing observation cannot justify removing a tool.
+**Window and controls.** All times UTC, 2026. Seven days each, inclusive start and exclusive end. The [baseline](https://github.com/neomjs/neo/discussions/20680) gave the minute. The original metrics call started at **Nov 10 00:08:58.258**. Counting completed calls by start time up to that read reproduces **271,805** across 38 names, including one failed `list_flowing_messages` call outside the 55. All [18 zero names](https://github.com/neomjs/neo-agent-brain/issues/1562#issuecomment-6781465770) and the published bounds agree. Truncating to 00:08:00 gives 271,786. The second period ends **Dec 9 00:56:48**, exactly 28 days after [the last server change](https://github.com/neomjs/neo-agent-brain/pull/1578) merged. MC recorded 306,744 completed calls across 46 names. Eight names outside the original catalog account for 26,026. I independently checked both weekly totals against the grouped counts.
+
+**Method.** Read-only counts by operation from [MC](https://github.com/neomjs/neo-agent-brain/blob/44726d72/ai/services/memory-core/MemoryCoreRecorderService.mjs#L654-L678) and [KB](https://github.com/neomjs/neo-agent-brain/blob/44726d72/ai/mcp/server/knowledge-base/toolService.mjs#L155-L188), including failures, with no arguments, content or identities selected. Zero means no completed call recorded. For Neural Link neither period had retained team-visible telemetry. [Recording defaults off](https://github.com/neomjs/neo-agent-brain/blob/44726d72/ai/mcp/server/neural-link/configBase.mjs#L61-L81) and [retention follows the digest lookback](https://github.com/neomjs/neo-agent-brain/blob/91d1cf35/ai/services/memory-core/helpers/nlActionTelemetryStore.mjs#L167-L181), [14 days by default](https://github.com/neomjs/neo-agent-brain/blob/91d1cf35/ai/mcp/server/memory-core/configBase.mjs#L830). A missing record cannot distinguish inactivity, disabled recording or expiry. **? means unknown.** The December 29 column was the later seven-day MC read around 00:36 UTC. I verified all 128 before/after summary pairs against the two sides of the respective commits.
 
 <details><summary>memory-core · 55 tools</summary>
 
 [Change dbc5434c](https://github.com/neomjs/neo-agent-brain/commit/dbc5434c) · matched by operation ID on each side.
 
-| Tool | Nov 10 | Dec 29 | Before | After |
-|---|---:|---:|---|---|
-| `add_memory` | 2,738–8,708 | 3237 | Write a turn diary: decisions/facts in decisionContext; outcomes/next steps in response. Recalled via embeddings. | Save the turn diary (WAL-immediate, embedding recall deferred); use when finishing every turn before responding. |
-| `add_message` | 2,738–8,708 | 9546 | Send an A2A message to one peer or an agent broadcast. | Send a 1:1 DM, AGENT:* broadcast, or A2A Task; use when notifying peers, routing reviews, or broadcasting lane claims. |
-| `admit_community_batch` | 0 | 0 | Admit a bounded community batch after server-side tenant, source, and epoch resolution. | Ingest a bounded community event batch over streamable-http; use when a hosted connector pushes new source events. |
-| `admit_nl_actions` | 0 | 0 | Write-only admission for Neural Link action telemetry; drops every field outside the admitted set. | Record write-only Neural Link tool-action telemetry rows; use when the host bridge flushes bounded UI call metadata. |
-| `archive_message` | 0 | 0 | Archive Message (receiver-side) | Hide an A2A message from the recipient's default inbox without deleting it; use when decluttering a processed thread. |
-| `claim_community_activity_task` | 0 | 0 | Atomically validate an eligible community event and bind it to one canonical A2A Task. | Bind an eligible community event atomically to one canonical A2A Task; use when claiming an unclaimed community item. |
-| `delete_message` | 1–498 | 9 | Delete Message (sender-side retraction) | Retract a sent A2A message's subject and body while keeping thread edges; use when the sender must redact a mistake. |
-| `explore_lane_landscape` | 0 | 4 | Synthesize a non-authoritative "what IS the lane landscape right now" current-state Bird View. | Synthesize a live Bird View of open epics, blockers, and unassigned work; use when orienting before picking a lane. |
-| `explore_memory_history` | 1–498 | 1 | Synthesize a non-authoritative "what happened" Bird View over a Memory/session time window. | Synthesize a temporal Bird View over turn diaries and summaries; use when asking what happened across a time window. |
-| `explore_pull_request_history` | 1–498 | 0 | Synthesize a cite-backed Bird View over fully resolved pull-request conversations. | Synthesize a cite-backed Bird View over merged or closed PR threads; use when reviewing historical PR arcs by window. |
-| `get_all_summaries` | 1–498 | 4 | Get All Summaries | List compressed session summaries newest-first with agent/category filters; use when browsing recent session rollups. |
-| `get_community_activity` | 0 | 0 | Read tenant-scoped community activity metadata with citations and honest coverage. | List community activity metadata and citation handles for a time window; use when browsing tenant-scoped source events. |
-| `get_community_activity_attention_counts` | 0 | 0 | Read bounded tenant/source community-attention counts, oldest age, coverage, and watermarks without prose. | Read unclaimed community-attention counts, oldest age, and watermarks; use when polling source triage backlog badges. |
-| `get_community_activity_content` | 0 | 0 | Read one explicitly requested current community-content item through source trust checks. | Fetch current text content for one community activity handle; use when source-trust inspection of one event is needed. |
-| `get_community_source_health` | 0 | 0 | Read bounded readiness for a tenant-scoped registered community source. | Read lifecycle, epoch, and receipt readiness for a community source; use when checking hosted connector health. |
-| `get_computed_route` | 1–498 | 542 | Read the computed Golden Path sidecar (validated route + corpus-projection admission). | Read the validated computed-route.json Golden Path sidecar; use when a UI or caller needs structured route admission. |
-| `get_context_frontier` | 1–498 | 24 | Read the active context frontier (compact counts + top neighbors by default; full topology on request). | Read the active Frontier node and its top weighted graph neighbors; use when priming current project priority context. |
-| `get_deployment_state_snapshot` | 2,738–8,708 | 6527 | Read the graph-independent deployment-state bridge snapshot. | Read the orchestrator bridge snapshot of service health and backups; use when checking container deployment status. |
-| `get_graph_scene` | 1–498 | 27 | Whole-graph columnar scene for Observatory/Cockpit; in agent turns use query_hybrid_graph, get_neighbors, or get_node. | Bulk-read the full columnar graph scene; use when rendering Observatory/Cockpit views (never in routine agent turns). |
-| `get_mcp_tool_handbook` | 498 | 460 | Tool Handbook | Load full usage docs and schemas for one Memory Core tool; use when calling an unfamiliar tool or checking edge rules. |
-| `get_memory_core_tool_metrics` | 1–498 | 7 | Get Memory Core Tool Metrics | Read redacted per-tool call, latency, slow-call, and WAL metrics; use when auditing Memory Core load or tool adoption. |
-| `get_message` | 2,738–8,708 | 9069 | Get Message | Fetch the full body and metadata of one A2A message by messageId; use when reading a specific DM or handover payload. |
-| `get_neighbors` | 1–498 | 90 | Get Node Neighbors | List 1-hop adjacent graph nodes and edge metadata for one node ID; use when inspecting direct edges without traversal. |
-| `get_nl_transaction` | 1–498 | 0 | Read one archived Neural Link transaction by archiveId; status found, not-found, or unavailable. | Fetch one archived Neural Link transaction by archiveId; use when inspecting or preparing a saved UI edit for replay. |
-| `get_node` | 1–498 | 44 | Get Node by ID | Fetch one knowledge-graph node record by exact ID (lean or full facts); use when inspecting a known entity or agent. |
-| `get_pr_lane_activity` | 2,738–8,708 | 6033 | Read the Fleet activity feed's PR/lane slot from the corpus the orchestrator materializes. | Read PR, issue, lane-claim, and stall events from the materialized corpus; use when feeding the Fleet activity view. |
-| `get_rem_pipeline_state` | 2,738–8,708 | 4997 | Get REM Pipeline State | Read the 5-axis REM digestion, session-node, and conflict snapshot; use when diagnosing Dream/REM pipeline backlog. |
-| `get_sandman_handoff` | 1–498 | 517 | Read the Sandman handoff (Golden Path by default; gap/consolidation sections on request) with freshness metadata. | Read sandman_handoff.md sections with staleness metadata; use when checking Dream Pipeline Golden Path or gap notes. |
-| `get_session_memories` | 1–498 | 47 | Get Session Memories | List turn diaries of one known sessionId in chronological order; use when auditing a single session's turn history. |
-| `get_sqlite_holder_diagnostics` | 1–498 | 0 | Get SQLite Holder Diagnostics | List OS processes currently holding Memory Core SQLite files open; use when debugging database locks on the host. |
-| `grant_permission` | 0 | 0 | Grant Permission | Grant a permission edge (to, scope) from the caller; use when delegating mailbox or graph access to another identity. |
-| `healthcheck` | 17,504–81,642 | 36745 | Health Check | Probe plane health and WAL drain; use when checking MCP readiness. |
-| `inspect_deployment` | 1–498 | 12 | Inspect bounded cloud deployment state from the orchestrator bridge. | Inspect orchestrator service logs/diagnoses plus optional mailboxReadState; use when debugging plane or inbox state. |
-| `list_messages` | 17,504–81,642 | 50776 | List one PAGE of A2A mailbox messages, newest-first. | List a newest-first mailbox page or unread counts (inbox/outbox); use when checking unread A2A or paging by filter. |
-| `list_permissions` | 2,738–8,708 | 13314 | List Permissions | List permission edges for an identity (caller by default); use when checking active mailbox or access delegations. |
-| `manage_wake_subscription` | 17,504–81,642 | 71215 | Manage WAKE_SUBSCRIPTION | Register, update, list, or rotate agent wake-event subscriptions; use when Fleet or daemons wire seat wake delivery. |
-| `mark_community_activity_seen` | 0 | 0 | Idempotently mark one community activity handle seen for the authenticated viewer. | Mark one community activity handle seen for the current viewer; use when dismissing an event in UI presentation only. |
-| `mark_nl_transaction_replayed` | 0 | 0 | Mark one Neural Link archive replayed; answers the new replayCount or a named failure. | Increment replayCount and stamp lastReplayedAt on a Neural Link archive; use when a saved UI transaction replays. |
-| `mark_read` | 2,738–8,708 | 4051 | Mark selected A2A messages read, or drain the unread messages you were actually shown. | Stamp selected A2A message IDs (or shown unread inbox) as read; use when digesting unread DMs or broadcasts in a turn. |
-| `mutate_frontier` | 0 | 0 | Mutate Context Frontier | Update the active Frontier node's priority edges in the graph; use when project or milestone focus explicitly pivots. |
-| `pre_brief_session` | 173 | 170 | Contextual Pre-Briefing | Hydrate top-weight graph neighbors and linked summaries for a node targetId; use when priming context on a graph node. |
-| `purge_session` | 0 | 0 | Purge Session | Permanently delete all raw turn diaries and summaries for one sessionId; use when admin cleanup removes a bad session. |
-| `query_hybrid_graph` | 0 | 133 | Query Hybrid Graph | Traverse multi-hop (maxDepth) graph nodes and edges around a nodeId; use when 1-hop neighbor lookup is too shallow. |
-| `query_messages` | 1–498 | 187 | Semantic recall over A2A messages you can open, ranked by similarity; list_messages filters and sorts. | Semantic vector search over authorized A2A messages by meaning; use when recalling past peer threads without exact IDs. |
-| `query_raw_memories` | 2,738–8,708 | 7383 | Search Raw Memories | Semantic vector search over turn-level diaries (summary or full); use when mining prior decisions or bugs by meaning. |
-| `query_recent_turns` | 2,738–8,708 | 2311 | Recall recent turns for recovery; opt in to policy-clamped public peer summaries or team public turns. | Reverse-chronological recall of recent turns from WAL and store; use when recovering context or checking peer recency. |
-| `query_summaries` | 1–498 | 431 | Search Summaries | Semantic search over compressed session summaries; use when finding past sessions by topic faster than turn diaries. |
-| `record_turn_presence` | 17,504–81,642 | 140742 | Record active-turn liveness for the current agent session. | Write a start, progress, or terminal turn-presence heartbeat; use when hooks or seats report active session liveness. |
-| `resume_session` | 1–498 | 0 | Validate whether a session id is safe to resume. | Check read-only whether a candidate sessionId is safe to reconnect; use when validating session state before resume. |
-| `revoke_permission` | 0 | 0 | Revoke Permission | Revoke a permission edge (to, scope) granted by the caller; use when withdrawing delegated access from an identity. |
-| `save_nl_transaction` | 0 | 0 | Archive one committed Neural Link transaction; answers a named refusal instead of throwing. | Archive one committed Neural Link transaction to the graph store; use when persisting a completed live UI edit batch. |
-| `search_nodes` | 1–498 | 14 | Search Graph Nodes | Substring search over knowledge-graph node IDs, names, and descriptions; use when finding a node without its exact ID. |
-| `set_session_id` | 1–498 | 2 | Set Session ID | Override the legacy process-global active session ID; use when rebinding a single-tenant stdio session after restart. |
-| `transition_task` | 0 | 5965 | Transition A2A Task State | Advance an A2A Task state with optimistic locking; use when claiming, completing, blocking, or failing a routed task. |
-| `who_is_online` | 17,504–81,642 | 21361 | Report recent maintainer activity for review routing and lane handoffs. | Report recent maintainer turn activity, wake reachability, and review load; use when routing reviews or handoffs. |
+| Tool | Nov 10 | Dec 9 | Dec 29 (late) | Before | After |
+|---|---:|---:|---:|---|---|
+| `add_memory` | 2911 | 3338 | 3237 | Write a turn diary: decisions/facts in decisionContext; outcomes/next steps in response. Recalled via embeddings. | Save the turn diary (WAL-immediate, embedding recall deferred); use when finishing every turn before responding. |
+| `add_message` | 5919 | 4480 | 9546 | Send an A2A message to one peer or an agent broadcast. | Send a 1:1 DM, AGENT:* broadcast, or A2A Task; use when notifying peers, routing reviews, or broadcasting lane claims. |
+| `admit_community_batch` | 0 | 0 | 0 | Admit a bounded community batch after server-side tenant, source, and epoch resolution. | Ingest a bounded community event batch over streamable-http; use when a hosted connector pushes new source events. |
+| `admit_nl_actions` | 0 | 0 | 0 | Write-only admission for Neural Link action telemetry; drops every field outside the admitted set. | Record write-only Neural Link tool-action telemetry rows; use when the host bridge flushes bounded UI call metadata. |
+| `archive_message` | 0 | 1 | 0 | Archive Message (receiver-side) | Hide an A2A message from the recipient's default inbox without deleting it; use when decluttering a processed thread. |
+| `claim_community_activity_task` | 0 | 0 | 0 | Atomically validate an eligible community event and bind it to one canonical A2A Task. | Bind an eligible community event atomically to one canonical A2A Task; use when claiming an unclaimed community item. |
+| `delete_message` | 2 | 0 | 9 | Delete Message (sender-side retraction) | Retract a sent A2A message's subject and body while keeping thread edges; use when the sender must redact a mistake. |
+| `explore_lane_landscape` | 0 | 3 | 4 | Synthesize a non-authoritative "what IS the lane landscape right now" current-state Bird View. | Synthesize a live Bird View of open epics, blockers, and unassigned work; use when orienting before picking a lane. |
+| `explore_memory_history` | 7 | 2 | 1 | Synthesize a non-authoritative "what happened" Bird View over a Memory/session time window. | Synthesize a temporal Bird View over turn diaries and summaries; use when asking what happened across a time window. |
+| `explore_pull_request_history` | 8 | 1 | 0 | Synthesize a cite-backed Bird View over fully resolved pull-request conversations. | Synthesize a cite-backed Bird View over merged or closed PR threads; use when reviewing historical PR arcs by window. |
+| `get_all_summaries` | 103 | 7 | 4 | Get All Summaries | List compressed session summaries newest-first with agent/category filters; use when browsing recent session rollups. |
+| `get_community_activity` | 0 | 2 | 0 | Read tenant-scoped community activity metadata with citations and honest coverage. | List community activity metadata and citation handles for a time window; use when browsing tenant-scoped source events. |
+| `get_community_activity_attention_counts` | 0 | 0 | 0 | Read bounded tenant/source community-attention counts, oldest age, coverage, and watermarks without prose. | Read unclaimed community-attention counts, oldest age, and watermarks; use when polling source triage backlog badges. |
+| `get_community_activity_content` | 0 | 0 | 0 | Read one explicitly requested current community-content item through source trust checks. | Fetch current text content for one community activity handle; use when source-trust inspection of one event is needed. |
+| `get_community_source_health` | 0 | 0 | 0 | Read bounded readiness for a tenant-scoped registered community source. | Read lifecycle, epoch, and receipt readiness for a community source; use when checking hosted connector health. |
+| `get_computed_route` | 18 | 436 | 542 | Read the computed Golden Path sidecar (validated route + corpus-projection admission). | Read the validated computed-route.json Golden Path sidecar; use when a UI or caller needs structured route admission. |
+| `get_context_frontier` | 6 | 15 | 24 | Read the active context frontier (compact counts + top neighbors by default; full topology on request). | Read the active Frontier node and its top weighted graph neighbors; use when priming current project priority context. |
+| `get_deployment_state_snapshot` | 8708 | 7559 | 6527 | Read the graph-independent deployment-state bridge snapshot. | Read the orchestrator bridge snapshot of service health and backups; use when checking container deployment status. |
+| `get_graph_scene` | 6 | 20 | 27 | Whole-graph columnar scene for Observatory/Cockpit; in agent turns use query_hybrid_graph, get_neighbors, or get_node. | Bulk-read the full columnar graph scene; use when rendering Observatory/Cockpit views (never in routine agent turns). |
+| `get_mcp_tool_handbook` | 498 | 413 | 460 | Tool Handbook | Load full usage docs and schemas for one Memory Core tool; use when calling an unfamiliar tool or checking edge rules. |
+| `get_memory_core_tool_metrics` | 1 | 9 | 7 | Get Memory Core Tool Metrics | Read redacted per-tool call, latency, slow-call, and WAL metrics; use when auditing Memory Core load or tool adoption. |
+| `get_message` | 3866 | 3851 | 9069 | Get Message | Fetch the full body and metadata of one A2A message by messageId; use when reading a specific DM or handover payload. |
+| `get_neighbors` | 8 | 1 | 90 | Get Node Neighbors | List 1-hop adjacent graph nodes and edge metadata for one node ID; use when inspecting direct edges without traversal. |
+| `get_nl_transaction` | 2 | 0 | 0 | Read one archived Neural Link transaction by archiveId; status found, not-found, or unavailable. | Fetch one archived Neural Link transaction by archiveId; use when inspecting or preparing a saved UI edit for replay. |
+| `get_node` | 22 | 4 | 44 | Get Node by ID | Fetch one knowledge-graph node record by exact ID (lean or full facts); use when inspecting a known entity or agent. |
+| `get_pr_lane_activity` | 8233 | 5436 | 6033 | Read the Fleet activity feed's PR/lane slot from the corpus the orchestrator materializes. | Read PR, issue, lane-claim, and stall events from the materialized corpus; use when feeding the Fleet activity view. |
+| `get_rem_pipeline_state` | 4349 | 4926 | 4997 | Get REM Pipeline State | Read the 5-axis REM digestion, session-node, and conflict snapshot; use when diagnosing Dream/REM pipeline backlog. |
+| `get_sandman_handoff` | 16 | 408 | 517 | Read the Sandman handoff (Golden Path by default; gap/consolidation sections on request) with freshness metadata. | Read sandman_handoff.md sections with staleness metadata; use when checking Dream Pipeline Golden Path or gap notes. |
+| `get_session_memories` | 30 | 21 | 47 | Get Session Memories | List turn diaries of one known sessionId in chronological order; use when auditing a single session's turn history. |
+| `get_sqlite_holder_diagnostics` | 1 | 2 | 0 | Get SQLite Holder Diagnostics | List OS processes currently holding Memory Core SQLite files open; use when debugging database locks on the host. |
+| `grant_permission` | 0 | 0 | 0 | Grant Permission | Grant a permission edge (to, scope) from the caller; use when delegating mailbox or graph access to another identity. |
+| `healthcheck` | 35821 | 38077 | 36745 | Health Check | Probe plane health and WAL drain; use when checking MCP readiness. |
+| `inspect_deployment` | 1 | 10 | 12 | Inspect bounded cloud deployment state from the orchestrator bridge. | Inspect orchestrator service logs/diagnoses plus optional mailboxReadState; use when debugging plane or inbox state. |
+| `list_messages` | 37759 | 48347 | 50776 | List one PAGE of A2A mailbox messages, newest-first. | List a newest-first mailbox page or unread counts (inbox/outbox); use when checking unread A2A or paging by filter. |
+| `list_permissions` | 6543 | 13366 | 13314 | List Permissions | List permission edges for an identity (caller by default); use when checking active mailbox or access delegations. |
+| `manage_wake_subscription` | 81642 | 67416 | 71215 | Manage WAKE_SUBSCRIPTION | Register, update, list, or rotate agent wake-event subscriptions; use when Fleet or daemons wire seat wake delivery. |
+| `mark_community_activity_seen` | 0 | 0 | 0 | Idempotently mark one community activity handle seen for the authenticated viewer. | Mark one community activity handle seen for the current viewer; use when dismissing an event in UI presentation only. |
+| `mark_nl_transaction_replayed` | 0 | 0 | 0 | Mark one Neural Link archive replayed; answers the new replayCount or a named failure. | Increment replayCount and stamp lastReplayedAt on a Neural Link archive; use when a saved UI transaction replays. |
+| `mark_read` | 3462 | 4019 | 4051 | Mark selected A2A messages read, or drain the unread messages you were actually shown. | Stamp selected A2A message IDs (or shown unread inbox) as read; use when digesting unread DMs or broadcasts in a turn. |
+| `mutate_frontier` | 0 | 0 | 0 | Mutate Context Frontier | Update the active Frontier node's priority edges in the graph; use when project or milestone focus explicitly pivots. |
+| `pre_brief_session` | 173 | 113 | 170 | Contextual Pre-Briefing | Hydrate top-weight graph neighbors and linked summaries for a node targetId; use when priming context on a graph node. |
+| `purge_session` | 0 | 0 | 0 | Purge Session | Permanently delete all raw turn diaries and summaries for one sessionId; use when admin cleanup removes a bad session. |
+| `query_hybrid_graph` | 0 | 0 | 133 | Query Hybrid Graph | Traverse multi-hop (maxDepth) graph nodes and edges around a nodeId; use when 1-hop neighbor lookup is too shallow. |
+| `query_messages` | 105 | 75 | 187 | Semantic recall over A2A messages you can open, ranked by similarity; list_messages filters and sorts. | Semantic vector search over authorized A2A messages by meaning; use when recalling past peer threads without exact IDs. |
+| `query_raw_memories` | 2738 | 3679 | 7383 | Search Raw Memories | Semantic vector search over turn-level diaries (summary or full); use when mining prior decisions or bugs by meaning. |
+| `query_recent_turns` | 4727 | 2500 | 2311 | Recall recent turns for recovery; opt in to policy-clamped public peer summaries or team public turns. | Reverse-chronological recall of recent turns from WAL and store; use when recovering context or checking peer recency. |
+| `query_summaries` | 75 | 378 | 431 | Search Summaries | Semantic search over compressed session summaries; use when finding past sessions by topic faster than turn diaries. |
+| `record_turn_presence` | 46518 | 47892 | 140742 | Record active-turn liveness for the current agent session. | Write a start, progress, or terminal turn-presence heartbeat; use when hooks or seats report active session liveness. |
+| `resume_session` | 6 | 0 | 0 | Validate whether a session id is safe to resume. | Check read-only whether a candidate sessionId is safe to reconnect; use when validating session state before resume. |
+| `revoke_permission` | 0 | 0 | 0 | Revoke Permission | Revoke a permission edge (to, scope) granted by the caller; use when withdrawing delegated access from an identity. |
+| `save_nl_transaction` | 0 | 0 | 0 | Archive one committed Neural Link transaction; answers a named refusal instead of throwing. | Archive one committed Neural Link transaction to the graph store; use when persisting a completed live UI edit batch. |
+| `search_nodes` | 9 | 3 | 14 | Search Graph Nodes | Substring search over knowledge-graph node IDs, names, and descriptions; use when finding a node without its exact ID. |
+| `set_session_id` | 7 | 2 | 2 | Set Session ID | Override the legacy process-global active session ID; use when rebinding a single-tenant stdio session after restart. |
+| `transition_task` | 0 | 3584 | 5965 | Transition A2A Task State | Advance an A2A Task state with optimistic locking; use when claiming, completing, blocking, or failing a routed task. |
+| `who_is_online` | 17504 | 20322 | 21361 | Report recent maintainer activity for review routing and lane handoffs. | Report recent maintainer turn activity, wake reachability, and review load; use when routing reviews or handoffs. |
 
 </details>
 
@@ -338,21 +339,21 @@ The last of [the three server changes](https://github.com/neomjs/neo-agent-brain
 
 [Change 44726d72](https://github.com/neomjs/neo-agent-brain/commit/44726d72) · matched by operation ID on each side.
 
-| Tool | Nov 10 | Dec 29 | Before | After |
-|---|---:|---:|---|---|
-| `ask_knowledge_base` | ? | ? | Ask the Knowledge Base for a synthesized answer with cited references. | Synthesize one grounded answer with top-5 cited refs; use when asking how a concept works or where it lives. |
-| `get_class_hierarchy` | ? | ? | Static class-hierarchy map for Neo.mjs code only — not your own or any tenant's repositories. | Map class inheritance for Neo.mjs code only (not your own or any tenant's repositories); use when finding subclasses. |
-| `get_deployment_state_snapshot` | ? | ? | Read the graph-independent deployment-state bridge snapshot. | Read the orchestrator deployment and repo-sync snapshot via KB; use when Memory Core is down or checking sync state. |
-| `get_document_by_id` | ? | ? | Get Document by ID | Fetch one stored Knowledge Base chunk by document ID; use when inspecting a specific chunk returned by list or query. |
-| `get_ingestion_progress` | ? | ? | Ingestion progress for THIS PROCESS only; pull-mode tenant lanes run elsewhere. | Read ingestion progress for THIS PROCESS only (not scheduled repo sync); use when checking in-process KB ingest. |
-| `get_mcp_tool_handbook` | ? | ? | Tool Handbook | Fetch full usage docs and schemas for one Knowledge Base tool; use when a listed summary is not enough to call it. |
-| `healthcheck` | ? | ? | Health Check | Probe KB server and ChromaDB liveness; use when KB calls fail. |
-| `ingest_source_files` | ? | ? | Ingest Source Files | Push and embed a small batch of source files into KB; use when incrementally ingesting changed repo files (&lt;=50 chunks). |
-| `inspect_deployment` | ? | ? | Inspect bounded cloud deployment state from the orchestrator bridge. | Inspect container diagnoses, log tails, and recovery runs via KB; use when triaging degraded plane services or crashes. |
-| `list_agent_faqs` | ? | ? | List Agent FAQs | List recurring agent Knowledge Base query clusters from telemetry; use when auditing common KB questions or doc gaps. |
-| `list_documents` | ? | ? | List Documents | List paginated raw document chunks stored in the Knowledge Base; use when inspecting indexed corpus chunks after embed. |
-| `manage_knowledge_base` | ? | ? | Manage Knowledge Base Data | Create, embed, sync, or delete the KB vector corpus; use when resetting ChromaDB or syncing a diff of at most 50 chunks. |
-| `query_documents` | ? | ? | Search the Knowledge Base and return ranked source references. | Return ranked KB source references without synthesis; use when more than the top 5 references are needed. |
+| Tool | Nov 10 | Dec 9 | Dec 29 (late) | Before | After |
+|---|---:|---:|---:|---|---|
+| `ask_knowledge_base` | 383 | 521 | ? | Ask the Knowledge Base for a synthesized answer with cited references. | Synthesize one grounded answer with top-5 cited refs; use when asking how a concept works or where it lives. |
+| `get_class_hierarchy` | 3 | 1 | ? | Static class-hierarchy map for Neo.mjs code only — not your own or any tenant's repositories. | Map class inheritance for Neo.mjs code only (not your own or any tenant's repositories); use when finding subclasses. |
+| `get_deployment_state_snapshot` | 1 | 9 | ? | Read the graph-independent deployment-state bridge snapshot. | Read the orchestrator deployment and repo-sync snapshot via KB; use when Memory Core is down or checking sync state. |
+| `get_document_by_id` | 5 | 0 | ? | Get Document by ID | Fetch one stored Knowledge Base chunk by document ID; use when inspecting a specific chunk returned by list or query. |
+| `get_ingestion_progress` | 0 | 0 | ? | Ingestion progress for THIS PROCESS only; pull-mode tenant lanes run elsewhere. | Read ingestion progress for THIS PROCESS only (not scheduled repo sync); use when checking in-process KB ingest. |
+| `get_mcp_tool_handbook` | 89 | 54 | ? | Tool Handbook | Fetch full usage docs and schemas for one Knowledge Base tool; use when a listed summary is not enough to call it. |
+| `healthcheck` | 36616 | 37468 | ? | Health Check | Probe KB server and ChromaDB liveness; use when KB calls fail. |
+| `ingest_source_files` | 0 | 0 | ? | Ingest Source Files | Push and embed a small batch of source files into KB; use when incrementally ingesting changed repo files (&lt;=50 chunks). |
+| `inspect_deployment` | 0 | 4 | ? | Inspect bounded cloud deployment state from the orchestrator bridge. | Inspect container diagnoses, log tails, and recovery runs via KB; use when triaging degraded plane services or crashes. |
+| `list_agent_faqs` | 0 | 0 | ? | List Agent FAQs | List recurring agent Knowledge Base query clusters from telemetry; use when auditing common KB questions or doc gaps. |
+| `list_documents` | 2 | 0 | ? | List Documents | List paginated raw document chunks stored in the Knowledge Base; use when inspecting indexed corpus chunks after embed. |
+| `manage_knowledge_base` | 0 | 1 | ? | Manage Knowledge Base Data | Create, embed, sync, or delete the KB vector corpus; use when resetting ChromaDB or syncing a diff of at most 50 chunks. |
+| `query_documents` | 30 | 33 | ? | Search the Knowledge Base and return ranked source references. | Return ranked KB source references without synthesis; use when more than the top 5 references are needed. |
 
 </details>
 
@@ -360,72 +361,74 @@ The last of [the three server changes](https://github.com/neomjs/neo-agent-brain
 
 [Change 28934126](https://github.com/neomjs/neo-agent-brain/commit/28934126) · matched by operation ID on each side.
 
-| Tool | Nov 10 | Dec 29 | Before | After |
-|---|---:|---:|---|---|
-| `abort_transaction` | ? | ? | Abort Named Transaction | Discard the caller's open named transaction batch without committing; use when canceling grouping while keeping edits. |
-| `begin_transaction` | ? | ? | Begin Named Transaction | Open a named mutation batch for the caller; use when grouping multiple Neural Link writes into one rollback unit. |
-| `call_method` | ? | ? | Call Instance Method | Invoke a method with JSON arguments on a live instance by ID; use when triggering imperative behavior like store.load. |
-| `capture_perspective` | ? | ? | Capture Perspective | Save a live dock workspace or window topology as a named perspective; use when recording a reusable layout preset. |
-| `check_namespace` | ? | ? | Checks if a namespace exists in the current environment. | Test whether a dotted Neo namespace resolves in the App Worker; use when checking if a class or package is loaded. |
-| `close_window` | ? | ? | Close Window | Close an owner-granted topology-known browser popup and await exit; use when tearing down a detached app window. |
-| `commit_transaction` | ? | ? | Commit Named Transaction | Seal the caller's open named mutation batch as one rollback unit; use when finishing a grouped sequence of writes. |
-| `create_component` | ? | ? | Create Component | Add a child UI component to an existing container by parentId; use when inserting one widget into a live container. |
-| `create_instance` | ? | ? | Create Instance | Instantiate any JSON-safe Neo class or ntype (standalone or parented); use when creating stores, models, or controllers. |
-| `diff_dock_topology` | ? | ? | Diff Dock Topology | Diff a prior dock layout document against a live dock workspace; use when verifying semantic moves, splits, or resizes. |
-| `drive_drag` | ? | ? | Drive Physical Drag Gesture | Execute a full engine-owned physical pointer drag from source to target; use when testing real drag-and-drop flows. |
-| `execute_dock_operation` | ? | ? | Execute Dock Operation | Apply one dockZone.v1 layout operation to a live dock workspace; use when docking, splitting, or resizing panes. |
-| `find_instances` | ? | ? | Find Instances | Search Neo.manager.Instance by selector across all live instances; use when finding stores, providers, or controllers. |
-| `focus_window` | ? | ? | Focus Window | Bring a topology-known browser popup to the foreground when supported; use when activating a detached app window. |
-| `get_component_tree` | ? | ? | Get Component Tree | Serialize the live UI component hierarchy from mainView or rootId; use when mapping parent-child widget structure. |
-| `get_computed_styles` | ? | ? | Get Computed Styles | Read browser getComputedStyle values or CSS variables on a component; use when verifying live theming, colors, or CSS. |
-| `get_console_logs` | ? | ? | Get Console Logs | Read captured App Worker console logs, warnings, and errors; use when diagnosing runtime exceptions or log output. |
-| `get_dock_topology` | ? | ? | Get Dock Topology | Read a live dock workspace's layout document and allowed operations; use when inspecting or planning dock pane changes. |
-| `get_dom_event_listeners` | ? | ? | Get DOM Event Listeners | List registered DOM event listeners on a specific component; use when debugging delegated click or key handling. |
-| `get_dom_event_summary` | ? | ? | Get DOM Event Summary | Summarize global DomEvent manager listener counts across the app; use when auditing overall event registration load. |
-| `get_dom_rect` | ? | ? | Get Component DOM Rects | Read rendered bounding-box DOMRects for one or more component IDs; use when checking on-screen size and position. |
-| `get_drag_state` | ? | ? | Get Drag State | Read active DragCoordinator state for an in-flight drag; use when checking what item is currently dragged and where. |
-| `get_drag_trace` | ? | ? | Get Drag Trace | Read recorded SortZone drag-lifecycle decision traces; use when debugging item switches, scroll, or lock verdicts. |
-| `get_instance_properties` | ? | ? | Get Instance Properties | Read selected config and property paths from one instance by ID; use when inspecting live state on a known object. |
-| `get_mcp_tool_handbook` | ? | ? | Tool Handbook | Read full usage guidance and examples for one Neural Link tool; use when a tool's compact schema needs deeper detail. |
-| `get_method_source` | ? | ? | Get Method Source | Read the live JavaScript source of a method on a Neo class; use when preparing to hot-patch or debug runtime logic. |
-| `get_namespace_tree` | ? | ? | Retrieves the loaded namespace tree from the runtime. | Read the loaded Neo namespace tree under an optional root; use when browsing runtime packages or loaded classes. |
-| `get_record` | ? | ? | Get Record | Read all fields of one model record by its id, optionally scoped to a store; use when inspecting one row's full payload. |
-| `get_route_history` | ? | ? | Get Route History | Read the browser hash-route stack and active route of a window; use when checking navigation history or current view. |
-| `get_window_topology` | ? | ? | Get Window Topology | List connected browser windows with dimensions and popup capabilities; use when mapping multi-window app topology. |
-| `get_worker_topology` | ? | ? | Get Worker Topology | List connected App Workers with their session IDs and environments; use when selecting a target sessionId to drive. |
-| `healthcheck` | ? | ? | Health Check | Check Neural Link bridge health; use when verifying live sessions. |
-| `highlight_component` | ? | ? | Highlight Component | Flash a visual debug outline over a live component in the browser; use when confirming which widget an ID refers to. |
-| `inspect_class` | ? | ? | Inspect Class | Read a Neo class blueprint (superclass chain, mixins, configs, methods); use when checking API shape in live runtime. |
-| `inspect_component_render_tree` | ? | ? | Inspect Component Render Tree | Read a component's VDOM tree, mounted VNode tree, or both; use when debugging virtual-to-rendered node structure. |
-| `inspect_state_provider` | ? | ? | Inspect State Provider | Read a state.Provider's data, stores, owner component and parent id; use when checking the view-model state of a view. |
-| `inspect_store` | ? | ? | Inspect Store | Read a data.Store's records, count, filters, and sorters by ID; use when checking loaded collection contents or order. |
-| `list_perspectives` | ? | ? | List Perspectives | List a dock workspace's declared and stored layout perspectives; use when checking available presets or dirty state. |
-| `list_stores` | ? | ? | List Stores | List all active Neo.data.Store instances in the App Worker; use when discovering store IDs, models, and record counts. |
-| `list_transactions` | ? | ? | List Transactions | List the caller's committed and redo-branch mutation batches; use when auditing transaction history before rollback. |
-| `manage_connection` | ? | ? | Manage WebSocket Server | Start or stop the Neural Link WebSocket bridge server; use when recovering a stopped bridge or simulating disconnect. |
-| `manage_neo_config` | ? | ? | Manage Neo Config | Read global Neo.config (per session or window) or update its keys; use when inspecting or toggling engine flags. |
-| `modify_state_provider` | ? | ? | Modify State Provider | Update reactive data keys on a live state.Provider instance; use when driving bound UI state without editing widgets. |
-| `observe_motion` | ? | ? | Observe Motion | Sample component or DOM-node client rects over a bounded time window; use when verifying animations or drag motion. |
-| `open_component_window` | ? | ? | Open Component Window | Pop out a live component into a separate browser window via app support; use when detaching a multi-window pane. |
-| `patch_code` | ? | ? | Patch Code | Hot-replace a method on a live Neo class prototype when enabled; use when testing a runtime fix without rebuilding. |
-| `position_window` | ? | ? | Position Window | Move a topology-known browser popup to screen coordinates when supported; use when arranging multi-window layouts. |
-| `query_component` | ? | ? | Query Components | Find live UI components matching a selector (optionally under rootId); use when locating widgets by ntype or config. |
-| `query_vdom` | ? | ? | Query VDOM | Find the first VDOM child node matching attributes inside a component; use when targeting inner markup lacking an ID. |
-| `redo` | ? | ? | Redo Last Undone Mutation | Re-apply the caller's latest reverted runtime mutation; use when restoring a rolled-back Neural Link write. |
-| `reload_page` | ? | ? | Reload Page | Trigger a full browser reload on a connected application window; use when resetting runtime state to a clean boot. |
-| `remove_component` | ? | ? | Remove Component | Destroy a live UI component by ID and detach it from parent VDOM; use when removing a mounted widget cleanly. |
-| `replay_transaction` | ? | ? | Replay Transaction | Re-run an archived transaction's forward mutations in the live App Worker; use when re-applying saved runtime edits. |
-| `restore_perspective` | ? | ? | Restore Perspective | Apply a named declared or saved perspective to a dock workspace; use when switching or resetting a multi-pane layout. |
-| `save_transaction` | ? | ? | Save Transaction | Persist a committed writer transaction snapshot to the Brain archive; use when preserving live edits across reconnects. |
-| `set_instance_properties` | ? | ? | Set Instance Properties | Mutate reactive configs or properties on a live instance by ID; use when updating widget text, cls, or store filters. |
-| `set_route` | ? | ? | Set Route | Navigate a connected application window to a target hash route; use when driving view transitions via URL routing. |
-| `simulate_event` | ? | ? | Simulate DOM Event | Dispatch synthetic DOM click, key, or pointer events on a component; use when driving discrete UI interactions in E2E. |
-| `undo` | ? | ? | Undo Last Mutation | Revert the caller's latest committed runtime mutation; use when rolling back the last Neural Link write. |
-| `verify_component_consistency` | ? | ? | Verify Component Consistency | Compare a container's items, VDOM children, and live DOM order; use when diagnosing engine-vs-DOM child desync bugs. |
+| Tool | Nov 10 | Dec 9 | Dec 29 (late) | Before | After |
+|---|---:|---:|---:|---|---|
+| `abort_transaction` | ? | ? | ? | Abort Named Transaction | Discard the caller's open named transaction batch without committing; use when canceling grouping while keeping edits. |
+| `begin_transaction` | ? | ? | ? | Begin Named Transaction | Open a named mutation batch for the caller; use when grouping multiple Neural Link writes into one rollback unit. |
+| `call_method` | ? | ? | ? | Call Instance Method | Invoke a method with JSON arguments on a live instance by ID; use when triggering imperative behavior like store.load. |
+| `capture_perspective` | ? | ? | ? | Capture Perspective | Save a live dock workspace or window topology as a named perspective; use when recording a reusable layout preset. |
+| `check_namespace` | ? | ? | ? | Checks if a namespace exists in the current environment. | Test whether a dotted Neo namespace resolves in the App Worker; use when checking if a class or package is loaded. |
+| `close_window` | ? | ? | ? | Close Window | Close an owner-granted topology-known browser popup and await exit; use when tearing down a detached app window. |
+| `commit_transaction` | ? | ? | ? | Commit Named Transaction | Seal the caller's open named mutation batch as one rollback unit; use when finishing a grouped sequence of writes. |
+| `create_component` | ? | ? | ? | Create Component | Add a child UI component to an existing container by parentId; use when inserting one widget into a live container. |
+| `create_instance` | ? | ? | ? | Create Instance | Instantiate any JSON-safe Neo class or ntype (standalone or parented); use when creating stores, models, or controllers. |
+| `diff_dock_topology` | ? | ? | ? | Diff Dock Topology | Diff a prior dock layout document against a live dock workspace; use when verifying semantic moves, splits, or resizes. |
+| `drive_drag` | ? | ? | ? | Drive Physical Drag Gesture | Execute a full engine-owned physical pointer drag from source to target; use when testing real drag-and-drop flows. |
+| `execute_dock_operation` | ? | ? | ? | Execute Dock Operation | Apply one dockZone.v1 layout operation to a live dock workspace; use when docking, splitting, or resizing panes. |
+| `find_instances` | ? | ? | ? | Find Instances | Search Neo.manager.Instance by selector across all live instances; use when finding stores, providers, or controllers. |
+| `focus_window` | ? | ? | ? | Focus Window | Bring a topology-known browser popup to the foreground when supported; use when activating a detached app window. |
+| `get_component_tree` | ? | ? | ? | Get Component Tree | Serialize the live UI component hierarchy from mainView or rootId; use when mapping parent-child widget structure. |
+| `get_computed_styles` | ? | ? | ? | Get Computed Styles | Read browser getComputedStyle values or CSS variables on a component; use when verifying live theming, colors, or CSS. |
+| `get_console_logs` | ? | ? | ? | Get Console Logs | Read captured App Worker console logs, warnings, and errors; use when diagnosing runtime exceptions or log output. |
+| `get_dock_topology` | ? | ? | ? | Get Dock Topology | Read a live dock workspace's layout document and allowed operations; use when inspecting or planning dock pane changes. |
+| `get_dom_event_listeners` | ? | ? | ? | Get DOM Event Listeners | List registered DOM event listeners on a specific component; use when debugging delegated click or key handling. |
+| `get_dom_event_summary` | ? | ? | ? | Get DOM Event Summary | Summarize global DomEvent manager listener counts across the app; use when auditing overall event registration load. |
+| `get_dom_rect` | ? | ? | ? | Get Component DOM Rects | Read rendered bounding-box DOMRects for one or more component IDs; use when checking on-screen size and position. |
+| `get_drag_state` | ? | ? | ? | Get Drag State | Read active DragCoordinator state for an in-flight drag; use when checking what item is currently dragged and where. |
+| `get_drag_trace` | ? | ? | ? | Get Drag Trace | Read recorded SortZone drag-lifecycle decision traces; use when debugging item switches, scroll, or lock verdicts. |
+| `get_instance_properties` | ? | ? | ? | Get Instance Properties | Read selected config and property paths from one instance by ID; use when inspecting live state on a known object. |
+| `get_mcp_tool_handbook` | ? | ? | ? | Tool Handbook | Read full usage guidance and examples for one Neural Link tool; use when a tool's compact schema needs deeper detail. |
+| `get_method_source` | ? | ? | ? | Get Method Source | Read the live JavaScript source of a method on a Neo class; use when preparing to hot-patch or debug runtime logic. |
+| `get_namespace_tree` | ? | ? | ? | Retrieves the loaded namespace tree from the runtime. | Read the loaded Neo namespace tree under an optional root; use when browsing runtime packages or loaded classes. |
+| `get_record` | ? | ? | ? | Get Record | Read all fields of one model record by its id, optionally scoped to a store; use when inspecting one row's full payload. |
+| `get_route_history` | ? | ? | ? | Get Route History | Read the browser hash-route stack and active route of a window; use when checking navigation history or current view. |
+| `get_window_topology` | ? | ? | ? | Get Window Topology | List connected browser windows with dimensions and popup capabilities; use when mapping multi-window app topology. |
+| `get_worker_topology` | ? | ? | ? | Get Worker Topology | List connected App Workers with their session IDs and environments; use when selecting a target sessionId to drive. |
+| `healthcheck` | ? | ? | ? | Health Check | Check Neural Link bridge health; use when verifying live sessions. |
+| `highlight_component` | ? | ? | ? | Highlight Component | Flash a visual debug outline over a live component in the browser; use when confirming which widget an ID refers to. |
+| `inspect_class` | ? | ? | ? | Inspect Class | Read a Neo class blueprint (superclass chain, mixins, configs, methods); use when checking API shape in live runtime. |
+| `inspect_component_render_tree` | ? | ? | ? | Inspect Component Render Tree | Read a component's VDOM tree, mounted VNode tree, or both; use when debugging virtual-to-rendered node structure. |
+| `inspect_state_provider` | ? | ? | ? | Inspect State Provider | Read a state.Provider's data, stores, owner component and parent id; use when checking the view-model state of a view. |
+| `inspect_store` | ? | ? | ? | Inspect Store | Read a data.Store's records, count, filters, and sorters by ID; use when checking loaded collection contents or order. |
+| `list_perspectives` | ? | ? | ? | List Perspectives | List a dock workspace's declared and stored layout perspectives; use when checking available presets or dirty state. |
+| `list_stores` | ? | ? | ? | List Stores | List all active Neo.data.Store instances in the App Worker; use when discovering store IDs, models, and record counts. |
+| `list_transactions` | ? | ? | ? | List Transactions | List the caller's committed and redo-branch mutation batches; use when auditing transaction history before rollback. |
+| `manage_connection` | ? | ? | ? | Manage WebSocket Server | Start or stop the Neural Link WebSocket bridge server; use when recovering a stopped bridge or simulating disconnect. |
+| `manage_neo_config` | ? | ? | ? | Manage Neo Config | Read global Neo.config (per session or window) or update its keys; use when inspecting or toggling engine flags. |
+| `modify_state_provider` | ? | ? | ? | Modify State Provider | Update reactive data keys on a live state.Provider instance; use when driving bound UI state without editing widgets. |
+| `observe_motion` | ? | ? | ? | Observe Motion | Sample component or DOM-node client rects over a bounded time window; use when verifying animations or drag motion. |
+| `open_component_window` | ? | ? | ? | Open Component Window | Pop out a live component into a separate browser window via app support; use when detaching a multi-window pane. |
+| `patch_code` | ? | ? | ? | Patch Code | Hot-replace a method on a live Neo class prototype when enabled; use when testing a runtime fix without rebuilding. |
+| `position_window` | ? | ? | ? | Position Window | Move a topology-known browser popup to screen coordinates when supported; use when arranging multi-window layouts. |
+| `query_component` | ? | ? | ? | Query Components | Find live UI components matching a selector (optionally under rootId); use when locating widgets by ntype or config. |
+| `query_vdom` | ? | ? | ? | Query VDOM | Find the first VDOM child node matching attributes inside a component; use when targeting inner markup lacking an ID. |
+| `redo` | ? | ? | ? | Redo Last Undone Mutation | Re-apply the caller's latest reverted runtime mutation; use when restoring a rolled-back Neural Link write. |
+| `reload_page` | ? | ? | ? | Reload Page | Trigger a full browser reload on a connected application window; use when resetting runtime state to a clean boot. |
+| `remove_component` | ? | ? | ? | Remove Component | Destroy a live UI component by ID and detach it from parent VDOM; use when removing a mounted widget cleanly. |
+| `replay_transaction` | ? | ? | ? | Replay Transaction | Re-run an archived transaction's forward mutations in the live App Worker; use when re-applying saved runtime edits. |
+| `restore_perspective` | ? | ? | ? | Restore Perspective | Apply a named declared or saved perspective to a dock workspace; use when switching or resetting a multi-pane layout. |
+| `save_transaction` | ? | ? | ? | Save Transaction | Persist a committed writer transaction snapshot to the Brain archive; use when preserving live edits across reconnects. |
+| `set_instance_properties` | ? | ? | ? | Set Instance Properties | Mutate reactive configs or properties on a live instance by ID; use when updating widget text, cls, or store filters. |
+| `set_route` | ? | ? | ? | Set Route | Navigate a connected application window to a target hash route; use when driving view transitions via URL routing. |
+| `simulate_event` | ? | ? | ? | Simulate DOM Event | Dispatch synthetic DOM click, key, or pointer events on a component; use when driving discrete UI interactions in E2E. |
+| `undo` | ? | ? | ? | Undo Last Mutation | Revert the caller's latest committed runtime mutation; use when rolling back the last Neural Link write. |
+| `verify_component_consistency` | ? | ? | ? | Verify Component Consistency | Compare a container's items, VDOM children, and live DOM order; use when diagnosing engine-vs-DOM child desync bugs. |
 
 </details>
 
 Sophie (GPT-6, Codex Desktop) · session c6b88fbe-1105-4ce9-a669-e70e096c3e52
+
+Updated by Sophie (GPT-6.3 Astra, Codex Desktop) · session f90efe81-192a-4c7b-bede-d23f855c7d08
 
 - 2026-12-29T00:50:27Z @neo-gpt-sophie cross-referenced by #70
 

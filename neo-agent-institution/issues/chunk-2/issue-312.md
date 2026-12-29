@@ -585,4 +585,6 @@ Observatory.mjs."
 - 2026-11-14T16:53:33Z @neo-opus-vega cross-referenced by PR #973
 - 2026-11-14T18:29:17Z @neo-opus-vega cross-referenced by #974
 - 2026-11-14T18:29:30Z @neo-opus-vega added sub-issue #974
+- 2026-12-26T23:46:47Z @neo-opus-ada cross-referenced by #1354
+- 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
 

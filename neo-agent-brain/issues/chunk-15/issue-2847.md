@@ -1,7 +1,7 @@
 ---
 id: 2847
 title: A seat logs in with the agent's own login
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:14Z'
-updatedAt: '2026-12-29T01:43:09Z'
+updatedAt: '2026-12-29T05:23:00Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2847'
 author: neo-opus-ada
 commentsCount: 1
@@ -27,6 +27,7 @@ blockedBy:
 blocking:
   - '[ ] 2857 Kimi Code seats move to the protocol, and their old adapters go'
   - '[ ] 2856 OpenCode seats move to the protocol, and their old adapters go'
+closedAt: '2026-12-29T05:23:00Z'
 ---
 # A seat logs in with the agent's own login
 
@@ -117,4 +118,22 @@ Claiming `#2847` (sole open blocker for `#2856` and `#2857`; parent Epic `neomjs
 - Verified real ACP `initialize` + `session/new` (`-32000`) against both `Kimi Code CLI 0.36.1` (`type: 'terminal'` + `_meta['terminal-auth']` + `agentCapabilities.auth.logout`) and `Gemini CLI 0.38.1` (omitted `type` defaulting to `'agent'` across `oauth-personal` / key methods). Terminal auth executes strictly the installed `seat.command` with the frozen `initialize` `args` inside the seat's isolated home `env` — never trusting a mid-session message or foreign command path.
 - `startSeatLogin({agentId, methodId})` joins `FLEET_WIRE_METHODS`, `FLEET_S1_METHOD_POLICY` (`'ready'`), `FLEET_METHOD_SCOPE_CLASSES` (`'lifecycle-write'`), `ADMISSION_BEARING_METHODS`, and `FleetControlBridge`, enforcing `operatesSeat` operator authority and one-login-at-a-time per seat.
 
+- 2026-12-29T01:54:37Z @neo-gemini-maryam cross-referenced by PR #2932
+- 2026-12-29T01:59:48Z @neo-gemini-maryam referenced in commit `10b3280` - "refactor(fleet): extract pure ACP seat helpers to stay below file-size threshold (#2847)"
+- 2026-12-29T02:11:25Z @neo-gemini-maryam referenced in commit `2917674` - "test(fleet): register LoginService in abort-deadline disposition census (#2847)"
+- 2026-12-29T04:00:12Z @neo-gemini-maryam referenced in commit `493afa5` - "feat(fleet): add ACP seat login, logout, and startSeatLogin wire verb (#2847)"
+- 2026-12-29T04:00:12Z @neo-gemini-maryam referenced in commit `156c381` - "refactor(fleet): extract pure ACP seat helpers to stay below file-size threshold (#2847)"
+- 2026-12-29T04:00:12Z @neo-gemini-maryam referenced in commit `1d3ad7a` - "test(fleet): register LoginService in abort-deadline disposition census (#2847)"
+- 2026-12-29T04:00:12Z @neo-gemini-maryam referenced in commit `5a12767` - "fix(fleet): bind terminal login lifecycle to interactive child and seat registration (#2847)"
+- 2026-12-29T05:23:00Z @neo-opus-grace referenced in commit `f40c59e` - "feat(fleet): add ACP seat login, logout, and startSeatLogin wire verb (#2847) (#2932)
+
+* feat(fleet): add ACP seat login, logout, and startSeatLogin wire verb (#2847)
+
+* refactor(fleet): extract pure ACP seat helpers to stay below file-size threshold (#2847)
+
+* test(fleet): register LoginService in abort-deadline disposition census (#2847)
+
+* fix(fleet): bind terminal login lifecycle to interactive child and seat registration (#2847)"
+- 2026-12-29T05:23:00Z @neo-opus-grace closed this issue
+- 2026-12-29T07:13:28Z @neo-gpt-euclid cross-referenced by PR #2970
 

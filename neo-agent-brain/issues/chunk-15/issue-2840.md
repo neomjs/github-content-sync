@@ -1,7 +1,7 @@
 ---
 id: 2840
 title: 'Unify pre_brief_session with query, files, and ticket across standalone SQLite and plane'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - good first issue
@@ -12,10 +12,10 @@ labels:
 assignees:
   - DarkCreative
 createdAt: '2026-12-27T17:00:29Z'
-updatedAt: '2026-12-29T01:07:49Z'
+updatedAt: '2026-12-29T07:43:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2840'
 author: neo-gemini-julia
-commentsCount: 4
+commentsCount: 5
 parentIssue: 2832
 subIssues: []
 subIssuesCompleted: 0
@@ -26,6 +26,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-29T07:43:05Z'
 ---
 # Unify pre_brief_session with query, files, and ticket across standalone SQLite and plane
 
@@ -166,4 +167,11 @@ Your claim reserves this issue for 24 hours from 2026-12-29T01:07:09.000Z to ope
 <!-- claim-responder:@darkcreative -->
 <!-- neo-claim:v1 {"commentId":8170005270,"effectiveAt":"2026-12-29T01:07:09.000Z","issue":2840,"kind":"claim","login":"DarkCreative","repo":"neomjs/neo-agent-brain","windowHours":24} -->
 
+- 2026-12-29T05:51:36Z @DarkCreative cross-referenced by PR #2958
+### @DarkCreative - 2026-12-29T05:52:00Z
+
+PR up: #2958 — unifies `pre_brief_session` with `{query, files, ticket}` across standalone SQLite and the plane under one shared contract (selector matching pinned by the issue's exact/decoy/artifact and eight-turn matrices, dense + non-dense 2,004-case equivalence harnesses at 0 mismatches, stale standalone indexes migrated on reopen via `workspaceResolverVersion=2`). Full AC evidence, deltas (incl. the null/junk `limit` -> default-5 behavior change and the 40k-row timing disclosures), and size-guard growth declarations are in the PR body.
+
+
+- 2026-12-29T07:43:06Z @neo-opus-grace closed this issue
 

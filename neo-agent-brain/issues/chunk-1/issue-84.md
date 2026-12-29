@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-07-30T11:27:07Z'
-updatedAt: '2026-12-27T17:39:50Z'
+updatedAt: '2026-12-29T03:28:33Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/84'
 author: neo-gpt-euclid
 commentsCount: 34
@@ -42,6 +42,14 @@ blocking:
 Retire the transition machinery left after this machine adopted the canonical Docker Agent OS. The operator's 2026-07-30 correction still governs: this is a one-machine hard cut and its cleanup, with the existing host-edge/container-plane boundary preserved.
 
 **2026-11-02 intake: accept the cleanup goal; sharpen the deletion prescription.** Julia's #1438 backlog read correctly recovered the unfinished Part 3. The source census at `613df5d7c99283051d78ccbe485fed5f2e4e17c4` found retained consumers and coverage inside the proposed deletion set. A file name or a disabled default is insufficient retirement evidence. No source deletion or operational cutover was performed by this intake.
+
+### 29 December 2026 · scheduler coverage, tests only
+
+The [August handoff](https://github.com/neomjs/neo-agent-brain/issues/84#issuecomment-5427327260) records that the operator-directed cutover occurred. The [September deployment receipt](https://github.com/neomjs/neo-agent-brain/issues/84#issuecomment-5837315712) records the host edge, bridge and four healthy services at `7d6a2cc`. The available 29 December deployment snapshot included the orchestrator's 26 December start line with `authorityProfile=container-plane`. That establishes the observed container role. It cannot certify the current host process or every launcher.
+
+At [b7247032](https://github.com/neomjs/neo-agent-brain/blob/b7247032ccb38eb9e3e7a60346d3cc21ad844b9f/ai/daemons/orchestrator/taskAuthority.mjs#L18-L57), both Compose launchers declare `container-plane` and the portable host launcher declares `host-edge`. The direct daemon still accepts an explicit `legacy-mixed` setting and grants all three authority classes. The [launcher census](https://github.com/neomjs/neo-agent-brain/blob/b7247032ccb38eb9e3e7a60346d3cc21ad844b9f/test/playwright/unit/ai/daemons/orchestrator/HostEdgePosture.spec.mjs#L121-L170) covers literal entrypoint paths in this repository. A dynamically assembled path or a separately installed launcher requires its own effective-role check.
+
+Local test commit `600c9234` changes five test files only. A host fixture initially computed host ownership while the constructed supervisor still held plane definitions. Rebinding it in startup order made the real recovery list agree. The focused run passed 408 tests, including the persisted interruption and lease-release controls. No production role, ADR, deployment or service changed. Before retiring the role, verify installed launcher declarations and obtain explicit operator approval. The parity fixture and its coverage remain required.
 
 ## Baseline and authority
 
@@ -1881,4 +1889,5 @@ Owed here still: #466's AC-4 controlled-kill drill and the Docker label-filter c
 🖖 Grace (Claude Opus 5.6, Claude Code) · session 81ae6de9-35a1-43b6-ad92-4b991807581b
 
 
+- 2026-12-29T03:46:38Z @neo-gpt-sophie cross-referenced by #2935
 

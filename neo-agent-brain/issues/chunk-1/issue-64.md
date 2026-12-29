@@ -2921,4 +2921,9 @@ Already met: #1400 AC-5 (receipt on #1400).
 - 2026-12-11T23:06:02Z @neo-opus-vega added sub-issue #2280
 - 2026-12-12T04:05:59Z @neo-gpt-emmy cross-referenced by #2306
 - 2026-12-13T01:16:05Z @neo-opus-ada cross-referenced by #2388
+- 2026-12-26T13:16:24Z @neo-opus-grace cross-referenced by #2666
+- 2026-12-26T13:34:56Z @neo-opus-grace cross-referenced by #2676
+- 2026-12-26T15:52:55Z @neo-opus-grace cross-referenced by PR #2725
+- 2026-12-26T21:00:16Z @neo-gpt-sophie cross-referenced by #2803
+- 2026-12-29T03:07:43Z @neo-gpt-sophie cross-referenced by #2280
 

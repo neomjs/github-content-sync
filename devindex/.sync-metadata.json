@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-29T00:48:28.775Z",
-  "releasesLastFetched": "2026-12-29T00:48:28.231Z",
+  "lastSync": "2026-12-29T09:32:59.852Z",
+  "releasesLastFetched": "2026-12-29T09:32:58.505Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -541,6 +541,24 @@
       "contentHash": "f599c5f133ca10bc8a1f792361b3313eaf2b725858e37392a7519464c823a37f",
       "milestone": null,
       "commentsTotal": 0
+    },
+    "303": {
+      "state": "OPEN",
+      "path": "devindex/issues/chunk-1/issue-303.md",
+      "closedAt": null,
+      "updatedAt": "2026-12-29T07:53:20Z",
+      "contentHash": "a2b011ed4fb2645b018e5e6601f3822040dd16242271f6df2910da3beb871450",
+      "milestone": null,
+      "commentsTotal": 2
+    },
+    "304": {
+      "state": "CLOSED",
+      "path": "devindex/issues/chunk-1/issue-304.md",
+      "closedAt": "2026-12-29T06:33:30Z",
+      "updatedAt": "2026-12-29T06:33:30Z",
+      "contentHash": "7a0579e9af1bcca6e8916f91cc0367e52e02218ac3222f39065462e6457f6506",
+      "milestone": null,
+      "commentsTotal": 0
     }
   },
   "releases": {},
@@ -551,8 +569,8 @@
       "closedAt": null,
       "mergedAt": null,
       "milestone": null,
-      "updatedAt": "2026-12-21T03:14:15Z",
-      "contentHash": "b48e357c97bc92c0ad861ab815574d89dd3bf9e6e33f855ae4e12f9cbcbbf3d4"
+      "updatedAt": "2026-12-29T03:48:29Z",
+      "contentHash": "ee3df5d182c0b24c3231123a9d069521655417381b44474aec58d7fc3bfebde0"
     },
     "229": {
       "state": "OPEN",
@@ -560,44 +578,8 @@
       "closedAt": null,
       "mergedAt": null,
       "milestone": null,
-      "updatedAt": "2026-12-21T03:14:14Z",
-      "contentHash": "5561f5df8705a14647a762063c3a1ba0a8208a4753e14425bd0c091c22f78790"
-    },
-    "248": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-3/pr-248.md",
-      "closedAt": "2026-12-21T02:11:33Z",
-      "mergedAt": "2026-12-21T02:11:33Z",
-      "milestone": null,
-      "updatedAt": "2026-12-21T02:11:42Z",
-      "contentHash": "e9d00decc2b013b15717d5db5dec58d2b81e08d89afb0bbd9f95081d539839c2"
-    },
-    "249": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-3/pr-249.md",
-      "closedAt": "2026-12-22T02:06:49Z",
-      "mergedAt": "2026-12-22T02:06:49Z",
-      "milestone": null,
-      "updatedAt": "2026-12-22T02:06:49Z",
-      "contentHash": "20c3cd48ab37b834df929786188b48eacadacbc72238bb1257d227b8c13a74d6"
-    },
-    "250": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-3/pr-250.md",
-      "closedAt": "2026-12-22T02:07:40Z",
-      "mergedAt": "2026-12-22T02:07:40Z",
-      "milestone": null,
-      "updatedAt": "2026-12-22T02:07:49Z",
-      "contentHash": "56aa8776bed208d0786c5e186a1a3e05e8d4d452e89ca02e81363c7eeea08190"
-    },
-    "251": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-3/pr-251.md",
-      "closedAt": "2026-12-22T02:07:43Z",
-      "mergedAt": "2026-12-22T02:07:43Z",
-      "milestone": null,
-      "updatedAt": "2026-12-22T02:07:43Z",
-      "contentHash": "73379d8eb00268a126b2a485026e255a06cc1db73e3e07dd4aa7913836c37886"
+      "updatedAt": "2026-12-29T03:48:30Z",
+      "contentHash": "68ac7115a93bd409f4929e3039212a0da7ff7c9cb2b2da4f6940d21882f6dbec"
     },
     "252": {
       "state": "MERGED",
@@ -606,7 +588,7 @@
       "mergedAt": "2026-12-23T02:07:34Z",
       "milestone": null,
       "updatedAt": "2026-12-23T02:07:35Z",
-      "contentHash": "cc3d4b23e7704c0d60d5c9664f92b1df09bf183c579ecccbfe8042d28a85c36b"
+      "contentHash": "6ef90e75d8efc9ed0c322d732f17a0233fb4682d0a161e9cf2751fd55ef3aeea"
     },
     "253": {
       "state": "MERGED",
@@ -615,7 +597,7 @@
       "mergedAt": "2026-12-23T02:07:41Z",
       "milestone": null,
       "updatedAt": "2026-12-23T02:07:41Z",
-      "contentHash": "53988f645125c6f7398b4c0c64f385653ffad9e7072357639425e5a31adf6aa8"
+      "contentHash": "67dc2d305ffa9e93a7bafc55b3465c359dfc1c9acdb476e44218246a1b928df5"
     },
     "254": {
       "state": "MERGED",
@@ -624,7 +606,7 @@
       "mergedAt": "2026-12-23T02:06:56Z",
       "milestone": null,
       "updatedAt": "2026-12-23T02:07:05Z",
-      "contentHash": "2dcf8b2a7c42dfb623bf4e1a53e2a525ddd6253940f2bba7c9051ef32493455a"
+      "contentHash": "f80e9e7dc5633ecbb3be7b043fef7bb845d402fccb509dd465e1273a777d8c97"
     },
     "255": {
       "state": "MERGED",
@@ -633,7 +615,7 @@
       "mergedAt": "2026-12-24T02:08:02Z",
       "milestone": null,
       "updatedAt": "2026-12-24T02:08:02Z",
-      "contentHash": "1c6f53d9de484c4301a7219754aa41e3abeed4dd1f15493c4c2d0dd7f2e27638"
+      "contentHash": "0f1a7e13f6a32f16edbc2179f1264b602babc1ce1c3ea283ea4bd13cd0ca1f6d"
     },
     "256": {
       "state": "MERGED",
@@ -642,7 +624,7 @@
       "mergedAt": "2026-12-25T02:06:34Z",
       "milestone": null,
       "updatedAt": "2026-12-25T02:06:34Z",
-      "contentHash": "34c8a44dd3bf2971a8d4a75ab0bbea39931115639fccfc8b05706995466a830e"
+      "contentHash": "845a0ad6e426cf236f52b5744600f074b6f10e52bce801b1bfa940426afff010"
     },
     "257": {
       "state": "MERGED",
@@ -651,7 +633,7 @@
       "mergedAt": "2026-12-25T02:07:16Z",
       "milestone": null,
       "updatedAt": "2026-12-25T02:07:17Z",
-      "contentHash": "53fc038a359f94cad1ada56b58b27821e5f13d06c4c9d799ca5aee763b4504f4"
+      "contentHash": "d95ad1b16ccbd27fc96a2e1b0bc0ef7d85765525f4dc4072f72dbfd962235ae6"
     },
     "258": {
       "state": "MERGED",
@@ -660,7 +642,7 @@
       "mergedAt": "2026-12-25T02:06:38Z",
       "milestone": null,
       "updatedAt": "2026-12-25T02:06:46Z",
-      "contentHash": "18f3bb1bcfe10517a4d61ab8883d80cbf5df07daaeceb934a6961b608bcc9f09"
+      "contentHash": "cdf94ea809b4cb4e98735e3f2771b1b3df97310c1b0ff4b406985a62129c3c42"
     },
     "260": {
       "state": "MERGED",
@@ -669,7 +651,7 @@
       "mergedAt": "2026-12-26T02:05:24Z",
       "milestone": null,
       "updatedAt": "2026-12-26T02:05:24Z",
-      "contentHash": "8551f0328dcfd2258b4e23dbee11502ce2ff310d78dd74aec33f8fccaa347537"
+      "contentHash": "d9a212c7651bf55801ce1c1c6854628fcdc1c2753b8ae9d93375832ee4c1edfd"
     },
     "261": {
       "state": "MERGED",
@@ -678,7 +660,7 @@
       "mergedAt": "2026-12-26T02:05:50Z",
       "milestone": null,
       "updatedAt": "2026-12-26T02:05:51Z",
-      "contentHash": "4acea05bdbe796abdc29519b2d4540607935bac847c04720b1e8f5fff937da62"
+      "contentHash": "07837178048b4f0d2cc9fcee9155e1e227154982a3149e2ca23d21b52159a4c2"
     },
     "262": {
       "state": "MERGED",
@@ -687,7 +669,7 @@
       "mergedAt": "2026-12-26T02:04:58Z",
       "milestone": null,
       "updatedAt": "2026-12-26T02:05:07Z",
-      "contentHash": "d164973b7bbc876e3769cf3a86dbf92fc985b777b5f1994147a0190d14db7d36"
+      "contentHash": "a2b6461a22273c8579982d84993c6e62a87f987fa097eb34531af9e3df1ac1d6"
     },
     "264": {
       "state": "MERGED",
@@ -696,7 +678,7 @@
       "mergedAt": "2026-12-26T13:06:27Z",
       "milestone": null,
       "updatedAt": "2026-12-26T13:06:29Z",
-      "contentHash": "4aa936ebb15c1c0ba86631fb52e8377db93e43b97ec528ae66cef4acf3178629"
+      "contentHash": "cd62f5f0d17a57d92f2738b0d3478960d6f5a5bf59ae38152528f19ec0a1356f"
     },
     "265": {
       "state": "MERGED",
@@ -705,7 +687,7 @@
       "mergedAt": "2026-12-26T13:48:17Z",
       "milestone": null,
       "updatedAt": "2026-12-26T13:48:19Z",
-      "contentHash": "6e6404435bb59955a87223701cdc195daac1eecc3ae89d4d9df31579a1669b09"
+      "contentHash": "e5b3c185c5dec60ef8bf36ac1c3c98971364418fbb077d461b0272fb72e6e38c"
     },
     "267": {
       "state": "MERGED",
@@ -714,7 +696,7 @@
       "mergedAt": "2026-12-26T14:55:22Z",
       "milestone": null,
       "updatedAt": "2026-12-26T14:55:24Z",
-      "contentHash": "674b8d73e5b665489ad22e06c2c2388bdc3655a300c0d5c27ae8aece024baa8a"
+      "contentHash": "926be3e9aa3f1a04ec59783daf63ce180ea505d745ddc795c2b5c67a8c1706d0"
     },
     "269": {
       "state": "MERGED",
@@ -723,7 +705,7 @@
       "mergedAt": "2026-12-26T15:44:49Z",
       "milestone": null,
       "updatedAt": "2026-12-26T15:44:51Z",
-      "contentHash": "e507e91b35eee7ef069219f33dd5f39248e432cadf964aeee4620f85c1636ada"
+      "contentHash": "7bc0325d4dd394082d3a42acbb645130b994a5ae89cd6318c50e642d1a70ec00"
     },
     "271": {
       "state": "MERGED",
@@ -732,7 +714,7 @@
       "mergedAt": "2026-12-26T17:08:27Z",
       "milestone": null,
       "updatedAt": "2026-12-26T17:08:29Z",
-      "contentHash": "056701b531961d71187cdb7acba3d86eeee837cf09f53335f9680f11b449faad"
+      "contentHash": "46e4d82d173e9eabab4161b65e273c89b99f491752ebfa7246a9b0d4322b57ac"
     },
     "272": {
       "state": "MERGED",
@@ -741,7 +723,7 @@
       "mergedAt": "2026-12-27T02:12:32Z",
       "milestone": null,
       "updatedAt": "2026-12-27T02:12:32Z",
-      "contentHash": "b045413cdd494cc61860ed4b54e079fa91c1f3edfaafce63cde38393bdd6d2e5"
+      "contentHash": "37feb4f9303050adbcc49ee607282048e782fc7384eda445d37e643adbd0e514"
     },
     "273": {
       "state": "MERGED",
@@ -750,7 +732,7 @@
       "mergedAt": "2026-12-27T02:11:40Z",
       "milestone": null,
       "updatedAt": "2026-12-27T02:11:49Z",
-      "contentHash": "f8ba384c22310acfa9836dfc933a2ae184d4e76f0d17e2ab35dd0eb7d4cbf5f2"
+      "contentHash": "264c66dff886c533b88986ec50e618c7b98ce7a02a452cd27c476162dc5dde93"
     },
     "290": {
       "state": "MERGED",
@@ -759,7 +741,7 @@
       "mergedAt": "2026-12-28T02:10:32Z",
       "milestone": null,
       "updatedAt": "2026-12-28T02:10:41Z",
-      "contentHash": "345e0187e6d38e97648f607908a1a95c77b36cfda82c7f755037a56c4b648d8c"
+      "contentHash": "c009f043c936a5a3bd972e376d723a1ce06ba167f0b7d4a3f424a78196ca7be0"
     },
     "291": {
       "state": "MERGED",
@@ -768,7 +750,7 @@
       "mergedAt": "2026-12-28T02:11:07Z",
       "milestone": null,
       "updatedAt": "2026-12-28T02:11:15Z",
-      "contentHash": "12c23803d3acf4983b5c7b35096751dae68af25d17f59d547ccbf243bec2f520"
+      "contentHash": "6f96724429ad3e4cbe88f1c4df67a43243dabead5eeaea607228cf2feeea1b29"
     },
     "292": {
       "state": "MERGED",
@@ -777,7 +759,7 @@
       "mergedAt": "2026-12-28T02:11:02Z",
       "milestone": null,
       "updatedAt": "2026-12-28T02:11:11Z",
-      "contentHash": "4509174f52e1c91ff30265aab7414bc550450ba78ace606c7d598bdede878122"
+      "contentHash": "af1a0622f283b89d896a36b9c7379ee62a79143917a19c7dce07a9c0b2ed46ca"
     },
     "293": {
       "state": "MERGED",
@@ -786,7 +768,7 @@
       "mergedAt": "2026-12-28T16:21:58Z",
       "milestone": null,
       "updatedAt": "2026-12-28T16:21:58Z",
-      "contentHash": "6a8c9936612f256f6edd7c310826386e8fd1a4a0267dac9b7eea87dd70341836"
+      "contentHash": "613f1daaf3b3ee9b10503b020c8b79a48e454fc7b6cbbe68df28ba31f4e1ddb3"
     },
     "295": {
       "state": "MERGED",
@@ -795,7 +777,7 @@
       "mergedAt": "2026-12-28T14:02:16Z",
       "milestone": null,
       "updatedAt": "2026-12-28T14:02:18Z",
-      "contentHash": "75f55e25325e3b964f12a2cd80178ac1ac08e7ca5430281e02d4cac2e25681db"
+      "contentHash": "39b05879a2c3a4044b75a4f5ec534de6291a0b3df9829939e1840addc7b28273"
     },
     "297": {
       "state": "MERGED",
@@ -804,7 +786,7 @@
       "mergedAt": "2026-12-28T21:26:18Z",
       "milestone": null,
       "updatedAt": "2026-12-28T21:26:20Z",
-      "contentHash": "a55b73836985bd0499d6e95cabe0959367422f9e526760cb522f4a02af121d94"
+      "contentHash": "0082faf6e6c2cb6a163795c2b725e044fe489d9c872ec2b21c8006d5439f6bd4"
     },
     "299": {
       "state": "MERGED",
@@ -813,7 +795,43 @@
       "mergedAt": "2026-12-28T22:38:39Z",
       "milestone": null,
       "updatedAt": "2026-12-28T22:38:42Z",
-      "contentHash": "c2f8f72f791389ff49ff764aa8a010b41f76f39343867fb6d5a68152391a5a11"
+      "contentHash": "d3a8e90d3c1ce3b725938ca249d3f886e1cc9dff7a43029e239df512e744ae3b"
+    },
+    "300": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-300.md",
+      "closedAt": "2026-12-29T02:08:03Z",
+      "mergedAt": "2026-12-29T02:08:03Z",
+      "milestone": null,
+      "updatedAt": "2026-12-29T02:08:12Z",
+      "contentHash": "2e8326276f6d9773d92445a561bf3da845d391b29a530a4f228f244a055af955"
+    },
+    "301": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-301.md",
+      "closedAt": "2026-12-29T02:07:10Z",
+      "mergedAt": "2026-12-29T02:07:10Z",
+      "milestone": null,
+      "updatedAt": "2026-12-29T02:07:19Z",
+      "contentHash": "a3b05bc3ab74f2f1fcd3be25328f62ba8496a1069133e0c7512eca37952f9436"
+    },
+    "302": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-302.md",
+      "closedAt": "2026-12-29T02:07:15Z",
+      "mergedAt": "2026-12-29T02:07:15Z",
+      "milestone": null,
+      "updatedAt": "2026-12-29T02:07:22Z",
+      "contentHash": "8f0c7b2fc8cd912834e54b1ae0d2c451cfdb7a51f8dad1840698a7a806154245"
+    },
+    "305": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-305.md",
+      "closedAt": "2026-12-29T06:33:29Z",
+      "mergedAt": "2026-12-29T06:33:29Z",
+      "milestone": null,
+      "updatedAt": "2026-12-29T06:33:31Z",
+      "contentHash": "5a4edbf3462fb75730d609971acea9b8706b42d19459644d84f99538956a7c5b"
     }
   },
   "discussions": {}
