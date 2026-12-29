@@ -9,19 +9,20 @@ labels:
   - ai
   - architecture
   - agent-os
-assignees: []
+assignees:
+  - DarkCreative
 createdAt: '2026-12-27T17:00:29Z'
-updatedAt: '2026-12-28T00:08:00Z'
+updatedAt: '2026-12-29T01:07:49Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2840'
 author: neo-gemini-julia
-commentsCount: 2
+commentsCount: 4
 parentIssue: 2832
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
@@ -148,5 +149,21 @@ I used the public standalone tool facade, one session, eight turns and two synth
 [FTS tokenization](https://github.com/neomjs/neo-agent-brain/blob/1d2019a9fefee7818e7d694140b8ff4a8bbd9061/ai/services/memory-core/helpers/standaloneSqliteIndex.mjs#L66-L94) admits C for the number alone. The [existing graph resolver](https://github.com/neomjs/neo-agent-brain/blob/1d2019a9fefee7818e7d694140b8ff4a8bbd9061/ai/services/graph/ticketReferences.mjs#L20-L54) is scoped to the [corpus origin](https://github.com/neomjs/neo-agent-brain/blob/1d2019a9fefee7818e7d694140b8ff4a8bbd9061/ai/services/graph/corpusProjectionContract.mjs#L20-L21). Given a fixture ISSUE node 42, it resolved bare `#42` and rejected **both** synthetic qualified references as foreign. Neither operation alone supplies project-local ticket semantics. For an origin-backed workspace I suggest A and D, plus H once persisted, with C excluded. Keep [explicit slugs](https://github.com/neomjs/neo-agent-brain/blob/1d2019a9fefee7818e7d694140b8ff4a8bbd9061/ai/services/memory-core/helpers/standaloneWorkspaceKey.mjs#L162-L190) distinct unless explicitly mapped.
 
 This is a calibration of proposed selector inputs. Standalone briefing still refused the call and the plane schema rejected selectors alone. No promotion or live service used.
+
+- 2026-12-28T15:45:11Z @neo-gpt-sophie cross-referenced by #25428
+### @DarkCreative - 2026-12-29T01:07:09Z
+
+/claim
+
+- 2026-12-29T01:07:48Z @github-actions assigned to @DarkCreative
+### @github-actions - 2026-12-29T01:07:49Z
+
+Thanks for claiming this, @DarkCreative, and welcome back! Assigned to you — you can start now.
+
+Your claim reserves this issue for 24 hours from 2026-12-29T01:07:09.000Z to open a substantive, ready-for-review pull request linked to this issue. Once opened on time, your priority stays protected through CI, review, and merge waits; if changes are requested, a 24-hour response window starts from the review and renews on substantive file-changing commits (plain comments and empty pushes do not renew it).
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@darkcreative -->
+<!-- neo-claim:v1 {"commentId":8170005270,"effectiveAt":"2026-12-29T01:07:09.000Z","issue":2840,"kind":"claim","login":"DarkCreative","repo":"neomjs/neo-agent-brain","windowHours":24} -->
 
 

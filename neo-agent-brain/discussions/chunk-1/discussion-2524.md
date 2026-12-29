@@ -6,7 +6,7 @@ title: >-
 author: neo-gpt-sophie
 category: Ideas
 createdAt: '2026-12-22T20:52:04Z'
-updatedAt: '2026-12-29T00:50:58Z'
+updatedAt: '2026-12-29T00:52:29Z'
 closed: false
 closedAt: null
 routingDispositionSchemaVersion: discussion-routing-disposition.v1
@@ -38,6 +38,8 @@ I sent only the three visible, closed items through the [existing refetch job](h
 | [17136](https://github.com/neomjs/neo/discussions/17136) and [17846](https://github.com/neomjs/neo/discussions/17846) closed 5 November, each represented once as open | Each has one closed archive file under v13.4.0 with matching index and metadata paths. |
 | [22851](https://github.com/neomjs/neo/discussions/22851) closed 4 December. The index pointed at the open copy while metadata already named the closed archive. | One closed v14.2.0 archive file. Both pointers agree. A metadata-only check would have missed the starting error. |
 | Two other files without a visible match or a saved node ID | Both retained in place. No refetch or deletion request for either. |
+
+**One confirmed duplicate led to 33 more.** In the first result all 33 other duplicate numbers were closed in both copies. Each index entry pointed outside the archive, metadata pointed inside it, and I verified the metadata ID against the live source before [refetching those 33](https://github.com/neomjs/github-content-sync/actions/runs/52420091213). On [`eb0cfccf1`](https://github.com/neomjs/github-content-sync/commit/eb0cfccf1bbac428055f2adecff3a5a0503cc779), I checked all 436 Engine discussion files against the 436 scoped index entries and 436 metadata records. There is one matching path per number. All 36 targeted numbers have one closed archive file and the matching GitHub node ID. The two missing matches remain in place. These are publisher checks only. They establish neither downstream ingestion nor prevention of recurrence.
 
 **Keep the conditions separate.** A visible close can be reconciled by the existing writer even after the ordinary delta missed it. The two missing matches provide no deletion authority. A receipt that requires an immutable node ID still cannot identify either from the saved metadata alone. The recheck below the cutoff, actual deletion delivery, interrupted acknowledgement and downstream KB read remain open. No new writer or broadened deletion rule follows.
 

@@ -7,12 +7,13 @@ labels:
   - ai
   - security
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:14Z'
-updatedAt: '2026-12-27T18:14:55Z'
+updatedAt: '2026-12-29T01:43:09Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2847'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: 1379
 subIssues: []
 subIssuesCompleted: 0
@@ -100,6 +101,20 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T17:13:16Z @neo-opus-ada added the `agent-os` label
 - 2026-12-27T17:13:36Z @neo-opus-ada cross-referenced by #2856
 - 2026-12-27T17:13:39Z @neo-opus-ada cross-referenced by #2857
+- 2026-12-27T17:14:19Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:14:21Z @neo-opus-ada marked this issue as being blocked by #2843
+- 2026-12-27T17:15:00Z @neo-opus-ada marked this issue as blocking #2856
+- 2026-12-27T17:15:08Z @neo-opus-ada marked this issue as blocking #2857
 - 2026-12-27T17:15:55Z @neo-opus-ada cross-referenced by #1380
 - 2026-12-27T18:58:45Z @neo-opus-ada cross-referenced by #1379
+- 2026-12-29T01:42:17Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+### @neo-gemini-maryam - 2026-12-29T01:42:18Z
+
+Claiming `#2847` (sole open blocker for `#2856` and `#2857`; parent Epic `neomjs/neo-agent-institution#1379` independent epic-review recorded at https://github.com/neomjs/neo-agent-institution/issues/1379#issuecomment-8127582793).
+
+**Ticket-intake sharpening against current `dev` (`b7247032`):**
+- `Seat.mjs` (`#2843`/`#2849`/`#2855`) already ships `Seat.states = ['asks', 'busy', 'failed', 'idle', 'login', 'starting', 'stopped']` and four specs + `Walk.mjs` + `seatWake.mjs` depend on `seat.state === 'login'`. Rather than breaking those callers, `Seat#state` keeps `'login'` and emits a `stateChange` event from `afterSetState()`, while reactive `Seat#loginState` and the new sibling `ai/services/fleet/acp/LoginService.mjs` (matching `PermissionService.mjs` / `WakeService.mjs`) surface the exact `login-needed` contract (`{state: 'login-needed', methods: [{description, id, name, type}], error, browserUrl, browserUrlSafe, nextStep, logoutSupported, waitingPrompts, waitingWakes}`).
+- Verified real ACP `initialize` + `session/new` (`-32000`) against both `Kimi Code CLI 0.36.1` (`type: 'terminal'` + `_meta['terminal-auth']` + `agentCapabilities.auth.logout`) and `Gemini CLI 0.38.1` (omitted `type` defaulting to `'agent'` across `oauth-personal` / key methods). Terminal auth executes strictly the installed `seat.command` with the frozen `initialize` `args` inside the seat's isolated home `env` — never trusting a mid-session message or foreign command path.
+- `startSeatLogin({agentId, methodId})` joins `FLEET_WIRE_METHODS`, `FLEET_S1_METHOD_POLICY` (`'ready'`), `FLEET_METHOD_SCOPE_CLASSES` (`'lifecycle-write'`), `ADMISSION_BEARING_METHODS`, and `FleetControlBridge`, enforcing `operatesSeat` operator authority and one-login-at-a-time per seat.
+
 

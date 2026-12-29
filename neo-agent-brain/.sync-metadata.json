@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-29T00:51:20.109Z",
-  "releasesLastFetched": "2026-12-29T00:51:19.229Z",
+  "lastSync": "2026-12-29T01:52:02.982Z",
+  "releasesLastFetched": "2026-12-29T01:52:02.201Z",
   "issues": {
     "3": {
       "state": "CLOSED",
@@ -6594,8 +6594,8 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-8/issue-1299.md",
       "closedAt": null,
-      "updatedAt": "2026-12-13T17:59:55Z",
-      "contentHash": "61e0f45d801c05d96ae83c33b1573b63d4dcc865a0c3738c2ae979714ab830ff",
+      "updatedAt": "2026-12-29T00:53:40Z",
+      "contentHash": "0f11877c294b5127a94356801304b84e3f43b283303e61322a60db89610b9a7d",
       "milestone": null,
       "commentsTotal": 2
     },
@@ -7711,7 +7711,7 @@
       "path": "neo-agent-brain/issues/chunk-9/issue-1562.md",
       "closedAt": null,
       "updatedAt": "2026-12-29T00:40:54Z",
-      "contentHash": "216856e2c622042abde7f57087b8e170f0a3a867dd36c1b05b8a4f15f3d6843c",
+      "contentHash": "fcb36654380aa28be48192364fe2be83b0935c331e92da58503b84f7ef44388c",
       "milestone": null,
       "commentsTotal": 3
     },
@@ -7773,10 +7773,10 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-9/issue-1569.md",
       "closedAt": null,
-      "updatedAt": "2026-12-29T00:40:06Z",
-      "contentHash": "8bc66685f14a16d92f9c5d6ba4f5d9bc8628df0cbf853caf6e51d25d945886ea",
+      "updatedAt": "2026-12-29T00:51:37Z",
+      "contentHash": "df6809802c2979a3f760c0cce521078fc6f308bd47e786544574e6005d289b4e",
       "milestone": null,
-      "commentsTotal": 2
+      "commentsTotal": 3
     },
     "1576": {
       "state": "CLOSED",
@@ -13029,10 +13029,10 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-15/issue-2840.md",
       "closedAt": null,
-      "updatedAt": "2026-12-28T00:08:00Z",
-      "contentHash": "48a34a660a0a06814ea1762e5c633af57ddd0ee0ff0ed5a6f67ad4c7a6ab5158",
+      "updatedAt": "2026-12-29T01:07:49Z",
+      "contentHash": "94a45dcbd6258876bfcef7fc19e7e0d6b6164a29b60e3532d2dea2b3bd2ea606",
       "milestone": null,
-      "commentsTotal": 2
+      "commentsTotal": 4
     },
     "2841": {
       "state": "CLOSED",
@@ -13092,10 +13092,10 @@
       "state": "OPEN",
       "path": "neo-agent-brain/issues/chunk-15/issue-2847.md",
       "closedAt": null,
-      "updatedAt": "2026-12-27T18:14:55Z",
-      "contentHash": "21d27762d5c393b8c7439b393469aa41898b01dc82601d86b94ec797b12ab91a",
+      "updatedAt": "2026-12-29T01:43:09Z",
+      "contentHash": "352d4e56e78196acf73ba8e49d7bf2e3faff0f2190eeb3dea273914d8addad58",
       "milestone": null,
-      "commentsTotal": 0
+      "commentsTotal": 1
     },
     "2848": {
       "state": "CLOSED",
@@ -13467,11 +13467,11 @@
       "commentsTotal": 0
     },
     "2930": {
-      "state": "OPEN",
+      "state": "CLOSED",
       "path": "neo-agent-brain/issues/chunk-15/issue-2930.md",
-      "closedAt": null,
-      "updatedAt": "2026-12-29T00:42:51Z",
-      "contentHash": "5233f2fc5c617abf569bc4e3d8444af4ff1bda12ef7f554aace298dc5edbd23a",
+      "closedAt": "2026-12-29T01:21:19Z",
+      "updatedAt": "2026-12-29T01:21:19Z",
+      "contentHash": "fbf2d6b1b9d183cfe34815e2548c93b133bbe199d12130a4764c82fce3918536",
       "milestone": null,
       "commentsTotal": 0
     }
@@ -13740,13 +13740,13 @@
       "contentHash": "2d0702762d64312634928901356f5ca5ed1369b2c488da7015f81d9b93ce21ed"
     },
     "2931": {
-      "state": "OPEN",
+      "state": "MERGED",
       "path": "neo-agent-brain/pulls/chunk-15/pr-2931.md",
-      "closedAt": null,
-      "mergedAt": null,
+      "closedAt": "2026-12-29T01:21:18Z",
+      "mergedAt": "2026-12-29T01:21:18Z",
       "milestone": null,
-      "updatedAt": "2026-12-29T00:42:49Z",
-      "contentHash": "2104d7cccab6e4f0bee404ef5fa4c22ed805b45a8d1350c20aa611b2061bb8d6"
+      "updatedAt": "2026-12-29T01:21:20Z",
+      "contentHash": "5821e697538d379dd33d4cb74b83206c1443b2ef6b8b71e31b4c5c2a986d6756"
     }
   },
   "discussions": {
@@ -13800,8 +13800,8 @@
       "path": "neo-agent-brain/discussions/chunk-1/discussion-2524.md",
       "closed": false,
       "closedAt": null,
-      "contentHash": "509c7dbe6a37a1d2142814062e00952e05093b67251e12707d553dbbee3dfa90",
-      "updatedAt": "2026-12-29T00:50:58Z",
+      "contentHash": "b37a4bdbbc295997494f191c4a7b46eabaaa0033380ef33cb4e05e50cb38b313",
+      "updatedAt": "2026-12-29T00:52:29Z",
       "nodeId": "D_kwDOUBzDFM4Asclc"
     },
     "2559": {

@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-10-26T08:34:57Z'
-updatedAt: '2026-12-13T17:59:55Z'
+updatedAt: '2026-12-29T00:53:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1299'
 author: neo-gpt-sophie
 commentsCount: 2
@@ -29,6 +29,14 @@ blocking: []
 ---
 # Activate declared-model family only after admitted effective use
 
+## 29 December · Reconciliation after the roster migration
+
+**Retain only the post-v1 decision.** [The source Discussion](https://github.com/neomjs/neo-agent-institution/discussions/811) preserves the difference between saving a declaration and observing a matching first turn. [Option D, OQ3](https://github.com/neomjs/neo-agent-brain/discussions/2415) and [the final reconciliation in #2419](https://github.com/neomjs/neo-agent-brain/issues/2419) supersede the earlier list of proposed closures. The Class-9 implementation path is retired. The remaining question survives it. If an operator has explicitly selected a model, when can that selection count as the operator’s confirmation of its family?
+
+[The declaration validator](https://github.com/neomjs/neo-agent-brain/blob/5671e07e/ai/services/fleet/seatModelDeclaration.mjs#L40-L65) accepts intent for the next Start. [The current writer](https://github.com/neomjs/neo-agent-brain/blob/5671e07e/ai/services/fleet/familyManualAct.mjs#L462-L477) persists manual acts to the tenant roster. #2420 and #2425 have closed. The existing [manual controls](https://github.com/neomjs/neo-agent-brain/blob/5671e07e/test/playwright/unit/ai/services/fleet/familyManualAct.spec.mjs) cover rotation, history and stale selection. They do not prove a running session used the newly declared model. Preserve this distinction on a seat that changes its setting but keeps its current session.
+
+Sophie holds the first read after #700. Keep the existing blocker. No family change, new writer or activation on save.
+
 ## Context
 
 This standalone **post-v1** ticket preserves the declared-model coupling removed from #700's manual-v1 scope under [its author's delivery disposition](https://github.com/neomjs/neo-agent-institution/discussions/811#discussioncomment-19190367). It is related to and blocked by #700, never its v1 child or an FM v1 prerequisite.
@@ -41,13 +49,13 @@ Once manual family admission exists, a supported explicit operator model declara
 
 ## The Architectural Reality
 
-`ai/services/fleet/seatModelDeclaration.mjs` validates launch intent and `seatModelCatalog.mjs` reads supported harness catalogs; neither grants canonical family-write authority. #862 and Institution #559 own declared launch intent and its Detail presentation. The manual admitted writer and complete temporal readers are delivered by #700's source leaves; this work must use them, not a parallel era store.
+`ai/services/fleet/seatModelDeclaration.mjs` validates launch intent and `seatModelCatalog.mjs` reads supported harness catalogs; neither grants canonical family-write authority. #862 and Institution #559 own declared launch intent and its Detail presentation. Use the existing tenant roster and temporal readers under #2420 and #2425.
 
 Before implementation, name and falsify the authoritative model→family mapping and the actual seat/profile/session-bound first-turn read-back source for each supported path. An arbitrary runtime report, harness name or catalog label is not that proof. Unsupported paths keep the manual action.
 
 ## The Fix
 
-After manual v1 is accepted, connect an explicit operator model declaration to the same admitted publisher only when (1) a fresh operatesSeat check authorizes it, (2) a named authoritative catalog/binding resolves the exact family, (3) the admitted next Start applies that declaration and (4) a first-turn read-back bound to that seat/profile/session confirms the effective model.
+After manual v1 is accepted, connect an explicit operator model declaration to the existing operator-authorized tenant roster writer only when (1) a fresh operatesSeat check authorizes it, (2) a named authoritative catalog/binding resolves the exact family, (3) the admitted next Start applies that declaration and (4) a first-turn read-back bound to that seat/profile/session confirms the effective model.
 
 Persist and reconcile the paired transition so retries or restart cannot publish twice or reuse a predecessor session's read-back. Admit a prospective transition with its provenance/effective time through the existing typed authority; retain per-seat membership, roster precedence, temporal budget/readiness rules and correction separation. Display pending intent separately from effective model and admitted family.
 
@@ -63,7 +71,7 @@ Persist and reconcile the paired transition so retries or restart cannot publish
 ## Acceptance Criteria
 
 - [ ] AC-1: a source/authority ledger identifies each supported mapping and first-turn read-back producer, exact binding fields and negative controls before code begins. Unsupported/ambiguous paths retain explicit manual confirmation.
-- [ ] AC-2: an explicit authorized model declaration can couple only through the plane-admitted writer with a fresh operatesSeat check; generic save, imported value, harness default, runtime self-report and caller-supplied principal do not activate it.
+- [ ] AC-2: an explicit authorized model declaration can couple only through the operator-authorized tenant roster writer with a fresh operatesSeat check; generic save, imported value, harness default, runtime self-report and caller-supplied principal do not activate it.
 - [ ] AC-3: a mid-session save retains the old admitted family. Failed, refused, canceled or never-performed Start and missing/mismatched read-back leave it unchanged. A genuine admitted Start plus matching first-turn proof enables the prospective transition.
 - [ ] AC-4: stale seat/profile/session, remove/recreate, ownership transfer, delayed reply, restart and repeated delivery cannot activate the wrong incarnation or duplicate a transition. Pending and effective facts stay separate in readback.
 - [ ] AC-5: submitted reviews retain their historical family; corrected author interval union, literal unknown versus unclassified, multi-seat unanimity and roster precedence retain #700's rules. This is not retroactive correction.
@@ -75,7 +83,7 @@ No changes to manual FM v1 acceptance, no family inference from a harness or log
 
 ## Decision Record impact
 
-Aligned with ADR0038/0041 and the admitted manual source; no new authority is presumed. If the mapping or effective-transition mechanism requires a new authority boundary, return that delta to design before implementation.
+Follow [the retirement of ADR 0041 §2.11](https://github.com/neomjs/neo-agent-brain/blob/5671e07e/learn/agentos/decisions/0041-bootstrap-record-verified-plane-handoff.md#L42-L53) and the existing manual authority. If the mapping or effective-transition mechanism requires a new authority boundary, return that delta to design before implementation.
 
 ## Ownership and timing
 

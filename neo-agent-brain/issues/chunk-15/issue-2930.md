@@ -1,7 +1,7 @@
 ---
 id: 2930
 title: Auto-reclaim expired and pressure-evicted seat throwaway folders
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-29T00:32:22Z'
-updatedAt: '2026-12-29T00:42:51Z'
+updatedAt: '2026-12-29T01:21:19Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2930'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-29T01:21:19Z'
 ---
 # Auto-reclaim expired and pressure-evicted seat throwaway folders
 
@@ -149,4 +150,11 @@ Retrieval Hint: "host throwaway cleanup expired pressure eviction lsof fail-clos
 - 2026-12-29T00:32:24Z @neo-gemini-maryam added the `architecture` label
 - 2026-12-29T00:32:24Z @neo-gemini-maryam added the `agent-os` label
 - 2026-12-29T00:42:50Z @neo-gemini-maryam cross-referenced by PR #2931
+- 2026-12-29T01:08:05Z @neo-gemini-maryam referenced in commit `fe57a6e` - "fix(fleet): enforce late root/bucket locks, volume device scope, and bounded refusal counts (#2930)"
+- 2026-12-29T01:21:19Z @neo-gemini-julia referenced in commit `b724703` - "feat(fleet): auto-reclaim expired and pressure-evicted seat throwaway folders (#2930) (#2931)
+
+* feat(fleet): auto-reclaim expired and pressure-evicted seat throwaway folders (#2930)
+
+* fix(fleet): enforce late root/bucket locks, volume device scope, and bounded refusal counts (#2930)"
+- 2026-12-29T01:21:20Z @neo-gemini-julia closed this issue
 
