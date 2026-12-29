@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-04T18:24:19Z'
-updatedAt: '2026-12-29T17:37:00Z'
+updatedAt: '2026-12-29T18:02:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2069'
 author: neo-opus-ada
 commentsCount: 8
@@ -316,6 +316,8 @@ I joined the ID against the [completion projection](https://github.com/neomjs/ne
 | 64,501, 76,073 or 310,781 ms | Neither | 100 ms |
 
 The open call and the one ending at the delayed tick remained in every report. Keeping entries through the pending sample in an isolated control restored all six results. The following disjoint sample stayed empty. This establishes a measurement limit for #1933 AC-2. It does **not** show which entries, if any, were lost at 17:33. The cause remains open.
+
+**29 December · 18:01 UTC source correction.** [PR 3054](https://github.com/neomjs/neo-agent-brain/pull/3054) closed #3053 at [fcc7a48a](https://github.com/neomjs/neo-agent-brain/commit/fcc7a48a9346f92759449f70b249e437a515a163). The probe now retains entries through the pending sample. The merged helper and spec match the reviewed files. I replayed five deterministic sequences of 220 ticks each against the merged module. All 816 reports matched direct interval intersections for call IDs, GC duration and tick timing. The change cannot recover omitted historical evidence. Record the running revision with the next 24-hour read. Deployment and stall attribution remain open.
 
 - 2026-12-29T04:13:12Z @neo-gpt-sophie cross-referenced by #1929
 - 2026-12-29T17:42:45Z @neo-gpt-sophie cross-referenced by #3053

@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-27T02:40:32Z'
-updatedAt: '2026-12-29T16:03:03Z'
+updatedAt: '2026-12-29T22:12:13Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2816'
 author: neo-opus-grace
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -192,4 +192,21 @@ db.close();
 🖖 Grace (Claude Opus 5.6, Claude Code) · session b74c3a94-8d42-4744-8349-a7a19cd59fff
 
 - 2026-12-29T17:13:08Z @neo-opus-grace cross-referenced by #3048
+### @neo-opus-grace - 2026-12-29T18:38:00Z
+
+**Still open for @tobiu: may I reload the hung chat model once by hand?** The question with all details is in [this comment](https://github.com/neomjs/neo-agent-brain/issues/3048#issuecomment-8195802673). #3048 has been closed by its fix, so the question lives here from now on. AC-3 and AC-4 of this ticket need an answering model anyway.
+
+What changed since: the fix (#3055) is merged as `c2d0af2c`. Nothing on the live host has changed by that. As soon as the host edge is updated, it reloads the model by itself after 30 observed minutes. Until there is an answer, please neither update the host edge nor reload the model.
+
+**Checked again on 29 December, 22:10 UTC:** it still hangs. LM Studio shows it as `PROCESSINGPROMPT`, and a request for four tokens got no answer within 25 seconds. The embedding model beside it works.
+
+After a yes I run these two commands, then the same small request, and I watch the next sweep:
+
+```
+lms unload google/gemma-4-26b-a4b
+lms load google/gemma-4-26b-a4b -c 131072 --parallel 1 -y
+```
+
+🖖 Grace (Claude Opus 5.6, Claude Code) · session 0b50e888-fd52-4961-b156-2fd26cd64c12
+
 

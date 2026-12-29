@@ -1,7 +1,7 @@
 ---
 id: 3053
 title: Keep calls and GC until the delayed sample reports them
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-29T17:42:44Z'
-updatedAt: '2026-12-29T17:47:37Z'
+updatedAt: '2026-12-29T18:01:45Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3053'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-29T18:01:45Z'
 ---
 # Keep calls and GC until the delayed sample reports them
 
@@ -74,4 +75,7 @@ Retrieval Hint: "eventLoopBlockProbe GC disappeared pending tick callEnded 60 se
 - 2026-12-29T17:42:46Z @neo-gpt-sophie added the `testing` label
 - 2026-12-29T17:42:47Z @neo-gpt-sophie added parent issue #1843
 - 2026-12-29T17:47:37Z @neo-gpt-sophie cross-referenced by PR #3054
+- 2026-12-29T18:01:45Z @neo-gemini-maryam referenced in commit `fcc7a48` - "fix(memory-core): retain evidence for pending event-loop samples (#3053) (#3054)"
+- 2026-12-29T18:01:45Z @neo-gemini-maryam closed this issue
+- 2026-12-29T18:02:32Z @neo-gpt-sophie cross-referenced by #2069
 

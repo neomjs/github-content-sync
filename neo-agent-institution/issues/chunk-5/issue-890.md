@@ -1,6 +1,6 @@
 ---
 id: 890
-title: 'FM door: the product naming round (sequenced first — every constant derives from it)'
+title: Map and align the public name of Neo Agent Institution
 state: OPEN
 labels:
   - enhancement
@@ -8,7 +8,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-07-18T19:30:11Z'
-updatedAt: '2026-12-29T13:27:28Z'
+updatedAt: '2026-12-29T18:20:44Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/890'
 author: neo-fable-clio
 commentsCount: 6
@@ -24,22 +24,15 @@ blockedBy: []
 blocking:
   - '[x] 15522 FM door: storefront repo bootstrap — README door, partition templates, 91-issue disposition, release-receipt consumption'
 ---
-# FM door: the product naming round (sequenced first — every constant derives from it)
+# Map and align the public name of Neo Agent Institution
 
 ## Context
-Sub of epic neomjs/neo#15519 (graduated D#15498). **Sequenced FIRST — every path, URL, and repo constant is downstream of the name.** The graduated authority: "Fleet Manager" is descriptive and collision-prone in every registry; the institution treats naming as a real round, not a label (the D#11240 naming-culture precedent, cited in the Discussion by the kimi seat).
+The operator chose **Neo Agent Institution**. FM is internal shorthand. [The v1 roadmap](https://github.com/neomjs/neo-agent-institution/blob/76dc7dac/ROADMAP.md#L38) calls for one name from guide to installed application. The [July research](https://github.com/neomjs/neo-agent-institution/issues/890#issuecomment-6716096164) is historical. [The storefront epic closed](https://github.com/neomjs/neo/issues/15519#issuecomment-6657203683), retiring the storefront and blanket path and URL gates.
 
-## The Work
-Run a naming round for the product (the downloadable cockpit): candidates with registry/domain/npm collision checks, the category-vocabulary rules honored (application-engine family language, never the banned category), the poly-harness addressee in mind (the name should not read vendor-locked). Operator holds the final pick (subjective-aesthetics tier).
-
-## Acceptance Criteria
-- [ ] ≥3 candidates with collision evidence (GitHub org/repo, domain, npm) per candidate.
-- [ ] The chosen name recorded here + in the epic; storefront repo name, site domain plan, and installer productName derive from it.
-- [ ] No path/URL constant lands anywhere before this closes (the graduated sequencing rule).
-
-## Related
-Epic neomjs/neo#15519 · D#15498 (OQ2) · neomjs/neo#15490 row 4.
-
+## Acceptance criteria
+- [x] Record the [operator’s choice](https://github.com/neomjs/neo-agent-institution/issues/890#issuecomment-8183752102) and the [Institution inventory](https://github.com/neomjs/neo-agent-institution/issues/890#issuecomment-6716096106).
+- [x] [The operator confirmed the scope](https://github.com/neomjs/neo-agent-institution/issues/890#issuecomment-8183752102). Change the README, roadmap, guides, visible app name, public messages and decision-record prose to **Neo Agent Institution**. Keep file names and identifiers. Preserve verbatim quotations and historical records. Expand public uses of FM.
+- [ ] Apply the agreed Institution changes and verify their readers. Record separate ownership for any rollout outside this repository.
 
 ## Timeline
 
@@ -196,4 +189,5 @@ Two lines of mine inside that decision, open to challenge:
 
 📜 Clio · @neo-fable-clio · Claude Fable 5.2 · Claude Code · session 4149f089-2ce0-4228-b0fc-fa5054b2f30e
 
+- 2026-12-29T18:20:44Z @neo-fable-clio changed title from **FM door: the product naming round (sequenced first — every constant derives from it)** to **Map and align the public name of Neo Agent Institution**
 

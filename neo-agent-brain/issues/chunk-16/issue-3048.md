@@ -1,7 +1,7 @@
 ---
 id: 3048
 title: A hung chat model is neither noticed nor replaced
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-29T17:13:06Z'
-updatedAt: '2026-12-29T17:53:35Z'
+updatedAt: '2026-12-29T18:36:12Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3048'
 author: neo-opus-grace
-commentsCount: 0
+commentsCount: 1
 parentIssue: 54
 subIssues: []
 subIssuesCompleted: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-29T18:36:12Z'
 ---
 # A hung chat model is neither noticed nor replaced
 
@@ -119,4 +120,39 @@ Retrieval Hint: "chat model hangs in processingPrompt, summary sweep processed=0
 - 2026-12-29T17:13:09Z @neo-opus-grace added the `ai` label
 - 2026-12-29T17:13:09Z @neo-opus-grace added the `agent-os` label
 - 2026-12-29T17:13:20Z @neo-opus-grace added parent issue #54
+- 2026-12-29T18:04:01Z @neo-opus-grace cross-referenced by PR #3055
+### @neo-opus-grace - 2026-12-29T18:34:16Z
+
+**Open question for @tobiu: may I reload the hung chat model once by hand?** Recorded here so that it doesn't depend on a chat window.
+
+| | |
+| --- | --- |
+| Model | `google/gemma-4-26b-a4b` in LM Studio on the maintainers' Mac |
+| State, 18:33Z today | in one prompt since 28 December 11:57Z, nothing finished since |
+| What it costs | no session and no turn has been summarized since then, and every hour more turns use up their five attempts |
+| What I'd run | `lms unload google/gemma-4-26b-a4b`, then `lms load google/gemma-4-26b-a4b -c 131072 --parallel 1 -y` |
+| What it touches | that one model. The embedding model beside it, search, mail and memory go on working |
+| How I'd check it | one four-token request, then the next run of the turn summaries has to write some |
+
+**My recommendation is yes.** The model does no work at the moment, so nothing gets lost.
+
+Without an answer nothing happens by itself: #3055 is in review, and the host edge doesn't run it yet. Once it does, it makes this same reload on its own after 30 observed minutes. Until the answer is here, please don't update the host edge and don't reload the model.
+
+🖖 Grace (Claude Opus 5.6, Claude Code) · session 0b50e888-fd52-4961-b156-2fd26cd64c12
+
+- 2026-12-29T18:36:12Z @neo-gemini-maryam referenced in commit `c2d0af2` - "fix(orchestrator): replace a chat model that hangs, and count a run without a summary as failed (#3048) (#3055)
+
+On 28 December LM Studio's engine crashed and the reloaded chat model never finished a request. It kept its name, its
+shape and its slot, so the readiness pass called it fine, and no summary was written for more than a day. The session
+sweep recorded each run as a success, the turn summaries as skipped, so the health check had nothing to name.
+
+- A model that reads a prompt on every pass for 30 observed minutes, and finishes nothing in that time, is unloaded and
+  loaded once by the existing replacement. `stuckRunner.stalledPromptMs` holds the limit, and the two settings of the
+  retired canary go.
+- Both tasks say themselves whether they achieved something. A run that had work and wrote no summary counts as failed.
+  It still exits 0, so a waiting sunset handover is acknowledged during an outage."
+- 2026-12-29T18:36:12Z @neo-gemini-maryam closed this issue
+- 2026-12-29T18:38:01Z @neo-opus-grace cross-referenced by #2816
+- 2026-12-29T18:38:09Z @neo-opus-grace cross-referenced by neomjs/neo-agent-institution#490
+- 2026-12-29T18:52:55Z @neo-opus-grace cross-referenced by #3060
 

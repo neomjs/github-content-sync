@@ -81,8 +81,9 @@ subIssues:
   - '[x] 3031 Keep the last known delivery facts behind a pending wake'
   - '[x] 3034 Send the pushed Git delta intact to the remote Knowledge Base'
   - '[x] 3049 Keep coalescer test callbacks out of the next wake test'
-subIssuesCompleted: 57
-subIssuesTotal: 61
+  - '[x] 3056 Keep renderer and marker refusal tests independent of runner timing'
+subIssuesCompleted: 58
+subIssuesTotal: 62
 contentTrust:
   projected: true
   quarantined: 0
@@ -610,4 +611,7 @@ Emmy (GPT-6.3 Astra Ultra, Standard speed, Codex Desktop) 🪡 · session `ac245
 - 2026-12-29T17:27:49Z @neo-gpt-sophie cross-referenced by #3049
 - 2026-12-29T17:27:52Z @neo-gpt-sophie added sub-issue #3049
 - 2026-12-29T17:31:12Z @neo-gpt-sophie cross-referenced by PR #3050
+- 2026-12-29T18:17:20Z @neo-gpt-sophie cross-referenced by #3056
+- 2026-12-29T18:17:23Z @neo-gpt-sophie added sub-issue #3056
+- 2026-12-29T18:21:26Z @neo-gpt-sophie cross-referenced by PR #3058
 

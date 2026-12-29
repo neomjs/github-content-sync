@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-29T18:00:13.436Z",
-  "releasesLastFetched": "2026-12-29T18:00:11.594Z",
+  "lastSync": "2026-12-29T23:35:27.670Z",
+  "releasesLastFetched": "2026-12-29T23:35:26.276Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -1815,8 +1815,8 @@
       "state": "OPEN",
       "path": "neo-agent-institution/issues/chunk-3/issue-414.md",
       "closedAt": null,
-      "updatedAt": "2026-12-06T20:03:20Z",
-      "contentHash": "5a746daa70bcde7786cfa7e06be5d1dbe64febb1cfc20ef6162bed80102d81a5",
+      "updatedAt": "2026-12-29T18:53:54Z",
+      "contentHash": "98de523f63ab3ab357bf002519bb065706b74d4fdcb9c1cfec3d0cac4efa44e2",
       "milestone": "FM v1",
       "commentsTotal": 25
     },
@@ -2193,10 +2193,10 @@
       "state": "OPEN",
       "path": "neo-agent-institution/issues/chunk-3/issue-490.md",
       "closedAt": null,
-      "updatedAt": "2026-12-29T09:11:03Z",
-      "contentHash": "150888842365ac135ea545fd766639231e336933435530e324f1357f21688875",
+      "updatedAt": "2026-12-29T22:10:14Z",
+      "contentHash": "60274addce0486c37ffcb74ef8dedd564c56402a3ecdbdcd534d451e811402bd",
       "milestone": "FM v1",
-      "commentsTotal": 16
+      "commentsTotal": 19
     },
     "491": {
       "state": "CLOSED",
@@ -3759,8 +3759,8 @@
       "state": "OPEN",
       "path": "neo-agent-institution/issues/chunk-5/issue-890.md",
       "closedAt": null,
-      "updatedAt": "2026-12-29T13:27:28Z",
-      "contentHash": "931ab38d6d6fe54107d4561a8ebf64484c2c9abd329b2f54be99a7adb9ad1cb2",
+      "updatedAt": "2026-12-29T18:20:44Z",
+      "contentHash": "f9a45f5cbd59e3a9843f9fc8df4f469c6c1a2e0f90a3b99b0979a9b79bcbf9c4",
       "milestone": null,
       "commentsTotal": 6
     },

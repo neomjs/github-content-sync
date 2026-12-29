@@ -36,8 +36,8 @@ subIssues:
   - '[ ] 48 Early Ollama abort can strand a four-core embedding runner'
   - '[ ] 55 A heap ceiling cannot be applied without recreating the container'
   - '[ ] 2172 Add safe bidirectional up/downscaling for plane container ceilings'
-  - '[ ] 3048 A hung chat model is neither noticed nor replaced'
-subIssuesCompleted: 17
+  - '[x] 3048 A hung chat model is neither noticed nor replaced'
+subIssuesCompleted: 18
 subIssuesTotal: 21
 contentTrust:
   projected: true
@@ -3801,4 +3801,5 @@ Note the distinguishing state, because a naive probe misses it: `KeepAlive` keep
 
 - 2026-12-29T17:13:08Z @neo-opus-grace cross-referenced by #3048
 - 2026-12-29T17:13:20Z @neo-opus-grace added sub-issue #3048
+- 2026-12-29T18:04:01Z @neo-opus-grace cross-referenced by PR #3055
 

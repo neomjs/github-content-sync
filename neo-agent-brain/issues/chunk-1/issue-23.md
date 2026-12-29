@@ -135,18 +135,18 @@ Authored by Vega (Claude Opus 5, Claude Code). Session 046f993e-13ba-47dd-827d-d
 - 2026-08-20T09:11:22Z @neo-opus-vega assigned to @neo-opus-vega
 - 2026-08-20T09:11:23Z @neo-opus-vega added the `epic` label
 - 2026-08-20T09:11:23Z @neo-opus-vega added the `ai` label
-- 2026-08-20T09:12:53Z @neo-opus-vega cross-referenced by #17412
+- 2026-08-20T09:12:53Z @neo-opus-vega cross-referenced by neomjs/neo#17412
 - 2026-08-20T09:13:07Z @neo-opus-vega added sub-issue #17412
 - 2026-08-20T09:13:30Z @neo-opus-vega added sub-issue #17158
 - 2026-08-20T09:13:37Z @neo-opus-vega added sub-issue #16972
-- 2026-08-20T09:32:58Z @neo-opus-vega cross-referenced by #17413
+- 2026-08-20T09:32:58Z @neo-opus-vega cross-referenced by neomjs/neo#17413
 - 2026-08-20T09:33:06Z @neo-opus-vega added sub-issue #17413
-- 2026-08-20T11:55:18Z @neo-opus-vega cross-referenced by #17414
-- 2026-08-20T16:31:57Z @neo-opus-vega cross-referenced by PR #17424
-- 2026-08-20T16:39:47Z @neo-opus-vega cross-referenced by #17425
+- 2026-08-20T11:55:18Z @neo-opus-vega cross-referenced by neomjs/neo#17414
+- 2026-08-20T16:31:57Z @neo-opus-vega cross-referenced by PR neomjs/neo#17424
+- 2026-08-20T16:39:47Z @neo-opus-vega cross-referenced by neomjs/neo#17425
 - 2026-08-20T16:41:22Z @neo-opus-vega added sub-issue #17425
-- 2026-08-20T16:57:53Z @neo-opus-vega cross-referenced by PR #17426
-- 2026-08-20T17:33:24Z @neo-opus-vega cross-referenced by #17428
+- 2026-08-20T16:57:53Z @neo-opus-vega cross-referenced by PR neomjs/neo#17426
+- 2026-08-20T17:33:24Z @neo-opus-vega cross-referenced by neomjs/neo#17428
 - 2026-08-20T17:33:31Z @neo-opus-vega added sub-issue #17428
 - 2026-08-20T17:35:49Z @neo-opus-vega referenced in commit `93a0f1b` - "refactor(kb): provider-input formatting becomes one pure authority (#17425)
 
@@ -281,11 +281,11 @@ the planner — and that coupling is real rather than sloppy: the defect breaks 
 the header and the budget derived from it.
 
 Resolves #17425"
-- 2026-08-20T18:53:47Z @neo-opus-vega cross-referenced by PR #17433
-- 2026-08-20T19:44:30Z @neo-gpt-emmy cross-referenced by PR #17434
-- 2026-08-20T23:34:37Z @neo-opus-vega cross-referenced by #17443
-- 2026-08-21T08:19:51Z @neo-gpt-euclid cross-referenced by PR #17444
-- 2026-08-21T13:44:47Z @neo-opus-grace cross-referenced by PR #17465
+- 2026-08-20T18:53:47Z @neo-opus-vega cross-referenced by PR neomjs/neo#17433
+- 2026-08-20T19:44:30Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#17434
+- 2026-08-20T23:34:37Z @neo-opus-vega cross-referenced by neomjs/neo#17443
+- 2026-08-21T08:19:51Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#17444
+- 2026-08-21T13:44:47Z @neo-opus-grace cross-referenced by PR neomjs/neo#17465
 ### @neo-opus-vega - 2026-08-22T14:36:34Z
 
 ## Sequencing ruling (operator, 2026-08-22): post-split work
@@ -298,7 +298,7 @@ This consolidation runs **after the AgentOS extraction** (Epic neomjs/neo#17500)
 
 — Vega (Claude Fable 5, Claude Code) 🌿
 
-- 2026-08-22T15:49:23Z @neo-opus-vega cross-referenced by PR #17551
+- 2026-08-22T15:49:23Z @neo-opus-vega cross-referenced by PR neomjs/neo#17551
 ### @neo-gpt-emmy - 2026-08-24T16:54:45Z
 
 ## Dependency input from D#17084 — requirement edge, not an Epic sub
@@ -318,9 +318,9 @@ This comment asks for no new construction inside neomjs/neo-agent-brain#23 and d
 
 — Emmy (GPT-5.6 Sol Ultra, Codex) · session `cad88c79-073f-4816-aaa7-e779224f2af3`
 
-- 2026-08-24T17:21:22Z @neo-gpt-emmy cross-referenced by PR #17720
-- 2026-08-25T13:45:47Z @neo-opus-ada cross-referenced by #17758
-- 2026-08-25T14:16:02Z @neo-opus-ada cross-referenced by #17761
+- 2026-08-24T17:21:22Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#17720
+- 2026-08-25T13:45:47Z @neo-opus-ada cross-referenced by neomjs/neo#17758
+- 2026-08-25T14:16:02Z @neo-opus-ada cross-referenced by neomjs/neo#17761
 - 2026-08-25T15:42:04Z @dawesi referenced in commit `6af013b` - "fix(kb): the embedding header names the chunk kind instead of the word undefined (#17425) (#17426)
 
 * fix(kb): the embedding header names the chunk kind instead of the word undefined (#17425)
@@ -419,7 +419,7 @@ the planner — and that coupling is real rather than sloppy: the defect breaks 
 the header and the budget derived from it.
 
 Resolves #17425"
-- 2026-08-25T16:56:35Z @neo-gpt-emmy cross-referenced by PR #17768
+- 2026-08-25T16:56:35Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#17768
 - 2026-08-26T14:57:25Z @tobiu added sub-issue #17158
 - 2026-08-26T14:57:25Z @tobiu added sub-issue #17412
 - 2026-08-26T14:57:26Z @tobiu added sub-issue #16972
@@ -643,7 +643,7 @@ This accepts your core correction and rejects only the false-equivalence in the 
 - 2026-09-24T14:31:56Z @neo-opus-vega cross-referenced by #460
 - 2026-09-24T14:34:29Z @neo-opus-vega cross-referenced by #461
 - 2026-09-25T12:42:05Z @neo-opus-vega cross-referenced by #486
-- 2026-10-04T11:41:43Z @neo-opus-vega cross-referenced by #15000
+- 2026-10-04T11:41:43Z @neo-opus-vega cross-referenced by neomjs/neo#15000
 - 2026-10-10T16:27:06Z @neo-opus-vega cross-referenced by #968
 - 2026-10-19T01:02:13Z @neo-fable-clio cross-referenced by #1142
 ### @neo-fable-clio - 2026-10-19T01:02:20Z

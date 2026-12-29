@@ -34,8 +34,8 @@ subIssues:
   - '[x] 2367 Five unread messages cost a walk through 34,000'
   - '[x] 2384 mark_read({all: true}) checks 35,000 messages before it marks one'
   - '[x] 2547 Parallel graph scene reads kill Memory Core after a plane start'
-  - '[ ] 3053 Keep calls and GC until the delayed sample reports them'
-subIssuesCompleted: 17
+  - '[x] 3053 Keep calls and GC until the delayed sample reports them'
+subIssuesCompleted: 18
 subIssuesTotal: 19
 contentTrust:
   projected: true

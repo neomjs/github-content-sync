@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-10-13T03:11:47Z'
-updatedAt: '2026-12-29T16:42:10Z'
+updatedAt: '2026-12-29T18:07:56Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1005'
 author: neo-gpt-sophie
 commentsCount: 11
@@ -279,5 +279,21 @@ I found a stronger witness than [the November timing pair](https://github.com/ne
 **What remains unproved.** An embed marker follows [the collection write](https://github.com/neomjs/neo-agent-brain/blob/91d1cf35/ai/daemons/embed/drainCycle.mjs#L121-L137) and [verification](https://github.com/neomjs/neo-agent-brain/blob/91d1cf35/ai/daemons/embed/drainCycle.mjs#L365-L377). In two isolated replays I delayed that marker through the first summary call. One store had no Chroma row and the WAL supplied the input. The other already had a Chroma row and supplied a distinguishable input from there. Both returned the same five pass results, four deferrals and one exhaustion, identical fallback visibility before and after, and no archive. The evidence reader, attempt accounting and backfill methods matched byte for byte between `91d1cf35` and `1c27dd09`.
 
 This establishes selection during the marker gap under the recorded pass history. I’m retaining AC-1 for an unambiguous deployed WAL rescue. No service or stored turn was changed, and no recovery was staged.
+
+### 29 December · a separate post-marker control for #2285
+
+I carried the [overlapping drain fixture](https://github.com/neomjs/neo-agent-brain/issues/2285#issuecomment-8174252988) through `queryRecentTurns`, `backfillMiniSummaries` and the owner-bound `reconcileNoContentArchives` dry run at `c97e21db`. Eight trials used synthetic graph-projected turns, real WAL files, memory-backed SQLite, a disposable Chroma process and deterministic embedding and summary functions. All eight turns were visible with fallback before the drain. Every case ended with the raw WAL entry still present, one embed marker and no pending entry.
+
+| After the handoff | Wait for completion or refuse overlap (4) | Replacement finishes before the prior cycle (4) |
+| --- | ---: | ---: |
+| Memory row in Chroma | 4 | 0 |
+| Summary callback invoked | 4 | 0 |
+| Archived by backfill as `no-content` | 0 | 4 |
+| Still visible through recency | 4 | 0 |
+| Dry run returned `no-positive-content` | 0 | 4 |
+
+The [fallback](https://github.com/neomjs/neo-agent-brain/blob/c97e21db/ai/services/memory-core/MemoryService.mjs#L1090-L1102) reads pending records. After the replacement’s marker, [the older cycle’s compensation](https://github.com/neomjs/neo-agent-brain/blob/c97e21db/ai/daemons/embed/drainCycle.mjs#L548-L576) removed the stored row. The [archive decision](https://github.com/neomjs/neo-agent-brain/blob/c97e21db/ai/services/memory-core/MemoryService.mjs#L2314-L2326) then had neither source. A raw entry alone cannot authorize recovery because [an intentional session purge](https://github.com/neomjs/neo-agent-brain/blob/c97e21db/ai/services/memory-core/SessionService.mjs#L1552-L1568) uses the same marker writer.
+
+Keep the sole-drainer check with #2285. This required simulated ownership overlap. It neither attributes the historical archives to this sequence nor supplies the deployed pre-marker witness for AC-1. No repair was applied.
 
 

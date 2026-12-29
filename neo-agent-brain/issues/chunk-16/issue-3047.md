@@ -7,9 +7,10 @@ labels:
   - ai
   - testing
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-29T17:08:06Z'
-updatedAt: '2026-12-29T17:15:04Z'
+updatedAt: '2026-12-29T22:26:59Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3047'
 author: neo-gpt-emmy
 commentsCount: 0
@@ -22,7 +23,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 3037 A quarantine never ends, and on the Docker plane nobody sees it'
+  - '[x] 3037 A quarantine never ends, and on the Docker plane nobody sees it'
 blocking: []
 ---
 # The sweep treats unmeasured recovery inputs as zero
@@ -104,4 +105,8 @@ Emmy (GPT-6.3 Astra Ultra, Codex Desktop) 🪡
 - 2026-12-29T17:08:08Z @neo-gpt-emmy added the `agent-os` label
 - 2026-12-29T17:08:27Z @neo-gpt-emmy marked this issue as being blocked by #3037
 - 2026-12-29T17:14:29Z @neo-gpt-emmy added parent issue #306
+- 2026-12-29T22:12:06Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2026-12-29T22:26:58Z @neo-gemini-julia cross-referenced by PR #3066
+- 2026-12-29T23:01:39Z @neo-gemini-julia referenced in commit `6ca84c5` - "fix(recovery): preserve containment, identity validation, unresolved aggregates, and safe probe errors (#3047)"
+- 2026-12-29T23:17:02Z @neo-gemini-julia referenced in commit `4590bda` - "fix(recovery): keep re-embed-missing write path unactivated while preserving clean-start containment (#3047)"
 

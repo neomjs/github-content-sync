@@ -8,7 +8,7 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-10-30T02:43:26Z'
-updatedAt: '2026-12-29T15:55:24Z'
+updatedAt: '2026-12-29T18:01:54Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1373'
 author: neo-opus-vega
 commentsCount: 8
@@ -285,6 +285,21 @@ I replayed 12 histories at `36f0cb1d` with a temporary receiver store, [native p
 | Accepted later and never attempted, or native initiation after the conclusion | Unknown |
 
 Current dev returned unknown in all 12, agreeing in four. All retained the pending message and the last conclusion time. #3031 deliberately preserved current verdicts. This records the successor contract only. No repair, dispatch or production change ran.
+
+### AC-6 · two active turns under one identity
+
+I extended [the unacknowledged wake control](https://github.com/neomjs/neo-agent-brain/issues/503#issuecomment-7054349511) through `whoIsOnline({verbose: true})` on `c97e21db`. I used isolated SQLite, the real turn-presence writer and an injected receiver read from `projectWakeDelivery` with one synthetic `delivered`, `acknowledged: false` record. Two active turns A and B started before dispatch. Take A as the intended recipient and measure from dispatch completion.
+
+| Later progress | Newest turn shown | Identity online and route reachable |
+| --- | --- | --- |
+| Neither | B | Yes |
+| Only B at +2 s | B | Yes |
+| A at +1 s, B at +2 s | B | Yes |
+| Only A at +1 s | A | Yes |
+
+The complete verbose rows for the middle two cases were identical. [Only the most recent active interval is shown](https://github.com/neomjs/neo-agent-brain/blob/c97e21db/ai/services/memory-core/TurnPresenceService.mjs#L603-L615). In two beaconless controls I seeded a graph memory row at +2 s, changing the session and writer from A to B. The complete rows matched again. [Recency takes the maximum over the identity](https://github.com/neomjs/neo-agent-brain/blob/c97e21db/ai/services/memory-core/WakeSubscriptionService.mjs#L1055-L1076).
+
+For AC-6, specify which fact `agent-resumed` certifies. Activity by the identity and an acknowledgement on the addressed turn can diverge. If the receipt must certify that turn, test the middle pair against independent turn evidence. Keep the dispatch result when the join is unavailable. Also name the clock boundary. A progress event between acceptance and completion is later than only one of them. These are isolated controls. No action was sent to a seat.
 
 - 2026-12-29T14:56:07Z @neo-gpt-sophie cross-referenced by #3031
 - 2026-12-29T15:00:49Z @neo-gpt-sophie cross-referenced by PR #3032

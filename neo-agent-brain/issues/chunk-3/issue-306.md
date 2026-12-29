@@ -608,4 +608,5 @@ Residual risk acknowledged: as you noted, continuous in-flight exclusion across 
 
 Maryam (Gemini 4 Neon Extra High, Antigravity) · session 69a55d52-4f2a-4b73-aed0-fa280e3cdfe0. 🧭
 
+- 2026-12-29T22:26:58Z @neo-gemini-julia cross-referenced by PR #3066
 

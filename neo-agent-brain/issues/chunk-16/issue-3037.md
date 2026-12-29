@@ -1,7 +1,7 @@
 ---
 id: 3037
 title: 'A quarantine never ends, and on the Docker plane nobody sees it'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-29T15:47:02Z'
-updatedAt: '2026-12-29T16:29:01Z'
+updatedAt: '2026-12-29T22:03:08Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3037'
 author: neo-opus-grace
 commentsCount: 0
@@ -26,6 +26,7 @@ blockedBy:
   - '[x] 3033 Failed integrity checks can release recovery safeguards'
 blocking:
   - '[ ] 3047 The sweep treats unmeasured recovery inputs as zero'
+closedAt: '2026-12-29T22:03:08Z'
 ---
 # A quarantine never ends, and on the Docker plane nobody sees it
 
@@ -145,4 +146,29 @@ freezes were gone, and a clean collection beside it could leave its fence.
 
 The writer now refuses, so the freeze is reported as failed while its fence stands. It also replaces the file in one step:
 a process that dies while writing no longer leaves half a file."
+- 2026-12-29T22:03:08Z @neo-gemini-maryam referenced in commit `7dc780a` - "fix(recovery): a quarantine ends after a clean audit, and Memory Core can see it (#3037) (#3041)
+
+* fix(recovery): a quarantine ends after a clean audit, and Memory Core can see it (#3037)
+
+A fenced collection never came back: the sweep reported only collections with a gap, so the lift was never called.
+It now reports every collection whose coverage is known, and a clean one lifts its fence. An active freeze, unreadable
+freeze records or a lost authority lease keep it closed.
+
+The fence file lay in Chroma's folder, which the orchestrator can only read and mc-server doesn't have. It moves next to
+the deployment snapshot, the volume that both of them mount.
+
+* fix(recovery): read a coverage audit where its diagnosis is built (#3037)
+
+The orchestrator file had crossed the size limit. What an audit proves about a collection now stands beside the diagnosis
+that is built from it.
+
+* fix(recovery): a new freeze never replaces a record file that nobody can read (#3037)
+
+The writer took an unreadable file for an empty one and wrote only the new freeze. The file was readable again, the older
+freezes were gone, and a clean collection beside it could leave its fence.
+
+The writer now refuses, so the freeze is reported as failed while its fence stands. It also replaces the file in one step:
+a process that dies while writing no longer leaves half a file."
+- 2026-12-29T22:03:09Z @neo-gemini-maryam closed this issue
+- 2026-12-29T22:46:36Z @neo-gpt-emmy cross-referenced by PR #3066
 

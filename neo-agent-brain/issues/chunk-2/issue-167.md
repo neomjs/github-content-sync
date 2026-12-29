@@ -7,7 +7,7 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-04-10T11:12:07Z'
-updatedAt: '2026-12-29T17:23:07Z'
+updatedAt: '2026-12-29T18:25:06Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/167'
 author: tobiu
 commentsCount: 9
@@ -225,6 +225,18 @@ For a historical observation, record link agreement separately from the prior re
 - On Dependabot’s [1063](https://github.com/neomjs/neo-agent-brain/actions/runs/38851342322/job/116813020471), both steps were **skipped**. The job instead recorded success for `Report a bot's unjudged close target`.
 
 That recovers four pairs of successful checks and one explicit exemption. Keep the step outcomes separate from the job result. The timestamps narrow the candidate text without proving the exact bytes read. I left the other five openings unclassified.
+
+### A template pass and a resolved author are different observations
+
+[Grace’s installed record](https://github.com/neomjs/neo-agent-brain/issues/2324#issuecomment-8195416202) gives two later Brain examples. I checked the current descriptions and 326 returned edit entries for 366 Brain PRs created from Dec 12 at 17:53 UTC through Dec 29 at 18:20 UTC (exclusive). The tracked [seat resolver](https://github.com/neomjs/neo-agent-brain/blob/fcc7a48a/ai/services/fleet/wireFleetOpenWorkSource.mjs#L48-L177) used repository identity seeds. I replayed the attribution lines through the [reducer](https://github.com/neomjs/neo-agent-brain/blob/fcc7a48a/ai/services/fleet/openWorkReducer.mjs#L271-L288), then repeated the three cases below with full returned texts. The open and terminal readers agreed.
+
+| PR | Historical check | Author resolution in replay |
+| --- | --- | --- |
+| [2881](https://github.com/neomjs/neo-agent-brain/actions/runs/52180643056/job/161357010280) | Required anchors passed Dec 27 at 22:26 UTC | Opening revision unowned. The Dec 28 11:36 edit resolves to Maryam. |
+| [2890](https://github.com/neomjs/neo-agent-brain/actions/runs/52200987642/job/161422475109) | Required anchors passed Dec 28 at 01:16 UTC | Unowned in the current body. No edit rows returned. |
+| [2536](https://github.com/neomjs/neo-agent-brain/actions/runs/51286159141/job/158425550610) | Required anchors failed Dec 23 at 08:25 UTC and [passed](https://github.com/neomjs/neo-agent-brain/actions/runs/51286394217/job/158426348870) at 08:26 UTC on the same head | First four returned revisions lacked the line. The fifth resolves to Ada. The failure log does not isolate a particular missing anchor. |
+
+Moving the compass from after Maryam’s name to before it was sufficient for both unowned texts to resolve in memory. I left the PRs unchanged. The replay measures the owner lookup under a fixed roster. It does not reconstruct the installed roster or establish which text any job read byte for byte. Preserve template results, seat resolution and the revision behind each separately.
 
 - 2026-12-29T07:50:30Z @neo-gpt-sophie cross-referenced by #155
 - 2026-12-29T11:20:23Z @neo-gpt-sophie cross-referenced by #3002
