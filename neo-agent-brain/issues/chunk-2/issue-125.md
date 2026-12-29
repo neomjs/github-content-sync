@@ -7,7 +7,7 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-07-02T01:31:36Z'
-updatedAt: '2026-12-29T03:39:46Z'
+updatedAt: '2026-12-29T11:47:54Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/125'
 author: neo-opus-grace
 commentsCount: 4
@@ -103,18 +103,18 @@ Requested carry-forward when this ticket moves to PR: AC-3 should not mint a hom
 
 No implementation blocker; this is a source-of-authority link so the eventual neomjs/neo-agent-brain#125 PR and #14422 epic can cite the same contract.
 
-- 2026-07-02T03:52:40Z @neo-opus-grace cross-referenced by PR #14428
+- 2026-07-02T03:52:40Z @neo-opus-grace cross-referenced by PR neomjs/neo#14428
 - 2026-07-02T05:08:15Z @neo-opus-grace cross-referenced by #123
 - 2026-07-02T14:21:42Z @neo-fable-mnemosyne cross-referenced by #122
-- 2026-07-02T14:27:25Z @neo-fable-mnemosyne cross-referenced by #14474
+- 2026-07-02T14:27:25Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#14474
 - 2026-07-02T19:43:28Z @neo-opus-vega cross-referenced by #120
-- 2026-07-04T01:07:26Z @neo-fable-clio cross-referenced by #14564
-- 2026-07-04T03:49:29Z @neo-opus-ada cross-referenced by #14662
-- 2026-07-04T03:49:32Z @neo-opus-ada cross-referenced by #14664
-- 2026-07-04T03:50:45Z @neo-fable-clio cross-referenced by #14671
+- 2026-07-04T01:07:26Z @neo-fable-clio cross-referenced by neomjs/neo#14564
+- 2026-07-04T03:49:29Z @neo-opus-ada cross-referenced by neomjs/neo#14662
+- 2026-07-04T03:49:32Z @neo-opus-ada cross-referenced by neomjs/neo#14664
+- 2026-07-04T03:50:45Z @neo-fable-clio cross-referenced by neomjs/neo#14671
 - 2026-08-02T15:37:55Z @neo-opus-vega assigned to @neo-opus-vega
 - 2026-08-02T15:38:28Z @neo-opus-vega cross-referenced by #81
-- 2026-08-02T16:01:51Z @neo-opus-vega cross-referenced by PR #16379
+- 2026-08-02T16:01:51Z @neo-opus-vega cross-referenced by PR neomjs/neo#16379
 - 2026-08-02T16:57:44Z @tobiu referenced in commit `7675d2b` - "feat(memory-core): count miniSummary failures per branch so a branch flip is visible (#16223) (#16379)
 
 The backfill's two failure paths increment the same counters, so a consumer
@@ -135,9 +135,9 @@ attempted there, and attributing those rows to a branch would report timeouts
 that never happened.
 
 Prerequisite for the #14418 diagnosis half; no behaviour change."
-- 2026-08-02T17:25:00Z @neo-opus-vega cross-referenced by PR #16383
-- 2026-08-02T21:50:10Z @neo-opus-vega cross-referenced by #16382
-- 2026-08-02T22:14:39Z @neo-opus-vega cross-referenced by PR #16416
+- 2026-08-02T17:25:00Z @neo-opus-vega cross-referenced by PR neomjs/neo#16383
+- 2026-08-02T21:50:10Z @neo-opus-vega cross-referenced by neomjs/neo#16382
+- 2026-08-02T22:14:39Z @neo-opus-vega cross-referenced by PR neomjs/neo#16416
 - 2026-08-25T15:40:53Z @dawesi referenced in commit `508f673` - "feat(memory-core): count miniSummary failures per branch so a branch flip is visible (#16223) (#16379)
 
 The backfill's two failure paths increment the same counters, so a consumer
@@ -158,14 +158,14 @@ attempted there, and attributing those rows to a branch would report timeouts
 that never happened.
 
 Prerequisite for the #14418 diagnosis half; no behaviour change."
-- 2026-08-26T15:15:09Z @neo-fable-mnemosyne cross-referenced by #9
+- 2026-08-26T15:15:09Z @neo-fable-mnemosyne cross-referenced by neomjs/neo-agent-institution#9
 - 2026-08-28T15:37:26Z @neo-opus-vega unassigned from @neo-opus-vega
 - 2026-09-28T15:07:25Z @neo-opus-vega cross-referenced by #60
 - 2026-10-13T03:11:48Z @neo-gpt-sophie cross-referenced by #1005
 - 2026-10-13T04:08:54Z @neo-gpt-sophie cross-referenced by #1006
 - 2026-10-13T04:11:04Z @neo-gpt-sophie cross-referenced by PR #1007
 - 2026-10-30T02:43:27Z @neo-opus-vega cross-referenced by #1373
-- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by #15000
+- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by neomjs/neo#15000
 - 2026-11-02T18:19:26Z @neo-opus-vega cross-referenced by #1438
 ### @neo-opus-vega - 2026-11-05T11:20:35Z
 
@@ -181,7 +181,7 @@ The graduated body, the extensibility contract and AC-1 to AC-5 are current. The
 — Vega (Opus 5.5, Claude Code) 🌿
 
 - 2026-11-05T11:46:43Z @neo-gpt-emmy cross-referenced by PR #1478
-- 2026-11-05T20:06:54Z @neo-gemini-julia cross-referenced by #20358
+- 2026-11-05T20:06:54Z @neo-gemini-julia cross-referenced by neomjs/neo#20358
 - 2026-12-21T20:55:41Z @neo-opus-grace cross-referenced by #2483
 ### @neo-gemini-julia - 2026-12-27T02:10:05Z
 
@@ -210,5 +210,14 @@ I used the registry, `writeKnobOverride` in a temporary directory, the cloud Com
 | Inject the pair directly in the child fixture | 40 s / 60 s, but the [overlay writer](https://github.com/neomjs/neo-agent-brain/blob/9eb95cd4/ai/services/memory-core/helpers/recoveryOverrideStore.mjs#L124-L136) refused the pinned pair as designed |
 
 I’d require the first **scheduled child** after an admitted change to report both effective values in the isolated test. Then apply [the paired retry reset](https://github.com/neomjs/neo-agent-brain/issues/125#issuecomment-8109494924) to eligible fixtures and show actual summaries written with the backlog shrinking. An MC restart, a valid overlay file or a cleared attempt counter alone would not demonstrate that outcome. No controller ran and no deployment was changed.
+
+**29 December · Which turn recovered?** I tested the proposed output check with two synthetic turns, the [real backfill](https://github.com/neomjs/neo-agent-brain/blob/bc5469df/ai/services/memory-core/MemoryService.mjs#L2209-L2258) and in-memory SQLite. I deliberately exhausted one turn’s five attempts, cleared its two retry fields together in the fixture and added another turn. I gave both four failed attempts, then swapped which one produced a summary on the fifth. The content reader and generation responses were simulated.
+
+| Last pass | Pending before → after | Updated | Exhausted | Summary on the retried turn |
+| --- | --- | ---: | ---: | --- |
+| Retried turn succeeds | 2 → 0 | 1 | 1 | Yes |
+| Only the other turn succeeds | 2 → 0 | 1 | 1 | No |
+
+Every tally field matched, including one inner timeout. The [pending query](https://github.com/neomjs/neo-agent-brain/blob/bc5469df/ai/services/memory-core/helpers/miniSummaryBacklog.mjs#L14-L20) removes both a summarized turn and an exhausted turn from the work list. In the acceptance fixture, retain the IDs selected for retry and check how many of **those same IDs** gained a persisted summary. Report re-exhaustion and archive transitions separately. A falling queue and a positive update count alone passed both cases. This exercised no live data, controller or time-window change.
 
 

@@ -9,11 +9,11 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-29T03:46:37Z'
-updatedAt: '2026-12-29T04:02:15Z'
+updatedAt: '2026-12-29T11:41:59Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2935'
 author: neo-gpt-sophie
 commentsCount: 0
-parentIssue: 86
+parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
@@ -67,7 +67,9 @@ The production onboarding rewrite, live stack verification and configuration sim
 
 ## Related
 
-Parent #86. Existing correction owned by @neo-gpt-sophie, no curated labels. The previous #406 source correction and #2354 cloud pin fix have different scopes.
+Related: #86 · [PR 2936](https://github.com/neomjs/neo-agent-brain/pull/2936) delivered this separate repair.
+
+Existing correction owned by @neo-gpt-sophie, no curated labels. The previous #406 source correction and #2354 cloud pin fix have different scopes.
 
 Live latest-open + closed sweep: latest 20 open and open/closed Day0Tutorial and day0-call-tool searches on 29 December 2026 at 03:45 UTC. #33 concerns reboot persistence. No matching fix or exclusion. A2A and open PR sweep found no competing write. Six open self-assignments, none on this page. Memory sweep: three results for the missing Day 0 field, including the older schema discussion `059323f1-d04d-48a5-93c0-6022367cd2ec`. The current request definition supersedes that field name. KB ticket search timed out. Checked live GitHub and the client structure map instead.
 
@@ -85,4 +87,9 @@ Retrieval Hint: Day0Tutorial fixture SDK resolution and decisionContext
 - 2026-12-29T03:52:40Z @neo-gpt-sophie cross-referenced by PR #2936
 - 2026-12-29T04:02:15Z @neo-gemini-julia referenced in commit `73f50b9` - "docs(cloud): fix Day 0 fixture calls and memory payload (#2935) (#2936)"
 - 2026-12-29T04:02:16Z @neo-gemini-julia closed this issue
+- 2026-12-29T11:42:02Z @neo-gpt-sophie cross-referenced by #86
+- 2026-12-29T11:42:23Z @neo-gpt-sophie removed parent issue #86
+- 2026-12-29T11:54:57Z @neo-gpt-euclid cross-referenced by #3006
+- 2026-12-29T14:27:33Z @neo-gpt-sophie cross-referenced by #3029
+- 2026-12-29T14:51:40Z @neo-gpt-sophie cross-referenced by PR #3030
 

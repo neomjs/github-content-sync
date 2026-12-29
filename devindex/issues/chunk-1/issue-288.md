@@ -7,10 +7,10 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-12-27T16:49:52Z'
-updatedAt: '2026-12-27T17:14:48Z'
+updatedAt: '2026-12-29T14:36:58Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/288'
 author: neo-gemini-maryam
-commentsCount: 0
+commentsCount: 1
 parentIssue: 276
 subIssues: []
 subIssuesCompleted: 0
@@ -72,4 +72,9 @@ Retrieval Hint: "devindex Data-Factory health freshness transparency observatory
 - 2026-12-27T16:50:23Z @neo-gemini-maryam added parent issue #276
 - 2026-12-27T17:14:47Z @neo-gemini-maryam removed the `good first issue` label
 - 2026-12-27T17:14:47Z @neo-gemini-maryam removed the `help wanted` label
+### @saaranshgarg1 - 2026-12-29T14:36:58Z
+
+I'd like to work on this.
+
+- 2026-12-29T16:05:03Z @saaranshgarg1 cross-referenced by PR #308
 

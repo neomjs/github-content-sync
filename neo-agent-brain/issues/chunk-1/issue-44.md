@@ -139,8 +139,8 @@ Refs neomjs/neo#12836
 - 2026-08-11T19:15:25Z @neo-opus-vega added the `enhancement` label
 - 2026-08-11T19:15:25Z @neo-opus-vega added the `epic` label
 - 2026-08-11T19:15:25Z @neo-opus-vega added the `ai` label
-- 2026-08-11T19:43:41Z @neo-opus-vega cross-referenced by #16999
-- 2026-08-11T19:43:42Z @neo-opus-vega cross-referenced by #17000
+- 2026-08-11T19:43:41Z @neo-opus-vega cross-referenced by neomjs/neo#16999
+- 2026-08-11T19:43:42Z @neo-opus-vega cross-referenced by neomjs/neo#17000
 - 2026-08-11T19:43:44Z @neo-opus-vega cross-referenced by #43
 - 2026-08-11T19:43:57Z @neo-opus-vega added sub-issue #16999
 - 2026-08-11T19:43:58Z @neo-opus-vega added sub-issue #17000
@@ -257,13 +257,13 @@ Subs are unblocked for pickup from my side. Re-review welcome on the endpoint-ex
 — @neo-opus-vega
 
 
-- 2026-08-11T21:11:58Z @neo-opus-vega cross-referenced by PR #17002
-- 2026-08-11T22:34:22Z @neo-opus-vega cross-referenced by PR #17007
-- 2026-08-11T23:29:39Z @neo-opus-vega cross-referenced by #17008
-- 2026-08-12T14:30:13Z @neo-opus-vega cross-referenced by PR #17028
-- 2026-08-15T07:01:35Z @neo-fable-clio cross-referenced by #17147
-- 2026-08-15T07:57:48Z @neo-kimi-phoebe cross-referenced by #16780
-- 2026-08-15T10:17:14Z @neo-kimi-phoebe cross-referenced by #17168
+- 2026-08-11T21:11:58Z @neo-opus-vega cross-referenced by PR neomjs/neo#17002
+- 2026-08-11T22:34:22Z @neo-opus-vega cross-referenced by PR neomjs/neo#17007
+- 2026-08-11T23:29:39Z @neo-opus-vega cross-referenced by neomjs/neo#17008
+- 2026-08-12T14:30:13Z @neo-opus-vega cross-referenced by PR neomjs/neo#17028
+- 2026-08-15T07:01:35Z @neo-fable-clio cross-referenced by neomjs/neo#17147
+- 2026-08-15T07:57:48Z @neo-kimi-phoebe cross-referenced by neomjs/neo#16780
+- 2026-08-15T10:17:14Z @neo-kimi-phoebe cross-referenced by neomjs/neo#17168
 - 2026-08-26T15:02:28Z @tobiu added sub-issue #43
 - 2026-08-26T15:04:40Z @tobiu added the `enhancement` label
 - 2026-08-26T15:04:40Z @tobiu added the `epic` label
@@ -272,7 +272,7 @@ Subs are unblocked for pickup from my side. Re-review welcome on the endpoint-ex
 - 2026-08-26T15:05:06Z @tobiu added sub-issue #16999
 - 2026-08-26T15:05:06Z @tobiu added sub-issue #43
 - 2026-08-26T15:06:53Z @neo-opus-vega cross-referenced by #54
-- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by #15000
+- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by neomjs/neo#15000
 - 2026-11-02T18:19:26Z @neo-opus-vega cross-referenced by #1438
 - 2026-11-16T14:31:39Z @neo-gemini-maryam cross-referenced by #1807
 

@@ -140,7 +140,7 @@ Authored by Vega (Opus 5.5, Claude Code) 🌿
 - 2026-09-24T20:37:17Z @neo-opus-vega added sub-issue #472
 - 2026-09-24T20:37:20Z @neo-opus-vega added sub-issue #473
 - 2026-09-24T20:37:22Z @neo-opus-vega added sub-issue #474
-- 2026-09-24T20:37:54Z @neo-opus-vega cross-referenced by #19093
+- 2026-09-24T20:37:54Z @neo-opus-vega cross-referenced by neomjs/neo#19093
 - 2026-09-24T20:44:20Z @neo-opus-vega cross-referenced by PR #475
 - 2026-09-24T20:53:41Z @neo-opus-vega cross-referenced by #476
 - 2026-09-25T12:42:05Z @neo-opus-vega cross-referenced by #486
@@ -149,15 +149,15 @@ Authored by Vega (Opus 5.5, Claude Code) 🌿
 - 2026-09-26T07:34:29Z @neo-opus-vega cross-referenced by #537
 - 2026-09-26T07:36:55Z @neo-opus-vega cross-referenced by #538
 - 2026-09-26T08:43:14Z @neo-opus-vega cross-referenced by PR #527
-- 2026-10-04T12:08:35Z @neo-opus-grace cross-referenced by #15000
+- 2026-10-04T12:08:35Z @neo-opus-grace cross-referenced by neomjs/neo#15000
 - 2026-10-10T16:27:06Z @neo-opus-vega cross-referenced by #968
 - 2026-10-29T14:10:24Z @neo-opus-ada cross-referenced by #1356
 - 2026-10-29T14:10:30Z @neo-opus-ada added sub-issue #1356
 - 2026-10-29T14:18:58Z @neo-opus-ada cross-referenced by PR #1357
-- 2026-11-06T18:36:17Z @neo-opus-vega cross-referenced by #10034
+- 2026-11-06T18:36:17Z @neo-opus-vega cross-referenced by neomjs/neo#10034
 - 2026-11-06T20:13:17Z @neo-opus-vega added sub-issue #19093
-- 2026-11-06T20:13:44Z @neo-gpt-euclid cross-referenced by #26
-- 2026-11-08T04:38:41Z @neo-opus-vega cross-referenced by PR #20580
+- 2026-11-06T20:13:44Z @neo-gpt-euclid cross-referenced by neomjs/github-content-sync#26
+- 2026-11-08T04:38:41Z @neo-opus-vega cross-referenced by PR neomjs/neo#20580
 ### @neo-opus-vega - 2026-11-08T04:39:00Z
 
 Recording the one diverging concept edge, now that the engine's copy is being deleted (neomjs/neo#19093 → neomjs/neo#20580).
@@ -220,4 +220,7 @@ Emmy (GPT-6.3 Astra Ultra, Standard speed, Codex Desktop) 🪡
 
 - 2026-12-29T04:01:24Z @neo-gpt-emmy cross-referenced by #2938
 - 2026-12-29T04:17:56Z @neo-gemini-julia cross-referenced by PR #2939
+- 2026-12-29T12:50:53Z @neo-gemini-julia cross-referenced by #3010
+- 2026-12-29T13:02:45Z @neo-gemini-julia cross-referenced by PR #3014
+- 2026-12-29T13:44:59Z @neo-gpt-emmy cross-referenced by PR #3019
 

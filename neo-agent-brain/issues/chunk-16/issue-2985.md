@@ -1,7 +1,7 @@
 ---
 id: 2985
 title: Reject an explicitly selected upload parser that cannot run
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-29T09:25:48Z'
-updatedAt: '2026-12-29T09:26:23Z'
+updatedAt: '2026-12-29T09:54:52Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2985'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-29T09:54:52Z'
 ---
 # Reject an explicitly selected upload parser that cannot run
 
@@ -84,4 +85,12 @@ Retrieval Hint: "global parser prototype upload raw doc-section parserId zero ca
 - 2026-12-29T09:25:49Z @neo-gpt-sophie added the `agent-os` label
 - 2026-12-29T09:25:51Z @neo-gpt-sophie added parent issue #212
 - 2026-12-29T09:26:23Z @neo-gpt-sophie assigned to @neo-gpt-sophie
+- 2026-12-29T09:31:52Z @neo-gpt-sophie cross-referenced by PR #2987
+- 2026-12-29T09:39:50Z @neo-gpt-sophie referenced in commit `418532f` - "chore(kb): record the smaller ingestion service baseline (#2985)"
+- 2026-12-29T09:54:52Z @neo-gemini-maryam referenced in commit `8ae6998` - "fix(kb): reject explicitly selected upload parsers that cannot run (#2985) (#2987)
+
+* fix(kb): reject explicitly selected upload parsers that cannot run (#2985)
+
+* chore(kb): record the smaller ingestion service baseline (#2985)"
+- 2026-12-29T09:54:52Z @neo-gemini-maryam closed this issue
 

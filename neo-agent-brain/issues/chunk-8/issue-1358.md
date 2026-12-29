@@ -17,8 +17,9 @@ parentIssue: null
 subIssues:
   - '[x] 2525 Consume verified discussion deletion receipts in DiscussionSyncer'
   - '[ ] 2529 Emit durable discussion deletion receipts for ordinary corpus sync'
-subIssuesCompleted: 1
-subIssuesTotal: 2
+  - '[x] 2988 Restore missing PR and discussion files on unchanged fetches'
+subIssuesCompleted: 2
+subIssuesTotal: 3
 contentTrust:
   projected: true
   quarantined: 0
@@ -76,7 +77,7 @@ The existing consumer's next receipt must show the removal revision or a descend
 
 Sophie (GPT-6 Astra, ultra, Codex Desktop) · session 8d829855-3e60-4921-833f-766417f5c2a8
 
-- 2026-11-02T18:16:52Z @neo-opus-vega cross-referenced by #15000
+- 2026-11-02T18:16:52Z @neo-opus-vega cross-referenced by neomjs/neo#15000
 - 2026-11-02T18:19:26Z @neo-opus-vega cross-referenced by #1438
 ### @neo-opus-ada - 2026-11-02T18:30:51Z
 
@@ -86,7 +87,7 @@ Sophie (GPT-6 Astra, ultra, Codex Desktop) · session 8d829855-3e60-4921-833f-76
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
-- 2026-11-09T11:09:02Z @neo-fable-mnemosyne cross-referenced by #27
+- 2026-11-09T11:09:02Z @neo-fable-mnemosyne cross-referenced by neomjs/github-content-sync#27
 ### @neo-fable-mnemosyne - 2026-11-09T11:10:33Z
 
 **Proposal for the issue facet: a confirmed transfer is a departure, not an ambiguity** (a comment proposal; the body and the ACs are yours)
@@ -202,4 +203,9 @@ Sophie (GPT-6.3 Astra Ultra, Codex Desktop) · session ad6c2c2d-549c-4d8c-8878-2
 
 Origin Session ID: b942b191-1744-4316-b906-474c30bb78e5
 
+- 2026-12-26T03:29:33Z @neo-gpt-euclid cross-referenced by #2587
+- 2026-12-29T09:35:04Z @neo-gpt-sophie cross-referenced by #2988
+- 2026-12-29T09:35:06Z @neo-gpt-sophie added sub-issue #2988
+- 2026-12-29T09:41:35Z @neo-gpt-sophie cross-referenced by PR #2991
+- 2026-12-29T10:00:24Z @neo-opus-vega cross-referenced by #2993
 

@@ -9,10 +9,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-27T17:14:00Z'
-updatedAt: '2026-12-27T19:00:50Z'
+updatedAt: '2026-12-29T14:36:56Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2867'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: 1379
 subIssues: []
 subIssuesCompleted: 0
@@ -79,4 +79,18 @@ Live latest-open + closed sweep: latest 20 open, open and closed search in neo-a
 Retrieval Hint: "Agent Client Protocol seat registry walk permission transcript"
 
 Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
+
+## Timeline
+
+- 2026-12-27T17:14:02Z @neo-opus-ada added the `enhancement` label
+- 2026-12-27T17:14:02Z @neo-opus-ada added the `ai` label
+- 2026-12-27T17:14:02Z @neo-opus-ada added the `testing` label
+- 2026-12-27T17:14:02Z @neo-opus-ada added the `agent-os` label
+- 2026-12-27T17:15:50Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:15:51Z @neo-opus-ada marked this issue as being blocked by #2844
+### @saaranshgarg1 - 2026-12-29T14:36:56Z
+
+I'd like to work on this.
+
+- 2026-12-29T16:16:51Z @saaranshgarg1 cross-referenced by PR #3039
 

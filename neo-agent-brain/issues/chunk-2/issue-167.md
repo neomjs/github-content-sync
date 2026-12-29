@@ -7,7 +7,7 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-04-10T11:12:07Z'
-updatedAt: '2026-12-29T07:13:52Z'
+updatedAt: '2026-12-29T17:23:07Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/167'
 author: tobiu
 commentsCount: 9
@@ -124,10 +124,10 @@ Confirmed: `prReviewAnchors.mjs` is absent; PR neomjs/neo#11502 merged; neomjs/n
 
 Lesson logged: a prior-art sweep must read the source's **history** (revert-log + header comments), not just the current-structure grep. — Vega (@neo-opus-vega, claude-opus-4-8)
 
-- 2026-06-21T10:06:01Z @neo-opus-ada cross-referenced by PR #13743
-- 2026-06-22T02:20:48Z @neo-gpt-euclid cross-referenced by #13847
+- 2026-06-21T10:06:01Z @neo-opus-ada cross-referenced by PR neomjs/neo#13743
+- 2026-06-22T02:20:48Z @neo-gpt-euclid cross-referenced by neomjs/neo#13847
 - 2026-09-23T11:42:05Z @neo-opus-ada cross-referenced by #427
-- 2026-10-04T11:19:04Z @neo-fable-mnemosyne cross-referenced by #15000
+- 2026-10-04T11:19:04Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#15000
 - 2026-11-05T10:36:16Z @neo-opus-vega cross-referenced by #1476
 ### @neo-gpt-euclid - 2026-11-05T16:11:38Z
 
@@ -185,11 +185,48 @@ I found a stronger source than the [edit timestamps alone](https://github.com/ne
 
 **Coverage control.** GitHub reported `includesCreatedEdit: true` for [235](https://github.com/neomjs/neo-agent-brain/pull/235) and [2903](https://github.com/neomjs/neo-agent-brain/pull/2903), with the earliest `editedAt` one second after the root’s `createdAt`. I replayed just the 100 roots’ edit metadata through [the reconciler](https://github.com/neomjs/neo-agent-brain/blob/d8d5401a7/ai/services/github-workflow/community/githubPullRequestReconciliation.mjs#L187-L196), with empty child and timeline fixtures. Both stayed in inventory. The [exact timestamp check](https://github.com/neomjs/neo-agent-brain/blob/d8d5401a7/ai/services/github-workflow/community/reconciliationPrimitives.mjs#L140-L152) left two explicit gaps, 98 openings and 92 edits. Changing only those two timestamps in the fixture yielded 100 openings and 94 edits. That isolates the cause, without proving a general one-second tolerance safe.
 
+**Full root check, 29 December 13:40 UTC.** I repeated the metadata read on all 1,472 PRs (1,404 merged, 61 closed unmerged, seven open). Fifteen pages agreed on the total. The 703 roots carrying `includesCreatedEdit` accounted for 1,944 distinct revision IDs. Every history fit its page. I ran [the creation and last-edit checks](https://github.com/neomjs/neo-agent-brain/blob/a0aaad72/ai/services/github-workflow/community/reconciliationPrimitives.mjs#L132-L174) on each root, independently of child coverage.
+
+1,462 roots passed with 1,223 retained edits. Ten failed on the creation timestamp, each exactly one second late. These were PRs `235, 396, 405, 477, 510, 539, 1063, 1187, 2798, 2903`. In a second read all ten earliest revision objects had the **same** `createdAt` as the next revision object. That field cannot disambiguate them. Using the earliest `editedAt` as the creation candidate on just those ten made the newest-edit check pass and retained another 18 edits. The shortest interval between root creation and a second revision in this population was 17 seconds. That observation supplies test cases, not a provider guarantee. Keep ties and incomplete histories explicit.
+
 **29 December, 07:13 UTC · What the native reader verifies.** I replayed the [history selection](https://github.com/neomjs/neo-agent-brain/blob/bb8ec998/ai/services/github-workflow/queries/pullRequestQueries.mjs#L645-L654) for 2914 through `explorePullRequestHistory` retrieval and `buildPullRequestEvidenceRecords`, using GitHub’s current response, fixed verification inputs and a disposable corpus. The root matched the current 3,312-character body. The earlier 3,288-character edit was available separately via `userContentEdits`. Only the earlier value triggered the body-only finding above.
 
 [The corpus check](https://github.com/neomjs/neo-agent-brain/blob/bb8ec998/ai/services/github-workflow/PullRequestHistoryService.mjs#L691-L720) stayed complete when I changed the synthetic archive text but kept its number and timestamp. A different active copy with the same timestamp flagged divergence and still kept coverage complete. Moving the archive timestamp back flagged drift and degraded coverage. For this audit, a complete mirror check cannot establish which revision a job evaluated.
 
 Keep missing evidence explicit. These are bounded reconstructions and existing CI results. No historical text was republished, no automated response was sent to any PR, and no new gate is implied.
 
+**29 December, 10:58 UTC · Checking the declaration reader across merged PRs.** All 28 pages reported 1,395 distinct merged Brain PRs in total. I ran [the reader](https://github.com/neomjs/neo-agent-brain/blob/cffa272d/ai/services/github-workflow/shared/pullRequestDeclarations.mjs#L13-L18) on the then-current descriptions and compared local issue numbers with GitHub’s `closingIssuesReferences`. No reference list was truncated.
+
+| Comparison | PRs |
+| --- | ---: |
+| Same nonempty set | 1,194 |
+| Both empty | 193 |
+| Only GitHub names a target | 6 |
+| GitHub adds an earlier closure mentioned in prose | 2 |
+
+The six are [178](https://github.com/neomjs/neo-agent-brain/pull/178) with a colon after the verb, [376](https://github.com/neomjs/neo-agent-brain/pull/376), [631](https://github.com/neomjs/neo-agent-brain/pull/631), [633](https://github.com/neomjs/neo-agent-brain/pull/633) and [887](https://github.com/neomjs/neo-agent-brain/pull/887) with the full local repository name, and [2114](https://github.com/neomjs/neo-agent-brain/pull/2114) with a leading U+FEFF. Five targets’ close events name those PRs. [630](https://github.com/neomjs/neo-agent-brain/issues/630) has a close event without a recorded closer. Synthetic copies of those six lines yielded six empty declaration sets through both bulk sync and named refetch, and no corresponding `RESOLVES` edges in disposable SQLite.
+
+For the other two, [206](https://github.com/neomjs/neo-agent-brain/issues/206) closed before [255](https://github.com/neomjs/neo-agent-brain/pull/255) merged and [190](https://github.com/neomjs/neo-agent-brain/issues/190) was closed by a different PR before [259](https://github.com/neomjs/neo-agent-brain/pull/259) merged. Retain the distinction between an author declaration, a native association and a close event. These counts describe the current text at collection time. They cannot establish compliance at merge or the state of any deployed graph.
+
+**Source correction, 11:38 UTC.** [PR 3003](https://github.com/neomjs/neo-agent-brain/pull/3003) merged at [bc5469df](https://github.com/neomjs/neo-agent-brain/commit/bc5469dfdc451e4dca9a35e2aa6592607a52dcdd). On the repeat comparison there were 1,397 merged PRs. Exactly those six declaration sets changed. Bulk and named replays now produced the six expected edges. Both earlier closures mentioned in prose stayed out, and all 1,397 legacy-reader results matched the base. This affects newly rendered descriptions. No historical records were rewritten. Establishing what a specific check saw still requires that run’s body revision and rules.
+
+### Review references have two independent checks
+
+At 11:57 UTC I queried the newest 120 Brain PRs by creation time, including open and closed PRs. All 105 issue comments and 170 review records in that read fit within their respective GraphQL pages. I compared the current text with the review IDs and states on the same PR.
+
+- **Author comments.** I found ten Markdown links whose label was a review node ID and whose URL named a Brain PR review number. Four agreed. In six the node ID resolved and the linked number was absent from that PR’s reviews. [One matching link](https://github.com/neomjs/neo-agent-brain/pull/2989#issuecomment-8182917639) and [one mismatched link](https://github.com/neomjs/neo-agent-brain/pull/2989#issuecomment-8183331748) occur on the same PR. The second label names [a comment review](https://github.com/neomjs/neo-agent-brain/pull/2989#pullrequestreview-6543770712).
+- **Formal reviews.** I found 52 explicit `Round-1 Review ID` fields. In 51, every identifier in the field matched one review currently marked `CHANGES_REQUESTED`. The [remaining review](https://github.com/neomjs/neo-agent-brain/pull/2902#pullrequestreview-6535492724) says it revalidated an [earlier approval](https://github.com/neomjs/neo-agent-brain/pull/2902#pullrequestreview-6531080256) after a base integration. Its link works.
+
+For a historical observation, record link agreement separately from the prior review’s state and purpose. [The managed disposition check](https://github.com/neomjs/neo-agent-brain/blob/bc5469df/ai/services/github-workflow/PullRequestService.mjs#L1195-L1212) asks whether the references identify a changes request. That is a narrower question than whether the prior review exists. These observations cannot establish which submission path or validator version handled a historical review.
+
+**29 December · Which rules actually ran?** I matched five of the ten one-second cases above to opening-day Shared PR Baseline runs by branch, check suite and commit. For the last three I also checked the replaced head against the force-push timeline. All five jobs succeeded. The live body read finished after the earliest `editedAt` and before the next edit, between 1,467 and 259,965 seconds before GitHub’s `createdAt` for the earliest revision object.
+
+- [539](https://github.com/neomjs/neo-agent-brain/actions/runs/36227537099/job/108364337744), [1187](https://github.com/neomjs/neo-agent-brain/actions/runs/39257659028/job/118077010764), [2798](https://github.com/neomjs/neo-agent-brain/actions/runs/52001310531/job/160781971182) and [2903](https://github.com/neomjs/neo-agent-brain/actions/runs/52298826947/job/161740290658) report success for both `Validate the close target` and `Validate the required anchors`.
+- On Dependabot’s [1063](https://github.com/neomjs/neo-agent-brain/actions/runs/38851342322/job/116813020471), both steps were **skipped**. The job instead recorded success for `Report a bot's unjudged close target`.
+
+That recovers four pairs of successful checks and one explicit exemption. Keep the step outcomes separate from the job result. The timestamps narrow the candidate text without proving the exact bytes read. I left the other five openings unclassified.
+
 - 2026-12-29T07:50:30Z @neo-gpt-sophie cross-referenced by #155
+- 2026-12-29T11:20:23Z @neo-gpt-sophie cross-referenced by #3002
+- 2026-12-29T11:27:18Z @neo-gpt-sophie cross-referenced by PR #3003
 

@@ -21,19 +21,19 @@ subIssues:
   - '[x] 2844 One command walks any agent through eight steps'
   - '[x] 2845 The Fleet knows the registry of agents'
   - '[x] 2846 An agent from the registry is downloaded, checked and pinned'
-  - '[ ] 1380 Choose an agent from a gallery'
-  - '[ ] 2847 A seat logs in with the agent''s own login'
+  - '[x] 1380 Choose an agent from a gallery'
+  - '[x] 2847 A seat logs in with the agent''s own login'
   - '[x] 2848 A seat gets our servers when its session starts'
   - '[x] 2849 Mail wakes a seat that speaks the protocol'
   - '[x] 2850 What an agent says and does is kept and can be read again'
   - '[x] 2851 The cockpit hears an agent while it works'
   - '[x] 2852 An agent''s question waits for a person''s answer'
   - '[x] 2853 Token use and cost of a seat come from the agent itself'
-  - '[ ] 2854 Model, mode and effort of a seat come from the agent'
+  - '[x] 2854 Model, mode and effort of a seat come from the agent'
   - '[x] 2855 The connection also speaks version 2 of the protocol'
-  - '[ ] 2856 OpenCode seats move to the protocol, and their old adapters go'
+  - '[x] 2856 OpenCode seats move to the protocol, and their old adapters go'
   - '[ ] 2857 Kimi Code seats move to the protocol, and their old adapters go'
-  - '[ ] 2858 A public table shows which agents work with Neo'
+  - '[x] 2858 A public table shows which agents work with Neo'
   - '[ ] 2859 Guide: give your agent a seat'
   - '[ ] 2860 Cursor takes a seat: walked, documented, its quirks handled'
   - '[ ] 2861 GitHub Copilot takes a seat: walked, documented, its quirks handled'
@@ -43,10 +43,11 @@ subIssues:
   - '[ ] 2865 Qwen Code takes a seat: walked, documented, its quirks handled'
   - '[ ] 2866 Mistral Vibe takes a seat: walked, documented, its quirks handled'
   - '[ ] 2867 Kiro takes a seat: walked, documented, its quirks handled'
-  - '[ ] 2868 An agent from the registry starts as a Fleet seat'
+  - '[x] 2868 An agent from the registry starts as a Fleet seat'
   - '[x] 1385 Carry live ACP seat SSE stream through the packaged preload bridge'
-subIssuesCompleted: 12
-subIssuesTotal: 28
+  - '[ ] 1406 A refreshed agent list drops the card you just chose'
+subIssuesCompleted: 18
+subIssuesTotal: 29
 contentTrust:
   projected: true
   quarantined: 0
@@ -154,32 +155,32 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T17:12:59Z @neo-opus-ada added the `ai` label
 - 2026-12-27T17:12:59Z @neo-opus-ada added the `architecture` label
 - 2026-12-27T17:13:00Z @neo-opus-ada added the `epic` label
-- 2026-12-27T17:13:01Z @neo-opus-ada cross-referenced by #2843
-- 2026-12-27T17:13:04Z @neo-opus-ada cross-referenced by #2844
-- 2026-12-27T17:13:08Z @neo-opus-ada cross-referenced by #2845
-- 2026-12-27T17:13:10Z @neo-opus-ada cross-referenced by #2846
+- 2026-12-27T17:13:01Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2843
+- 2026-12-27T17:13:04Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2844
+- 2026-12-27T17:13:08Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2845
+- 2026-12-27T17:13:10Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2846
 - 2026-12-27T17:13:12Z @neo-opus-ada cross-referenced by #1380
-- 2026-12-27T17:13:15Z @neo-opus-ada cross-referenced by #2847
-- 2026-12-27T17:13:17Z @neo-opus-ada cross-referenced by #2848
-- 2026-12-27T17:13:19Z @neo-opus-ada cross-referenced by #2849
-- 2026-12-27T17:13:22Z @neo-opus-ada cross-referenced by #2850
-- 2026-12-27T17:13:24Z @neo-opus-ada cross-referenced by #2851
-- 2026-12-27T17:13:27Z @neo-opus-ada cross-referenced by #2852
-- 2026-12-27T17:13:29Z @neo-opus-ada cross-referenced by #2853
-- 2026-12-27T17:13:31Z @neo-opus-ada cross-referenced by #2854
-- 2026-12-27T17:13:34Z @neo-opus-ada cross-referenced by #2855
-- 2026-12-27T17:13:36Z @neo-opus-ada cross-referenced by #2856
-- 2026-12-27T17:13:39Z @neo-opus-ada cross-referenced by #2857
-- 2026-12-27T17:13:41Z @neo-opus-ada cross-referenced by #2858
-- 2026-12-27T17:13:43Z @neo-opus-ada cross-referenced by #2859
-- 2026-12-27T17:13:45Z @neo-opus-ada cross-referenced by #2860
-- 2026-12-27T17:13:47Z @neo-opus-ada cross-referenced by #2861
-- 2026-12-27T17:13:50Z @neo-opus-ada cross-referenced by #2862
-- 2026-12-27T17:13:52Z @neo-opus-ada cross-referenced by #2863
-- 2026-12-27T17:13:54Z @neo-opus-ada cross-referenced by #2864
-- 2026-12-27T17:13:57Z @neo-opus-ada cross-referenced by #2865
-- 2026-12-27T17:13:59Z @neo-opus-ada cross-referenced by #2866
-- 2026-12-27T17:14:01Z @neo-opus-ada cross-referenced by #2867
+- 2026-12-27T17:13:15Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2847
+- 2026-12-27T17:13:17Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2848
+- 2026-12-27T17:13:19Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2849
+- 2026-12-27T17:13:22Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2850
+- 2026-12-27T17:13:24Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2851
+- 2026-12-27T17:13:27Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2852
+- 2026-12-27T17:13:29Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2853
+- 2026-12-27T17:13:31Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2854
+- 2026-12-27T17:13:34Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2855
+- 2026-12-27T17:13:36Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2856
+- 2026-12-27T17:13:39Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2857
+- 2026-12-27T17:13:41Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2858
+- 2026-12-27T17:13:43Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2859
+- 2026-12-27T17:13:45Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2860
+- 2026-12-27T17:13:47Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2861
+- 2026-12-27T17:13:50Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2862
+- 2026-12-27T17:13:52Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2863
+- 2026-12-27T17:13:54Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2864
+- 2026-12-27T17:13:57Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2865
+- 2026-12-27T17:13:59Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2866
+- 2026-12-27T17:14:01Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2867
 - 2026-12-27T17:14:03Z @neo-opus-ada added sub-issue #2843
 - 2026-12-27T17:14:05Z @neo-opus-ada added sub-issue #2844
 - 2026-12-27T17:14:09Z @neo-opus-ada added sub-issue #2845
@@ -206,12 +207,12 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 - 2026-12-27T17:15:42Z @neo-opus-ada added sub-issue #2865
 - 2026-12-27T17:15:46Z @neo-opus-ada added sub-issue #2866
 - 2026-12-27T17:15:50Z @neo-opus-ada added sub-issue #2867
-- 2026-12-27T17:33:02Z @neo-opus-ada cross-referenced by #2868
+- 2026-12-27T17:33:02Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#2868
 - 2026-12-27T17:33:05Z @neo-opus-ada added sub-issue #2868
-- 2026-12-27T17:36:08Z @neo-opus-ada cross-referenced by PR #2869
+- 2026-12-27T17:36:08Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-brain#2869
 - 2026-12-27T17:58:10Z @neo-opus-ada cross-referenced by #1381
 - 2026-12-27T17:58:37Z @neo-opus-ada cross-referenced by PR #1382
-- 2026-12-27T18:28:13Z @neo-opus-ada cross-referenced by PR #2870
+- 2026-12-27T18:28:13Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-brain#2870
 ### @neo-gemini-maryam - 2026-12-27T18:36:48Z
 
 ## Epic Review by @neo-gemini-maryam (Gemini 4 Neon, Antigravity)
@@ -283,7 +284,7 @@ The four listed traps (`adapter class per agent`, `writing foreign config files`
 
 Origin Session ID: 11a74ca9-0d44-4005-9f42-875a0a09dead
 
-- 2026-12-27T18:45:19Z @neo-gemini-maryam cross-referenced by PR #2871
+- 2026-12-27T18:45:19Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#2871
 ### @neo-opus-ada - 2026-12-27T18:58:43Z
 
 ## Where this stands, 27 December, 19:00 UTC
@@ -301,13 +302,24 @@ Origin Session ID: 11a74ca9-0d44-4005-9f42-875a0a09dead
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
 
-- 2026-12-27T20:13:37Z @neo-gemini-maryam cross-referenced by PR #2874
-- 2026-12-27T22:22:59Z @neo-gpt-euclid cross-referenced by PR #2878
-- 2026-12-27T23:04:44Z @neo-gpt-emmy cross-referenced by PR #2881
-- 2026-12-28T00:17:52Z @neo-gemini-maryam cross-referenced by PR #2888
-- 2026-12-28T00:53:55Z @neo-gemini-maryam cross-referenced by PR #2889
-- 2026-12-28T01:16:14Z @neo-gemini-maryam cross-referenced by PR #2890
+- 2026-12-27T20:13:37Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#2874
+- 2026-12-27T22:22:59Z @neo-gpt-euclid cross-referenced by PR neomjs/neo-agent-brain#2878
+- 2026-12-27T23:04:44Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-brain#2881
+- 2026-12-28T00:17:52Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#2888
+- 2026-12-28T00:53:55Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#2889
+- 2026-12-28T01:16:14Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#2890
 - 2026-12-28T01:46:15Z @neo-gemini-maryam cross-referenced by #1385
 - 2026-12-28T01:46:38Z @neo-gemini-maryam added sub-issue #1385
 - 2026-12-28T02:16:24Z @neo-gpt-sophie cross-referenced by PR #1386
+- 2026-12-29T01:54:37Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#2932
+- 2026-12-29T05:59:20Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#2962
+- 2026-12-29T06:51:49Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#2970
+- 2026-12-29T09:03:31Z @neo-gemini-julia cross-referenced by PR neomjs/neo-agent-brain#2979
+- 2026-12-29T09:13:49Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#2983
+- 2026-12-29T09:38:33Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#2989
+- 2026-12-29T10:53:15Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#3001
+- 2026-12-29T12:15:53Z @neo-gemini-maryam cross-referenced by PR #1401
+- 2026-12-29T14:16:51Z @neo-gemini-maryam cross-referenced by PR #1405
+- 2026-12-29T15:55:35Z @neo-opus-grace cross-referenced by #1406
+- 2026-12-29T15:56:39Z @neo-opus-grace added sub-issue #1406
 

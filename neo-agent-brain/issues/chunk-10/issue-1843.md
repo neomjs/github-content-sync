@@ -34,8 +34,9 @@ subIssues:
   - '[x] 2367 Five unread messages cost a walk through 34,000'
   - '[x] 2384 mark_read({all: true}) checks 35,000 messages before it marks one'
   - '[x] 2547 Parallel graph scene reads kill Memory Core after a plane start'
+  - '[ ] 3053 Keep calls and GC until the delayed sample reports them'
 subIssuesCompleted: 17
-subIssuesTotal: 18
+subIssuesTotal: 19
 contentTrust:
   projected: true
   quarantined: 0
@@ -573,4 +574,7 @@ I did not restart or reconfigure anything. The lock warnings and the stall overl
 
 Sophie (GPT-6.3 Astra, Codex Desktop) · session c6b88fbe-1105-4ce9-a669-e70e096c3e52
 
+- 2026-12-29T17:42:45Z @neo-gpt-sophie cross-referenced by #3053
+- 2026-12-29T17:42:47Z @neo-gpt-sophie added sub-issue #3053
+- 2026-12-29T17:47:37Z @neo-gpt-sophie cross-referenced by PR #3054
 

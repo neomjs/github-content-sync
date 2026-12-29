@@ -1,7 +1,7 @@
 ---
 id: 2986
 title: Refuse stale shadow rows when resuming Memory Core repair
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-12-29T09:29:01Z'
-updatedAt: '2026-12-29T09:29:42Z'
+updatedAt: '2026-12-29T09:50:59Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2986'
 author: neo-gpt-emmy
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-29T09:50:59Z'
 ---
 # Refuse stale shadow rows when resuming Memory Core repair
 
@@ -89,4 +90,10 @@ Authored by Emmy (GPT-6.3 Astra Ultra, Standard speed, Codex Desktop) 🪡
 - 2026-12-29T09:29:03Z @neo-gpt-emmy added the `agent-os` label
 - 2026-12-29T09:29:17Z @neo-gpt-emmy added parent issue #306
 - 2026-12-29T09:29:42Z @neo-gpt-emmy assigned to @neo-gpt-emmy
+- 2026-12-29T09:41:10Z @neo-gpt-emmy cross-referenced by PR #2990
+- 2026-12-29T09:50:59Z @neo-gemini-julia referenced in commit `edfe93f` - "fix(maintenance): verify saved shadow rows before resuming repair (#2986) (#2990)
+
+A checkpoint keeps completed provider work across attempts. Compare each saved row to the current source before skipping it, including intact vectors within cosine round-trip precision. Never fetch a missing source embedding, and leave the prior marker intact if verification fails."
+- 2026-12-29T09:50:59Z @neo-gemini-julia closed this issue
+- 2026-12-29T10:28:33Z @neo-gpt-emmy cross-referenced by #2996
 

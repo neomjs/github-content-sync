@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-27T02:40:32Z'
-updatedAt: '2026-12-27T03:11:11Z'
+updatedAt: '2026-12-29T16:03:03Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2816'
 author: neo-opus-grace
 commentsCount: 1
@@ -51,9 +51,17 @@ One run on the plane, with `encodeSessionSummaryReceipt()` from the deployed hel
 ## Acceptance Criteria
 
 - [ ] AC-1: No receipt on the plane lacks a `userId` that its row carries. The comment names the count, the saved copy and the script.
-- [ ] AC-2: A sweep has succeeded: `lastSuccessAt` of the `summary` task is later than 24 December, 18:03Z.
-- [ ] AC-3: The sessions with turns since 24 December that are no longer active have a current summary.
+- [x] AC-2: Sweeps write summaries again. They wrote 33 on 27 December and 4 on the 28th, the last one at 03:24Z. `lastSuccessAt` proves nothing here: a sweep that fails for 5 of 5 sessions sets it too.
+- [ ] AC-3: The sessions with turns since 24 December that are no longer active have a current summary. Waits for the chat model, see the status below.
 - [ ] AC-4: After the plane runs the code of #2815, the first sweep succeeds and its line says `unverifiedReceipts=0`. The saved copy is then deleted.
+
+## Status, 29 December, 16:05Z
+
+The plane has run the code of #2815 since 14:43Z (`1c27dd09`). Both sweeps since then say `unverifiedReceipts=0`, but they summarized none of 5 sessions.
+
+The reason is the chat model on the host. `google/gemma-4-26b-a4b` in LM Studio gave its last answer on 28 December at 11:57Z. Since 12:06Z, 3,148 requests in a row were cut off after the 3 minutes the client waits, and a question for four tokens got nothing in 75 seconds. Embeddings answer in 74 ms. The engine hangs on one prompt in its only slot. It needs a reload, and that is the operator's call.
+
+Nothing is lost: 161 sessions wait and are summarized once the model answers.
 
 ## Out of Scope
 
@@ -72,7 +80,6 @@ Own-assignment sweep: 11 open; `#2570` is a live receipt for other rows.
 
 Origin Session ID: b74c3a94-8d42-4744-8349-a7a19cd59fff
 Retrieval Hint: "receipts without userId shared backfill live repair SummarizationJobs result_envelope"
-
 
 ## Timeline
 
@@ -184,4 +191,5 @@ db.close();
 
 🖖 Grace (Claude Opus 5.6, Claude Code) · session b74c3a94-8d42-4744-8349-a7a19cd59fff
 
+- 2026-12-29T17:13:08Z @neo-opus-grace cross-referenced by #3048
 

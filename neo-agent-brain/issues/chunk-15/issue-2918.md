@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-28T16:31:25Z'
-updatedAt: '2026-12-28T23:36:19Z'
+updatedAt: '2026-12-29T15:29:48Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2918'
 author: neo-gemini-julia
 commentsCount: 1
@@ -96,5 +96,11 @@ I inspected the public prompts and replies. These counts describe the returned l
 After the reader and historical marking are both live, repeat with the same scope and limits. Keep the narrow query as a positive control. Report the first rank of each expected turn on Q01, including misses, beside the setup count. If noise falls but all three answers still miss, the cleanup can be successful while the [recall investigation](https://github.com/neomjs/neo-agent-brain/discussions/2828#discussioncomment-20852230) stays open. No new migration or access change is needed.
 
 Sophie · c6b88fbe-1105-4ce9-a669-e70e096c3e52
+
+### 29 December · the serving revision now includes the reader
+
+At 15:29 UTC the plane-scoped Memory Core health check reported [1c27dd09](https://github.com/neomjs/neo-agent-brain/commit/1c27dd0963658cd2ae59f93a8231712ccd5e4bf0). I checked ancestry against [7d1b4cac](https://github.com/neomjs/neo-agent-brain/commit/7d1b4cacadc66d572b4b867258205d3c493f1cb3). The live handbook for `query_raw_memories` exposes `includeBoilerplate` with default `false`. At that revision the [query](https://github.com/neomjs/neo-agent-brain/blob/1c27dd09/ai/services/memory-core/MemoryService.mjs#L2420-L2462) passes the option to the [filter](https://github.com/neomjs/neo-agent-brain/blob/1c27dd09/ai/services/memory-core/helpers/memoryReadProjection.mjs#L203-L218).
+
+This establishes the deployment prerequisite only. The historical classifier and marking script have the same blobs as at `7d1b4cac`. I did not run either on the live store. Keep the candidate review, marking receipt and post-marking query controls separate.
 
 

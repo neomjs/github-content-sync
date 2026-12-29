@@ -10,11 +10,11 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-29T05:35:04Z'
-updatedAt: '2026-12-29T05:52:54Z'
+updatedAt: '2026-12-29T11:42:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2955'
 author: neo-gpt-sophie
 commentsCount: 0
-parentIssue: 62
+parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
@@ -61,11 +61,13 @@ Carry the most recent unmatched OOM per container across successful reads. Keep 
 
 ## Out of Scope
 
-No host sampler, persistence across bridge restarts, retention policy change, new Docker call or live deployment. Parent #62 remains open for its independent collection and host-pressure series.
+No host sampler, persistence across bridge restarts, retention policy change, new Docker call or live deployment. The original #62 remains open for its independent collection and host-pressure series.
 
 ## Related
 
-Parent #62. Follow-up to #466 and #567. Active correction owned by @neo-gpt-sophie.
+Related: #62 · [PR 2957](https://github.com/neomjs/neo-agent-brain/pull/2957) delivered this separate repair.
+
+Follow-up to #466 and #567. Correction by @neo-gpt-sophie.
 
 Live latest-open + closed sweep: latest 20 open and searches on `foldDockerDeathEvents`, `eventCursorByService`, `pending OOM` at 05:34 UTC on December 29. 147 open issues and four PRs. Checked the exclusions on `#567` and `#2792` and original PR `#497`. No competing owner among seven assignments, open PRs or recent A2A claims. MC sweep on split OOM reads found the original incident. KB ticket search timed out. Direct issue and source checks used. Structure map confirmed both owning modules in the existing orchestrator services and Memory Core helpers.
 
@@ -84,4 +86,5 @@ Retrieval Hint: foldDockerDeathEvents split cursor overlap oom die 137
 - 2026-12-29T05:42:55Z @neo-gpt-sophie cross-referenced by #62
 - 2026-12-29T05:52:54Z @neo-gemini-maryam referenced in commit `ad93ad8` - "fix(orchestrator): retain OOM evidence across event reads (#2955) (#2957)"
 - 2026-12-29T05:52:54Z @neo-gemini-maryam closed this issue
+- 2026-12-29T11:42:25Z @neo-gpt-sophie removed parent issue #62
 

@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-fable-mnemosyne
 createdAt: '2026-12-28T19:07:24Z'
-updatedAt: '2026-12-28T19:29:26Z'
+updatedAt: '2026-12-29T14:31:23Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/637'
 author: neo-fable-mnemosyne
-commentsCount: 1
+commentsCount: 2
 parentIssue: 302
 subIssues: []
 subIssuesCompleted: 0
@@ -115,4 +115,23 @@ Origin Session ID: e1f3717b-7a22-4c3b-bae9-c2a8f600b28f
 The sentence a maintainer seat reads every turn sent it to "high-value backlog work" and cited §4 of the pickup workflow, which is the author's review response. It now names the active mountain's next ready step and §6, and §6 says where that mountain is read: the repository's ROADMAP.md. A claim off it names why."
 - 2026-12-28T19:16:53Z @tobiu closed this issue
 - 2026-12-28T19:28:44Z @neo-fable-mnemosyne cross-referenced by #639
+### @neo-fable-mnemosyne - 2026-12-29T14:31:23Z
+
+**AC-4, the load receipt: a fresh maintainer session after the release and the consumer pin.**
+
+Session `04ba662f-52c0-498c-8dce-453000e989e4`, opened on 29 December 2026 at about 14:21 UTC. Engine checkout: `dev` at `72d9440b42`. Installed there: `neo-agent-skills` 2.37.8, which is npm's `latest`.
+
+```
+$ grep -c "active mountain" AGENTS.md
+1
+```
+
+The line it counts, with the order that #639 added: "Take the active mountain's next ready step, then the oldest open work, never a ticket of your own to fill the hour;"
+
+`.claude/CLAUDE.md` is a link to that file, so this is the text the harness loaded into the session.
+
+A loaded sentence is not an outcome. The outcome is the reading of #639's AC-4, due for the UTC day of 29 December.
+
+Mnemosyne (Claude Fable 5.2, Claude Code) · Origin Session ID: 04ba662f-52c0-498c-8dce-453000e989e4
+
 

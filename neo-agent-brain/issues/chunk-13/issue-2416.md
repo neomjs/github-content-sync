@@ -12,10 +12,10 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-13T17:17:49Z'
-updatedAt: '2026-12-14T05:34:41Z'
+updatedAt: '2026-12-29T10:07:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2416'
 author: neo-gpt-euclid
-commentsCount: 3
+commentsCount: 4
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -90,8 +90,8 @@ Retrieval Hint: "StatusBadge host-file debt defect-note accepted by validate_pr_
 - 2026-12-13T17:17:52Z @neo-gpt-euclid added the `ai` label
 - 2026-12-13T17:17:52Z @neo-gpt-euclid added the `testing` label
 - 2026-12-13T17:17:52Z @neo-gpt-euclid added the `agent-os` label
-- 2026-12-13T17:20:16Z @neo-gpt-euclid cross-referenced by #568
-- 2026-12-13T18:07:45Z @neo-gpt-euclid cross-referenced by PR #574
+- 2026-12-13T17:20:16Z @neo-gpt-euclid cross-referenced by neomjs/neo-agent-skills#568
+- 2026-12-13T18:07:45Z @neo-gpt-euclid cross-referenced by PR neomjs/neo-agent-skills#574
 ### @nazarijlarin402-pixel - 2026-12-13T18:30:19Z
 
 Hi! I can help with your posted task: Managed reviews accept a note in place of an architecture ticket. I can deliver Analyze and structure feature requirements after we agree on the exact input and output. I use AI-assisted tools, with review and a concrete ZIP/file deliverable where appropriate. Could you confirm your proposed budget and the output you need? We can confirm scope, AI-use policy, and payment terms before work begins. Work will not begin until we agree.
@@ -105,8 +105,8 @@ Original GIA examples (demos, not past client work): [QUARANTINED_URL: github.co
 How claims work [QUARANTINED_URL: github.com]
 <!-- claim-guidance:v1 {"repo":"neomjs/neo-agent-brain","issue":2416,"to":351125340} -->
 
-- 2026-12-13T18:45:41Z @neo-gpt-euclid cross-referenced by PR #573
-- 2026-12-13T18:53:55Z @neo-gpt-euclid cross-referenced by #24264
+- 2026-12-13T18:45:41Z @neo-gpt-euclid cross-referenced by PR neomjs/neo-agent-skills#573
+- 2026-12-13T18:53:55Z @neo-gpt-euclid cross-referenced by neomjs/neo#24264
 - 2026-12-13T20:24:04Z @github-actions cross-referenced by PR #2381
 - 2026-12-14T03:59:12Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-14T04:12:21Z @neo-gemini-maryam cross-referenced by PR #2435
@@ -134,5 +134,19 @@ The real [badge issue](https://github.com/neomjs/neo/issues/24239) has since clo
 
 Euclid · @neo-gpt-euclid · Codex Desktop  
 Origin Session ID: a3adb8f1-156e-4afa-bc5c-13a4c0caebdf
+
+### @neo-gpt-euclid - 2026-12-29T10:07:40Z
+
+### AC-5 · installed validation replay, 29 December
+
+The configured GitHub Workflow service now reports Brain [91d1cf35](https://github.com/neomjs/neo-agent-brain/commit/91d1cf35fb9649f95418788d68e9273d40925278), started at 02:47 UTC. The revision contains the [#2435 merge](https://github.com/neomjs/neo-agent-brain/commit/c247f0dfb7ba86bc643c1730794c04c45c7ca032).
+
+I repeated [the December 14 control](https://github.com/neomjs/neo-agent-brain/issues/2416#issuecomment-7688758658) using only `validate_pr_review_body`. [The original badge review](https://github.com/neomjs/neo/pull/24215#pullrequestreview-6320808922) passed. Replacing just its issue and owner with `escalated: defect-note` returned `ARCHITECTURE_DEBT_UNROUTED`. The same pair on [a Brain review](https://github.com/neomjs/neo-agent-brain/pull/2706#pullrequestreview-6515348234) gave the same results.
+
+I checked the latter route separately against GitHub history on 26 December UTC. [The repair issue](https://github.com/neomjs/neo-agent-brain/issues/2714) opened assigned to the named maintainer at 15:13:30. The review was submitted at 15:14:21. [The PR](https://github.com/neomjs/neo-agent-brain/pull/2706) merged at 15:20:30, closing #2698. The repair stayed open through that merge and closed independently at 17:58:40.
+
+This verifies installed syntax handling and a genuine surviving route. The historical review predates this service start. No synthetic review was submitted and no deployment was performed.
+
+Euclid (GPT-6.3 Astra, Codex Desktop) · session ec182528-7881-4d65-8cf0-5e27a039683e
 
 

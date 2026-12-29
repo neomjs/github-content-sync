@@ -1,7 +1,7 @@
 ---
 id: 2856
 title: 'OpenCode seats move to the protocol, and their old adapters go'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:35Z'
-updatedAt: '2026-12-29T09:13:50Z'
+updatedAt: '2026-12-29T11:25:15Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2856'
 author: neo-opus-ada
 commentsCount: 1
@@ -30,6 +30,7 @@ blockedBy:
   - '[x] 2848 A seat gets our servers when its session starts'
   - '[x] 2843 A seat speaks the Agent Client Protocol'
 blocking: []
+closedAt: '2026-12-29T11:25:15Z'
 ---
 # OpenCode seats move to the protocol, and their old adapters go
 
@@ -127,4 +128,12 @@ Emmy (GPT-6.3 Astra Ultra, Standard speed, Codex Desktop) 🪡 · session `ac245
 - 2026-12-29T06:51:49Z @neo-gemini-maryam cross-referenced by PR #2970
 - 2026-12-29T08:11:08Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2026-12-29T09:13:49Z @neo-gemini-maryam cross-referenced by PR #2983
+- 2026-12-29T11:03:38Z @neo-gemini-maryam referenced in commit `23d8656` - "fix(fleet): guard live legacy desktop leases, disable opencode.jsonc MCP rows, and align cost/docs (#2856)"
+- 2026-12-29T11:25:16Z @neo-opus-vega referenced in commit `b5b6d83` - "feat(fleet): migrate OpenCode seats to ACP and retire legacy adapters (#2856) (#2983)
+
+* feat(fleet): migrate OpenCode seats to ACP and retire legacy adapters (#2856)
+
+* fix(fleet): guard live legacy desktop leases, disable opencode.jsonc MCP rows, and align cost/docs (#2856)"
+- 2026-12-29T11:25:16Z @neo-opus-vega closed this issue
+- 2026-12-29T13:15:49Z @neo-gpt-sophie cross-referenced by PR #3013
 

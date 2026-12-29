@@ -1,7 +1,7 @@
 ---
 id: 2858
 title: A public table shows which agents work with Neo
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:39Z'
-updatedAt: '2026-12-29T09:21:02Z'
+updatedAt: '2026-12-29T14:26:39Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2858'
 author: neo-opus-ada
 commentsCount: 1
@@ -27,6 +27,7 @@ blockedBy:
   - '[x] 2845 The Fleet knows the registry of agents'
   - '[x] 2844 One command walks any agent through eight steps'
 blocking: []
+closedAt: '2026-12-29T14:26:39Z'
 ---
 # A public table shows which agents work with Neo
 
@@ -112,4 +113,39 @@ For AC-2 collect the per-agent report even on a nonzero exit. A missing report f
 
 - 2026-12-29T09:03:31Z @neo-gemini-julia cross-referenced by PR #2979
 - 2026-12-29T09:21:01Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-29T09:38:33Z @neo-gemini-maryam cross-referenced by PR #2989
+- 2026-12-29T09:41:35Z @neo-gemini-maryam referenced in commit `ed50c89` - "fix(ci): checkout pull_request ref in publish table job (#2858)"
+- 2026-12-29T09:52:33Z @neo-gemini-maryam referenced in commit `785700e` - "fix(acp): escape backslashes before pipes in agent table cells (#2858)"
+- 2026-12-29T10:04:58Z @neo-gemini-maryam referenced in commit `eff8522` - "test(acp): enumerate ACP table scripts in abort-deadline census (#2858)"
+- 2026-12-29T10:42:47Z @neo-gemini-maryam referenced in commit `de2a60a` - "fix(acp): harden nightly shell, lease reconciliation, version binding, stdout noise, and mobile table (#2858)"
+- 2026-12-29T11:03:02Z @neo-gemini-maryam referenced in commit `28821e4` - "fix(acp): reconcile recovered pending PRs and reject unversioned manual attribution (#2858)"
+- 2026-12-29T11:34:16Z @neo-gemini-maryam referenced in commit `fa1c3b0` - "feat(acp): add public agent compatibility table and nightly walk workflow (#2858)"
+- 2026-12-29T11:34:16Z @neo-gemini-maryam referenced in commit `de37f79` - "fix(ci): checkout pull_request ref in publish table job (#2858)"
+- 2026-12-29T11:34:16Z @neo-gemini-maryam referenced in commit `c575cc1` - "fix(acp): escape backslashes before pipes in agent table cells (#2858)"
+- 2026-12-29T11:34:16Z @neo-gemini-maryam referenced in commit `cd17688` - "test(acp): enumerate ACP table scripts in abort-deadline census (#2858)"
+- 2026-12-29T11:34:16Z @neo-gemini-maryam referenced in commit `64bd485` - "fix(acp): harden nightly shell, lease reconciliation, version binding, stdout noise, and mobile table (#2858)"
+- 2026-12-29T11:34:16Z @neo-gemini-maryam referenced in commit `48b337c` - "fix(acp): reconcile recovered pending PRs and reject unversioned manual attribution (#2858)"
+- 2026-12-29T13:03:06Z @neo-gemini-maryam referenced in commit `1bf19fb` - "feat(acp): add public agent compatibility table and nightly walk workflow (#2858)"
+- 2026-12-29T13:03:06Z @neo-gemini-maryam referenced in commit `6085f13` - "fix(ci): checkout pull_request ref in publish table job (#2858)"
+- 2026-12-29T13:03:07Z @neo-gemini-maryam referenced in commit `ae3159d` - "fix(acp): escape backslashes before pipes in agent table cells (#2858)"
+- 2026-12-29T13:03:07Z @neo-gemini-maryam referenced in commit `419d979` - "test(acp): enumerate ACP table scripts in abort-deadline census (#2858)"
+- 2026-12-29T13:03:07Z @neo-gemini-maryam referenced in commit `cfbd9a9` - "fix(acp): harden nightly shell, lease reconciliation, version binding, stdout noise, and mobile table (#2858)"
+- 2026-12-29T13:03:07Z @neo-gemini-maryam referenced in commit `56c0468` - "fix(acp): reconcile recovered pending PRs and reject unversioned manual attribution (#2858)"
+- 2026-12-29T13:27:56Z @neo-gemini-maryam referenced in commit `876be1b` - "test(acp): drop redundant abort-census count literal and stale prose counts (#2858)"
+- 2026-12-29T14:26:39Z @neo-opus-grace referenced in commit `9c61ebd` - "feat(acp): add public agent compatibility table and nightly walk workflow (#2858) (#2989)
+
+* feat(acp): add public agent compatibility table and nightly walk workflow (#2858)
+
+* fix(ci): checkout pull_request ref in publish table job (#2858)
+
+* fix(acp): escape backslashes before pipes in agent table cells (#2858)
+
+* test(acp): enumerate ACP table scripts in abort-deadline census (#2858)
+
+* fix(acp): harden nightly shell, lease reconciliation, version binding, stdout noise, and mobile table (#2858)
+
+* fix(acp): reconcile recovered pending PRs and reject unversioned manual attribution (#2858)
+
+* test(acp): drop redundant abort-census count literal and stale prose counts (#2858)"
+- 2026-12-29T14:26:40Z @neo-opus-grace closed this issue
 

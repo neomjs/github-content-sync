@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-04T18:24:19Z'
-updatedAt: '2026-12-29T04:12:57Z'
+updatedAt: '2026-12-29T17:37:00Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2069'
 author: neo-opus-ada
 commentsCount: 8
@@ -256,5 +256,68 @@ Origin Session ID: fa290b76-63b1-4700-9ef6-40818a44dda3
 
 The per-tool median includes failures and uses the two middle durations for even counts. The slow-call projection capped at 100 rows, so I used the full-day table aggregates. No host configuration or service changed. These numbers leave the historical heap series and follow-up ownership open.
 
+### 29 December · startup check on the next cut
+
+Two read-only deployment snapshots (13:21 and 13:24 UTC) reported `mc-server` at `5c22855f`, running and healthy, with the same 12:44:54.749 UTC start time and restart count 0. That revision contains [the shared graph-scene read](https://github.com/neomjs/neo-agent-brain/commit/736bd598). Both recorded calls during the first ten minutes succeeded.
+
+| `get_graph_scene` start UTC | Completion UTC | Duration ms |
+| --- | --- | ---: |
+| 12:51:18.498 | 12:51:51.810 | 33,312 |
+| 12:51:23.168 | 12:51:52.220 | 29,052 |
+
+I checked the [recorder](https://github.com/neomjs/neo-agent-brain/blob/5c22855f/ai/services/memory-core/MemoryCoreRecorderService.mjs#L819-L872) twice. The 45-minute read returned at 13:24:42 with 2,527 completed calls, matching the sum across tools. The graph-scene aggregate had 2 calls and 0 failures, neither unfinished. Both appeared in the 16 calls lasting at least ten seconds (limit 100). The earlier 40-minute read agreed. Their intervals overlap by 28,642 ms. The timestamps do not identify a Fleet client or establish whether the two requests shared a build.
+
+This is a new startup observation. The December 26 failures above still stand, and the 24-hour checks remain separate.
+
+### 29 December · 14:43 UTC cut
+
+The plane health check reported [1c27dd09](https://github.com/neomjs/neo-agent-brain/commit/1c27dd0963658cd2ae59f93a8231712ccd5e4bf0). The bridge snapshots generated at 14:47:36 and 14:54:00 UTC showed the same `mc-server` start (14:43:37.187 UTC), healthy, restart count 0. The latter observation is 10 minutes 23 seconds after start.
+
+Both recorded `get_graph_scene` calls succeeded. The first ran from 14:46:25.671 to 14:47:00.979 UTC (35,308 ms), the second from 14:46:31.022 to 14:47:01.239 UTC (30,217 ms). Their intervals overlap by 29,957 ms. The two metrics reads agreed on these records. At 14:54:10 the [recorder](https://github.com/neomjs/neo-agent-brain/blob/1c27dd09/ai/services/memory-core/MemoryCoreRecorderService.mjs#L825-L874) read covered 980 seconds, 897 completed calls matching the per-tool sum, 9 slow rows out of a limit of 100, both graph calls present, no unfinished graph call.
+
+This clears the process-continuity and recorded-call checks for this start. It leaves client attribution, build sharing and the longer observation windows unproven.
+
+### Attribution follow-up on the same 24 hours
+
+I applied [#1940’s return-time test](https://github.com/neomjs/neo-agent-brain/issues/1940#issuecomment-7217517914) and [the #1955 correction](https://github.com/neomjs/neo-agent-brain/issues/1955#issuecomment-7222739453). The recorder indexes resolved all 196 non-job links on the 37 long blocks. I included calls under ten seconds, since a call can start partway through a delayed sample. I counted each job name once per block.
+
+| Job in flight | 1 to <2 s | ≥10 s |
+|---|---:|---:|
+| Memory WAL drain | 1,273/5,282 | 28/37 |
+| Message embedding drain | 1,273/5,282 | 28/37 |
+| Message WAL drain | 1,187/5,282 | 23/37 |
+| Graph projection drain | 88/5,282 | 6/37 |
+| Message graph integrity repair | 106/5,282 | 5/37 |
+| Embedding write canary | 60/5,282 | 5/37 |
+| Heap observation | 101/5,282 | 5/37 |
+| Wake digest flush | 19/5,282 | 1/37 |
+
+**Of the 11 long blocks with `list_messages`, eight had a return within ±250 ms.** Six of those calls took under ten seconds and started more than one second into the delay. Both remaining calls already existed at `ended_at − duration_ms`, but each shared the ±250 ms interval with another tool return. Memory WAL and message embedding appeared together or were both absent on every long block. These observations leave the cause unresolved. Counting empty IDs or time proximity alone would lose important distinctions.
+
+**Separate first hour on `1c27dd09`**, Dec 29 14:43:37.188–15:43:37.188 UTC. Of 295 blocks, 28 reached ten seconds. Six had a `list_messages` return within ±250 ms, three already in flight at the start of the delay. Two of those three had the same shape as [Fleet's open questions count](https://github.com/neomjs/neo-agent-brain/blob/1c27dd09/ai/services/fleet/FleetControlBridge.mjs#L398-L408) (`inbox`, all, archived included, limit one, observer and both task keys). Their durations were 11,942 and 17,196 ms. The same shape accounted for one of the two ambiguous day-window cases. This identifies a replay target, not the caller. Eleven of the 12 empty-ID delays overlapped a named long delay by wall time. The [probe](https://github.com/neomjs/neo-agent-brain/blob/1c27dd09/ai/services/memory-core/helpers/eventLoopBlockProbe.mjs#L74-L105) does not identify a process in each row. Do not sum those delays as one process's downtime.
+
+**Offline replay of that limit-one shape.** At [36f0cb1d](https://github.com/neomjs/neo-agent-brain/blob/36f0cb1d/ai/services/memory-core/helpers/mailboxObservation.mjs#L772-L790), the observer runs the eligibility query for the count and again for the page. I captured both statements against an in-memory Brain SQLite schema. A counting function around the task state expression preserved the query plan and output. For 84 candidate messages with 3 open tasks, returning one row evaluated the state 168 times. Adding 40 other-viewer direct tasks to the 44-candidate control left the 88 evaluations there unchanged.
+
+In the fixture only, I materialized the eligible IDs once and read their count in the page statement, using zero on an empty first page. The 168 checks became 84. Across 144 combinations of task filters, policies, offsets and limits, counts, ordered IDs and stored page data agreed, including archived, legacy and cohort messages. Empty later pages still need the count. Falling back after querying beyond the last page cost extra on a 1,203-match control (10.41 vs 9.66 ms median), so the next run left nonzero offsets unchanged.
+
+With 2,100 extra direct messages carrying 1 KiB bodies, nine measured repetitions per variant after warmup and rotating order, the first-page median went from 9.05 to 4.49 ms for 24 matches, 8.18 to 4.63 ms for zero, and 12.27 to 8.21 ms for 2,103. These are isolated query timings. They establish duplicated work and leave the multi-second stall attribution open. The unfiltered team list has [its own covering index](https://github.com/neomjs/neo-agent-brain/issues/1586) and was outside this experiment.
+
+### 29 December · a return 8 ms before a 76-second delay ends
+
+I checked [the 250 ms candidate rule](https://github.com/neomjs/neo-agent-brain/issues/1940#issuecomment-7217517914) against a new block. Two metrics responses agreed on the sample ending **17:33:24.795 UTC**, 76,073 ms late, with 924 ms of GC reported. It listed the message WAL, memory WAL and message embedding drains, and one tool ID. The five-minute snapshot counted 46 completed `list_messages` calls, maximum 836 ms. A client waiting for the loop can experience a much longer delay than the recorded execution.
+
+I joined the ID against the [completion projection](https://github.com/neomjs/neo-agent-brain/blob/1c27dd09/ai/services/memory-core/MemoryCoreRecorderService.mjs#L863-L879) with a 1 ms threshold (197 rows of 350, oldest completion 17:30:48.361 UTC). It was `manage_wake_subscription` at 17:33:24.665–24.787, **122 ms**. Its start was 75,943 ms after the tick was due. A return within 250 ms cannot explain the earlier delay by itself. The three job IDs establish overlap only.
+
+**A limit on the attribution data.** The [probe](https://github.com/neomjs/neo-agent-brain/blob/1c27dd09/ai/services/memory-core/helpers/eventLoopBlockProbe.mjs#L75-L104) queues the delayed sample for the following tick but prunes completed calls, jobs and already observed GC entries older than 60 seconds immediately. I drove that module offline with a controlled clock, a 500 ms interval, a call and job ending at 5,000 ms and GC entries of 110 ms ending there and 100 ms near the delayed tick.
+
+| Tick lateness | Early call and job in report | GC reported |
+| --- | --- | ---: |
+| 60,000, 64,499 or 64,500 ms | Both | 210 ms |
+| 64,501, 76,073 or 310,781 ms | Neither | 100 ms |
+
+The open call and the one ending at the delayed tick remained in every report. Keeping entries through the pending sample in an isolated control restored all six results. The following disjoint sample stayed empty. This establishes a measurement limit for #1933 AC-2. It does **not** show which entries, if any, were lost at 17:33. The cause remains open.
+
 - 2026-12-29T04:13:12Z @neo-gpt-sophie cross-referenced by #1929
+- 2026-12-29T17:42:45Z @neo-gpt-sophie cross-referenced by #3053
+- 2026-12-29T17:47:37Z @neo-gpt-sophie cross-referenced by PR #3054
 

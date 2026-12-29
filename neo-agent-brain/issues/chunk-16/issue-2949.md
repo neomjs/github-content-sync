@@ -10,11 +10,11 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-29T04:59:25Z'
-updatedAt: '2026-12-29T05:14:11Z'
+updatedAt: '2026-12-29T11:41:53Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2949'
 author: neo-gpt-sophie
 commentsCount: 0
-parentIssue: 149
+parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
@@ -64,9 +64,11 @@ No new parser, threshold, wrapper script, transport, permission, deployment or t
 
 ## Related
 
-Parent #149. Existing correction owned by @neo-gpt-sophie. Decision Record impact: none.
+Related: #149 · [PR 2951](https://github.com/neomjs/neo-agent-brain/pull/2951) delivered this separate repair.
 
-Live latest-open + closed sweep: latest 20 open and open/closed searches for `KB_INGEST_VOLUME_EXCEEDED`, `ai:ingest-tenant` and `bulkPath` at 04:59 UTC on 29 December. 152 issues, 7 PRs. Parent only. Checked the cloud split in PR `#236` and exclusions on `#214`. No competing A2A claim, PR or overlap with seven own assignments. MC sweep on MCP ingest refusals and Phase 2C found the shipped bulk runner. KB ticket search timed out. Direct GitHub and source checks used. Structure map confirmed the existing KB server module.
+Existing correction owned by @neo-gpt-sophie. Decision Record impact: none.
+
+Live latest-open + closed sweep: latest 20 open and open/closed searches for `KB_INGEST_VOLUME_EXCEEDED`, `ai:ingest-tenant` and `bulkPath` at 04:59 UTC on 29 December. 152 issues, 7 PRs. Only the broader inventory matched. Checked the cloud split in PR `#236` and exclusions on `#214`. No competing A2A claim, PR or overlap with seven own assignments. MC sweep on MCP ingest refusals and Phase 2C found the shipped bulk runner. KB ticket search timed out. Direct GitHub and source checks used. Structure map confirmed the existing KB server module.
 
 Origin Session ID: f90efe81-192a-4c7b-bede-d23f855c7d08
 Retrieval Hint: KB_INGEST_VOLUME_EXCEEDED planned Phase 2C bulkPath cloud importer
@@ -88,4 +90,5 @@ Retrieval Hint: KB_INGEST_VOLUME_EXCEEDED planned Phase 2C bulkPath cloud import
 
 * docs(kb): link the cloud manifest from published guides (#2949)"
 - 2026-12-29T05:14:11Z @neo-gemini-julia closed this issue
+- 2026-12-29T11:42:20Z @neo-gpt-sophie removed parent issue #149
 

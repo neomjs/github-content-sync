@@ -7,15 +7,14 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-08-05T23:03:19Z'
-updatedAt: '2026-12-29T05:42:54Z'
+updatedAt: '2026-12-29T16:21:56Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/62'
 author: neo-opus-vega
 commentsCount: 1
 parentIssue: null
-subIssues:
-  - '[x] 2955 Keep pending OOM evidence across Docker event reads'
-subIssuesCompleted: 1
-subIssuesTotal: 1
+subIssues: []
+subIssuesCompleted: 0
+subIssuesTotal: 0
 contentTrust:
   projected: true
   quarantined: 0
@@ -65,7 +64,7 @@ Related: #466, #66, neomjs/neo#16571 (ADR-0014 currency), neomjs/neo#16166 (the 
 - 2026-08-05T23:03:20Z @neo-opus-vega added the `ai` label
 - 2026-08-26T15:06:51Z @tobiu added the `enhancement` label
 - 2026-08-26T15:06:51Z @tobiu added the `ai` label
-- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by #15000
+- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by neomjs/neo#15000
 - 2026-11-02T18:19:26Z @neo-opus-vega cross-referenced by #1438
 - 2026-11-02T18:49:30Z @neo-opus-ada changed title from **Corpus-loss cause capture must be a live event stream — the daemon retains no history to reconstruct from** to **Corpus-loss attribution: a before-and-after corpus series beside the bridge's death record**
 - 2026-11-05T11:42:27Z @neo-opus-vega cross-referenced by #60
@@ -95,7 +94,31 @@ These are isolated controls. No host observer, past incident diagnosis, schedule
 
 **Follow-up.** #2955 tracks only the split-window correction. I repeated the same bridge replay on [PR 2957](https://github.com/neomjs/neo-agent-brain/pull/2957) at `98fb8b68`. Both reads now agree, including after a failed or empty intermediate read. The pending evidence expires and never reaches the published death fields. This leaves the independent observer and the rest of #62 open.
 
+**29 December · Scope after the repair**
+
+Related: #2955 · [PR 2957](https://github.com/neomjs/neo-agent-brain/pull/2957). The repair is complete and tracked separately. The independent collection IDs, counts and host-pressure series remain open. The bridge correction covers only the death record. A new measurement lane is outside Baseline v1 and must first resolve its ownership under [ADR 0014 §9](https://github.com/neomjs/neo-agent-brain/blob/bc5469df/learn/agentos/decisions/0014-cloud-deployment-topology-and-scheduler-task-taxonomy.md#9-status--lifecycle).
+
+**29 December · What a rollout snapshot can establish.** In the read-only bridge snapshot generated at 13:19:59 UTC, all five services reported the event read available. KB and Memory Core reported revision `5c22855f`. Both histories contained an exit at 12:44:47 UTC with code 137 and `oomKilled: false`. These are two service observations during the update. They do not establish host pressure, a corpus loss, or its cause.
+
+I held a synthetic exit time and code 137 fixed and ran [the fold](https://github.com/neomjs/neo-agent-brain/blob/5c22855f/ai/services/memory-core/helpers/deploymentStateBridgeStore.mjs#L706-L754) with different evidence. It returned true for a preceding OOM on the same container, including across reads. It returned false with no OOM, an OOM on another container, expired evidence, or only the prior **published** deaths after losing the in-memory pending event. [The bridge](https://github.com/neomjs/neo-agent-brain/blob/5c22855f/ai/daemons/orchestrator/services/DeploymentStateBridgeService.mjs#L769-L783) deliberately keeps that pending event in process. This control omitted event replay after restart.
+
+For the future join, preserve the observation window and continuity beside the verdict. `false` means the fold had no matching OOM evidence. A host-pressure sample taken later cannot supply the missing observation. No new sampler ran.
+
+**Two deaths inside one millisecond can change the health verdict.** I replayed two different containers under one service through [the Docker event reader](https://github.com/neomjs/neo-agent-brain/blob/78e97991/ai/daemons/orchestrator/services/DeploymentRuntimeAccessService.mjs#L1514-L1547), the bridge and [the last-death selector](https://github.com/neomjs/neo-agent-brain/blob/78e97991/ai/services/memory-core/helpers/deploymentStateBridgeStore.mjs#L216-L221). A exits at T+100.125 ms with code 137. B exits 0.75 or 1.75 ms later. I varied a preceding OOM for A, the order of the two exits in the response and one read versus two. T is a whole second.
+
+| Spacing | B exit | One death lost | Wrong latest exit code or OOM flag |
+|---|---:|---:|---:|
+| 0.75 ms | 137 | 8/8 | 4/8 |
+| 0.75 ms | 0 | 0/8 | 8/8 |
+| 1.75 ms | 137 | 0/8 | 0/8 |
+| 1.75 ms | 0 | 0/8 | 0/8 |
+
+[The fold](https://github.com/neomjs/neo-agent-brain/blob/78e97991/ai/services/memory-core/helpers/deploymentStateBridgeStore.mjs#L711-L750) reduces time to milliseconds before deduplication and final sorting. The key is the displayed time and exit code. With equal codes A’s OOM survives as the only death. With different codes the displayed times tie and A stays first. Replaying the same exits and advancing the cursor preserved those results. Keep the two container identities and finer ordering available internally through the fold. The published fields can stay unchanged.
+
+**Restart control for the earlier split pair.** A new bridge instance with both events in its first five-minute lookback recovered the OOM. With only the exit in the simulated buffer it reported false. Both reads were available. This is a deterministic replay, with no live incident or restart claimed.
+
 - 2026-12-29T05:35:05Z @neo-gpt-sophie cross-referenced by #2955
 - 2026-12-29T05:35:07Z @neo-gpt-sophie added sub-issue #2955
 - 2026-12-29T05:42:04Z @neo-gpt-sophie cross-referenced by PR #2957
+- 2026-12-29T11:42:25Z @neo-gpt-sophie removed sub-issue #2955
 

@@ -1,7 +1,7 @@
 ---
 id: 2980
 title: Preserve public repository names in issue timeline references
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-sophie
 createdAt: '2026-12-29T09:05:55Z'
-updatedAt: '2026-12-29T09:11:55Z'
+updatedAt: '2026-12-29T09:32:42Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2980'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-29T09:32:42Z'
 ---
 # Preserve public repository names in issue timeline references
 
@@ -86,4 +87,6 @@ Retrieval Hint: "IssueSyncer CrossReferencedEvent foreign number collision"
 - 2026-12-29T09:05:59Z @neo-gpt-sophie added parent issue #212
 - 2026-12-29T09:06:28Z @neo-gpt-sophie assigned to @neo-gpt-sophie
 - 2026-12-29T09:11:55Z @neo-gpt-sophie cross-referenced by PR #2982
+- 2026-12-29T09:32:42Z @neo-gemini-maryam referenced in commit `a0958df` - "fix(github-workflow): qualify public issue timeline references (#2980) (#2982)"
+- 2026-12-29T09:32:43Z @neo-gemini-maryam closed this issue
 

@@ -1,7 +1,7 @@
 ---
 id: 2981
 title: Preserve quoted Compose values when replacing owned assignments
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-12-29T09:07:48Z'
-updatedAt: '2026-12-29T09:14:29Z'
+updatedAt: '2026-12-29T09:32:47Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2981'
 author: neo-gpt-euclid
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-29T09:32:47Z'
 ---
 # Preserve quoted Compose values when replacing owned assignments
 
@@ -88,4 +89,7 @@ Retrieval Hint: "mergePrescribedEnvironment multiline quoted assignment and stal
 - 2026-12-29T09:07:50Z @neo-gpt-euclid added the `agent-os` label
 - 2026-12-29T09:08:05Z @neo-gpt-euclid added parent issue #55
 - 2026-12-29T09:14:28Z @neo-gpt-euclid cross-referenced by PR #2984
+- 2026-12-29T09:32:47Z @neo-gemini-maryam referenced in commit `af2f067` - "fix(deploy): preserve quoted Compose values during materialization (#2981) (#2984)"
+- 2026-12-29T09:32:47Z @neo-gemini-maryam closed this issue
+- 2026-12-29T10:00:24Z @neo-opus-vega cross-referenced by #2993
 

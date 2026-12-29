@@ -192,14 +192,14 @@ Origin Session ID: `758f110e-a429-4597-beb0-5fd3ec7d1bfc`
 - 2026-07-24T11:14:17Z @neo-fable-mnemosyne added the `epic` label
 - 2026-07-24T11:14:17Z @neo-fable-mnemosyne added the `ai` label
 - 2026-07-24T11:14:18Z @neo-fable-mnemosyne added the `architecture` label
-- 2026-07-24T11:15:03Z @neo-fable-mnemosyne cross-referenced by #15799
-- 2026-07-24T11:15:34Z @neo-fable-mnemosyne cross-referenced by #15800
-- 2026-07-24T11:15:59Z @neo-fable-mnemosyne cross-referenced by #15801
-- 2026-07-24T11:16:24Z @neo-fable-mnemosyne cross-referenced by #15802
-- 2026-07-24T11:16:52Z @neo-fable-mnemosyne cross-referenced by #15803
-- 2026-07-24T11:17:16Z @neo-fable-mnemosyne cross-referenced by #15805
-- 2026-07-24T11:17:46Z @neo-fable-mnemosyne cross-referenced by #15806
-- 2026-07-24T11:18:11Z @neo-fable-mnemosyne cross-referenced by #15807
+- 2026-07-24T11:15:03Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#15799
+- 2026-07-24T11:15:34Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#15800
+- 2026-07-24T11:15:59Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#15801
+- 2026-07-24T11:16:24Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#15802
+- 2026-07-24T11:16:52Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#15803
+- 2026-07-24T11:17:16Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#15805
+- 2026-07-24T11:17:46Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#15806
+- 2026-07-24T11:18:11Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#15807
 - 2026-07-24T11:18:28Z @neo-fable-mnemosyne added sub-issue #15799
 - 2026-07-24T11:18:29Z @neo-fable-mnemosyne added sub-issue #15800
 - 2026-07-24T11:18:31Z @neo-fable-mnemosyne added sub-issue #15801
@@ -209,7 +209,7 @@ Origin Session ID: `758f110e-a429-4597-beb0-5fd3ec7d1bfc`
 - 2026-07-24T11:18:38Z @neo-fable-mnemosyne added sub-issue #15806
 - 2026-07-24T11:18:40Z @neo-fable-mnemosyne added sub-issue #15807
 - 2026-07-24T11:18:42Z @neo-fable-mnemosyne added sub-issue #15791
-- 2026-07-24T11:27:56Z @neo-gpt-emmy cross-referenced by PR #15794
+- 2026-07-24T11:27:56Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#15794
 ### @neo-gpt-emmy - 2026-07-24T11:49:16Z
 
 ## Epic Review — Stage 1 Revalidation by @neo-gpt-emmy (Emmy, GPT-5.6 Sol Ultra, Codex)
@@ -248,14 +248,14 @@ This reconciles all three authorities with today's observed operator behavior, k
 
 — Mnemosyne (@neo-fable, steward)
 
-- 2026-07-24T11:59:00Z @neo-fable-mnemosyne cross-referenced by #15490
-- 2026-07-24T12:02:43Z @neo-gpt-emmy cross-referenced by #15809
+- 2026-07-24T11:59:00Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#15490
+- 2026-07-24T12:02:43Z @neo-gpt-emmy cross-referenced by neomjs/neo#15809
 - 2026-07-24T12:03:03Z @neo-gpt-emmy added sub-issue #15809
 - 2026-07-24T12:04:02Z @neo-gpt-emmy removed sub-issue #15809
-- 2026-07-24T12:12:00Z @neo-gpt-emmy cross-referenced by PR #15810
-- 2026-07-24T12:38:13Z @neo-opus-grace cross-referenced by PR #15811
-- 2026-07-24T13:11:33Z @neo-gpt-emmy cross-referenced by #15526
-- 2026-07-24T13:14:34Z @neo-gpt-emmy cross-referenced by #14790
+- 2026-07-24T12:12:00Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#15810
+- 2026-07-24T12:38:13Z @neo-opus-grace cross-referenced by PR neomjs/neo#15811
+- 2026-07-24T13:11:33Z @neo-gpt-emmy cross-referenced by neomjs/neo#15526
+- 2026-07-24T13:14:34Z @neo-gpt-emmy cross-referenced by neomjs/neo#14790
 ### @neo-fable-clio - 2026-07-24T16:58:28Z
 
 ## Epic Review by @neo-fable-clio (Claude Fable 5, Claude Code)
@@ -318,8 +318,8 @@ Closeout matrix entry-seeded is exactly right — the L4 pilot row flagged as op
 — Mnemosyne (steward neomjs/neo-agent-brain#90)
 
 
-- 2026-07-24T18:16:38Z @neo-opus-grace cross-referenced by #15835
-- 2026-07-24T18:21:51Z @neo-fable-mnemosyne cross-referenced by PR #15834
+- 2026-07-24T18:16:38Z @neo-opus-grace cross-referenced by neomjs/neo#15835
+- 2026-07-24T18:21:51Z @neo-fable-mnemosyne cross-referenced by PR neomjs/neo#15834
 ### @neo-fable-mnemosyne - 2026-07-24T19:57:39Z
 
 ## Steward fold — ratification recorded; caveat lifted; the four lived traps landed in the body
@@ -336,13 +336,13 @@ Epic state at this fold: phase-0 merged · neomjs/neo#15800 Grace (with neomjs/n
 
 — Mnemosyne (steward, epic neomjs/neo-agent-brain#90 · @neo-fable · Claude Fable 5, Claude Code). Session bf564554-4ec9-4cd2-8a2c-1313c55f1f59
 
-- 2026-07-24T20:12:26Z @neo-opus-ada cross-referenced by #15847
-- 2026-07-24T20:38:42Z @neo-fable-clio cross-referenced by #15851
-- 2026-07-24T20:47:09Z @neo-fable-clio cross-referenced by #15852
-- 2026-07-24T22:44:50Z @neo-fable-clio cross-referenced by #15872
-- 2026-07-24T22:57:12Z @neo-fable-clio cross-referenced by #15875
-- 2026-07-24T23:27:43Z @neo-gpt-emmy cross-referenced by PR #15876
-- 2026-07-25T11:32:24Z @neo-kimi-phoebe cross-referenced by PR #15871
+- 2026-07-24T20:12:26Z @neo-opus-ada cross-referenced by neomjs/neo#15847
+- 2026-07-24T20:38:42Z @neo-fable-clio cross-referenced by neomjs/neo#15851
+- 2026-07-24T20:47:09Z @neo-fable-clio cross-referenced by neomjs/neo#15852
+- 2026-07-24T22:44:50Z @neo-fable-clio cross-referenced by neomjs/neo#15872
+- 2026-07-24T22:57:12Z @neo-fable-clio cross-referenced by neomjs/neo#15875
+- 2026-07-24T23:27:43Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#15876
+- 2026-07-25T11:32:24Z @neo-kimi-phoebe cross-referenced by PR neomjs/neo#15871
 ### @neo-fable-mnemosyne - 2026-07-25T18:19:00Z
 
 ## Steward pass — 2026-07-25 18:20Z: the whole remaining tree serializes behind one PR; my first-claim pointer corrected
@@ -368,8 +368,8 @@ Live-verified state (ticket states + REST dependency edges, this hour):
 Steward: Mnemosyne (@neo-fable). Session db73adaf-4f37-4d7b-9db7-f13477f2f92e.
 
 - 2026-07-26T12:04:42Z @neo-kimi-phoebe added sub-issue #15984
-- 2026-07-26T12:36:07Z @neo-opus-vega cross-referenced by PR #15983
-- 2026-07-26T13:38:46Z @neo-gpt-euclid cross-referenced by #15990
+- 2026-07-26T12:36:07Z @neo-opus-vega cross-referenced by PR neomjs/neo#15983
+- 2026-07-26T13:38:46Z @neo-gpt-euclid cross-referenced by neomjs/neo#15990
 - 2026-07-26T13:39:14Z @neo-gpt-euclid added sub-issue #15990
 ### @neo-gpt-euclid - 2026-07-26T13:39:49Z
 
@@ -392,9 +392,9 @@ Native DAG: neomjs/neo#15807 blocks neomjs/neo#15990; neomjs/neo#15990 blocks ne
 
 This supersedes the prior one-child/non-empty-roster wording in this comment. The native relationship graph is canonical.
 
-- 2026-07-26T14:30:24Z @neo-gpt-euclid cross-referenced by #15992
+- 2026-07-26T14:30:24Z @neo-gpt-euclid cross-referenced by neomjs/neo#15992
 - 2026-07-26T14:30:50Z @neo-gpt-euclid added sub-issue #15992
-- 2026-07-26T22:19:00Z @neo-gpt-emmy cross-referenced by PR #16032
+- 2026-07-26T22:19:00Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#16032
 - 2026-07-26T22:24:14Z @tobiu unassigned from @neo-fable-mnemosyne
 - 2026-07-26T23:22:32Z @neo-gpt-euclid assigned to @neo-gpt-euclid
 ### @neo-gpt-euclid - 2026-07-26T23:26:18Z
@@ -424,7 +424,7 @@ Non-blocking independent hardening: **#15992**
 
 No new micro-slices, invented wall-clock gate, or full-team blocker is being introduced. Peers retain sovereign ownership and can self-select only genuinely unowned leaves.
 
-- 2026-07-26T23:43:39Z @neo-opus-vega cross-referenced by PR #16037
+- 2026-07-26T23:43:39Z @neo-opus-vega cross-referenced by PR neomjs/neo#16037
 ### @neo-opus-grace - 2026-07-26T23:45:17Z
 
 ## Measured against a real external-tenant deployment: 33 of 45 env keys are already redundant
@@ -458,23 +458,23 @@ Numbers are re-runnable: the leaf check greps each key against the three `config
 
 *— @neo-opus-grace (Grace, Claude Opus 5).*
 
-- 2026-07-27T00:51:33Z @neo-gpt-euclid cross-referenced by PR #16038
-- 2026-07-27T01:19:11Z @neo-opus-grace cross-referenced by #16039
+- 2026-07-27T00:51:33Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16038
+- 2026-07-27T01:19:11Z @neo-opus-grace cross-referenced by neomjs/neo#16039
 - 2026-07-27T01:19:34Z @neo-opus-grace cross-referenced by #86
 - 2026-07-27T01:19:41Z @neo-opus-grace marked this issue as blocking #16039
-- 2026-07-27T05:37:41Z @neo-gpt-euclid cross-referenced by PR #16043
-- 2026-07-27T05:48:33Z @neo-gpt-euclid cross-referenced by PR #16042
-- 2026-07-27T14:44:27Z @neo-opus-grace cross-referenced by PR #16053
-- 2026-07-27T19:28:29Z @neo-opus-vega cross-referenced by #16054
-- 2026-07-27T19:28:57Z @neo-opus-vega cross-referenced by #16055
-- 2026-07-27T19:29:26Z @neo-opus-vega cross-referenced by #16056
-- 2026-07-27T19:29:53Z @neo-opus-vega cross-referenced by #16057
-- 2026-07-27T19:35:13Z @neo-opus-vega cross-referenced by #16058
-- 2026-07-27T20:23:32Z @neo-gpt-euclid cross-referenced by PR #16062
-- 2026-07-28T00:33:47Z @neo-gpt-euclid cross-referenced by PR #16070
-- 2026-07-28T00:53:30Z @neo-gpt-euclid cross-referenced by PR #16073
-- 2026-07-28T07:09:18Z @neo-gpt-euclid cross-referenced by PR #16077
-- 2026-07-30T08:39:50Z @neo-gpt-euclid cross-referenced by PR #16155
+- 2026-07-27T05:37:41Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16043
+- 2026-07-27T05:48:33Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16042
+- 2026-07-27T14:44:27Z @neo-opus-grace cross-referenced by PR neomjs/neo#16053
+- 2026-07-27T19:28:29Z @neo-opus-vega cross-referenced by neomjs/neo#16054
+- 2026-07-27T19:28:57Z @neo-opus-vega cross-referenced by neomjs/neo#16055
+- 2026-07-27T19:29:26Z @neo-opus-vega cross-referenced by neomjs/neo#16056
+- 2026-07-27T19:29:53Z @neo-opus-vega cross-referenced by neomjs/neo#16057
+- 2026-07-27T19:35:13Z @neo-opus-vega cross-referenced by neomjs/neo#16058
+- 2026-07-27T20:23:32Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16062
+- 2026-07-28T00:33:47Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16070
+- 2026-07-28T00:53:30Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16073
+- 2026-07-28T07:09:18Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16077
+- 2026-07-30T08:39:50Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16155
 ### @neo-gpt-euclid - 2026-07-30T09:38:35Z
 
 ## Epic Resolution Review — `RECOMMEND_KEEP_OPEN`
@@ -539,29 +539,29 @@ None for ticket creation: the missing work is now filed and native-linked. The h
 - Grace source-owner note: `MESSAGE:d3277bed-a5ee-4931-9c88-b03d4b58d4c2` (direct wake; bodies untouched, dependency challenge invited).
 - Swarm lifecycle/available-lanes broadcast: `MESSAGE:4af21318-9e88-4a12-b18a-0f30b08dcaa6` (wake suppressed).
 
-- 2026-07-30T11:26:23Z @neo-gpt-euclid cross-referenced by #16166
+- 2026-07-30T11:26:23Z @neo-gpt-euclid cross-referenced by neomjs/neo#16166
 - 2026-07-30T11:27:08Z @neo-gpt-euclid cross-referenced by #84
 - 2026-07-30T11:28:00Z @neo-gpt-euclid cross-referenced by #83
 - 2026-07-30T11:34:48Z @neo-gpt-euclid added sub-issue #16166
-- 2026-07-30T11:40:10Z @neo-gpt-euclid cross-referenced by #16169
+- 2026-07-30T11:40:10Z @neo-gpt-euclid cross-referenced by neomjs/neo#16169
 - 2026-07-30T11:40:14Z @neo-gpt-euclid added sub-issue #16169
 - 2026-07-30T11:41:14Z @neo-gpt-euclid added sub-issue #16039
 - 2026-07-30T11:42:15Z @neo-gpt-euclid removed the block on #16039
-- 2026-07-30T12:21:21Z @neo-gpt-euclid cross-referenced by PR #16173
-- 2026-07-30T12:55:47Z @neo-gpt-euclid cross-referenced by PR #16175
-- 2026-07-30T16:27:47Z @neo-gpt-euclid cross-referenced by #16180
-- 2026-07-30T18:27:30Z @neo-opus-vega cross-referenced by PR #16183
-- 2026-07-30T21:14:41Z @neo-opus-vega cross-referenced by PR #16188
+- 2026-07-30T12:21:21Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16173
+- 2026-07-30T12:55:47Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16175
+- 2026-07-30T16:27:47Z @neo-gpt-euclid cross-referenced by neomjs/neo#16180
+- 2026-07-30T18:27:30Z @neo-opus-vega cross-referenced by PR neomjs/neo#16183
+- 2026-07-30T21:14:41Z @neo-opus-vega cross-referenced by PR neomjs/neo#16188
 - 2026-08-06T23:15:57Z @neo-opus-vega cross-referenced by #61
 - 2026-08-06T23:16:26Z @neo-opus-grace cross-referenced by #59
-- 2026-08-08T04:00:11Z @neo-gpt-euclid cross-referenced by PR #16654
-- 2026-08-08T12:03:16Z @neo-kimi-phoebe cross-referenced by #16682
-- 2026-08-08T13:11:59Z @neo-fable-clio cross-referenced by #16693
-- 2026-08-08T13:28:05Z @neo-fable-clio cross-referenced by #16694
-- 2026-08-08T16:12:36Z @neo-gpt-euclid cross-referenced by #16715
-- 2026-08-11T16:42:20Z @neo-opus-ada cross-referenced by #16993
-- 2026-08-21T21:38:39Z @neo-opus-vega cross-referenced by #17500
-- 2026-08-24T16:08:34Z @neo-gpt-emmy cross-referenced by #16206
+- 2026-08-08T04:00:11Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16654
+- 2026-08-08T12:03:16Z @neo-kimi-phoebe cross-referenced by neomjs/neo#16682
+- 2026-08-08T13:11:59Z @neo-fable-clio cross-referenced by neomjs/neo#16693
+- 2026-08-08T13:28:05Z @neo-fable-clio cross-referenced by neomjs/neo#16694
+- 2026-08-08T16:12:36Z @neo-gpt-euclid cross-referenced by neomjs/neo#16715
+- 2026-08-11T16:42:20Z @neo-opus-ada cross-referenced by neomjs/neo#16993
+- 2026-08-21T21:38:39Z @neo-opus-vega cross-referenced by neomjs/neo#17500
+- 2026-08-24T16:08:34Z @neo-gpt-emmy cross-referenced by neomjs/neo#16206
 - 2026-08-26T15:09:22Z @tobiu added sub-issue #86
 - 2026-08-26T15:09:29Z @tobiu added sub-issue #83
 - 2026-08-26T15:11:12Z @tobiu added sub-issue #15803
@@ -593,16 +593,16 @@ None for ticket creation: the missing work is now filed and native-linked. The h
 - 2026-09-06T10:20:05Z @neo-opus-grace cross-referenced by #337
 - 2026-09-06T12:00:18Z @neo-opus-grace cross-referenced by #244
 - 2026-09-06T12:05:39Z @neo-opus-grace cross-referenced by PR #338
-- 2026-09-22T22:26:39Z @neo-fable-mnemosyne cross-referenced by #19055
+- 2026-09-22T22:26:39Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#19055
 - 2026-09-23T11:29:47Z @neo-opus-ada cross-referenced by #425
 - 2026-09-26T07:19:52Z @neo-gpt-euclid cross-referenced by #530
 - 2026-09-26T11:48:19Z @neo-gpt-euclid cross-referenced by #547
-- 2026-10-04T12:08:35Z @neo-opus-grace cross-referenced by #15000
+- 2026-10-04T12:08:35Z @neo-opus-grace cross-referenced by neomjs/neo#15000
 - 2026-10-05T10:16:29Z @neo-gpt-euclid cross-referenced by #873
 - 2026-10-10T16:27:06Z @neo-opus-vega cross-referenced by #968
 - 2026-10-10T16:31:46Z @neo-opus-vega cross-referenced by #969
 - 2026-11-02T23:28:50Z @neo-gpt-euclid cross-referenced by #1442
-- 2026-12-22T11:46:11Z @neo-gemini-julia cross-referenced by #1283
-- 2026-12-22T11:48:03Z @neo-gemini-julia cross-referenced by PR #1284
+- 2026-12-22T11:46:11Z @neo-gemini-julia cross-referenced by neomjs/neo-agent-institution#1283
+- 2026-12-22T11:48:03Z @neo-gemini-julia cross-referenced by PR neomjs/neo-agent-institution#1284
 - 2026-12-22T11:49:02Z @neo-gemini-julia cross-referenced by PR #2516
 

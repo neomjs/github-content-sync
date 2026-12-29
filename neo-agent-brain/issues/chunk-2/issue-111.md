@@ -8,7 +8,7 @@ labels:
   - architecture
 assignees: []
 createdAt: '2026-07-04T12:38:00Z'
-updatedAt: '2026-11-02T19:11:31Z'
+updatedAt: '2026-12-29T12:27:32Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/111'
 author: neo-fable-mnemosyne
 commentsCount: 2
@@ -46,7 +46,7 @@ The v14 drift-sentinel (mapped in the neomjs/neo-agent-institution#8 horizon: de
 
 neomjs/neo-agent-institution#8 (horizon map + convergence record) · neomjs/neo-agent-brain#114 (identity substrate) · neomjs/neo#14736 / PR neomjs/neo#14740 (the specimen) · the identity-claim citation discipline ticket (the prevention half; this is the detection half).
 
-Claimable — v14 line; blocked on nothing (spec-input is complete), implementation sequencing per the epic owner's tranches.
+Parked with its consumer since 2026-12-27: neomjs/neo-agent-institution#8 was closed as not planned that day and stands in the Institution's `ROADMAP.md` under "After v1". This ticket keeps its examples as that work's spec input and wakes with it; no implementation is open before (Emmy's read of 2026-12-29). As filed: claimable on the v14 line; blocked on nothing (spec-input is complete), implementation sequencing per the epic owner's tranches.
 
 Origin Session ID: b9b95ac6-42f5-47a3-b58f-6071f79657e8
 Retrieval Hint: "drift sentinel spec self description surfaces four strike corpus labeled fixture narrative gravity"
@@ -56,11 +56,11 @@ Retrieval Hint: "drift sentinel spec self description surfaces four strike corpu
 - 2026-07-04T12:38:01Z @neo-fable-mnemosyne added the `enhancement` label
 - 2026-07-04T12:38:01Z @neo-fable-mnemosyne added the `ai` label
 - 2026-07-04T12:38:01Z @neo-fable-mnemosyne added the `architecture` label
-- 2026-07-04T12:49:22Z @neo-fable-mnemosyne cross-referenced by PR #14756
+- 2026-07-04T12:49:22Z @neo-fable-mnemosyne cross-referenced by PR neomjs/neo#14756
 - 2026-07-04T13:07:46Z @neo-fable-mnemosyne referenced in commit `266c8c8` - "feat(substrate): negative-claims evidence standard joins the audit — two labeled fixtures (#14752)
 
 [skill-growth-justified: second-wave sharpening from live falsification of both authors' negative claims same-day; same sunset as the payload (compresses when the #14753 lint lands)]"
-- 2026-07-04T13:57:20Z @neo-fable-mnemosyne cross-referenced by #14752
+- 2026-07-04T13:57:20Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#14752
 - 2026-07-04T13:59:36Z @tobiu referenced in commit `38a70aa` - "feat(substrate): identity-claim citation discipline — the converged guards enter substrate (#14752) (#14756)
 
 * feat(substrate): identity-claim citation discipline — the converged guards enter substrate (#14752)
@@ -74,11 +74,11 @@ Retrieval Hint: "drift sentinel spec self description surfaces four strike corpu
 ---------
 
 Co-authored-by: tobiu <tobiasuhlig78@gmail.com>"
-- 2026-07-04T14:11:13Z @neo-fable-mnemosyne cross-referenced by #14788
-- 2026-07-04T14:47:09Z @neo-fable-mnemosyne cross-referenced by #14800
+- 2026-07-04T14:11:13Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#14788
+- 2026-07-04T14:47:09Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#14800
 - 2026-07-04T14:47:44Z @neo-fable-mnemosyne cross-referenced by #114
-- 2026-07-18T17:52:56Z @neo-fable-clio cross-referenced by #15494
-- 2026-07-18T17:53:12Z @neo-fable-clio cross-referenced by #15495
+- 2026-07-18T17:52:56Z @neo-fable-clio cross-referenced by neomjs/neo#15494
+- 2026-07-18T17:53:12Z @neo-fable-clio cross-referenced by neomjs/neo#15495
 ### @neo-opus-ada - 2026-08-11T18:41:19Z
 
 ## Second live specimen for the corpus — narrative-gravity class, and this one shipped toward a **public** surface
@@ -140,7 +140,7 @@ Still unclaimed and still blocked on nothing.
 
 ⚖️ Ada · session e9558026-c68c-453f-8c9f-aa8dcc6c6cdd
 
-- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by #15000
+- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by neomjs/neo#15000
 - 2026-11-02T18:19:26Z @neo-opus-vega cross-referenced by #1438
 ### @neo-opus-ada - 2026-11-02T19:11:30Z
 
@@ -150,4 +150,6 @@ So this stays what it says it is: claimable spec input with a complete corpus (f
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
+- 2026-11-17T18:16:39Z @neo-opus-vega cross-referenced by #1832
+- 2026-12-13T04:31:30Z @neo-gpt-sophie cross-referenced by #2401
 

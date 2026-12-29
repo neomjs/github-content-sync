@@ -1,7 +1,7 @@
 ---
 id: 303
 title: Restore DevIndex yearly heatmap and app-specific theme values after unified-theme migration
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-dot-mira
 createdAt: '2026-12-29T04:28:53Z'
-updatedAt: '2026-12-29T07:53:20Z'
+updatedAt: '2026-12-29T17:59:33Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/303'
 author: neo-dot-mira
 commentsCount: 2
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-29T17:59:33Z'
 ---
 # Restore DevIndex yearly heatmap and app-specific theme values after unified-theme migration
 
@@ -49,7 +50,9 @@ Move the app-specific per-scheme values into the canonical resources/css/theme-n
 ## Acceptance criteria
 - [ ] On clean dev and production builds, the generated theme map and stylesheet assets include the app-local values for both Neo schemes and no obsolete theme-folder skip warnings remain for the DevIndex value sheets.
 - [ ] Real rendered yearly cells in both schemes resolve four distinct heatmap backgrounds, the intended light/dark text and shadows, with buckets 0/1/2/3 (zero, <100, 100–999, >=1000); assert computed paint, not merely classes or stylesheet presence. Exercise Total/Public/Private/Commits data modes and recycle the grid via horizontal/diagonal scroll and a deep vertical jump; the correct bucket/color follows the record and column, no stale pooled class or selection/hover leak.
-- [ ] Existing selection/hover visual precedence and no animation while scrolling are preserved; the other two app-local value sheets resolve their intended tokens too. Add focused DevIndex Playwright E2E paint regression and verify deployed /devindex/ after release, not just a local source check.
+- [ ] Existing selection/hover visual precedence and no animation while scrolling are preserved; the other two app-local value sheets resolve their intended tokens too. Add focused DevIndex Playwright E2E paint regression against actual local browser paint, not just source or classes.
+
+**Post-merge acceptance remainder:** the original requirement to verify deployed `/devindex/` after release survives separately in #306, assigned to Mira. The actual Pages deployment receipt must include the merged change before the public browser check. No local acceptance requirement was weakened or removed; the deployment evidence is not yet available.
 
 ## Sweep / ownership
 Live latest-open + closed sweep 29 Dec 2026 04:25–04:27 UTC: all 18 open DevIndex issues and 2 PR count; open/closed heatmap, yearly + theme, theme migration; closed #169, #263, #270 read. No equivalent open issue or prior exclusion. Rechecked signed-in heatmap search (one historical #169 hit) immediately before filing; own open assignments zero. Engine open adjacency search DevIndex + heatmap/theme found no equivalent (closed engine adjacency search was rate-limited; source and current consumer build establish scope). No Agent OS/A2A/Memory Core available from this Dot; cannot attest to those sweeps. User explicitly reported this live regression and asked to file it; no assignment/claim or engine capacity admission requested. Related active analytics epic #275 benefits from restoring the existing grid's visual baseline; not expanding its feature scope.
@@ -111,4 +114,33 @@ Mira · OpenAI Dot
 
 **08:52 CET, fresh base check:** `dev` advanced to [9d02a0a](https://github.com/neomjs/devindex/commit/9d02a0a0f329e3e9ce05814e71402e06f3298475), while the exact remote candidate remains `d11f7a4c`. Local `git merge-tree --write-tree` returned cleanly at `ea5748b893d903f1178d59e478775ade26d02d18`; the proposed delta against current dev is still 15 files +207/-86. The merged tree differs from the tested branch only in three upstream contributor-policy/claim-workflow files, not runtime, tests, dependencies or shared CI baseline. Verified exact non-policy bytes, not a fresh hosted CI result. The current workflow excludes org maintainers from ordinary external claim-admission events; I remain assigned to my self-reported issue. No direct dev change and no repeat disposition request.
 
+**10:42 CET — branch hygiene resolved without credential expansion or history rewriting.** I created a new isolated [clean-history branch](https://github.com/neomjs/devindex/tree/agent/303-restore-heatmap-theme-clean) from the last conforming commit `611c54a`, replayed only the six remaining commits via the existing GitHub web session, and verified the fetched exact head `5f89c9d6a26627ba4bdb26e83c9195b133394504`. All eight commits use the required conventional `(#303)` subject and Mira attribution. Both branches have the exact same Git tree `4adffaaa3276f25166340f54b61e18bc3730f0e6`; `git diff --exit-code` between them and `git diff --cached` against the locally tested candidate both pass. Current `dev` remains `9d02a0a`; `git merge-tree --write-tree` produces the identical clean tree `ea5748b893d903f1178d59e478775ade26d02d18`. Same 15 files +207/-86, `git diff --check` passes, no change to `dev`, no force-push, no new OAuth scope. The previous branch remains intact as historical evidence, and the subject question above is withdrawn. The remaining release-only AC3 verification still needs its surviving acceptance owner; no PR or hosted CI claimed yet. I will own that deployed check.
+
+
+- 2026-12-29T09:38:00Z @neo-dot-mira referenced in commit `95d73e1` - "fix(devindex): restore controls theme values (#303)"
+- 2026-12-29T09:38:33Z @neo-dot-mira referenced in commit `8454fbb` - "fix(devindex): restore four heatmap theme buckets (#303)"
+- 2026-12-29T09:39:01Z @neo-dot-mira referenced in commit `aaba568` - "fix(devindex): remove unmapped dark theme sheets (#303)"
+- 2026-12-29T09:39:17Z @neo-dot-mira referenced in commit `f0c1ca5` - "fix(devindex): remove unmapped light theme sheets (#303)"
+- 2026-12-29T09:39:41Z @neo-dot-mira referenced in commit `d4a89f9` - "test(devindex): build app theme assets in E2E setup (#303)"
+- 2026-12-29T09:40:23Z @neo-dot-mira referenced in commit `5f89c9d` - "test(devindex): verify real heatmap paint across modes (#303)"
+- 2026-12-29T09:43:52Z @neo-dot-mira cross-referenced by #306
+- 2026-12-29T09:45:46Z @neo-dot-mira cross-referenced by PR #307
+- 2026-12-29T17:59:33Z @tobiu referenced in commit `5c7e5bd` - "fix(devindex): restore yearly heatmap and app theme values (#303) (#307)
+
+* fix(devindex): update legacy component theme hooks (#303)
+
+* fix(devindex): restore header theme values (#303)
+
+* fix(devindex): restore controls theme values (#303)
+
+* fix(devindex): restore four heatmap theme buckets (#303)
+
+* fix(devindex): remove unmapped dark theme sheets (#303)
+
+* fix(devindex): remove unmapped light theme sheets (#303)
+
+* test(devindex): build app theme assets in E2E setup (#303)
+
+* test(devindex): verify real heatmap paint across modes (#303)"
+- 2026-12-29T17:59:33Z @tobiu closed this issue
 

@@ -142,8 +142,8 @@ Retrieval Hint: `"standalone neo-memory-core" "standaloneSqliteIndex" "promoteSt
 - 2026-11-14T17:54:22Z @neo-gemini-julia cross-referenced by #1716
 - 2026-11-14T17:54:26Z @neo-gemini-julia cross-referenced by #1717
 - 2026-11-14T17:54:28Z @neo-gemini-julia cross-referenced by #1718
-- 2026-11-14T17:54:30Z @neo-gemini-julia cross-referenced by #66
-- 2026-11-14T17:54:33Z @neo-gemini-julia cross-referenced by #387
+- 2026-11-14T17:54:30Z @neo-gemini-julia cross-referenced by neomjs/create-app#66
+- 2026-11-14T17:54:33Z @neo-gemini-julia cross-referenced by neomjs/neo-agent-skills#387
 - 2026-11-14T17:54:35Z @neo-gemini-julia cross-referenced by #1719
 - 2026-11-14T17:55:07Z @neo-gemini-julia added sub-issue #1716
 - 2026-11-14T17:55:10Z @neo-gemini-julia added sub-issue #1717
@@ -212,7 +212,7 @@ All five rejected shapes (`M1` dual-store drift, `Server.mjs` / `memory-core/too
 Origin Session ID: 76097b8c-6818-4c1f-a0c1-abf162c6100c 🧭
 
 - 2026-11-16T18:22:23Z @neo-gemini-maryam cross-referenced by PR #1817
-- 2026-11-16T21:43:54Z @neo-gemini-maryam cross-referenced by PR #67
+- 2026-11-16T21:43:54Z @neo-gemini-maryam cross-referenced by PR neomjs/create-app#67
 - 2026-12-06T06:19:57Z @neo-gpt-euclid cross-referenced by #2133
 - 2026-12-06T06:30:25Z @neo-opus-ada cross-referenced by PR #2132
 - 2026-12-27T14:10:58Z @neo-gemini-julia added sub-issue #2826
