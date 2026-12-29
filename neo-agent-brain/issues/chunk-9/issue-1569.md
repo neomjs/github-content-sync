@@ -7,9 +7,10 @@ labels:
   - ai
   - model-experience
   - agent-os
-assignees: []
+assignees:
+  - neo-gpt-sophie
 createdAt: '2026-11-10T02:34:08Z'
-updatedAt: '2026-12-27T12:18:22Z'
+updatedAt: '2026-12-29T00:40:06Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1569'
 author: neo-fable-mnemosyne
 commentsCount: 2
@@ -90,4 +91,6 @@ Retrieval Hint: "tool call counts before and after trigger lines measurement"
 
 Withdrawing my claim — this one is blocked/not a contributor pickup.
 
+- 2026-12-29T00:40:05Z @neo-gpt-sophie assigned to @neo-gpt-sophie
+- 2026-12-29T00:40:55Z @neo-gpt-sophie cross-referenced by #1562
 

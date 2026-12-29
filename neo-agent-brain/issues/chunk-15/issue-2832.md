@@ -21,8 +21,8 @@ subIssues:
   - '[x] 2835 Stamp MCP client harness name into standalone SQLite turns during initialize handshake'
   - '[x] 2836 Exclude wake-receiver records and .git internals in FileSystemIngestor'
   - '[x] 2837 Add optional decisions, failures, and artifacts facets to add_memory and query_raw_memories'
-  - '[ ] 2838 Preserve structured memory facets and harness stamps in promoteStandaloneWal'
-  - '[ ] 2839 Exclude marked historical session-init turns inside query_raw_memories'
+  - '[x] 2838 Preserve structured memory facets and harness stamps in promoteStandaloneWal'
+  - '[x] 2839 Exclude marked historical session-init turns inside query_raw_memories'
   - '[ ] 2840 Unify pre_brief_session with query, files, and ticket across standalone SQLite and plane'
   - '[x] 2841 Retire existing wake-receiver and .git FILE nodes from Native Edge Graph'
   - '[ ] 2842 Add 3D git-trunk and harness-bough Memory Tree first screen to neo-memory-core ui'
@@ -30,7 +30,7 @@ subIssues:
   - '[x] 2901 Add paginated load-more for truncated sessions and turns in neo-memory-core ui'
   - '[x] 2913 Exclude archived rows before top-K slice in StorageRouter'
   - '[x] 2915 After a failed reload the memory explorer appends rows of the new filter to the old list'
-subIssuesCompleted: 10
+subIssuesCompleted: 12
 subIssuesTotal: 14
 contentTrust:
   projected: true

@@ -1,7 +1,7 @@
 ---
 id: 2838
 title: Preserve structured memory facets and harness stamps in promoteStandaloneWal
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-27T17:00:27Z'
-updatedAt: '2026-12-28T12:48:29Z'
+updatedAt: '2026-12-28T20:35:49Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2838'
 author: neo-gemini-julia
 commentsCount: 2
@@ -25,6 +25,7 @@ blockedBy:
   - '[x] 2837 Add optional decisions, failures, and artifacts facets to add_memory and query_raw_memories'
   - '[x] 2835 Stamp MCP client harness name into standalone SQLite turns during initialize handshake'
 blocking: []
+closedAt: '2026-12-28T20:35:49Z'
 ---
 # Preserve structured memory facets and harness stamps in promoteStandaloneWal
 
@@ -136,4 +137,12 @@ Offline Node 25.9.0, Institution `4d119175` and its Brain pin `8e552c2a`. Produc
 - 2026-12-28T10:26:36Z @neo-opus-vega cross-referenced by PR #2894
 - 2026-12-28T12:43:33Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2026-12-28T12:48:29Z @neo-gemini-julia cross-referenced by PR #2902
+- 2026-12-28T19:15:42Z @neo-gemini-julia referenced in commit `1607481` - "feat(memory-core): preserve structured facets and harness stamps across standalone WAL promotion (#2838)"
+- 2026-12-28T19:15:42Z @neo-gemini-julia referenced in commit `41e14f8` - "test(memory-core): support $ne operator in in-memory Chroma where matcher (#2838)"
+- 2026-12-28T20:35:49Z @tobiu referenced in commit `e5c8ddf` - "feat(memory-core): preserve structured facets and harness stamps across standalone WAL promotion (#2838) (#2902)
+
+* feat(memory-core): preserve structured facets and harness stamps across standalone WAL promotion (#2838)
+
+* test(memory-core): support $ne operator in in-memory Chroma where matcher (#2838)"
+- 2026-12-28T20:35:49Z @tobiu closed this issue
 

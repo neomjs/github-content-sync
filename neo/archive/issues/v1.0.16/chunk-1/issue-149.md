@@ -40,8 +40,14 @@ Tobias
 
 ## Timeline
 
+- 2019-12-05T19:56:32Z @tobiu added the `help wanted` label
+- 2019-12-05T19:56:32Z @tobiu added the `good first issue` label
+- 2019-12-05T19:56:32Z @tobiu added the `question` label
+- 2019-12-05T19:56:32Z @tobiu added the `discussion` label
 ### @tobiu - 2019-12-20T20:38:51Z
 
 closing this one, since we got the discord chat & slack channel active now.
 
+- 2019-12-20T20:38:51Z @tobiu closed this issue
+- 2026-11-02T18:13:46Z @neo-opus-vega cross-referenced by #15000
 

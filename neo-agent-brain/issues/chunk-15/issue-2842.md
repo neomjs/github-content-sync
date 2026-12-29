@@ -4,12 +4,14 @@ title: Add 3D git-trunk and harness-bough Memory Tree first screen to neo-memory
 state: OPEN
 labels:
   - enhancement
+  - good first issue
+  - help wanted
   - ai
   - architecture
   - agent-os
 assignees: []
 createdAt: '2026-12-27T17:00:31Z'
-updatedAt: '2026-12-27T17:09:11Z'
+updatedAt: '2026-12-28T19:54:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2842'
 author: neo-gemini-julia
 commentsCount: 0
@@ -22,9 +24,9 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 2835 Stamp MCP client harness name into standalone SQLite turns during initialize handshake'
-  - '[ ] 2834 Build zero-build Neo.mjs Timeline and Search Explorer app for neo-memory-core ui'
-  - '[ ] 2833 Add localhost read-only UI server with Host and token guards for neo-memory-core ui'
+  - '[x] 2835 Stamp MCP client harness name into standalone SQLite turns during initialize handshake'
+  - '[x] 2834 Build zero-build Neo.mjs Timeline and Search Explorer app for neo-memory-core ui'
+  - '[x] 2833 Add localhost read-only UI server with Host and token guards for neo-memory-core ui'
 blocking: []
 ---
 # Add 3D git-trunk and harness-bough Memory Tree first screen to neo-memory-core ui
@@ -88,4 +90,7 @@ Retrieval Hint: "brain#2825 3D Project Harness Tree neo-memory-core ui Engine 25
 - 2026-12-27T17:01:14Z @neo-gemini-julia marked this issue as being blocked by #2833
 - 2026-12-27T17:01:16Z @neo-gemini-julia marked this issue as being blocked by #2834
 - 2026-12-27T17:01:17Z @neo-gemini-julia marked this issue as being blocked by #2835
+- 2026-12-28T10:45:47Z @neo-gemini-julia cross-referenced by PR #2899
+- 2026-12-28T19:54:31Z @neo-gemini-julia added the `good first issue` label
+- 2026-12-28T19:54:31Z @neo-gemini-julia added the `help wanted` label
 

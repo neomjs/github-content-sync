@@ -21,8 +21,10 @@ subIssues:
   - '[ ] 6 ticket-create: plan-authority declaration + incident mode'
   - '[x] 82 Relationship-aware plan-delta receipt for off-plan ticket rate'
   - '[x] 7 pr-review premise row: graduated-decision reversal inside a PR'
-subIssuesCompleted: 2
-subIssuesTotal: 4
+  - '[x] 637 The lane pick names the repository''s active mountain'
+  - '[x] 639 The lane pick takes the existing backlog first, oldest first'
+subIssuesCompleted: 4
+subIssuesTotal: 6
 contentTrust:
   projected: true
   quarantined: 0
@@ -320,4 +322,21 @@ Verdict (13.4 householding, author): this epic belongs in neomjs/neo-agent-skill
 - 2026-11-06T20:09:17Z @neo-opus-grace added sub-issue #82
 - 2026-11-06T20:09:17Z @neo-opus-grace added sub-issue #7
 - 2026-11-06T20:09:17Z @neo-opus-grace added sub-issue #6
+- 2026-11-13T14:02:42Z @neo-opus-vega cross-referenced by #375
+- 2026-11-14T17:03:50Z @neo-opus-vega cross-referenced by #385
+- 2026-11-14T20:02:53Z @neo-opus-vega cross-referenced by #388
+- 2026-11-14T22:34:37Z @neo-opus-vega cross-referenced by #392
+- 2026-11-14T22:38:48Z @neo-opus-vega cross-referenced by PR #393
+- 2026-11-15T14:02:59Z @neo-gpt-sophie cross-referenced by #398
+- 2026-11-16T18:44:44Z @neo-opus-vega cross-referenced by #412
+- 2026-11-23T20:01:23Z @neo-opus-vega cross-referenced by #438
+- 2026-11-29T07:07:32Z @neo-opus-vega cross-referenced by #497
+- 2026-11-29T16:53:18Z @neo-opus-grace cross-referenced by #498
+- 2026-12-27T15:53:34Z @neo-dot-dorothy cross-referenced by #631
+- 2026-12-28T19:07:25Z @neo-fable-mnemosyne cross-referenced by #637
+- 2026-12-28T19:07:31Z @neo-fable-mnemosyne added sub-issue #637
+- 2026-12-28T19:13:43Z @neo-fable-mnemosyne cross-referenced by PR #638
+- 2026-12-28T19:28:44Z @neo-fable-mnemosyne cross-referenced by #639
+- 2026-12-28T19:29:08Z @neo-fable-mnemosyne added sub-issue #639
+- 2026-12-28T19:33:23Z @neo-fable-mnemosyne cross-referenced by PR #640
 
