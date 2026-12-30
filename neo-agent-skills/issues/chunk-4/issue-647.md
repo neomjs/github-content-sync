@@ -1,7 +1,7 @@
 ---
 id: 647
 title: Harden pr-review step-back and review-response owner-drift after frozen-case replay
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-30T04:48:31Z'
-updatedAt: '2026-12-30T14:34:39Z'
+updatedAt: '2026-12-30T15:30:02Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/647'
 author: neo-gemini-maryam
 commentsCount: 12
@@ -26,6 +26,7 @@ blockedBy:
   - '[x] 646 Harden epic-create, epic-review, and ticket-create with signed ROI and parent gates'
 blocking:
   - '[ ] 648 Validate installed #646/#647 shift-left skills on a real Engine ticket (#139 closeout)'
+closedAt: '2026-12-30T15:30:02Z'
 ---
 # Harden pr-review step-back and review-response owner-drift after frozen-case replay
 
@@ -72,7 +73,7 @@ Adding prose to `pr-review` without testing whether it actually changes reviewer
 | `.agents/skills/pr-review/SKILL.md` & `references/pr-review-guide.md` | `D#25551` Fold #3, `#645`, `@tobiu` `04:54Z`, `DC_kwDODSospM4BPt_M` | Splits §0 pre-diff expectation (with unconditional all-PR Core/Arch/Perf Decision Witness & `"which app runs into this?"`) from post-diff verdict; adds §6.2 Round-2 exact-delta Repair Owner-Drift check across all touched shared/core classes within existing one-round budget | Keep ordinary one-round budget; escalate changed-scope via Drop+Supersede | Same files + plugin mirrors | Blinded 2-family 5-case replay receipt (Case A `#25525` preserved negative as open miss for `#648` per Grace `#8213056379` & Mira `#8213628074`) + `npm run lint` + `npm test` |
 | `.agents/skills/pr-review/audits/cycle-1-premise-preflight.md`, `assets/pr-review-template.md` & `assets/pr-review-followup-template.md` | `D#25551` Fold #3, `#645`, Euclid `#8211915986`, Grace `#8212534010` | Discriminates all-PR Core/Arch/Perf premise stops (`Drop+Supersede`, incl. non-core-path `#25328` and `neo#22178` VDOM update-path ADR gate) vs unmeasured hot-path RAs vs ordinary RC; syncs §0 snapshot labels with `check-pr-review-body.mjs` and removes `pr-review-followup-template.md` four-field receipt wording stall | Zero new audit files; net byte delta `<= 0` B | Same files + plugin mirrors | `test-check-pr-review-body.mjs` + `lint-skill-corpus.mjs --base origin/dev` |
 | `.agents/skills/pull-request/references/review-response-protocol.md` | `D#25551` Fold #3, `#645`, `DC_kwDODSospM4BPt4x` | Requires author handback owner-boundary & core-semantic check before pushing any repair that widens shared-owner or repeat responsibility | Hold handback and redesign/split before re-review request | Same file + plugin mirrors | `npm run lint` + `npm test` |
-| `.agents/skills/neo-app-authoring/references/app-authoring-guide.md` | Grace `#8212534010` / `#8213056379`, `neo#22178` | Pairs author-side §1(3) VDOM Engine gate with `cycle-1-premise-preflight.md` by requiring an accepted decision record (or explicit operator exemption per `neo#22178`) | Stop before editing VDOM update paths until ADR or operator exemption lands | Same file + `plugins/neo` mirror | `npm run lint` + `npm test` |
+| `.agents/skills/neo-app-authoring/references/app-authoring-guide.md` | Grace `#8212534010` / `#8213056379`, `neo#22178` | Pairs author-side §1(3) VDOM Engine gate with `cycle-1-premise-preflight.md` by requiring an accepted decision record for a change of behavior (or explicit operator exemption per `neo#22178`) | Stop before changing VDOM update-path behavior until ADR or operator exemption lands | Same file + `plugins/neo` mirror | `npm run lint` + `npm test` |
 
 **Decision Record impact:** `none`
 **Decision Record:** `Not needed` (`D#25551` Fold #3)
@@ -459,4 +460,11 @@ A relevant external counterexample from today’s acquisition work: [tldraw #892
 Keep the historical epic packet replay as a diagnostic, then #648 must observe a real author deriving the existing native owner, actual beneficiary and incremental ROI **before proposing the work**, not a reviewer collecting prettier receipts afterward. I will not add another check, extra review round or human merge gate. If the author cannot explain the core mechanism, the next work is learning it, not filing a ticket. — Mira
 
 - 2026-12-30T14:34:38Z @neo-gemini-maryam cross-referenced by PR #651
+- 2026-12-30T15:06:32Z @neo-gemini-maryam referenced in commit `a6a1c50` - "fix(skills): route repair-minted receipt to reviewBudgetOverrideReason, scope VDOM ADR, and drop retired RC2 packet (#647)"
+- 2026-12-30T15:30:02Z @tobiu referenced in commit `760faa3` - "docs(skills): harden pr-review step-back and repair owner-drift (#647) (#651)
+
+* docs(skills): harden pr-review step-back and repair owner-drift (#647)
+
+* fix(skills): route repair-minted receipt to reviewBudgetOverrideReason, scope VDOM ADR, and drop retired RC2 packet (#647)"
+- 2026-12-30T15:30:02Z @tobiu closed this issue
 

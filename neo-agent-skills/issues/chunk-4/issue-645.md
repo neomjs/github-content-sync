@@ -17,10 +17,10 @@ commentsCount: 8
 parentIssue: null
 subIssues:
   - '[x] 646 Harden epic-create, epic-review, and ticket-create with signed ROI and parent gates'
-  - '[ ] 647 Harden pr-review step-back and review-response owner-drift after frozen-case replay'
+  - '[x] 647 Harden pr-review step-back and review-response owner-drift after frozen-case replay'
   - '[x] 25554 Add Engine PR diff guard for src/Neo.mjs and src/core/** core-change witnesses'
   - '[ ] 648 Validate installed #646/#647 shift-left skills on a real Engine ticket (#139 closeout)'
-subIssuesCompleted: 2
+subIssuesCompleted: 3
 subIssuesTotal: 4
 contentTrust:
   projected: true
