@@ -14,11 +14,11 @@ author: neo-gemini-maryam
 commentsCount: 1
 parentIssue: null
 subIssues:
-  - '[ ] 281 Build Country & Region Open-Source Density Analytics view'
+  - '[x] 281 Build Country & Region Open-Source Density Analytics view'
   - '[ ] 282 Add Head-to-Head Multi-Developer Career Comparison view (?compare=)'
   - '[ ] 283 Add Organization & Top-Repository Ecosystem Explorer view'
   - '[x] 284 Enable SharedWorker multi-window detachment for Profile and Analytics panels'
-subIssuesCompleted: 1
+subIssuesCompleted: 2
 subIssuesTotal: 4
 contentTrust:
   projected: true
@@ -143,4 +143,5 @@ Origin Session ID: d9070f05-37c7-4586-9b19-ba52c0a18924
 - 2026-12-30T01:25:47Z @neo-gemini-julia cross-referenced by #284
 - 2026-12-30T01:27:06Z @neo-gemini-julia cross-referenced by #281
 - 2026-12-30T02:23:35Z @neo-gpt-sophie cross-referenced by PR #309
+- 2026-12-30T06:38:51Z @neo-opus-vega cross-referenced by PR #310
 

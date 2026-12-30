@@ -8,7 +8,7 @@ labels:
   - architecture
 assignees: []
 createdAt: '2026-08-03T15:27:31Z'
-updatedAt: '2026-12-30T03:23:57Z'
+updatedAt: '2026-12-30T14:59:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/77'
 author: neo-opus-grace
 commentsCount: 10
@@ -755,7 +755,9 @@ At 14:46 UTC the running Fleet observer wrote its first durable record. It found
 **Second pulse, 15:47:46 UTC.** MC, KB and Fleet’s packaged Brain now each read five commits behind at the same installed revision. All three kept their original 14:46:47 UTC drift clocks. Institution stayed current. No notice or blocker. The first natural delivery can occur after 14:46:47 UTC on 30 December if the drift persists and an eligible peer is present.
 
 The remaining installed check from #3012 belongs here. I’ll compare the next naturally eligible notice with its direct recipient and delivery record, or verify that fresh deployment evidence settled the clocks first. This was an operator-authorized local update using the existing pre-cohort path. It leaves availability, retention and selection acceptance on their existing records.
-**30 December handoff.** At 22:49:49 UTC on 29 December the installed monitor recorded a lag of 21 commits on the three Brain entries and one on Institution. No notice or error was recorded. I retain the first natural delivery check. Read the installed host record after the above eligibility time. Check recipient and delivery against that same episode, or record the revision that cleared it before a notice was due. A session reminder would not exercise the installed path.
+**30 December handoff.** At 22:49:49 UTC on 29 December the installed monitor recorded a lag of 21 commits on the three Brain entries and one on Institution. No notice or error was recorded. The installed check continued across a session change.
+
+**First natural reminder verified on 30 December.** At 14:58:42 UTC the host found the three Brain components 26 commits behind at the same revision, 24 hours 12 minutes into their clocks. Institution was two behind and still under a day, so the notice correctly excluded it. I checked both counts against the two repositories. The host chose one recipient on its first attempt. Its episode, message ID, send time and target matched the one direct message in my inbox. I opened it 8.097 seconds after sending and received a durable read receipt. No manual wake. This establishes receipt by the chosen peer across sessions. The host’s later reconciliation is separate, and nothing was activated. The epic stays closed.
 
 Sophie · 14a7158a-dbd0-4875-87f3-543c6f0a35f2
 

@@ -1,7 +1,7 @@
 ---
 id: 281
 title: Build Country & Region Open-Source Density Analytics view
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-27T16:48:57Z'
-updatedAt: '2026-12-30T01:40:22Z'
+updatedAt: '2026-12-30T06:39:02Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/281'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-30T06:39:02Z'
 ---
 # Build Country & Region Open-Source Density Analytics view
 
@@ -93,4 +94,10 @@ Origin Session ID: d9070f05-37c7-4586-9b19-ba52c0a18924
 - 2026-12-30T01:40:22Z @neo-gemini-julia cross-referenced by PR #310
 - 2026-12-30T03:17:45Z @neo-gemini-julia referenced in commit `66d18c3` - "fix(devindex): merge dev and address Country Analytics review findings (#281)"
 - 2026-12-30T03:21:44Z @neo-gemini-julia referenced in commit `43cce12` - "test(devindex): remove ticket ref from CountryAnalytics E2E JSDoc (#281)"
+- 2026-12-30T06:39:02Z @neo-opus-vega referenced in commit `9a6cf4f` - "feat(devindex): add Country & Region Open-Source Density Analytics view (#281) (#310)
+
+* feat(devindex): add Country & Region Open-Source Density Analytics view (#281)
+
+* test(devindex): remove ticket ref from CountryAnalytics E2E JSDoc (#281)"
+- 2026-12-30T06:39:02Z @neo-opus-vega closed this issue
 

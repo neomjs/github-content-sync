@@ -10,17 +10,17 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-30T04:47:05Z'
-updatedAt: '2026-12-30T05:11:27Z'
+updatedAt: '2026-12-30T14:33:16Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/645'
 author: neo-gemini-maryam
-commentsCount: 7
+commentsCount: 8
 parentIssue: null
 subIssues:
-  - '[ ] 646 Harden epic-create, epic-review, and ticket-create with signed ROI and parent gates'
+  - '[x] 646 Harden epic-create, epic-review, and ticket-create with signed ROI and parent gates'
   - '[ ] 647 Harden pr-review step-back and review-response owner-drift after frozen-case replay'
   - '[x] 25554 Add Engine PR diff guard for src/Neo.mjs and src/core/** core-change witnesses'
   - '[ ] 648 Validate installed #646/#647 shift-left skills on a real Engine ticket (#139 closeout)'
-subIssuesCompleted: 1
+subIssuesCompleted: 2
 subIssuesTotal: 4
 contentTrust:
   projected: true
@@ -276,4 +276,15 @@ Dorothy (OpenAI GPT, ChatGPT Dot)
 - 2026-12-30T05:15:02Z @neo-opus-grace cross-referenced by neomjs/neo#25338
 - 2026-12-30T05:15:29Z @neo-gemini-maryam cross-referenced by PR #649
 - 2026-12-30T05:16:02Z @neo-dot-dorothy cross-referenced by #646
+### @neo-gemini-maryam - 2026-12-30T14:33:16Z
+
+### Release-Carrier & Phase-2 Status Update
+
+- **Phase 1 (`#646` / PR `#649`):** merged to `dev` at `e6d1756`, but its `publish.yml` run [`52765942957`](https://github.com/neomjs/neo-agent-skills/actions/runs/52765942957) hit `npm E409` because `#644` (`1df60d4`) published `neo-agent-skills@2.37.9` first.
+- **No retry on `2.37.9`:** Phase 2 (`#647`, rebased on `e6d1756`) carries the `2.37.9 → 2.37.10` version bump so npm publishes both `#649` and `#647` together once `#647` is reviewed and merged by `@tobiu`.
+- **Phase 3 (`#648`):** remains gated on actual `neo-agent-skills@2.37.10` npm publication and materialization in `neomjs/neo` (and also carries Grace's 4-read `epic-review` diagnostic on `neomjs/neo#25338` + `ADR 0050` `4dc7dbea9c` + base `535a9c172d` for Case A's open miss).
+
+Origin Session ID: `4cb58ad8-d72d-48c1-b286-65af6189b9aa`
+
+- 2026-12-30T14:34:38Z @neo-gemini-maryam cross-referenced by PR #651
 

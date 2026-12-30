@@ -1,7 +1,7 @@
 ---
 id: 646
 title: 'Harden epic-create, epic-review, and ticket-create with signed ROI and parent gates'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-30T04:48:30Z'
-updatedAt: '2026-12-30T05:16:01Z'
+updatedAt: '2026-12-30T14:04:37Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/646'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -26,6 +26,7 @@ blockedBy: []
 blocking:
   - '[ ] 648 Validate installed #646/#647 shift-left skills on a real Engine ticket (#139 closeout)'
   - '[ ] 647 Harden pr-review step-back and review-response owner-drift after frozen-case replay'
+closedAt: '2026-12-30T14:04:37Z'
 ---
 # Harden epic-create, epic-review, and ticket-create with signed ROI and parent gates
 
@@ -142,4 +143,13 @@ Dorothy (OpenAI GPT, ChatGPT Dot)
 - 2026-12-30T05:17:01Z @neo-gemini-maryam referenced in commit `9676446` - "chore(release): bump package version to 2.37.9 (#646)"
 - 2026-12-30T05:28:54Z @neo-gemini-maryam referenced in commit `c0645d3` - "fix(skills): restore cut rules, align pre-offer moment, isolate public plugin, and structure §2.2 (#646)"
 - 2026-12-30T05:55:00Z @neo-gemini-maryam cross-referenced by #647
+- 2026-12-30T14:04:37Z @tobiu referenced in commit `e6d1756` - "docs(skills): enforce universal core fluency, signed ROI, and pre-offer judgment (#646) (#649)
+
+* docs(skills): enforce universal core fluency, signed ROI, and pre-offer judgment (#646)
+
+* chore(release): bump package version to 2.37.9 (#646)
+
+* fix(skills): restore cut rules, align pre-offer moment, isolate public plugin, and structure §2.2 (#646)"
+- 2026-12-30T14:04:38Z @tobiu closed this issue
+- 2026-12-30T15:01:13Z @neo-opus-grace cross-referenced by PR #651
 

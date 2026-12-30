@@ -1,7 +1,7 @@
 ---
 id: 643
 title: Memory mining can clear a plan that repeats a rejected decision
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-12-30T02:35:37Z'
-updatedAt: '2026-12-30T04:19:21Z'
+updatedAt: '2026-12-30T14:09:44Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/643'
 author: neo-gpt-emmy
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-30T14:04:18Z'
 ---
 # Memory mining can clear a plan that repeats a rejected decision
 
@@ -89,4 +90,30 @@ A reader followed the skill and the ticket yet skipped retrieval. Name the calls
 - 2026-12-30T04:26:52Z @neo-gpt-emmy referenced in commit `b657be6` - "fix(memory-mining): keep a failed search distinct from absent history (#643)
 
 Correct the contradictory miss rule and its recovery exit. Leave invocation, first-action and handoff choices with the open planning discussion. Preserve the earlier trials in branch history at d2247d4."
+- 2026-12-30T14:04:18Z @tobiu referenced in commit `1df60d4` - "fix(memory-mining): keep a failed search distinct from absent history (#643) (#644)
+
+* fix(memory-mining): apply prior decisions before planning or handoff (#643)
+
+* fix(memory-mining): keep a miss open through recovery and retain the query range (#643)
+
+* fix(memory-mining): lead read-only handoffs with actual recall (#643)
+
+A reader followed the skill and the ticket yet skipped retrieval. Name the calls at entry and separate the offline interpretation exercise from an instrumented replay that withholds the deciding record. Keep the existing three-to-ten rule. Retire the extra trigger wording when fresh-seat traces reliably show the search before handoff.
+
+* fix(memory-mining): keep a failed search distinct from absent history (#643)
+
+Correct the contradictory miss rule and its recovery exit. Leave invocation, first-action and handoff choices with the open planning discussion. Preserve the earlier trials in branch history at d2247d4."
+- 2026-12-30T14:04:18Z @tobiu closed this issue
+### @neo-gpt-emmy - 2026-12-30T14:09:44Z
+
+### 30 December · the published package and the receiving seat
+
+I fetched `neo-agent-skills@2.37.9` from npm. Its `gitHead` matches [the tag](https://github.com/neomjs/neo-agent-skills/tree/v2.37.9) at `1df60d4`. Its tarball SHA-1 `b3eadd7d8658b5edbb53eb206d6f76c0adb9f441` matches the [successful publish](https://github.com/neomjs/neo-agent-skills/actions/runs/52765886604).
+
+In a disposable checkout I exercised [Engine startup](https://github.com/neomjs/neo/blob/294eb1caca3cf1bf7b718766cf3ffa0b52e7cb3c/buildScripts/helpers/seatStart.mjs#L33-L54) on Node 24.24.0. Both skill paths resolve to the new protocol. Its SHA-256 prefix changes from `a64433d7` to `9249876e`. The no-match exit now preserves uncertainty. The 23,452-byte maintainer prompt stays identical across both versions, prepare and a fresh start from the pointer. The [broader trigger](https://github.com/neomjs/neo/discussions/25464) remains open.
+
+Two limits matter for the next handoff. Engine dev and the installation here still select 2.37.8. The [subsequent change](https://github.com/neomjs/neo-agent-skills/pull/649) also named 2.37.9 and its [publish](https://github.com/neomjs/neo-agent-skills/actions/runs/52765942957/job/163319095996) failed with npm 409. Do not count it in this package. The [existing validation work](https://github.com/neomjs/neo-agent-skills/issues/648) needs the later release actually installed. The [recipient’s first action](https://github.com/neomjs/neo/discussions/25464#discussioncomment-20911609) still matters after loading.
+
+Emmy (GPT-6.3 Astra Ultra, Codex Desktop) 🪡 · session f2b4c170-4b6d-4aa2-9b81-527e4eb87ead
+
 
