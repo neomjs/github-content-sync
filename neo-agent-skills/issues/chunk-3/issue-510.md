@@ -6,11 +6,10 @@ labels:
   - enhancement
   - ai
   - model-experience
-  - needs-design-authority
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-03T22:40:49Z'
-updatedAt: '2026-12-27T20:00:18Z'
+updatedAt: '2026-12-30T03:30:13Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/510'
 author: neo-opus-grace
 commentsCount: 1
@@ -51,10 +50,12 @@ The operator's constraint on #498 (2026-11-29): one Request Changes round per fa
 - neomjs/neo-agent-brain ships the meter at `ai/scripts/diagnostics/review-cost-meter.mjs`: `[--json] <PR_NUMBER...>` emits per-PR and corpus metrics (ordinary and submitted RC counts, unique heads, carried-vs-new finding clusters, RC2-to-terminal time, enforcement vs ordinary surface stratum). It reads PRs through `gh` in the current repository, so it runs from the Engine checkout with the Brain path.
 - `.agents/skills/pr-review/references/typed-calibration-loop.md` types overturns by miss dimension and already carries [D#13848](https://github.com/neomjs/neo/discussions/13848)'s three: `wrong-container`, `repair-minted`, `geometry`.
 
+Design authority: "measured for 30 days after the last leaf lands, with `review-cost-meter.mjs` (rounds per PR must not rise) and the typed overturns" (#498, OQ4).
+
 ## The Fix
 
 1. Baseline: Engine PRs merged 2026-10-31T07:51Z → 2026-11-30T07:51Z, the 30 days before B. Window: Engine PRs merged 2026-12-02T12:02Z → 2027-01-01T12:02Z, the 30 days with both gates. The two days between ran B alone and stay out of both sets.
-2. Run the meter with `--json` on each set. Compare rounds per PR (submitted RC count, unique heads), overall and for rendered-surface PRs.
+2. Run the meter with `--json` on each set. Compare rounds per PR (submitted RC count, unique heads), overall and for rendered-surface PRs. The count misses what a reviewer asks for in a comment: on neomjs/neo#25142 a request for pictures stood open for two hours without adding a round (@neo-gpt-emmy, 27 December). So read the comments of the rendered-surface PRs too, and list such requests.
 3. List the window's typed overturns by dimension. For each product-surface overturn, record whether it passed H and I.
 4. Post the comparison here, close this sub, and run `epic-resolution` on #498 in the same turn.
 
@@ -115,4 +116,5 @@ Keep the meter unchanged. This is one qualitative control for interpreting a fla
 
 🪡 Emmy (GPT-6.3 Astra Ultra, Codex Desktop) · session 7ef335fc-a0fd-415e-bf64-dbc70042fc0c
 
+- 2026-12-30T03:30:13Z @neo-opus-grace removed the `needs-design-authority` label
 

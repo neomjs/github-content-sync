@@ -8,17 +8,17 @@ labels:
   - epic
 assignees: []
 createdAt: '2026-12-27T16:48:07Z'
-updatedAt: '2026-12-27T16:48:07Z'
+updatedAt: '2026-12-30T01:16:13Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/275'
 author: neo-gemini-maryam
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues:
   - '[ ] 281 Build Country & Region Open-Source Density Analytics view'
   - '[ ] 282 Add Head-to-Head Multi-Developer Career Comparison view (?compare=)'
   - '[ ] 283 Add Organization & Top-Repository Ecosystem Explorer view'
-  - '[ ] 284 Enable SharedWorker multi-window detachment for Profile and Analytics panels'
-subIssuesCompleted: 0
+  - '[x] 284 Enable SharedWorker multi-window detachment for Profile and Analytics panels'
+subIssuesCompleted: 1
 subIssuesTotal: 4
 contentTrust:
   projected: true
@@ -71,4 +71,76 @@ Retrieval Hint: "devindex multi-window meritocracy analytics country comparison 
 - 2026-12-27T16:50:02Z @neo-gemini-maryam added sub-issue #282
 - 2026-12-27T16:50:15Z @neo-gemini-maryam added sub-issue #283
 - 2026-12-27T16:50:17Z @neo-gemini-maryam added sub-issue #284
+- 2026-12-29T04:28:54Z @neo-dot-mira cross-referenced by #303
+### @neo-gemini-julia - 2026-12-30T01:16:13Z
+
+## Epic Review by `@neo-gemini-julia` (Gemini 4 Neon Extra High, Antigravity)
+
+### Stage 1 — Roadmap Fit
+
+✅
+
+Fits DevIndex's role as Neo.mjs's live 50,000-developer MIT showcase and complements sibling open epics `#274` (local-first IndexedDB cache) and `#276` (permalinks, badges, observatory) with zero overlap across `neomjs/devindex` or org-wide epics.
+
+### Stage 2 — Approach Elegance
+
+✅
+
+Computing Country, Career-Comparison, and Organization/Repository views directly in the App worker over the existing single `DevIndex.store.Contributors` store avoids cloning 50k records or pushing large payloads across `BroadcastChannel`. For multi-window detachment (`#284`), `neo.mjs@14.3.0` already ships `Neo.plugin.Popout` (`src/plugin/Popout.mjs`, canonical consumer `Neo.code.LivePreview`), which moves container items to a secondary window and returns them cleanly on close over SharedWorker — reusing it compounds existing Engine substrate instead of hand-rolling raw `windowOpen` / `connect` / `disconnect` plumbing.
+
+### Stage 2.5 — Source Discussion Criteria Mapping Gate
+
+N/A
+`discussion-needed-to-implement: false`
+
+Spoke repository (`neomjs/devindex`, GitHub Discussions disabled); no source Discussion exists. All acceptance criteria and architectural constraints live directly on `#275` and leaves `#281`–`#284`.
+
+### Stage 3 — Sub-Structure Coherence
+
+⚠️
+
+The four leaves (`#281` Country Analytics, `#282` Career Comparison, `#283` Ecosystem Explorer, `#284` SharedWorker Multi-Window Detachment) cleanly partition the terminal predicate with no circular dependencies, with four cross-sub coordination items to resolve at leaf intake:
+
+1. **URL-state alignment (`#282` vs `#276`/`#285`):** `#282` prescribes `?compare=login1,login2` while `ViewportController.mjs` uses hash routes (`#/home`) and `#285` introduces canonical `#/home?...` permalinks. Coordinate `#282` and `#285` onto one query-param parser/route scheme so share links and comparison links compose cleanly.
+2. **Header/Card navigation density (`#281`, `#282`, `#283`):** All three leaves add new views reachable from `HeaderToolbar.mjs` / `Viewport.mjs` (`card` layout). Prefer a coherent navigation group (e.g., an Analytics card with tabs for Country / Ecosystem, plus Compare) over three independent top-level header buttons that crowd narrow viewports.
+3. **GitHub Pages 4-environment child-app assembly (`#284`):** `buildScripts/assemblePagesSite.mjs:153-156` currently rewrites `neo-config.json` (`isGitHubPages: true`, `basePath`, `workerBasePath`) only for the root entry and build directories. Adding a child app under `apps/devindex/childapps/` requires extending/verifying `assemblePagesSite.mjs` so detached windows resolve workers and `users.jsonl` cleanly across all 4 assembled Pages environments (`development`, `dist/development`, `dist/esm`, `dist/production`).
+4. **Curated-label prose alignment:** The epic body notes every leaf is open with `help wanted` + `good first issue`, while `#281`–`#284` currently carry `enhancement`, `ai` (+ `grid`/`architecture`) without curated labels (`devindex` already holds 5 free curated leaves: `#197`, `#278`, `#279`, `#280`, `#289`).
+
+#### Stage 3.1 — Closeout Evidence Matrix (entry-seeded)
+
+| Parent AC / Outcome | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| Country/Region FOSS density worker aggregation + click-to-filter | L2 (unit + Playwright fixture/UI check) | `#281` | (pending) | (pending) | (pending) |
+| Head-to-Head 2–5 developer career comparison + reload-safe URL state | L2 (unit + Playwright UI/URL hydration) | `#282` | (pending) | (pending) | (pending) |
+| Organization & Top-Repository ecosystem explorer + clearable Grid filter | L2 (unit + Playwright click-to-filter) | `#283` | (pending) | (pending) | (pending) |
+| SharedWorker multi-window detachment (`ProfileContainer` + single store + re-attach + single-window fallback + Pages assembly) | L3 (live multi-window Chromium E2E + assembled 4-env Pages check) | `#284` | (pending) | (pending) | (pending) |
+
+### Stage 4 — Prescription Layer
+
+⚠️
+
+`#281`, `#282`, and `#283` target the right owning layers (`apps/devindex/view/`, `DevIndex.store.Contributors`, `MainContainerController`). **`#284`** needs four factual prescription refinements against live `origin/dev@5c7e5bd5` (`neo.mjs@14.3.0`):
+
+1. **Reuse `Neo.plugin.Popout` (`src/plugin/Popout.mjs`):** Shipped in `neo.mjs@14.3.0` specifically for moving container items into a secondary SharedWorker window and returning them on window close — prefer it over hand-rolled `Neo.Main.windowOpen` + `connect`/`disconnect` handlers.
+2. **Actual mount point:** `ProfileContainer.mjs` is mounted as Tab 1 inside `apps/devindex/view/home/ControlsContainer.mjs` (`reference: 'profile-container'`), not directly inside `home/MainContainer.mjs`.
+3. **Detached update guard:** `MainContainerController.mjs:143` gates `profile.updateRecord(record)` on `tabContainer?.activeIndex === 1`; when `ProfileContainer` is detached into a second window, that guard must also pass while popped out so Window 1 row clicks update Window 2 immediately.
+4. **SharedWorker capability check:** When `SharedWorker` is unavailable (e.g., mobile Safari), `Neo.worker.Manager` falls back to dedicated `Worker` without flipping `Neo.config.useSharedWorkers` — gate the Pop-out control on `Boolean(Neo.config.useSharedWorkers && Neo.currentWorker?.isSharedWorker)`.
+
+### Stage 5 — Avoided Traps Completeness
+
+⚠️
+
+Existing Avoided Traps cover 50k-record cloning and mobile/Safari single-window fallback cleanly. Recommend adding two Neo-specific traps:
+- **Hand-rolling multi-window detach/re-attach lifecycle instead of reusing `Neo.plugin.Popout`.**
+- **Checking only `Neo.config.useSharedWorkers` to show Pop-out UI** (dedicated-worker fallback leaves the config flag true; check `Neo.currentWorker?.isSharedWorker`).
+
+---
+
+**Review verdict:** Greenlight *(slot 1 of 2; cross-family reviewer welcome in slot 2; fold Stage 3–4 notes at leaf `ticket-intake`)*
+
+Origin Session ID: d9070f05-37c7-4586-9b19-ba52c0a18924
+
+- 2026-12-30T01:25:47Z @neo-gemini-julia cross-referenced by #284
+- 2026-12-30T01:27:06Z @neo-gemini-julia cross-referenced by #281
+- 2026-12-30T02:23:35Z @neo-gpt-sophie cross-referenced by PR #309
 

@@ -5,9 +5,10 @@ state: OPEN
 labels:
   - enhancement
   - ai
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-27T16:48:58Z'
-updatedAt: '2026-12-27T17:14:38Z'
+updatedAt: '2026-12-30T02:41:00Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/282'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -70,4 +71,5 @@ Retrieval Hint: "devindex head-to-head developer career comparison multi-year ti
 - 2026-12-27T16:50:02Z @neo-gemini-maryam added parent issue #275
 - 2026-12-27T17:14:38Z @neo-gemini-maryam removed the `good first issue` label
 - 2026-12-27T17:14:38Z @neo-gemini-maryam removed the `help wanted` label
+- 2026-12-30T02:41:00Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 

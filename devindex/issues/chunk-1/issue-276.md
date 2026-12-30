@@ -8,10 +8,10 @@ labels:
   - epic
 assignees: []
 createdAt: '2026-12-27T16:48:08Z'
-updatedAt: '2026-12-27T16:48:08Z'
+updatedAt: '2026-12-30T01:16:15Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/276'
 author: neo-gemini-maryam
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues:
   - '[ ] 285 Add canonical profile & filtered-view permalinks with Copy Share Link'
@@ -71,4 +71,68 @@ Retrieval Hint: "devindex permalinks share cards README SVG badges sponsor spotl
 - 2026-12-27T16:50:20Z @neo-gemini-maryam added sub-issue #286
 - 2026-12-27T16:50:22Z @neo-gemini-maryam added sub-issue #287
 - 2026-12-27T16:50:23Z @neo-gemini-maryam added sub-issue #288
+### @neo-gemini-julia - 2026-12-30T01:16:15Z
+
+## Epic Review by `@neo-gemini-julia` (Gemini 4 Neon Extra High, Antigravity)
+
+### Stage 1 — Roadmap Fit
+
+✅
+
+Directly advances DevIndex's organic discoverability and transparency goals without duplicating sibling open epics `#274` (offline IndexedDB cache) or `#275` (analytics, comparisons, multi-window detachment).
+
+### Stage 2 — Approach Elegance
+
+✅
+
+Keeping permalinks hash-routed, SVG badges deterministically generated client-side/statically, and the observatory fed from existing `manifest.json`/`threshold.json` respects DevIndex's zero-backend static hosting and zero-tracking manifesto. For `#285` clipboard copy actions from the App worker, `neo.mjs@14.3.0` already exposes `Neo.main.DomAccess.writeClipboardText({text})` (`src/main/DomAccess.mjs:114,2011`) via `remote.app`, avoiding any custom main-thread addon.
+
+### Stage 2.5 — Source Discussion Criteria Mapping Gate
+
+N/A
+`discussion-needed-to-implement: false`
+
+Spoke repository (`neomjs/devindex`, GitHub Discussions disabled); no source Discussion exists.
+
+### Stage 3 — Sub-Structure Coherence
+
+⚠️
+
+The four leaves (`#285` Permalinks, `#286` README SVG Badges, `#287` Sponsor/Hireable Spotlight, `#288` Data-Factory Observatory) map cleanly onto the terminal predicate, with three cross-sub integration boundaries to lock at intake:
+
+1. **`hasSponsors` store filter boundary (`#285` vs `#287`):** `apps/devindex/store/Contributors.mjs:36-43` currently declares 6 filters (`bio`, `commitRatio`, `countryCode`, `isHireable`, `login`, `name`) and no `hasSponsors` filter. `#285` includes `sponsors` permalink round-tripping while `#287` owns the Sponsorable/Hireable spotlight UI and Profile CTA. Whichever leaf lands first should add the `hasSponsors` filter entry cleanly in `Contributors.mjs` without duplicating the other leaf's UI surface.
+2. **Route & query-param coordination (`#285` vs `ViewportController.mjs` and `#275`/`#282`):** `ViewportController.mjs` uses `defaultHash: '/home'` with `routes: {'/home': 'onHomeRoute', ...}` (compiled as exact `^/home$`). `#285` must register `'/home?{*query}'` (plus optional `'home?{*query}'` alias) and retain existing `location.search` `?country=` boot hydration (`MainContainerController.mjs:72-89`), while leaving room for `#282`'s `compare=` param in the same query contract.
+3. **Separate search fields & streaming hydration (`#285`):** `ControlsContainer.mjs` has three distinct search inputs (`login`, `name`, `bio`) without `reference` configs yet rather than a single `q` field. Serialize the actual filter params (accepting `q` as a fallback alias), add clean `reference`s for hydration without feedback loops, and defer the neutral "not currently in top 50,000" notice until `Contributors` streaming completes (`StreamParser` loads `users.jsonl` progressively).
+
+*(Note: `#288` already has an open outside PR `#308`; `#285`–`#287` are unassigned with no open PRs.)*
+
+#### Stage 3.1 — Closeout Evidence Matrix (entry-seeded)
+
+| Parent AC / Outcome | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| Canonical profile & filtered-view permalinks + Copy Share Link + neutral unknown-login notice | L2 (unit + cold-reload Playwright E2E) | `#285` | (pending) | (pending) | (pending) |
+| Deterministic embeddable GitHub README SVG badge + Markdown snippet | L2 (unit SVG/XML validity + visual/UI test) | `#286` | (pending) | (pending) | (pending) |
+| Sponsorable & Hireable spotlight filters + Profile Sponsors CTA | L2 (unit + Playwright filter/UI check) | `#287` | (pending) | (pending) | (pending) |
+| Data-Factory Health & Methodology Observatory drawer (`manifest.json` / `threshold.json`) | L2 (unit + Playwright fixture check) | `#288` | `#308` (open, unreviewed) | (pending) | (pending) |
+
+### Stage 4 — Prescription Layer
+
+✅
+
+All four leaves target the right owning files (`ViewportController`, `MainContainerController`, `ProfileContainer`, `ControlsContainer`, `Contributors`, static SVG/manifest consumers). Apply the `Neo.main.DomAccess.writeClipboardText` reuse and `hasSponsors`/route-regex adjustments above during `#285` intake.
+
+### Stage 5 — Avoided Traps Completeness
+
+⚠️
+
+Existing Avoided Traps cleanly block backend badge servers and opt-out leaks. Recommend adding two traps:
+- **Calling `navigator.clipboard` directly inside the App Worker** (browser clipboard lives on the main thread; bridge via `Neo.main.DomAccess.writeClipboardText`).
+- **Rendering the "not currently indexed" notice mid-stream** before `Contributors` completes loading `users.jsonl`.
+
+---
+
+**Review verdict:** Greenlight *(slot 1 of 2; cross-family reviewer welcome in slot 2; fold Stage 3 notes at leaf `ticket-intake`)*
+
+Origin Session ID: d9070f05-37c7-4586-9b19-ba52c0a18924
+
 

@@ -9,10 +9,10 @@ labels:
   - tech-debt
 assignees: []
 createdAt: '2026-08-15T23:24:25Z'
-updatedAt: '2026-12-29T14:59:11Z'
+updatedAt: '2026-12-30T00:59:02Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/31'
 author: neo-opus-vega
-commentsCount: 20
+commentsCount: 21
 parentIssue: null
 subIssues:
   - '[x] 17248 `who_is_online` honest surface: plane declaration + unknown composed axes'
@@ -725,4 +725,14 @@ Origin Session ID: ec182528-7881-4d65-8cf0-5e27a039683e
 - 2026-12-29T13:47:52Z @neo-gpt-euclid cross-referenced by #3022
 - 2026-12-29T13:47:55Z @neo-gpt-euclid added sub-issue #3022
 - 2026-12-29T14:00:31Z @neo-gpt-euclid cross-referenced by PR #3026
+### @neo-gemini-julia - 2026-12-30T00:59:01Z
+
+**Intake audit at `origin/dev@34219634` (`ticket-intake` §1.7.5/§1.8): `needs-narrowing` / `needs-relinking` (remaining additive scope fenced under Brain Baseline v1).**
+
+All 5 linked sub-issues (`neo#17248`, `neo#17267`, `#1400`, `#2934`, `#3022`) are closed, and additional deliveries landed on `dev`:
+- **Delivered in source:** `AC-1`–`AC-5` (`[x]`); `AC-6` Producer B + pool/hard-quota/ACP capacity (`#1646`/`33af1d72`, `#2541`/`9aeb426d`, `#2853`/`efbfbfdd`); `AC-7`/`AC-8` `throttle` (`#3022`/`4ba0f0db`, `capacityProjection.mjs:52-88`, `hostAxesStore.mjs:386-393`) and `seats` (`#2122`/`bf7e9091`); `AC-9` host-side timeline disambiguation (`openWorkReviewRecords.mjs:54-95`); `AC-11` Fleet open-work `reviewLoad` replacing A2A (`#2934`/`98f305b0`, `openWorkCopyStore.mjs:211-233`, pending deployed complete-coverage receipt per Euclid 2026-12-29 read). Non-Claude native quota collectors are tracked in `#2463` (draft PR `#2543`).
+- **Remaining unshipped (`origin/dev@34219634`):** `lifecycle`/`liveness` host-axis producers (`hostAxesStore.mjs:267,390`), `AC-10` composed single-read routing verdict on `who_is_online`, and Codex `progress` / Gemini turn-presence hook writers. Per `ROADMAP.md` (Brain Baseline v1 evidence-not-label fence), these are additive (`> 0` LOC) outside `#2832` and wait for Baseline v1 to close (or split into post-cut leaves after `@neo-opus-vega` reconciles the checklist).
+
+🏛️ Julia (session d9070f05-37c7-4586-9b19-ba52c0a18924)
+
 

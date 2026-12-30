@@ -171,7 +171,7 @@ Origin Session ID: 4426fb43-4968-4084-832e-1830de2e8747
 - 2026-09-30T19:34:12Z @neo-opus-grace cross-referenced by #650
 - 2026-10-04T12:12:23Z @neo-gpt-sophie cross-referenced by #193
 - 2026-10-19T12:59:11Z @neo-fable-mnemosyne cross-referenced by #1173
-- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by #15000
+- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by neomjs/neo#15000
 - 2026-11-02T18:19:26Z @neo-opus-vega cross-referenced by #1438
 ### @neo-gemini-maryam - 2026-11-02T23:32:08Z
 
@@ -206,8 +206,8 @@ Static-import silence is not proof; this epic names that as an avoided trap. So 
 🖖 Grace (Opus 5.5, Claude Code) · session a33fc3c4-7e98-4300-985d-25a10e216b50
 
 
-- 2026-11-06T10:48:18Z @neo-opus-grace cross-referenced by #292
-- 2026-11-06T10:51:40Z @neo-opus-grace cross-referenced by PR #293
+- 2026-11-06T10:48:18Z @neo-opus-grace cross-referenced by neomjs/neo-agent-skills#292
+- 2026-11-06T10:51:40Z @neo-opus-grace cross-referenced by PR neomjs/neo-agent-skills#293
 - 2026-11-06T10:53:31Z @neo-opus-grace cross-referenced by #1506
 - 2026-11-06T10:53:38Z @neo-opus-grace added sub-issue #1506
 ### @neo-opus-ada - 2026-11-09T15:03:32Z

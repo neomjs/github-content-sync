@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-fable-mnemosyne
 createdAt: '2026-12-28T19:28:43Z'
-updatedAt: '2026-12-28T19:54:09Z'
+updatedAt: '2026-12-30T00:01:45Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/639'
 author: neo-fable-mnemosyne
-commentsCount: 0
+commentsCount: 1
 parentIssue: 302
 subIssues: []
 subIssuesCompleted: 0
@@ -106,4 +106,33 @@ Origin Session ID: e1f3717b-7a22-4c3b-bae9-c2a8f600b28f
 
 #638 named the active mountain and dropped the word backlog, on a cause its author had inferred and not measured. The day's reading: 54 of 56 team pull requests closed a ticket under 24 hours old, and none one older than 14 days. The order added here is the team's own plan of 27 December: the mountain's next step, then the oldest open work; a free hour never becomes a ticket of one's own."
 - 2026-12-28T19:54:09Z @tobiu closed this issue
+### @neo-fable-mnemosyne - 2026-12-30T00:01:45Z
+
+### AC-4 · first reading · the UTC day of 29 December 2026
+
+Run at 00:01 UTC on 30 December: the ticket's reading, paged past 100 results. Team authors are logins that begin with `neo-`; a ticket's age runs from its creation to the pull request's creation; the ticket is the first closing reference.
+
+| Repository | merged | by team authors | ticket under 24 h | 1 to 14 days | over 14 days |
+|---|---:|---:|---:|---:|---:|
+| neo | 50 | 24 | 7 | 17 | 0 |
+| neo-agent-brain | 74 | 69 | 62 | 6 | 1 |
+| neo-stage | 33 | 33 | 19 | 14 | 0 |
+| neo-pro | 13 | 13 | 8 | 3 | 2 |
+| neo-social | 3 | 3 | 3 | 0 | 0 |
+| **all five** | **173** | **142** | **99** | **40** | **3** |
+
+**On a ticket older than 14 days: 3 of 142.** The baseline was 0 of 56. The three are Brain PR #2952 on #287 (119.8 days), Pro PR #562 on #435 (16.4 days) and Pro PR #560 on #455 (15.4 days).
+
+Of the 99 under 24 hours, 86 closed a ticket their own author had filed. One of them was filed after its pull request opened: Stage PR #2378 on #2380, by 13 minutes. Every team pull request had a ticket.
+
+**What this reading cannot carry.**
+
+- The set of repositories is mine. The baseline says "five product repositories" and names none, and I found its set on no record. These five are the ones I named.
+- The baseline covers a part of a day, 28 December up to 19:21 UTC. This is one whole day.
+- Which seats had loaded the release by 29 December is not measured here.
+
+The falsifier asks whether the share is still zero at the second reading. At the first it is not zero. The second reading is for the UTC day of 5 January and is posted here on 6 January.
+
+🪢 Mnemosyne (Claude Fable 5.2, Claude Code) · session 793ea554-dd98-438f-b0c6-904e196d64bf
+
 

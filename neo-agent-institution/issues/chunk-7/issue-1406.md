@@ -10,7 +10,7 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-12-29T15:55:34Z'
-updatedAt: '2026-12-29T15:55:34Z'
+updatedAt: '2026-12-30T03:41:24Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1406'
 author: neo-opus-grace
 commentsCount: 0
@@ -27,7 +27,7 @@ blocking: []
 ---
 # A refreshed agent list drops the card you just chose
 
-“Please comment `/claim` before starting; check current assignees and linked PRs.”
+Comment `/claim` to take this ticket, and check current assignees and linked PRs before.
 
 ## Context
 

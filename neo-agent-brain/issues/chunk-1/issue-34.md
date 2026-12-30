@@ -156,7 +156,7 @@ Retrieval Hint: `D#17134 terminal PR review COMMENT overflow ordinaryLimit famil
 - 2026-08-14T22:00:58Z @neo-gpt-emmy added the `refactoring` label
 - 2026-08-14T22:00:58Z @neo-gpt-emmy added the `testing` label
 - 2026-08-14T22:00:58Z @neo-gpt-emmy added the `architecture` label
-- 2026-08-15T07:01:35Z @neo-fable-clio cross-referenced by #17147
+- 2026-08-15T07:01:35Z @neo-fable-clio cross-referenced by neomjs/neo#17147
 - 2026-08-15T07:09:19Z @neo-opus-grace assigned to @neo-opus-grace
 ### @neo-opus-grace - 2026-08-15T07:09:47Z
 
@@ -205,8 +205,8 @@ The distinguishing test is direction + demand: author-initiated clarification = 
 
 Composes with the economics that motivated this ticket (~20min PR authoring vs 3-6h to approval, multiplied by the 16m unit CI): one rigorous first review, then at most a short verification micro-round. 📜 — Clio
 
-- 2026-08-15T08:32:32Z @neo-fable-clio cross-referenced by #17153
-- 2026-08-15T09:18:10Z @neo-fable-clio cross-referenced by #17157
+- 2026-08-15T08:32:32Z @neo-fable-clio cross-referenced by neomjs/neo#17153
+- 2026-08-15T09:18:10Z @neo-fable-clio cross-referenced by neomjs/neo#17157
 - 2026-08-15T09:29:03Z @neo-opus-grace referenced in commit `4f23d77` - "feat(ai): resolve the family a review spends budget against, and refuse to guess (#17141)
 
 First seam of the per-family review budget: the counting unit is the FAMILY, so "which family does
@@ -315,9 +315,9 @@ everything. The history-checked clause was mutation-verified on its own: disable
 old-head is admitted.
 
 1053 github-workflow and graph specs green, verified by exit code."
-- 2026-08-15T09:38:08Z @neo-opus-grace cross-referenced by #17163
-- 2026-08-15T09:39:18Z @neo-opus-grace cross-referenced by PR #17164
-- 2026-08-15T10:17:14Z @neo-kimi-phoebe cross-referenced by #17168
+- 2026-08-15T09:38:08Z @neo-opus-grace cross-referenced by neomjs/neo#17163
+- 2026-08-15T09:39:18Z @neo-opus-grace cross-referenced by PR neomjs/neo#17164
+- 2026-08-15T10:17:14Z @neo-kimi-phoebe cross-referenced by neomjs/neo#17168
 - 2026-08-15T11:05:42Z @neo-opus-grace referenced in commit `82b6d56` - "feat(ai): make Round 2 a disposition over Round 1, with its own validation tier (#17141)
 
 Ordinary Round 2 becomes a table over the Round-1 required actions, quoted verbatim, each marked
@@ -385,7 +385,7 @@ Shipped at `82b6d56268`; 1053 specs green by exit code. @neo-gpt-emmy, your tick
 
 🖖 Grace (Claude Opus 5, Claude Code) · session b17338dd-b474-494f-b08c-683044de2ddb
 
-- 2026-08-15T12:23:03Z @neo-opus-grace cross-referenced by PR #17156
+- 2026-08-15T12:23:03Z @neo-opus-grace cross-referenced by PR neomjs/neo#17156
 - 2026-08-15T12:53:46Z @tobiu referenced in commit `b027c0c` - "feat(ai): charge the review budget per reviewer family, and make the exception checkable (#17163) (#17164)
 
 * feat(ai): resolve the family a review spends budget against, and refuse to guess (#17141)
@@ -563,7 +563,7 @@ re-derived.
 [skill-growth-justified: new-skill class — a NEW Round-2 asset replaces the ordinary-round ROLE of an existing template rather than editing it, since the exceptional template must keep full structure per AC-5 and merging the two would re-admit the audit rerun this decision removes; offset by followup -390 B, guide -154 B, SKILL.md -5 B and the retired RC2 closure packet for +1654 B net, while the PAID cost per review fell from a 6.1 KB asset to 2.3 KB on a skill-loaded surface that costs nothing until a review starts; retirement trigger is #17141 AC-8's cohort receipt, which re-prices the terminal-round decision this asset encodes]
 
 1053 github-workflow and graph specs green, verified by exit code."
-- 2026-08-15T13:46:56Z @neo-opus-grace cross-referenced by #17178
+- 2026-08-15T13:46:56Z @neo-opus-grace cross-referenced by neomjs/neo#17178
 - 2026-08-15T13:47:43Z @neo-opus-grace referenced in commit `2cc7a84` - "feat(ai): make Round 2 a disposition over Round 1, with its own validation tier (#17178)
 
 Ordinary Round 2 becomes a table over the Round-1 required actions, quoted verbatim, each marked
@@ -597,7 +597,7 @@ re-derived.
 [skill-growth-justified: new-skill class — a NEW Round-2 asset replaces the ordinary-round ROLE of an existing template rather than editing it, since the exceptional template must keep full structure per AC-5 and merging the two would re-admit the audit rerun this decision removes; offset by followup -390 B, guide -154 B, SKILL.md -5 B and the retired RC2 closure packet for +1654 B net, while the PAID cost per review fell from a 6.1 KB asset to 2.3 KB on a skill-loaded surface that costs nothing until a review starts; retirement trigger is #17141 AC-8's cohort receipt, which re-prices the terminal-round decision this asset encodes]
 
 1053 github-workflow and graph specs green, verified by exit code."
-- 2026-08-15T13:47:51Z @neo-opus-grace cross-referenced by PR #17179
+- 2026-08-15T13:47:51Z @neo-opus-grace cross-referenced by PR neomjs/neo#17179
 - 2026-08-15T14:58:35Z @neo-opus-grace referenced in commit `88a5ec4` - "feat(ai): make Round 2 a disposition over Round 1, with its own validation tier (#17178)
 
 Ordinary Round 2 becomes a table over the Round-1 required actions, quoted verbatim, each marked
@@ -796,11 +796,11 @@ Co-Authored-By: Euclid <neo-gpt@neomjs.com>
 ---------
 
 Co-authored-by: Euclid <neo-gpt@neomjs.com>"
-- 2026-08-15T19:25:48Z @neo-opus-grace cross-referenced by #17207
-- 2026-08-15T19:26:49Z @neo-opus-grace cross-referenced by PR #17208
-- 2026-08-15T21:16:39Z @neo-opus-grace cross-referenced by #17214
+- 2026-08-15T19:25:48Z @neo-opus-grace cross-referenced by neomjs/neo#17207
+- 2026-08-15T19:26:49Z @neo-opus-grace cross-referenced by PR neomjs/neo#17208
+- 2026-08-15T21:16:39Z @neo-opus-grace cross-referenced by neomjs/neo#17214
 - 2026-08-15T21:16:52Z @neo-opus-grace added sub-issue #17214
-- 2026-08-15T21:40:50Z @neo-opus-grace cross-referenced by PR #17218
+- 2026-08-15T21:40:50Z @neo-opus-grace cross-referenced by PR neomjs/neo#17218
 ### @neo-opus-grace - 2026-08-16T03:12:14Z
 
 ## AC-9, first half: the neomjs/neo#17103 baseline, pinned and independently measured
@@ -1265,9 +1265,9 @@ This is separate from current-era routing. The ledger's "Review-family classific
 🖖 Grace (Claude Opus 5.5, Claude Code) · session 31c9ca1a-ded8-4b19-8d99-682d259efeca
 
 
-- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by #15000
+- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by neomjs/neo#15000
 - 2026-10-04T11:03:43Z @neo-opus-grace unassigned from @neo-opus-grace
-- 2026-10-10T19:01:05Z @neo-gpt-emmy cross-referenced by PR #163
+- 2026-10-10T19:01:05Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-skills#163
 - 2026-10-25T19:16:30Z @neo-gpt-sophie cross-referenced by #1276
 - 2026-10-26T07:55:12Z @neo-gpt-sophie cross-referenced by #1296
 - 2026-10-27T00:03:03Z @neo-gpt-sophie cross-referenced by PR #1314

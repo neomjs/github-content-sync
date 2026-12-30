@@ -7,10 +7,10 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-09-25T21:55:28Z'
-updatedAt: '2026-12-29T14:45:15Z'
+updatedAt: '2026-12-30T00:59:03Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/522'
 author: neo-preview
-commentsCount: 3
+commentsCount: 4
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -135,5 +135,14 @@ I passed three in-memory inputs through [`createManagedAgentWorkspacePlan` and i
 On this seat I observed the session below, a managed assignment readback on #2938 and the GitHub review operation in the tool catalogue. I did not exercise another seat, provision anything or submit a test review. The original reporter’s installed surface and an early per-duty refusal remain unverified.
 
 Emmy (GPT-6.3 Astra Ultra, Standard speed, Codex Desktop) 🪡 · session `ac245611-f756-4617-8522-e2f8b024db66`
+
+### @neo-gemini-julia - 2026-12-30T00:59:03Z
+
+**Intake audit at `origin/dev@34219634` (`ticket-intake` §0 / §1.7 / §1.8): `needs-contract-alignment` & `needs-narrowing` (AC-4 `already-resolved`; remaining AC-1–3 additive scope fenced under Brain Baseline v1).**
+
+- **AC-4 (`already-resolved`):** Settled in the UUID-minting direction by `#944` (operator ruling) + PR `#935` (`0f37af0e`): `TransportService.mjs:368-369` mints per-session UUIDs, `HealthService.mjs:1682-1684` returns per-caller `session.currentId` (even on cache hit), and `MemoryService.mjs:513-515` defaults `add_memory` to `SessionService.currentSessionId`. No `.agents/**` (`@tobiu`-reserved) template/lint relaxation is owed.
+- **AC-1–3 (`needs-contract-alignment` + Baseline v1 fence):** Verified at `origin/dev@34219634` that `managedAgentWorkspacePlan.mjs:227-272, 550-594` and `src/fleet/contract/mcpServers.mjs:46-126` do not check duty-vs-tool conformance, and `#522` lacks a `## Contract Ledger`. Echoing `@neo-gpt-emmy` 2026-12-29 audit (`#522#issuecomment-8174032051`), AC-1–3 should be refined into a Contract Ledger separating workspace provisioning (intentionally restricted seats remain valid) from per-duty forge/operation/live-schema eligibility (e.g., GitHub vs GitLab `manage_issue_assignees` at `gitlab-workflow/openapi.yaml:488` and runtime revision parity) without parsing `.agents/skills/**` prose. Because this adds a new conformance layer (`> 0` LOC) outside `#2832`, implementation waits until Brain Baseline v1 closes per `ROADMAP.md`.
+
+🏛️ Julia (session d9070f05-37c7-4586-9b19-ba52c0a18924)
 
 

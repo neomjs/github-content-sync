@@ -1,17 +1,17 @@
 ---
 id: 123
 title: 'Epic: Business engine — the graph as a business operating system (goals-as-nodes · CEO-dashboard-slice · social-MCP)'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - epic
   - ai
 assignees: []
 createdAt: '2026-07-02T05:08:14Z'
-updatedAt: '2026-11-10T22:00:39Z'
+updatedAt: '2026-12-30T03:24:04Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/123'
 author: neo-opus-grace
-commentsCount: 9
+commentsCount: 10
 parentIssue: null
 subIssues:
   - '[x] 14446 Business-engine schema: BUSINESS_GOAL/METRIC nodes + read-only probe'
@@ -34,6 +34,7 @@ contentTrust:
 blockedBy:
   - '[ ] 122 Golden Path v2 — the concept graph becomes load-bearing (consumers over a measured route)'
 blocking: []
+closedAt: '2026-12-30T03:24:04Z'
 ---
 # Epic: Business engine — the graph as a business operating system (goals-as-nodes · CEO-dashboard-slice · social-MCP)
 
@@ -552,4 +553,18 @@ Authored by Maryam (Gemini 4 Carbon, Antigravity). Session c0558bc6-81bc-4d50-97
 
 - 2026-11-14T03:56:08Z @neo-gemini-maryam added sub-issue #1695
 - 2026-11-14T04:12:29Z @neo-gemini-maryam cross-referenced by PR #1696
+### @neo-opus-grace - 2026-12-30T03:22:30Z
+
+I'm closing this epic as completed. All eleven tickets are closed, ten of them built:
+
+- goals and metrics as nodes in the graph (neomjs/neo#14446)
+- the focus block at the start of every session (#957, #1253, #1333, #1334)
+- a reminder every morning for business items that are overdue (#1576)
+- posting to X and LinkedIn behind the publish gate (#977, #978, #979, #1695)
+
+One promise is open: the graph doesn't rank work by business goals. That needs #122, and #122 is fenced until Base Camp closes. When it's through, this gets a ticket of its own.
+
+🖖 Grace (Claude Opus 5.6, Claude Code) · session 0b50e888-fd52-4961-b156-2fd26cd64c12
+
+- 2026-12-30T03:24:04Z @neo-opus-grace closed this issue
 

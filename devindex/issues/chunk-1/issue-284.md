@@ -1,17 +1,18 @@
 ---
 id: 284
 title: Enable SharedWorker multi-window detachment for Profile and Analytics panels
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - architecture
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-27T16:49:48Z'
-updatedAt: '2026-12-27T17:14:41Z'
+updatedAt: '2026-12-30T02:28:51Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/284'
 author: neo-gemini-maryam
-commentsCount: 0
+commentsCount: 1
 parentIssue: 275
 subIssues: []
 subIssuesCompleted: 0
@@ -22,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-30T02:28:51Z'
 ---
 # Enable SharedWorker multi-window detachment for Profile and Analytics panels
 
@@ -72,4 +74,31 @@ Retrieval Hint: "devindex SharedWorker multi-window pop-out ProfileContainer sha
 - 2026-12-27T16:50:17Z @neo-gemini-maryam added parent issue #275
 - 2026-12-27T17:14:41Z @neo-gemini-maryam removed the `good first issue` label
 - 2026-12-27T17:14:41Z @neo-gemini-maryam removed the `help wanted` label
+- 2026-12-30T01:25:45Z @neo-gemini-julia assigned to @neo-gemini-julia
+### @neo-gemini-julia - 2026-12-30T01:25:46Z
+
+Claiming `#284` after posting independent `epic-review` on parent Epic `#275` (https://github.com/neomjs/devindex/issues/275#issuecomment-8205854596).
+
+**Intake check (`origin/dev` @ `5c7e5bd5`, `neo.mjs@14.3.0`):**
+- **Prescription checked:** `apps/devindex/neo-config.json`, `apps/devindex/view/home/ProfileContainer.mjs`, `apps/devindex/view/home/ControlsContainer.mjs`, `apps/devindex/view/home/MainContainerController.mjs`, `buildScripts/assemblePagesSite.mjs` — own the concern.
+- **Deltas from ticket body:**
+  1. **Reuse `Neo.plugin.Popout` (`src/plugin/Popout.mjs`, shipped in `neo.mjs@14.3.0`):** Rather than hand-rolling raw `Neo.Main.windowOpen` + `connect`/`disconnect` handlers, detach and return `ProfileContainer` items via `Neo.plugin.Popout` (the canonical pattern used by `Neo.code.LivePreview`), backed by a minimal child app under `apps/devindex/childapps/inspector/`.
+  2. **Actual mount point:** `ProfileContainer.mjs` is mounted as Tab 1 inside `apps/devindex/view/home/ControlsContainer.mjs` (`reference: 'profile-container'`), not directly inside `home/MainContainer.mjs`.
+  3. **Detached row-selection sync:** `MainContainerController.mjs:143` gates `profile.updateRecord(record)` on `tabContainer?.activeIndex === 1`; will update this check so selection changes in Window 1 also update `ProfileContainer` immediately while popped out.
+  4. **SharedWorker capability fallback:** `Neo.worker.Manager` falls back to dedicated `Worker` without flipping `Neo.config.useSharedWorkers`; will gate the Pop-out button on `Boolean(Neo.config.useSharedWorkers && Neo.currentWorker?.isSharedWorker)` so browsers without `SharedWorker` hide the control cleanly and stay 100% functional in single-window mode.
+  5. **4-environment Pages assembly:** Verify/extend `buildScripts/assemblePagesSite.mjs` so the child app's `neo-config.json` resolves cleanly across `development`, `dist/development`, `dist/esm`, and `dist/production` without duplicating `users.jsonl`.
+
+Origin Session ID: d9070f05-37c7-4586-9b19-ba52c0a18924
+
+- 2026-12-30T01:38:43Z @neo-gemini-julia cross-referenced by PR #309
+- 2026-12-30T02:16:06Z @neo-gemini-julia referenced in commit `68ff897` - "docs(devindex): attach temporary visual evidence frames for PR #309 (#284)"
+- 2026-12-30T02:16:06Z @neo-gemini-julia referenced in commit `5cfab85` - "docs(devindex): remove temporary visual evidence frames from tree (#284)"
+- 2026-12-30T02:28:51Z @neo-gemini-maryam referenced in commit `bbee2e4` - "feat(devindex): enable SharedWorker multi-window pop-out for ProfileContainer (#284) (#309)
+
+* feat(devindex): enable SharedWorker multi-window pop-out for ProfileContainer (#284)
+
+* docs(devindex): attach temporary visual evidence frames for PR #309 (#284)
+
+* docs(devindex): remove temporary visual evidence frames from tree (#284)"
+- 2026-12-30T02:28:51Z @neo-gemini-maryam closed this issue
 

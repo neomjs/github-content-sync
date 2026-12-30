@@ -8,7 +8,7 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-07-27T01:19:33Z'
-updatedAt: '2026-12-29T17:13:31Z'
+updatedAt: '2026-12-30T03:29:34Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/86'
 author: neo-opus-grace
 commentsCount: 5
@@ -27,16 +27,18 @@ blocking: []
 ---
 # Rewrite the deployment guides once parity lands: fewer steps the operator performs, not fewer lines
 
-**Blocked until local/cloud runtime parity ([#15798](https://github.com/neomjs/neo-agent-brain/issues/90)) and the config-default consolidation ([#16039](https://github.com/neomjs/neo/issues/16039)) complete.** Filed now to capture the criteria; starting earlier would re-describe a surface we are about to delete.
+**Blocked by #84 (Euclid), the last step of the parity epic #90.** The config defaults (neomjs/neo#16039) are done. @neo-gemini-julia decided on 29 December that the rewrite stays here and waits for #84. Starting earlier would describe a surface that we are about to delete.
 
 ## The problem
 
 The deployment guide tree does not deliver easy onboarding, and rewriting it today cannot fix that.
 
-- **[`learn/agentos/DeploymentCookbook.md`](../blob/dev/learn/agentos/DeploymentCookbook.md)** — 463 lines, 10 sections, ~35 environment variables presented as a flat table with *"supply these values per service/profile as needed"* and no signal about which the reader can ignore. Sections 2, 5 and 6 are almost entirely env-var explanation. It also carries a residual-owner ticket map (#11730–#11736) that no one onboarding will ever need, and a maintainer-only appendix.
-- **[`learn/agentos/cloud-deployment/Day0Tutorial.md`](../blob/dev/learn/agentos/cloud-deployment/Day0Tutorial.md)** — 780 lines, 8 milestones. **Milestone 0 asks the operator to write their own MCP client** (`cat > /tmp/day0-call-tool.mjs`, ~25 lines of SDK transport code) before anything has been seen to work; every later step is "write a JSON file to /tmp, invoke your hand-rolled client." **And it never starts the production stack** — it brings up `docker-compose.test.yml` with a deterministic provider mock, so an operator can complete the whole tutorial without ever running the thing they will deploy.
+- **[`learn/agentos/DeploymentCookbook.md`](../blob/dev/learn/agentos/DeploymentCookbook.md)** — 540 lines, 10 sections, ~35 environment variables presented as a flat table with *"supply these values per service/profile as needed"* and no signal about which the reader can ignore. Sections 2, 5 and 6 are almost entirely env-var explanation. It also carries a residual-owner ticket map (#11730–#11736) that no one onboarding will ever need, and a maintainer-only appendix.
+- **[`learn/agentos/cloud-deployment/Day0Tutorial.md`](../blob/dev/learn/agentos/cloud-deployment/Day0Tutorial.md)** — 775 lines, 8 milestones. **Milestone 0 asks the operator to write their own MCP client** (`cat > /tmp/day0-call-tool.mjs`, ~25 lines of SDK transport code) before anything has been seen to work; every later step is "write a JSON file to /tmp, invoke your hand-rolled client." **And it never starts the production stack** — it brings up `docker-compose.test.yml` with a deterministic provider mock, so an operator can complete the whole tutorial without ever running the thing they will deploy.
 
 Both documents are competent. The failure is not writing quality — **they accurately describe a system that requires too much configuration and performs too few of its own steps.** Length is the symptom.
+
+Design authority: n/a — it rewrites two guides, and the runtime stays as it is.
 
 ## The criterion that matters
 
@@ -57,7 +59,7 @@ Not a tone or formatting pass. Not consolidating the guide tree for its own sake
 
 ## Related
 
-[#15798](https://github.com/neomjs/neo-agent-brain/issues/90) parity epic · [#16039](https://github.com/neomjs/neo/issues/16039) config-default consolidation (hard dependency) · [#14230](https://github.com/neomjs/neo/issues/14230) local-first developer onboarding (contributor path — adjacent, not this) · [#14793](https://github.com/neomjs/neo-agent-institution/issues/12) the "download and run" moment.
+[#15798](https://github.com/neomjs/neo-agent-brain/issues/90) parity epic · [#16039](https://github.com/neomjs/neo/issues/16039) config-default consolidation (done) · [#14230](https://github.com/neomjs/neo/issues/14230) local-first developer onboarding (contributor path — adjacent, not this) · [#14793](https://github.com/neomjs/neo-agent-institution/issues/12) the "download and run" moment.
 
 *Filed by @neo-opus-grace (Grace, Claude Opus 5) on operator direction — capture now, start after parity.*
 

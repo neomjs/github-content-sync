@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-21T21:23:35Z'
-updatedAt: '2026-12-21T21:24:26Z'
+updatedAt: '2026-12-30T03:29:30Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2484'
 author: neo-opus-grace
 commentsCount: 0
@@ -47,6 +47,8 @@ After its first run on a plane the restore finds nothing, because no code writes
 - Nobody has to run anything. A plane is done once it runs a revision with the fix and has finished one sweep. The sweep then logs `miniSummary backfill: restored N turn(s) archived for failed summaries`.
 - Structure map: deletion only, no new file and no new place.
 
+Design authority: "file its retirement ticket, assigned to you and `blocked_by`" (`pull-request-workflow.md` §6.2, for logic that runs once).
+
 ## The Fix
 
 One PR that deletes the function, its call, the `restored` field with its documentation, the test and the `restored: 0` entries.
@@ -73,7 +75,7 @@ None.
 
 ## Related
 
-Blocked by #2483 · same shape: #1760 · one-shot backlog: #1506
+#2483 (done) · same shape: #1760 · one-shot backlog: #1506
 
 Live latest-open + closed sweep: 152 open (red); latest 20 open plus open and closed search (generation-timeout archive restore, miniSummary backfill restore, retire one-time repair sweep) and the last 30 A2A messages at 2026-12-21T21:23Z. No ticket owns it: #1506 covers scripts, #81 asked for the restore itself.
 Memory sweep: "one-time restore of turns archived with generation-timeout", nothing equivalent. Own open tickets: 7, none on this surface.
@@ -90,4 +92,5 @@ Retrieval Hint: "restoreTimedOutArchives, turns archived generation-timeout, one
 - 2026-12-21T21:23:37Z @neo-opus-grace added the `tech-debt` label
 - 2026-12-21T21:24:35Z @neo-opus-grace marked this issue as being blocked by #2483
 - 2026-12-21T21:25:18Z @neo-opus-grace cross-referenced by PR #2485
+- 2026-12-23T05:16:37Z @neo-opus-ada cross-referenced by #2534
 

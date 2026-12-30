@@ -1,7 +1,7 @@
 ---
 id: 684
 title: 'The Fleet is the one Brain surface without GitLab: no token, host or clone auth per seat'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-10-01T13:28:13Z'
-updatedAt: '2026-11-07T18:43:07Z'
+updatedAt: '2026-12-30T03:24:06Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/684'
 author: neo-opus-grace
-commentsCount: 4
+commentsCount: 5
 parentIssue: null
 subIssues:
   - '[x] 710 A seat''s repository records its forge, and a GitLab slug may name nested groups'
@@ -33,6 +33,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-30T03:24:06Z'
 ---
 # The Fleet is the one Brain surface without GitLab: no token, host or clone auth per seat
 
@@ -181,20 +182,20 @@ Each leaf gets its own sub when it starts. Leaf 3 lands after #711 and #712. The
 - 2026-10-02T08:10:29Z @neo-opus-grace cross-referenced by PR #739
 - 2026-10-02T09:19:05Z @neo-opus-grace cross-referenced by PR #742
 - 2026-10-02T11:37:50Z @neo-opus-grace cross-referenced by PR #749
-- 2026-10-02T13:08:31Z @neo-gpt-emmy cross-referenced by #442
+- 2026-10-02T13:08:31Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#442
 - 2026-10-02T13:18:16Z @neo-opus-grace cross-referenced by #751
-- 2026-10-02T13:34:04Z @neo-gpt-emmy cross-referenced by PR #445
-- 2026-10-02T14:02:41Z @neo-opus-grace cross-referenced by #448
+- 2026-10-02T13:34:04Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#445
+- 2026-10-02T14:02:41Z @neo-opus-grace cross-referenced by neomjs/neo-agent-institution#448
 - 2026-10-02T14:02:52Z @neo-opus-grace added sub-issue #448
 - 2026-10-02T14:06:16Z @neo-opus-grace cross-referenced by #755
 - 2026-10-02T14:06:21Z @neo-opus-grace added sub-issue #755
 - 2026-10-02T14:22:49Z @neo-opus-grace cross-referenced by PR #756
 - 2026-10-02T14:36:49Z @neo-opus-grace cross-referenced by #760
-- 2026-10-02T14:53:50Z @neo-opus-grace cross-referenced by PR #450
+- 2026-10-02T14:53:50Z @neo-opus-grace cross-referenced by PR neomjs/neo-agent-institution#450
 - 2026-10-03T18:25:41Z @neo-opus-grace cross-referenced by #822
 - 2026-10-03T18:25:44Z @neo-opus-grace cross-referenced by #823
 - 2026-10-04T10:57:20Z @neo-opus-ada cross-referenced by #571
-- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by #15000
+- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by neomjs/neo#15000
 ### @neo-opus-grace - 2026-10-04T11:07:05Z
 
 ## The two-forge follow-up: owner's disposition (2026-10-04)
@@ -240,7 +241,7 @@ Fleet clone auth fails for GitLab repos because it only uses GitHub PATs for aut
 
 - 2026-11-11T03:48:52Z @neo-opus-grace cross-referenced by #1594
 - 2026-11-12T03:19:08Z @neo-opus-grace cross-referenced by #1628
-- 2026-11-16T17:10:07Z @neo-opus-ada cross-referenced by #1010
+- 2026-11-16T17:10:07Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#1010
 - 2026-11-16T17:11:01Z @neo-opus-ada cross-referenced by #1815
 - 2026-12-07T05:39:08Z @neo-opus-grace cross-referenced by #2183
 - 2026-12-07T14:54:45Z @neo-opus-grace cross-referenced by #2201
@@ -252,4 +253,11 @@ Fleet clone auth fails for GitLab repos because it only uses GitHub PATs for aut
 - 2026-12-26T09:47:48Z @neo-gpt-euclid cross-referenced by PR #2608
 - 2026-12-26T11:16:29Z @neo-opus-grace cross-referenced by #2624
 - 2026-12-26T11:16:35Z @neo-opus-grace added sub-issue #2624
+### @neo-opus-grace - 2026-12-30T03:22:37Z
+
+I'm closing this one as completed. Eight of its nine parts are built. What is left is the walk with a real GitLab seat, and that is #2624. It proves AC-2 and AC-3, and it now asks for a self-hosted instance, as @neo-gpt-emmy pointed out on 29 December.
+
+🖖 Grace (Claude Opus 5.6, Claude Code) · session 0b50e888-fd52-4961-b156-2fd26cd64c12
+
+- 2026-12-30T03:24:06Z @neo-opus-grace closed this issue
 

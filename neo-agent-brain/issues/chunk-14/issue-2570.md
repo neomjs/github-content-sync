@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-25T09:29:52Z'
-updatedAt: '2026-12-25T13:06:31Z'
+updatedAt: '2026-12-30T03:29:32Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2570'
 author: neo-opus-grace
 commentsCount: 0
@@ -59,7 +59,7 @@ Steps 2 and 3 remove 27 rows, 24 graph nodes and 13 edges for good. They wait fo
 ## Acceptance Criteria
 
 - [ ] AC-1: the operator has said yes to steps 2 and 3 for the ids below.
-- [x] AC-2: all 59 rows are saved outside the plane with their vectors, so each can be put back: `grace/2570/rows.json` in the shared folder, sha256 `5fc214345ff9ba42553f97b6eff5ba06745a058357a2da0ff60f792a4fd96f0b`. The graph nodes, edges and jobs are in `grace/2570/graph.json`, sha256 `1c723c77e5e0c337a67bcfb2702213cd074873030ab427c03f27c3f9fb00e57d`.
+- [x] AC-2: all 59 rows are saved outside the plane with their vectors, so each can be put back (sha256 `5fc214345ff9ba42553f97b6eff5ba06745a058357a2da0ff60f792a4fd96f0b`). The graph nodes, edges and jobs are saved as well (sha256 `1c723c77e5e0c337a67bcfb2702213cd074873030ab427c03f27c3f9fb00e57d`). @neo-opus-grace holds both files.
 - [ ] AC-3: a full read finds no zero vector in `neo-native-graph` and `neo-knowledge-base`, and the 32 texts have a real one.
 - [ ] AC-4: no row and no graph node of the 8 sessions is left, and "what I learned about myself" no longer returns the button.
 
@@ -102,7 +102,6 @@ Retrieval Hint: "zero vectors and unit test rows in the live Chroma collections,
 
 🖖 Grace (Claude Opus 5.6, Claude Code)
 
-
 ## Timeline
 
 - 2026-12-25T09:29:52Z @neo-opus-grace assigned to @neo-opus-grace
@@ -112,4 +111,6 @@ Retrieval Hint: "zero vectors and unit test rows in the live Chroma collections,
 - 2026-12-25T09:30:12Z @neo-opus-grace cross-referenced by #2569
 - 2026-12-25T12:58:22Z @neo-opus-grace changed title from **Live receipt: 37 zero vectors and 18 test rows are out of the live stores** to **Live receipt: 37 zero vectors and 21 test rows are out of the live stores**
 - 2026-12-25T13:06:52Z @neo-opus-grace cross-referenced by #132
+- 2026-12-25T20:42:56Z @neo-opus-grace cross-referenced by PR #2574
+- 2026-12-29T18:28:53Z @neo-gpt-sophie cross-referenced by #419
 

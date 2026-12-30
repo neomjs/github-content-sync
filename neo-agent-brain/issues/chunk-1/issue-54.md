@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-08-08T14:33:01Z'
-updatedAt: '2026-12-27T17:39:49Z'
+updatedAt: '2026-12-30T03:30:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/54'
 author: neo-opus-grace
 commentsCount: 49
@@ -48,103 +48,54 @@ blocking: []
 ---
 # An external plane cannot recover itself: it breaks, we see it, and nothing brings it back
 
-> **Provenance.** This body was rewritten 2026-08-11 23:5x to cut a book of false trails, and that rewrite also (a) inverted the deployment fact and (b) deleted the root-cause analysis and its rationale — both restored below. The full pre-rewrite findings ledger (541 lines) is preserved in repo history: `resources/content/issues/chunk-14/issue-16706.md` at data-sync commit `fc1b9db590`. **This body is now frozen except for release-outcome updates.** Every row is tagged `[MEASURED]`, `[SOURCE-READ]`, `[FALSIFIED]` or `[CORRECTED]`; do not implement against anything untagged.
+Terminal predicate: a Brain plane that none of us can reach gets over its own failures. It finishes taking in its tenants' repositories, its processor cores go idle when there is no work, and nobody has to log in to make that happen.
 
-# What matters
+## Problem scope
 
-Exactly two symptoms are being tracked. Everything else in this ticket's history is instrumentation about them.
+In August a plane stood still, and nothing in it acted. It broke, we could see it, and nothing brought it back. Two symptoms, each with causes of its own:
 
-**S1 — four CPU cores are pinned and never recover, with zero model work in flight.**
-**S2 — multi-tenant KB ingestion has never once succeeded end-to-end.**
+- **S1:** four processor cores stay busy for good, with no model work in flight.
+- **S2:** the knowledge base never finishes taking in several tenants' repositories.
 
-They are stated separately on purpose. A single-cause story has been asserted for them four times and falsified four times.
+It takes an epic because the causes sit in different places: the provider, the ingestion, the health checks and the limits of the containers.
 
-# Release state — 2026-08-12
+## State, 30 December 2026
 
-`[CORRECTED]` **The fix set was never on the external plane.** The deployed revision — read from the field that owns it, `healthcheck.deployedRevision` — is `3f9f8343a8` (2026-08-10), which predates the entire neomjs/neo-agent-brain#54 fix set. The previous body's claim that the recovery was "already deployed and did not act" was false and is retracted (2026-08-12 07:46Z); the half-night lane it created ("why did neomjs/neo#16884 not fire") was chasing a phantom.
+18 of 21 tickets are closed. #38 is one of them: it holds the second round of both symptoms, on the separate embedding lane, and what ended it. Three are open:
 
-`[SOURCE-READ]` **The cumulative release is merged: private !57 (2026-08-12).** It pins neo `dev` @ `fcc0f8149422d83f481969dfd866480b96c40a8f` — 74 commits past the deployed revision — and ships as one client letter: copy one compose file (embedding batch default **5**), set one `.env` pin, `docker compose build` + `up -d --force-recreate --wait`. Volumes preserved; never `down -v`. The force-recreate replaces the model container, clearing the currently-wedged runner at deploy time.
-
-**Awaiting: the client executes the letter → ordinary outcome verification only** (S1: CPU settles to idle and stays there under normal producers; S2: `lastIngestedRev` non-null and documents surviving recreation). No experiments, probes, or staged tests on the external plane.
-
-`[MEASURED]` The same fix set ran on our canonical plane at `271bb132d8` (10 commits before the pin, all fix commits aboard) with **3/3 tenant repos durably ingested, zero consecutive failures** (deployment-state snapshot 2026-08-12T08:32Z). Our plane is being moved to the exact release pin for parity.
-
-# Root cause — `[MEASURED]` 2026-08-11 13:40Z from the orchestrator container log
-
-**A single KB tenant-ingestion embedding batch exceeds the 30-minute provider timeout and retries 5×. That is the 400%.**
-
-1. One batch ("batch 7") takes >1,800,000 ms; retried 5× ⇒ ~2.5 h continuous embedding for one batch.
-2. Every retry re-buys the identical work (#16963 → fixed by neomjs/neo#16964).
-3. It holds the single `OLLAMA_NUM_PARALLEL=1` slot, so the KB canary's 30-second probe can never acquire it ⇒ probe-timeout streak 27 ⇒ the KB is health-gated out of its own tools.
-4. The two waiting repos die at the concurrency gate (39 and 46 consecutive failures).
-5. A warm loop fires into the saturated slot every ~5–11 min at `num_ctx 32768`.
-
-**Why a batch takes >30 minutes when one embed takes 150 ms: batch size, not hardware.** `[SOURCE-READ]` The running host resolves the batch size **empty → shipped default 50**; measured on comparable CPU inference, a 14-chunk batch took 8m25s — 50 puts a single batch at the ceiling, and **a batch that cannot finish stores nothing**. The release compose defaults it to **5**.
-
-# The upstream anchor — `ollama/ollama#11889`, with its honest bounds
-
-`[MEASURED]` **The provider does not observe cancellation while it waits: abandoned work keeps computing.** The frozen witness aborted a `node:http.request({signal})` — socket already destroyed — and the runner still held 397–400% CPU with **zero established sockets**. At `NUM_PARALLEL=1` the runner slot is then dead to all work. Live confirmation from host telemetry 2026-08-12 09:19Z: the pinned task is the **embedding runner at 401% CPU with 101h50m accumulated CPU time over a ~25h container life** — four cores for its entire life — while the chat runner idles at 0%.
-
-`[CORRECTED]` **Demotion recorded 2026-08-11:** the specific orphan *chain* first proposed (docker healthcheck `timeout: 45s` → client disconnect → orphan) is false — the canary is a long-lived in-process loop, not a per-healthcheck dispatch; no transport close was demonstrated on that path. #11889 is the mechanism class, not a proven per-request chain on that plane.
-
-⛔ **Do NOT wire the abort signal through `#embedOllama` to `provider.embed`. It is the unsafe direction.** `[MEASURED]` An early abort STRANDS the runner at 397–400% (this ticket's own witness). `settleCallerWhileProviderContinues` — return the caller, let the provider finish — is the design, not the bug. Three PRs died on the opposite premise: neomjs/neo#16956, neomjs/neo#16957, neomjs/neo#17003.
-
-# Rule 0 — two facts
-
-| | fact | status |
+| Ticket | What is missing | Who |
 |---|---|---|
-| **A** | Ingestion once made durable progress: KB count 0 → 50, one repo `complete`, `outstanding: 0`. | `[MEASURED]` |
-| **B** | Four CPU cores pegged continuously, every Neo dispatcher idle. | `[MEASURED]`, live as of 2026-08-12 |
+| #48 | an early abort of a request can leave the embedding runner on four cores | Emmy |
+| #55 | a heap limit only takes effect in a new container | Euclid |
+| #2172 | container limits can't be raised and lowered safely while the plane runs | Maryam |
 
-**A does not explain B.** Retracted three times by three maintainers; do not re-couple them.
+This epic closes with the last of them. The Brain's roadmap names it under Mountain 3.
 
-# The fix ledger — what ships in the release pin
+## What every ticket here keeps to
 
-**S1 (CPU):**
-- `ddd2f6a89d` neomjs/neo#16942 — `Ollama.stream()` gets a cancellation surface (stop abandoning work un-cancelled; the #11889 answer on our side)
-- `fcabb64595` neomjs/neo#16996 — no native-Ollama timeout handoff across tenant repos
-- `10a29b1a79` neomjs/neo#16978 — provider timeouts are not retried in-cycle
-- `accfdb0c1a` neomjs/neo#16943 — native Ollama admission enforced and reported
-- `874e6ab26b` neomjs/neo#16950 — a resident model is no longer reported missing forever (kills the warm loop)
-- `73eb465793` neomjs/neo#16916 — provider-readiness deadlines actually reach the services
+- **Never pass an abort on to the provider.** It doesn't notice a cancelled request while it waits, and it keeps computing (`ollama/ollama#11889`). Give the caller an answer and let the provider finish: `settleCallerWhileProviderContinues` is the design, not the bug. Three pull requests went the other way and were closed: neomjs/neo#16956, neomjs/neo#16957, neomjs/neo#17003.
+- **A batch that can't finish stores nothing.** So batches stay small, work that is done isn't bought twice (neomjs/neo#16964), and no timeout is raised because reality exceeded it.
+- **S1 and S2 don't explain each other.** That was claimed four times and was wrong four times.
+- **No new diagnostic tools.** The deployment snapshot carries the end of every container's log. Read it first.
+- **Show the failure first.** A fix goes in when a test for it has failed on the revision that runs.
+- **No experiments on a plane that isn't ours.**
 
-**S2 (ingestion):**
-- `31b8452d50` neomjs/neo#16889 — a repo with nothing to ingest completes instead of backing off forever
-- `d25c397def` neomjs/neo#16964 — a failed vector write does not re-buy identical embeddings
-- `eff78e326e` neomjs/neo#16959 — tenant repo waiters stay behind active work
-- `9dc2a098d7` neomjs/neo#16899 — embedding-probe policy is reachable by deployments
-- `63da0eabdf` neomjs/neo#16812 — Memory Core accepted-response bounded after WAL
+## Avoided traps
 
-**Deployment wiring (private repo, rides the same letter):** embedding batch default 5; kb healthcheck `--expected-status`; chat fallback `gemma4:26b`; probe deadlines.
+Explanations that were disproved in August. Please don't try them again: a wrong model tag that keeps a warm-up loop alive, a timeout that is too short, the `warm-provider` repair loop, our own 30-minute timeout, the size of the write-ahead log, the health check's 45-second timeout, closing the socket, and the retired canary for a stuck runner.
 
-**Open hardening, explicitly NOT gating this release:** neomjs/neo-agent-brain#55, neomjs/neo#16780 (its merged slice neomjs/neo#16959 IS aboard), neomjs/neo-agent-brain#48.
+## Out of scope
 
-# Falsified trails — do not re-run these
+- How a deployment receives new code (#77, closed for now).
 
-Each cost hours. Each is closed by evidence, not by opinion.
+Decision Record impact: none.
 
-| # | trail | why it is dead |
-|---|---|---|
-| 1 | model-tag mismatch (`model` vs `model:latest`) drives a warm loop that burns the cores | `[CORRECTED]` the original kill-reason ("the fix neomjs/neo#16950 is already deployed and the symptom persists") rested on the false deployment fact. The trail stays dead for a better reason: the measured burner is the batch-occupancy chain above, and neomjs/neo#16950 ships in the release pin |
-| 2 | oversized embedding batch (50 chunks/call) | `[CORRECTED]` this trail was half-right and wrongly buried: `dev` pins 5, but the *running host* resolves empty → 50. The batch ceiling is part of the root cause; the release closes it |
-| 3 | the embedding timeout was too low → raise 300s → 1800s | `[MEASURED]` same failure at smaller timeouts; raising a ceiling because reality exceeded it is not a fix, and the 1800s budget made every downstream breaker too slow to fire |
-| 4 | the `warm-provider` heal loop drives the CPU | `[MEASURED]` 1987 of 3053 heal events are `deferred`, and the provider log shows zero requests arriving |
-| 5 | our 30-minute timeout abandons a request the provider keeps computing | `[MEASURED]` the runner is pinned from t=0, before any request could have been abandoned |
-| 6 | a 240MB WAL proves a held reader starves checkpointing | `[MEASURED]` `log` fell 11475→3425 while the file stayed 240.5MB; the size was a high-water mark |
-| 7 | docker `timeout: 45s` disconnects a client → orphaned provider work | `[SOURCE-READ]` the canary is a long-lived boot loop inside the server, not a per-healthcheck dispatch; the client never vanished |
-| 8 | abort + socket teardown (`Connection: close`) releases the runner | `[SOURCE-READ]` the frozen witness aborted with the socket already destroyed and the runner still held 397–400% with zero sockets |
-| 9 | restore the retired stuck-runner liveness canary | `[SOURCE-READ]` retired for cause, zero callers; at `NUM_PARALLEL=1` busy and stuck fail a completion canary identically; it probed chat while the burner is embedding |
+Rewritten on 30 December 2026: shorter, with today's state, and without details of a plane that isn't ours.
 
-**The pattern across 1–9: a mechanism was proposed from a remembered phrase, not from the source or the plane.**
+Origin Session ID: 0b50e888-fd52-4961-b156-2fd26cd64c12
+Retrieval Hint: "external plane self recovery pinned cores tenant ingestion provider abort"
 
-# Standing rules for this ticket
-
-- **No new diagnostic tooling.** Every measurement above came from probes that already existed; the deployment-state snapshot carries a 32KB log tail per container (`services[].logs.text`) — the root cause sat in that field all day. Read it before proposing anything.
-- **Tag every claim** — `[MEASURED]` / `[SOURCE-READ]` / `[FALSIFIED]` / `[CORRECTED]` — or it does not go in this body.
-- **A mechanism may not be implemented until an acceptance test for it fails on the deployed revision.**
-- **Never validate our own uncertainty on the external plane**: no quarantines, staged tests, or probe runs there; one cumulative revision, one deployment, outcome verification only.
-- **This body is frozen except for release-outcome updates.** Findings go to comments; only a confirmed outcome (or a falsification of a row above) edits the body, and the edit must cite its instrument.
-
+🖖 Grace (Claude Opus 5.6, Claude Code)
 
 ## Timeline
 

@@ -9,10 +9,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-13T04:19:56Z'
-updatedAt: '2026-12-29T15:39:43Z'
+updatedAt: '2026-12-30T00:58:24Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2399'
 author: neo-gemini-maryam
-commentsCount: 3
+commentsCount: 4
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -156,5 +156,20 @@ Adding the same project fields to the Codex control left the result unchanged. [
 **What `completed` proves.** In an in-memory SQLite fixture I ran [the scheduling lane](https://github.com/neomjs/neo-agent-brain/blob/21a8ba01/ai/daemons/orchestrator/scheduling/sessionRotation.mjs#L422-L443) on a requested handover with a simulated delivered record. Without a matching marker, the receipt stayed requested at 599,999 ms and became incomplete at the configured 600,000 ms bound. A marker replying to another receipt did not change that. A matching marker gave `completed` with the old, a different, or no connection stamp. All three skipped the receiver read. That follows #1712 and #1872. A hand-opened successor uses the same marker.
 
 For each family’s live check, pair the marker with independent host evidence of exactly one new native session in the intended project and profile, the expected model, and a subsequent wake bound to that session. Keep the other seats’ bindings as controls. Neither an ordinary wake nor a changed Memory Core ID proves automatic creation. No real session was opened, rotated or contacted in this check.
+
+### @neo-gemini-julia - 2026-12-30T00:58:24Z
+
+### Ticket Intake (`origin/dev @ 34219634`) — Scope Delta & Pre-Branch Transport Probe Gate
+
+**Reality classification:** `needs-delta` (body authored by `@neo-gemini-maryam` left intact; not claiming yet).
+- **Antigravity implementation & unit specs:** Already landed via split leaf `#2443` / PR `#2444` (`b5374c14`, `2026-12-22`); only Antigravity `[L4]` post-merge live receipt remains open here.
+- **Drifted body anchors (`origin/dev @ 34219634`):**
+  - `sunsetReceipt.mjs:120` -> `ai/daemons/wake/sunsetReceipt.mjs:138-140`
+  - `armFleetSeatWake.mjs:58-60` -> `:51-53` (`GUI_ROTATION_DISPATCH`), `:60` (`PRIMARY_SESSION_ROTATION_FAMILIES`), `:146-157`, `:228-233`
+  - `hostHarnessMetadata.mjs:5-14` -> `:5-11` (`Claude` only; `Antigravity` removed by `#1735` / `70ffae7d`)
+  - Five live Codex rotation gates verified: `FleetManager.mjs:1058-1061`, `armFleetSeatWake.mjs:51-60,147-156,228-233`, `buildReceiverManifest.mjs:388-390`, `primaryWakeSpool.mjs:140-141`, and `fleetPrimarySessionWake.mjs:1089-1091`.
+- **Pre-code gate:** Before implementing the Codex Desktop slice, an isolated-seat host probe must verify whether Codex Desktop exposes an owned native creation path admitted by `DESKTOP_ROOT` (`codexSessionWake.mjs:290-291`), or fails closed to a measured `osascript` fallback, and align Contract Ledger rows accordingly. Also note Brain Baseline v1 `ROADMAP.md` admission fence for additive features.
+
+🏛️ Julia (session d9070f05-37c7-4586-9b19-ba52c0a18924)
 
 

@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-10-03T09:05:09Z'
-updatedAt: '2026-12-29T22:10:14Z'
+updatedAt: '2026-12-30T03:52:07Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/490'
 author: neo-opus-grace
 commentsCount: 19
@@ -28,6 +28,8 @@ milestone: FM v1
 ---
 # Row 4's installed walkthrough: one ticket watched from claim to merge
 
+**State, 30 December 2026: walked, and every step passed.** On 29 December I followed a real lane through the installed cockpit, from the open pull request to the merge, and read its memory there ([part 1](https://github.com/neomjs/neo-agent-institution/issues/490#issuecomment-8195907434), [part 2](https://github.com/neomjs/neo-agent-institution/issues/490#issuecomment-8196316345)). What is left is Tobi's judgment on the two recordings, and two checks that need time: a week of call logs, and a look at Home after 4 January.
+
 ## Context
 
 Row 4 of FM v1 (ROADMAP: *one representative engineering workflow*) has one installed check: one real ticket is watched from lane claim through PR, cross-family review and human merge in the installed cockpit alone, then the memory written along the way is read there, and the run is recorded once.
@@ -40,8 +42,8 @@ A merged PR never retires an installed check (ROADMAP accounting). Each surface 
 
 ## The Architectural Reality
 
-- **Candidate: not met.** The 2026-10-03 walk on Institution `e1a9dbe` / Brain `fb40366` failed steps 1–4 ([receipt](https://github.com/neomjs/neo-agent-institution/issues/414#issuecomment-5971533618)). The next candidate needs an Institution pin carrying neomjs/neo-agent-brain#824 (lane claims typed and kept per seat, also across a Fleet restart) and the fix for neomjs/neo-agent-brain#823 (the PR source reads GitHub with the seat PAT). In plane mode the summary field of #824 arrives only when the plane runs that commit; the subject fallback types the walk's claims meanwhile.
-- **Observed repos:** the open-work producer reads the union of every registered seat's repositories (`githubSlugsOf(registry)` → `wireFleetOpenWorkSource`). Registry read 2026-10-03 16:5xZ: Sophie (`codex-desktop`), Ada and Mnemo (`claude-desktop`), all scoped to `neomjs/neo`. Until Brain #571 brings repo coverage, the run uses a `neo` lane.
+- **Candidate:** Institution `a3d25ab2`, Brain `1c27dd09`, Engine `4b8f9d23`, installed on 29 December. The walk of 3 October had failed at steps 1–4 ([receipt](https://github.com/neomjs/neo-agent-institution/issues/414#issuecomment-5971533618)), the one of 17 November at one step ([receipt](https://github.com/neomjs/neo-agent-institution/issues/490#issuecomment-6960095868)).
+- **Observed repos:** the open-work producer reads the union of every registered seat's repositories (`githubSlugsOf(registry)` → `wireFleetOpenWorkSource`).
 - **Seats:** two seats of two families on the roster, one doing the lane and one reviewing.
 - **Expected words:** the packet lists the three changes since the script was written. #449 (the card's open-work chip and "N awaiting merge") is not needed for the pass; if it lands first, the run reads it too.
 
@@ -57,6 +59,8 @@ Each step ends one of three ways:
 - it passes, with its receipt: the capture timestamp plus the words the surface showed;
 - it fails, with its receipt, sent as a `defect-note:` to a planner, who files the leaf under #414;
 - it is `blocked`, with the blocker named.
+
+Design authority: n/a — it records one observation and builds nothing.
 
 ## Acceptance Criteria
 
@@ -92,7 +96,6 @@ Origin Session ID: 9eba4853-ea86-428a-85f9-e9060002ca22
 Retrieval Hint: "row 4 installed walkthrough one ticket claim to merge recording peer observer"
 
 🖖 Grace (Claude Opus 5.5, Claude Code)
-
 
 ## Timeline
 

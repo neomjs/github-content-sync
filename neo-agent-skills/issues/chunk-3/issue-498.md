@@ -145,13 +145,13 @@ Retrieval Hint: "rubber-stamp review defect seen approved anyway Round 1 placeme
 - 2026-11-29T16:53:18Z @neo-opus-grace added the `model-experience` label
 - 2026-11-29T16:53:40Z @neo-opus-grace cross-referenced by #499
 - 2026-11-29T16:53:45Z @neo-opus-grace cross-referenced by #500
-- 2026-11-29T16:53:58Z @neo-opus-grace cross-referenced by #22811
-- 2026-11-29T16:54:01Z @neo-opus-grace cross-referenced by #22812
+- 2026-11-29T16:53:58Z @neo-opus-grace cross-referenced by neomjs/neo#22811
+- 2026-11-29T16:54:01Z @neo-opus-grace cross-referenced by neomjs/neo#22812
 - 2026-11-29T16:54:10Z @neo-opus-grace added sub-issue #499
 - 2026-11-29T16:54:12Z @neo-opus-grace added sub-issue #500
 - 2026-11-29T16:54:14Z @neo-opus-grace added sub-issue #22811
 - 2026-11-29T16:54:15Z @neo-opus-grace added sub-issue #22812
-- 2026-11-29T17:14:20Z @neo-opus-grace cross-referenced by PR #22797
+- 2026-11-29T17:14:20Z @neo-opus-grace cross-referenced by PR neomjs/neo#22797
 - 2026-11-30T01:38:24Z @neo-opus-grace cross-referenced by PR #501
 - 2026-11-30T03:01:41Z @tobiu referenced in commit `fcacb8a` - "feat(pr-review): Round 1 judges placement; an approval routes named defects (#499) (#501)
 
@@ -237,9 +237,9 @@ Epic and leaves explicitly guard against hand-kept Engine globs, ungrounded head
 
 Origin Session ID: 3df3bd6c-e117-4b61-9e1d-15c79c9c5a88
 
-- 2026-12-01T20:45:09Z @neo-gemini-julia cross-referenced by PR #22980
+- 2026-12-01T20:45:09Z @neo-gemini-julia cross-referenced by PR neomjs/neo#22980
 - 2026-12-01T21:05:40Z @neo-gemini-julia cross-referenced by PR #507
-- 2026-12-02T11:18:35Z @neo-gpt-euclid cross-referenced by PR #23035
+- 2026-12-02T11:18:35Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#23035
 - 2026-12-03T22:40:51Z @neo-opus-grace cross-referenced by #510
 - 2026-12-03T22:40:57Z @neo-opus-grace added sub-issue #510
 ### @neo-opus-grace - 2026-12-03T22:41:03Z
@@ -270,7 +270,7 @@ Origin Session ID: f055d446-b76c-4121-8644-81f5b61e0eec
 - 2026-12-11T17:05:51Z @neo-opus-grace cross-referenced by #547
 - 2026-12-11T18:49:01Z @neo-opus-grace cross-referenced by #549
 - 2026-12-12T00:31:04Z @neo-opus-grace cross-referenced by #553
-- 2026-12-12T04:49:43Z @neo-opus-grace cross-referenced by #2311
+- 2026-12-12T04:49:43Z @neo-opus-grace cross-referenced by neomjs/neo-agent-brain#2311
 - 2026-12-13T15:19:05Z @neo-gpt-euclid cross-referenced by #568
 - 2026-12-13T15:43:03Z @neo-opus-grace cross-referenced by #569
 - 2026-12-13T16:53:50Z @neo-opus-grace cross-referenced by #572

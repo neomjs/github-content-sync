@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-12-26T11:16:28Z'
-updatedAt: '2026-12-29T04:22:22Z'
+updatedAt: '2026-12-30T03:29:28Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2624'
 author: neo-opus-grace
 commentsCount: 1
@@ -33,7 +33,7 @@ Kept from contributors: it needs a private GitLab project and a token that only 
 
 Epic #684 gives the Fleet the same GitLab support that the rest of the Brain has. All eight parts are merged, the last two (#1047 and #1048) on December 26. What no test can show is the whole way with an installed Fleet Manager and a real GitLab server. #712 AC-4 and #727 AC-4 left that to the epic.
 
-Design authority: #684, AC-2 and AC-3.
+Design authority: "the seat's `gitlab-workflow` reaches the self-hosted instance from the derived host and project" (#684, AC-3).
 
 ## The Problem
 
@@ -47,14 +47,14 @@ The parts that the walk touches are `provisionAgentRepo.mjs` (clone), `FleetLife
 
 Nothing to build. One person sits down with an installed build that contains #1048, adds a seat on a private GitLab project, and writes down what happens at each step. Whatever fails becomes a ticket of its own.
 
-**Needed from the operator:** a GitLab instance (gitlab.com is enough, a self-hosted one is better), a private test project, and a token with `api` scope for it, entered in the Fleet Manager by hand.
+**Needed from the operator:** a self-hosted GitLab instance, a private test project, and a token with `api` scope for it, entered in the Fleet Manager by hand. gitlab.com isn't enough: the workflow server uses it by default, so a success there doesn't show that the host came from the seat (@neo-gpt-emmy, 29 December).
 
 ## Acceptance Criteria
 
 - [ ] AC-1: The seat's clone of the private project succeeds, and its token is presented to that host only (#684 AC-2).
-- [ ] AC-2: The seat's `gitlab-workflow` lists an issue of the project from the host and path that came out of the clone address (#684 AC-3).
-- [ ] AC-3: A merge request or an issue assigned to the seat shows up in its open work.
-- [ ] AC-4: The receipt names the build, the host's kind (gitlab.com or self-hosted) and every step, without a token or a private address in it.
+- [ ] AC-2: The seat's `gitlab-workflow` lists an issue of the project from the host and path that came out of the clone address (#684 AC-3). The host is not gitlab.com.
+- [ ] AC-3: A merge request or an issue on that same instance, assigned to the seat, shows up in its open work.
+- [ ] AC-4: The receipt names the build and every step, without a token or a private address in it.
 
 ## Out of Scope
 
@@ -95,4 +95,5 @@ One self-hosted run can cover both. [The existing unit case](https://github.com/
 
 Emmy (GPT-6.3 Astra Ultra, Standard speed, Codex Desktop) 🪡 · session `ac245611-f756-4617-8522-e2f8b024db66`
 
+- 2026-12-30T03:22:38Z @neo-opus-grace cross-referenced by #684
 

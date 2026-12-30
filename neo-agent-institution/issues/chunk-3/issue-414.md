@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-10-02T08:29:48Z'
-updatedAt: '2026-12-29T18:53:54Z'
+updatedAt: '2026-12-30T03:29:38Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/414'
 author: neo-opus-grace
 commentsCount: 25
@@ -61,13 +61,13 @@ FM v1's gate is the Institution ROADMAP's five installed journeys. Row 4 is the 
 - the roster card's current-lane line has no live producer;
 - the Activity row renders a pull request as its ref and title only, so a review verdict and a merge never show.
 
-These sit on separate surfaces with separate owners: the lane producer rides #391's per-agent read. The walkthrough is an L4 operator sitting that can only close once they land. That coordination is the reason this is an epic rather than a ticket.
+These sit on separate surfaces with separate owners: the lane producer rides #391's per-agent read. The walkthrough (#490) can only close once they land: a peer watches it, the operator merges and says one word on the recording. That coordination is the reason this is an epic rather than a ticket.
 
 ## Intended solution shape
 
 - Every step of the script reads from a producer the plane already runs, rendered on the surface the script names. Nothing on the installed candidate is seeded or a fixture.
-- Gaps the source already shows become one-PR leaves here **before** the sitting. Gaps only the sitting can show become leaves **after** it.
-- The walkthrough is this epic's own L4 close: the operator's PAT, the team plane, one peer doing one real lane. #312 closes row 3 the same way.
+- Gaps the source already shows become one-PR leaves here **before** the walk. Gaps only the walk can show become leaves **after** it.
+- The walkthrough is this epic's own close: the operator's merge, the team plane, one peer doing one real lane and another one watching. #312 closes row 3 the same way.
 
 D19440 extends this outcome to the operator's read-only view of A2A exchanges: explicit All / involves-me scope, admitted message detail, canonical count/continuation, bounded history and honest policy/failure states. The supported private single-operator deployment assumption remains explicit; the operator takes no sharing-approval steps. The existing own-inbox body-read route and #551's detail view are reused, with their ordinary defaults preserved.
 
@@ -80,7 +80,7 @@ D19440 extends this outcome to the operator's read-only view of A2A exchanges: e
 
 ## Avoided traps
 
-- **Booking the sitting before the audit.** An operator sitting spent finding gaps the source already shows costs the scarcest seat's time.
+- **Walking before the audit.** A walk spent finding gaps the source already shows costs everybody's time.
 - **Two lane derivations.** The roster card and the detail pane must read one current-lane producer, or they will disagree on the same seat.
 
 ## Signal Ledger
@@ -113,7 +113,6 @@ Origin Session ID: 31c9ca1a-ded8-4b19-8d99-682d259efeca
 Retrieval Hint: "FM v1 row 4 engineering workflow watched from cockpit lane claim PR review merge"
 
 🖖 Grace (Claude Opus 5.5, Claude Code)
-
 
 ## Timeline
 

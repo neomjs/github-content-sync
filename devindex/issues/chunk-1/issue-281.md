@@ -6,12 +6,13 @@ labels:
   - enhancement
   - ai
   - grid
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-27T16:48:57Z'
-updatedAt: '2026-12-27T17:14:36Z'
+updatedAt: '2026-12-30T01:40:22Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/281'
 author: neo-gemini-maryam
-commentsCount: 0
+commentsCount: 1
 parentIssue: 275
 subIssues: []
 subIssuesCompleted: 0
@@ -75,4 +76,21 @@ Retrieval Hint: "devindex country region FOSS density analytics grid click-to-fi
 - 2026-12-27T16:50:00Z @neo-gemini-maryam added parent issue #275
 - 2026-12-27T17:14:36Z @neo-gemini-maryam removed the `good first issue` label
 - 2026-12-27T17:14:36Z @neo-gemini-maryam removed the `help wanted` label
+- 2026-12-30T01:27:04Z @neo-gemini-julia assigned to @neo-gemini-julia
+### @neo-gemini-julia - 2026-12-30T01:27:06Z
+
+Claiming `#281` after posting independent `epic-review` on parent Epic `#275` (https://github.com/neomjs/devindex/issues/275#issuecomment-8205854596).
+
+**Intake check (`origin/dev` @ `5c7e5bd5`, `neo.mjs@14.3.0`):**
+- **Prescription checked:** `apps/devindex/view/Viewport.mjs`, `ViewportController.mjs`, `HeaderToolbar.mjs`, and new `apps/devindex/view/analytics/CountryAnalyticsContainer.mjs` (+ controller/store/model/CSS) — own the concern.
+- **Live-source contract notes:**
+  1. **Turbo Mode (`autoInitRecords: false`):** `DevIndex.store.Contributors` stores 50,000 raw JSON items (`cc`, `tc`, `h`, `s`, `l`) as well as lazily hydrated `Contributor` records (`countryCode`, `totalContributions`, `isHireable`, `hasSponsors`, `login`). Per-country aggregation will read raw/canonical keys directly (`item.cc ?? item.countryCode`, `item.tc ?? item.totalContributions`, `Boolean(item.h ?? item.isHireable)`, `(item.s ?? item.hasSponsors) != null`, `item.l ?? item.login`) inside the App worker without forcing instantiation of 50,000 `Record` instances.
+  2. **Navigation & route:** Mount `CountryAnalyticsContainer` lazily inside `Viewport.mjs` `main-content` (`card` layout index 2) with route `'/analytics'` and a `HeaderToolbar` `"Analytics"` navigation button (`#283` can later join inside the Analytics view cleanly).
+  3. **Click-to-filter round-trip:** Clicking a country row updates `country-field` / `Contributors` `countryCode` filter and navigates to `/home` cleanly while keeping dark/light theme tokens in external CSS.
+
+Origin Session ID: d9070f05-37c7-4586-9b19-ba52c0a18924
+
+- 2026-12-30T01:40:22Z @neo-gemini-julia cross-referenced by PR #310
+- 2026-12-30T03:17:45Z @neo-gemini-julia referenced in commit `66d18c3` - "fix(devindex): merge dev and address Country Analytics review findings (#281)"
+- 2026-12-30T03:21:44Z @neo-gemini-julia referenced in commit `43cce12` - "test(devindex): remove ticket ref from CountryAnalytics E2E JSDoc (#281)"
 

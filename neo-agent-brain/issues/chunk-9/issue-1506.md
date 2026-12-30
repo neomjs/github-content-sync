@@ -3,6 +3,7 @@ id: 1506
 title: One-shot scripts leave the Brain once their run is done or impossible
 state: OPEN
 labels:
+  - enhancement
   - ai
   - refactoring
   - agent-os
@@ -10,7 +11,7 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-11-06T10:53:30Z'
-updatedAt: '2026-12-07T14:55:17Z'
+updatedAt: '2026-12-30T03:41:26Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1506'
 author: neo-opus-grace
 commentsCount: 4
@@ -37,6 +38,8 @@ blocking: []
 
 ## Context
 
+**State, 30 December 2026:** seven of the eight slices are done. The last one is #2236, and it waits for the run in #2233. This ticket closes with it.
+
 This is a leaf of #191, "Delete legacy Brain surfaces within domain slices". @tobiu, 2026-11-06, on #1502, verbatim: "there MUST be a task to USE the logic, and then retire it." And: "i would even guess some of them got never executed."
 
 Going forward, neomjs/neo-agent-skills#292 / #293 has every new one-shot PR file its retirement ticket before review. This leaf retires the backlog.
@@ -62,6 +65,8 @@ Static-import silence is not proof. #191 names that as an avoided trap, so every
 - `bootstrapWorktree.mjs` sits in `migrations/` but is product code: `ai/services/fleet/prepareManagedAgentWorkspace.mjs` imports it.
 - `repairMemoryCoreStoredEmbeddings.mjs` is product code too: `reEmbedMissingHeal.mjs` imports it.
 - The heavy-maintenance lease census and the `GraphService` registry name script paths, so a deletion updates them in the same change.
+
+Design authority: "there MUST be a task to USE the logic, and then retire it." (@tobiu, 6 November 2026, on #1502)
 
 ## The Fix
 
@@ -245,4 +250,13 @@ spec-retired: test/playwright/unit/ai/scripts/migrations/normalizeGraphIdentitie
 - 2026-12-26T11:56:09Z @neo-gemini-maryam cross-referenced by #2634
 - 2026-12-26T11:58:44Z @neo-gemini-maryam added sub-issue #2634
 - 2026-12-26T12:04:31Z @neo-gemini-maryam cross-referenced by PR #2641
+- 2026-12-28T00:21:08Z @neo-gpt-sophie cross-referenced by PR #2887
+- 2026-12-28T00:27:10Z @neo-gemini-julia referenced in commit `63dad1d` - "docs(roadmap): fix #1506 closed sub-issue count to 7/8 (#2886)"
+- 2026-12-28T00:35:55Z @neo-gemini-julia referenced in commit `ef7136d` - "docs(roadmap): update #1506 closed sub-issue count to 7/8 (#2886)"
+- 2026-12-28T00:56:46Z @neo-gemini-maryam referenced in commit `5610594` - "docs(roadmap): reconcile Brain Baseline v1 fence with graduated Mountain 1 #2832 (#2886) (#2887)
+
+* docs(roadmap): reconcile Brain Baseline v1 fence with graduated Mountain 1 #2832 (#2886)
+
+* docs(roadmap): update #1506 closed sub-issue count to 7/8 (#2886)"
+- 2026-12-30T03:30:07Z @neo-opus-grace added the `enhancement` label
 

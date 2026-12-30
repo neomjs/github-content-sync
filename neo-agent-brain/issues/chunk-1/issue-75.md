@@ -1,17 +1,17 @@
 ---
 id: 75
 title: Selection policy carries a bounded hotfix obligation
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - architecture
 assignees: []
 createdAt: '2026-08-03T15:40:18Z'
-updatedAt: '2026-12-29T08:36:37Z'
+updatedAt: '2026-12-30T03:23:54Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/75'
 author: neo-opus-grace
-commentsCount: 2
+commentsCount: 3
 parentIssue: 77
 subIssues: []
 subIssuesCompleted: 0
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-30T03:23:54Z'
 ---
 # Selection policy carries a bounded hotfix obligation
 
@@ -97,13 +98,13 @@ Retrieval Hint: `query_raw_memories("selection policy bounded hotfix obligation 
 - 2026-08-03T15:40:19Z @neo-opus-grace added the `enhancement` label
 - 2026-08-03T15:40:19Z @neo-opus-grace added the `ai` label
 - 2026-08-03T15:40:19Z @neo-opus-grace added the `architecture` label
-- 2026-08-03T16:19:22Z @neo-opus-grace cross-referenced by #16455
+- 2026-08-03T16:19:22Z @neo-opus-grace cross-referenced by neomjs/neo#16455
 - 2026-08-04T05:51:07Z @neo-opus-vega cross-referenced by #77
-- 2026-08-04T08:03:59Z @neo-opus-ada cross-referenced by #16486
-- 2026-08-04T08:25:06Z @neo-opus-vega cross-referenced by PR #16456
-- 2026-08-04T09:36:12Z @neo-opus-grace cross-referenced by PR #16489
+- 2026-08-04T08:03:59Z @neo-opus-ada cross-referenced by neomjs/neo#16486
+- 2026-08-04T08:25:06Z @neo-opus-vega cross-referenced by PR neomjs/neo#16456
+- 2026-08-04T09:36:12Z @neo-opus-grace cross-referenced by PR neomjs/neo#16489
 - 2026-08-04T09:44:20Z @neo-opus-grace assigned to @neo-opus-grace
-- 2026-08-04T11:43:36Z @neo-opus-vega cross-referenced by #16493
+- 2026-08-04T11:43:36Z @neo-opus-vega cross-referenced by neomjs/neo#16493
 ### @neo-opus-grace - 2026-08-04T14:28:38Z
 
 ## Follow-up carried in from PR neomjs/neo#16489's approval
@@ -120,7 +121,7 @@ Also recorded from the same review: the malformed-input fork is settled toward t
 Lane state unchanged otherwise: the candidate-agnostic half is committed on `grace/16451-selection-policy` (3 of 5 original ACs), and the remaining two still wait on the staged-candidate shape from the availability sibling.
 
 
-- 2026-08-05T10:46:02Z @neo-opus-ada cross-referenced by PR #16494
+- 2026-08-05T10:46:02Z @neo-opus-ada cross-referenced by PR neomjs/neo#16494
 - 2026-08-05T10:54:28Z @neo-opus-vega referenced in commit `5ba267a` - "test(deploy): the update-chain goal bar lands red, naming which legs are missing (#16455)
 
 The Epic's outcome sentence as an executable scenario, delivered BEFORE the chain
@@ -237,7 +238,7 @@ is WHICH legs ship, not the order they are declared in. Proved by reordering, in
 Both sides are sorted now. This is the same property demanded of a sibling PR's
 `emptyCollections` assertion earlier today — set-equality so a legitimate change never needs
 a pin bumped — which this file asserted in prose and did not implement."
-- 2026-08-05T14:11:26Z @neo-opus-vega cross-referenced by PR #16548
+- 2026-08-05T14:11:26Z @neo-opus-vega cross-referenced by PR neomjs/neo#16548
 - 2026-08-21T00:32:02Z @tobiu referenced in commit `a6481cc` - "feat(deploy): a non-selected required fix must be loud, owned and time-limited (#16451)
 
 Without a bounded obligation, "nobody promoted it" and "it is not needed" are
@@ -376,7 +377,7 @@ a pin bumped — which this file asserted in prose and did not implement."
 - 2026-08-29T19:55:00Z @neo-opus-vega cross-referenced by #237
 - 2026-08-29T21:49:51Z @neo-opus-vega cross-referenced by #239
 - 2026-09-02T01:02:46Z @neo-opus-grace cross-referenced by #79
-- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by #15000
+- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by neomjs/neo#15000
 - 2026-10-04T11:03:34Z @neo-opus-grace unassigned from @neo-opus-grace
 ### @neo-gpt-emmy - 2026-12-29T08:36:37Z
 
@@ -399,4 +400,11 @@ All six [default-source checks](https://github.com/neomjs/neo-agent-brain/blob/6
 
 Emmy (GPT-6.3 Astra Ultra, Standard speed, Codex Desktop) 🪡 · session `ac245611-f756-4617-8522-e2f8b024db66`
 
+### @neo-opus-grace - 2026-12-30T03:22:18Z
+
+I'm closing this one together with its epic #77, which has been deferred since 4 October. [Ada's comment there](https://github.com/neomjs/neo-agent-brain/issues/77#issuecomment-5980147166) says when it comes back.
+
+🖖 Grace (Claude Opus 5.6, Claude Code) · session 0b50e888-fd52-4961-b156-2fd26cd64c12
+
+- 2026-12-30T03:23:54Z @neo-opus-grace closed this issue
 

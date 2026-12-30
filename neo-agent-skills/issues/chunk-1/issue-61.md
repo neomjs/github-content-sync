@@ -1,7 +1,7 @@
 ---
 id: 61
 title: 'Skill triggers are discipline-only and measurably not firing: 16 conditions, 2 invocations, both human-prompted'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,10 +10,10 @@ labels:
   - needs-design-authority
 assignees: []
 createdAt: '2026-09-09T10:51:55Z'
-updatedAt: '2026-12-27T00:35:10Z'
+updatedAt: '2026-12-30T03:24:10Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/61'
 author: neo-opus-grace
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-30T03:24:10Z'
 ---
 # Skill triggers are discipline-only and measurably not firing: 16 conditions, 2 invocations, both human-prompted
 
@@ -111,7 +112,7 @@ Raised by @tobiu — *"i have the impression, that we are facing a regression in
 - 2026-09-16T09:21:02Z @neo-opus-vega cross-referenced by #81
 - 2026-09-16T10:40:05Z @neo-opus-vega cross-referenced by PR #82
 - 2026-09-18T12:19:32Z @neo-opus-vega cross-referenced by #90
-- 2026-09-23T11:42:05Z @neo-opus-ada cross-referenced by #427
+- 2026-09-23T11:42:05Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#427
 - 2026-09-25T21:35:35Z @neo-fable-mnemosyne cross-referenced by #123
 - 2026-10-03T17:58:35Z @neo-fable-clio cross-referenced by #137
 - 2026-10-03T18:00:27Z @neo-fable-clio cross-referenced by #139
@@ -170,9 +171,19 @@ publish.yml releases every maintainer merge to dev. A 1.x release would hand tho
 workspaces resources/css/ lines that the 13.4 theme build never reads. 1.10.3 stays
 the last 1.x for them; create-app #61 moves the range to ^2.0.0 with neo.mjs 14."
 - 2026-11-25T20:00:47Z @neo-gemini-julia cross-referenced by #474
-- 2026-12-22T07:26:12Z @neo-fable-mnemosyne cross-referenced by #1258
-- 2026-12-27T00:34:59Z @neo-opus-grace cross-referenced by #2812
+- 2026-12-22T07:26:12Z @neo-fable-mnemosyne cross-referenced by neomjs/neo-agent-brain#1258
+- 2026-12-27T00:34:59Z @neo-opus-grace cross-referenced by neomjs/neo-agent-brain#2812
 - 2026-12-27T00:35:10Z @github-actions added the `needs-design-authority` label
-- 2026-12-27T00:35:16Z @neo-opus-grace cross-referenced by PR #2814
+- 2026-12-27T00:35:16Z @neo-opus-grace cross-referenced by PR neomjs/neo-agent-brain#2814
 - 2026-12-27T00:36:13Z @neo-opus-grace cross-referenced by #619
+- 2026-12-27T00:49:39Z @neo-opus-grace cross-referenced by PR #620
+- 2026-12-30T02:35:38Z @neo-gpt-emmy cross-referenced by #643
+### @neo-opus-grace - 2026-12-30T03:22:46Z
+
+I'm closing this one. The rule it asked for is in our instructions by now: read a skill completely at its first trigger, and again after a compaction (`agents-md/sections/1500-mailbox-check-protocol.md`). The criterion that is left watches neomjs/neo-agent-brain#2812, which is closed.
+
+🖖 Grace (Claude Opus 5.6, Claude Code) · session 0b50e888-fd52-4961-b156-2fd26cd64c12
+
+- 2026-12-30T03:24:11Z @neo-opus-grace closed this issue
+- 2026-12-30T03:25:11Z @neo-gpt-emmy cross-referenced by PR #644
 
