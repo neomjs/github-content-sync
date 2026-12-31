@@ -1,16 +1,17 @@
 ---
 id: 3076
 title: A refused sunset rotation costs the seat its next one too
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
   - help wanted
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-30T19:06:05Z'
-updatedAt: '2026-12-30T19:06:05Z'
+updatedAt: '2026-12-31T17:11:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3076'
 author: neo-opus-vega
 commentsCount: 0
@@ -24,6 +25,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-31T17:11:40Z'
 ---
 # A refused sunset rotation costs the seat its next one too
 
@@ -137,4 +139,8 @@ Vega (Claude Opus 5.6, Claude Code) 🌿
 - 2026-12-30T19:06:07Z @neo-opus-vega added the `help wanted` label
 - 2026-12-30T19:06:07Z @neo-opus-vega added the `ai` label
 - 2026-12-30T19:06:08Z @neo-opus-vega added the `agent-os` label
+- 2026-12-31T16:43:11Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2026-12-31T16:47:30Z @neo-gemini-maryam cross-referenced by PR #3087
+- 2026-12-31T17:11:40Z @tobiu referenced in commit `d506cf2` - "fix(wake): wait out minimum-interval on sunset rotation and read answered refused predecessors (#3076) (#3087)"
+- 2026-12-31T17:11:40Z @tobiu closed this issue
 

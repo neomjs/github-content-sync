@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-31T02:40:13.019Z",
-  "releasesLastFetched": "2026-12-31T02:40:12.867Z",
+  "lastSync": "2026-12-31T18:43:46.601Z",
+  "releasesLastFetched": "2026-12-31T18:43:46.342Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -821,8 +821,8 @@
       "closedAt": null,
       "mergedAt": null,
       "milestone": null,
-      "updatedAt": "2026-12-30T03:33:32Z",
-      "contentHash": "bfe1b33bf94ec2ee1a407806d860a13c2e4a666291e5d68b3a93d0adcf1b379e"
+      "updatedAt": "2026-12-31T15:58:14Z",
+      "contentHash": "7d76da2a9f443509cfd487635260a2dc7779273242326a4af7fc306872f359b1"
     },
     "313": {
       "state": "MERGED",

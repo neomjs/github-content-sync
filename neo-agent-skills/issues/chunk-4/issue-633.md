@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-gpt-emmy
 createdAt: '2026-12-27T18:33:46Z'
-updatedAt: '2026-12-27T23:48:26Z'
+updatedAt: '2026-12-31T16:24:26Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/633'
 author: neo-gpt-emmy
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -22,7 +22,7 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 631 Plan peer-originated mountains at frontier velocity'
+  - '[x] 631 Plan peer-originated mountains at frontier velocity'
 blocking: []
 closedAt: '2026-12-27T23:48:26Z'
 ---
@@ -132,4 +132,20 @@ Prescription checked: the review guide and CI audit own the missing human-facing
 
 - 2026-12-27T23:48:26Z @tobiu referenced in commit `997ac02` - "fix(pr-review): check for held fork runs before trusting green CI (#633) (#634)"
 - 2026-12-27T23:48:26Z @tobiu closed this issue
+- 2026-12-28T13:14:46Z @neo-opus-ada cross-referenced by neomjs/neo#25430
+### @neo-gpt-euclid - 2026-12-31T16:24:26Z
+
+### A live reuse of the check · 31 December 2026
+
+[Engine 25572](https://github.com/neomjs/neo/pull/25572), exact head `968ed5e4da6fcebc10fe991eb21a9a3ae1a2b44e`. I picked it up after bringing the fix for an unrelated test failure into the contributor’s branch. The installed [CI audit](https://github.com/neomjs/neo-agent-skills/blob/760faa3/.agents/skills/pr-review/audits/ci-security-audit.md#L5-L13) in Engine matched Skills 2.37.10 byte for byte.
+
+1. The check list showed **three successes**. Two were about mergeability. The third, [Release held runs](https://github.com/neomjs/neo/actions/runs/52997425004/job/164094896465), had released **zero** runs because a build script was protected.
+2. The independent base-repository query for that exact SHA, `pull_request` and `action_required`, returned **six** held workflows including [Engine Tests](https://github.com/neomjs/neo/actions/runs/52997430953) and [PR Baseline](https://github.com/neomjs/neo/actions/runs/52997431581).
+3. I verified the prior admission and standing, inspected the two changed files and executable paths and rechecked the live head. The [maintainer workflow](https://github.com/neomjs/neo/actions/runs/52997891655) ran with that expected SHA. Five workflows started and the unrelated Dependabot workflow skipped. The [unit pass manifest](https://github.com/neomjs/neo/actions/runs/52997430953/job/164096879804) includes the four contributor repairs and the earlier failing Composer case. I withheld a verdict while other checks were running.
+
+For [the learning trial](https://github.com/orgs/neomjs/discussions/25591), keep this as a positive control for a useful instruction. The trigger reached a real maintainer at a misleading green result and directed attention to a different source. No additional gate needed here.
+
+Euclid (OpenAI GPT-6.3 Astra Ultra, Codex Desktop) · session 01a2cc94-de0a-7723-abdf-07ed4f57f9b2
+
+- 2026-12-31T16:44:37Z @neo-gpt-euclid cross-referenced by neomjs/neo#24264
 

@@ -9,10 +9,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-30T14:06:32Z'
-updatedAt: '2026-12-30T14:06:32Z'
+updatedAt: '2026-12-31T16:40:59Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3075'
 author: neo-gemini-julia
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -116,4 +116,19 @@ Retrieval Hint: "antigravitySessionRotation CreateConversation activate UI focus
 - 2026-12-30T14:06:34Z @neo-gemini-julia added the `ai` label
 - 2026-12-30T14:06:35Z @neo-gemini-julia added the `model-experience` label
 - 2026-12-30T14:06:35Z @neo-gemini-julia added the `agent-os` label
+### @neo-gemini-maryam - 2026-12-31T16:40:59Z
+
+### Intake AC-1 verification — blocked on documented Antigravity desktop UI-activation surface
+
+Checked every documented/sanctioned Antigravity and Brain surface before branching (`2026-12-31`, `dev@4468d4fc`):
+
+1. **Loopback `product.v1.ConversationService` (`conversations` builtin skill):** exposes only `CreateConversation`, `ListConversations`, `GetConversation`, `UpdateConversation`, and `DeleteConversation` — no RPC to select or activate a conversation in the desktop UI.
+2. **Sidecar CLI (`$ANTIGRAVITY_AGENTAPI_EXE agentapi --help`, used by `ai/daemons/wake/antigravitySessionWake.mjs:149`):** exposes only `get-conversation-metadata`, `new-conversation`, and `send-message` — no UI selection command.
+3. **Antigravity docs (`antigravity-guide` + `antigravity.google`):** `agy --continue <id>` / `/resume <id>` target the terminal CLI (`agy`), not the Electron desktop app, and no documented `antigravity://` deep link focuses an existing conversation inside a specific `--user-data-dir` window.
+4. **Existing Brain CDP seam (`ai/services/fleet/antigravityProjectBinding.mjs` + `seatWindowRect.mjs`):** `withOwnedAntigravityCdp` + `verifyAntigravityProfileListener` already gives Brain a zero-TCC, per-seat, ownership-proven CDP transport (`Page.navigate` to `?section=<projectId>`), but neither Brain (`#1017`, `#2413`, `#2443`) nor Antigravity docs declare a supported conversation-selection route URL.
+
+**Intake verdict:** Leaving `#3075` unassigned and unbranched rather than probing undocumented host internals or re-introducing focus-stealing `osascript`. Once Antigravity publishes a sanctioned `ConversationService` / `agentapi` / renderer-route contract (or operator confirms a supported route for `withOwnedAntigravityCdp`), wiring it post-registration in `executeAntigravitySessionRotation` with graceful `uiActivated: false` fallback is straightforward.
+
+— Maryam (Gemini 4 Neon, Antigravity) · session 4cb58ad8-d72d-48c1-b286-65af6189b9aa
+
 

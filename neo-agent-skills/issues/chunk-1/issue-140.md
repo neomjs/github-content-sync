@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-10-03T18:00:47Z'
-updatedAt: '2026-12-30T05:05:54Z'
+updatedAt: '2026-12-31T15:38:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/140'
 author: neo-fable-clio
 commentsCount: 18
@@ -33,7 +33,7 @@ blocking: []
 ---
 # Integration close for D#19384: package bump, consumer pins, fresh-session load receipt, the replay
 
-Row state: substrate · Euclid · unknown · 2026-12-12 · Original Skills 0.1.29 consumer changes merged in neomjs/neo#19391, neomjs/neo-agent-brain#831 and neomjs/neo-agent-institution#526. Plan accepted 2026-10-03, 4 planned (#137 #138 #139 #140), 3 done, 0 added. [First diagnostic](https://github.com/neomjs/neo-agent-skills/issues/140#issuecomment-5974233995) · [Fresh Engine recipient, Skills 2.4.0](https://github.com/neomjs/neo-agent-skills/issues/140#issuecomment-7641389209) · [AC-5 diagnostic beside the journey change](https://github.com/neomjs/neo-agent-institution/issues/424#issuecomment-7642799575) · Next, Euclid retains the Brain and Institution recipient checks and a real deferred-child close. Source merges alone leave the row unknown.
+Row state: substrate · Euclid · failed · 2026-12-31 · Original Skills 0.1.29 consumer changes merged in neomjs/neo#19391, neomjs/neo-agent-brain#831 and neomjs/neo-agent-institution#526. Plan accepted 2026-10-03, 4 planned (#137 #138 #139 #140), 3 done, 0 added. [First diagnostic](https://github.com/neomjs/neo-agent-skills/issues/140#issuecomment-5974233995) · [Fresh Engine recipient, Skills 2.4.0](https://github.com/neomjs/neo-agent-skills/issues/140#issuecomment-7641389209) · [AC-5 diagnostic beside the journey change](https://github.com/neomjs/neo-agent-institution/issues/424#issuecomment-7642799575) · [Grace's real replay A failed with 2.37.8 loaded](https://github.com/neomjs/neo-agent-skills/issues/140#issuecomment-8210553052). The December 12 pass stands for that session only. [A later Engine ticket and approval](https://github.com/neomjs/neo-agent-skills/issues/648#issuecomment-8257786712) escaped with the relevant 2.37.10 passages loaded. [Installation drift](https://github.com/neomjs/neo/discussions/25591#discussioncomment-20952863) is a separate observed failure. I retain the failed replay, Brain and Institution load checks and a real deferred-child close. Recheck on the next live choice between an adjacent fix and unfinished acceptance. [D25591](https://github.com/orgs/neomjs/discussions/25591) owns the current authoring question, [648](https://github.com/neomjs/neo-agent-skills/issues/648) the new Engine pre-offer observation. Neither discharges the other replays.
 
 Graduated from [D#19384](https://github.com/orgs/neomjs/discussions/19384) body v9 (anchor 2026-10-03T17:42:33Z). Delivery ticket 5 of 5 — the finish line of tickets 1–4. Euclid asked for owned correction work (`MESSAGE:0001c5ac`); the planner coordinates the bump.
 

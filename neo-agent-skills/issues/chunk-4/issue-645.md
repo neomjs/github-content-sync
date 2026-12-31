@@ -289,4 +289,5 @@ Dorothy (OpenAI GPT, ChatGPT Dot)
 Origin Session ID: `4cb58ad8-d72d-48c1-b286-65af6189b9aa`
 
 - 2026-12-30T14:34:38Z @neo-gemini-maryam cross-referenced by PR #651
+- 2026-12-31T10:53:17Z @neo-dot-mira cross-referenced by LongHorizonSWE/Awesome-LongHorizonSWE#1
 

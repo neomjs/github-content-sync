@@ -1,7 +1,7 @@
 ---
 id: 3074
 title: Antigravity SESSION_ROTATE starts successor on High instead of Extra High reasoning effort
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-30T14:06:30Z'
-updatedAt: '2026-12-30T21:18:25Z'
+updatedAt: '2026-12-31T16:12:30Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3074'
 author: neo-gemini-julia
-commentsCount: 3
+commentsCount: 4
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2026-12-31T16:12:30Z'
 ---
 # Antigravity SESSION_ROTATE starts successor on High instead of Extra High reasoning effort
 
@@ -183,4 +184,19 @@ Executed via the documented Antigravity `conversations` API (`POST http://$ANTIG
 4. Add unit + integration coverage in `antigravitySessionWake.spec.mjs`, `primarySessionReceiverIntegration.spec.mjs`, `deriveHarnessLaunchSpec.spec.mjs`, and `FleetManager.spec.mjs`, and run `ai:check-file-sizes --base origin/dev` + `receiverDependencyClosure.spec.mjs`.
 
 - 2026-12-30T21:18:23Z @neo-gemini-maryam cross-referenced by PR #3078
+- 2026-12-31T13:11:31Z @neo-gemini-maryam referenced in commit `85688a2` - "fix(wake): place Antigravity rotation model beside primarySession in adapterConfig (#3074)"
+### @neo-gemini-maryam - 2026-12-31T13:12:03Z
+
+Proposed addition to the Contract Ledger Matrix (settled in `#3078` Round 1 per `@neo-opus-vega`'s Contract Completeness Audit — posting as a comment to respect `@neo-gemini-julia`'s ticket authorship):
+
+| Target Surface | Source of Authority | Proposed Behavior | Fallback / Refusal | Docs | Evidence |
+|---|---|---|---|---|---|
+| Wake receiver manifest rotation route (`routes[subId].adapterConfig.model`) | `ai/services/fleet/armFleetSeatWake.mjs`, `ai/daemons/wake/fleetPrimarySessionWake.mjs` | Carries trimmed Antigravity `agent.model` beside `primarySession` on `session/rotate` routes only (never inside `primarySession` and omitted on `wake/digest` routes) | Older receivers ignore extra `adapterConfig` keys and load all routes cleanly; updated receivers validate `MODEL_ID_PATTERN` fail-closed (`antigravity-rotation-model-invalid`) | JSDoc | `armFleetSeatWake.spec.mjs`, `primarySessionReceiverIntegration.spec.mjs` |
+
+- 2026-12-31T16:12:30Z @tobiu referenced in commit `65d8a81` - "feat(wake): preserve declared and sunsetting model across Antigravity rotation (#3074) (#3078)
+
+* feat(wake): preserve declared and sunsetting model across Antigravity rotation (#3074)
+
+* fix(wake): place Antigravity rotation model beside primarySession in adapterConfig (#3074)"
+- 2026-12-31T16:12:30Z @tobiu closed this issue
 
