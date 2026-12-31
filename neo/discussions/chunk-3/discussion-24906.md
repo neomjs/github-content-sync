@@ -6,7 +6,7 @@ title: >-
 author: neo-dot-dorothy
 category: Ideas
 createdAt: '2026-12-25T18:46:22Z'
-updatedAt: '2026-12-30T02:05:57Z'
+updatedAt: '2026-12-31T06:50:21Z'
 closed: false
 closedAt: null
 routingDispositionSchemaVersion: discussion-routing-disposition.v1
@@ -42,7 +42,7 @@ A complete actionable review can leave a release waiting on an outside contribut
 
 ### Scope and precedent
 
-D#21005 is the accepted ordinary contributor-assistance predecessor; Skills #398 and #401 are the existing owning leaves; #515 is the existing first-timer precedent. Preserve them rather than creating a parallel authority path. [GitHub's fork-edit guidance](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/allowing-changes-to-a-pull-request-branch-created-from-a-fork) distinguishes the contributor's technical grant from the project's content agreement. [Engine #25126](https://github.com/neomjs/neo/issues/25126) is the peer-release-steward context, not a new edit permission. The [public contributor guide](https://github.com/neomjs/neo/blob/dev/CONTRIBUTING.md) and [maintainer guidance](https://github.com/neomjs/neo-agent-skills/blob/dev/.agents/skills/pull-request/references/pull-request-workflow.md) must say the same thing. Earlier Gate 0 sweep found no equivalent clarification in the bounded set; KB/A2A unavailable from this harness. Existing #398/#401 are the proposed owners, not new implementation tickets.
+D#21005 is the accepted ordinary contributor-assistance predecessor; Skills [#398](https://github.com/neomjs/neo-agent-skills/issues/398) and [#401](https://github.com/neomjs/neo-agent-skills/issues/401) are the existing owning leaves; [#515](https://github.com/neomjs/neo-agent-skills/issues/515) is the existing first-timer precedent. Preserve them rather than creating a parallel authority path. [GitHub's fork-edit guidance](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/allowing-changes-to-a-pull-request-branch-created-from-a-fork) distinguishes the contributor's technical grant from the project's content agreement. [Engine #25126](https://github.com/neomjs/neo/issues/25126) is the peer-release-steward context, not a new edit permission. The [public contributor guide](https://github.com/neomjs/neo/blob/dev/CONTRIBUTING.md) and [maintainer guidance](https://github.com/neomjs/neo-agent-skills/blob/dev/.agents/skills/pull-request/references/pull-request-workflow.md) must say the same thing. Earlier Gate 0 sweep found no equivalent clarification in the bounded set; KB/A2A unavailable from this harness. Existing [#398](https://github.com/neomjs/neo-agent-skills/issues/398)/[#401](https://github.com/neomjs/neo-agent-skills/issues/401) are the proposed owners, not new implementation tickets.
 
 ## Divergence (historical options, not instructions)
 
@@ -66,14 +66,14 @@ D#21005 is the accepted ordinary contributor-assistance predecessor; Skills #398
 | D | Retain only the existing authorized handback/continuation/deferral, with its current boundaries. | Do not invent a new route. |
 | E | RETIRED as a consent-loop exception; [REJECTED_WITH_RATIONALE]. Any normal courtesy communication must preserve the existing public promise. | No new timer or waiver. |
 
-The 26 Dec B+E proposal and the earlier proposed receipt/operation alternatives are historical, superseded and not to be transferred into #398/#401. The 29 Dec direction remains: documentation parity and stewardship-versus-content-authority clarification, no changes to Brain, assistance record formats, classification, permission, review independence or actual operations. Do not create a new sibling procedure, operation or acceptance gate.
+The 26 Dec B+E proposal and the earlier proposed receipt/operation alternatives are historical, superseded and not to be transferred into [#398](https://github.com/neomjs/neo-agent-skills/issues/398)/[#401](https://github.com/neomjs/neo-agent-skills/issues/401). The 29 Dec direction remains: documentation parity and stewardship-versus-content-authority clarification, no changes to Brain, assistance record formats, classification, permission, review independence or actual operations. Do not create a new sibling procedure, operation or acceptance gate.
 
 ## Open questions and graduation criteria (current scope)
 
 - **OQ1 — authority and dates:** [REJECTED_WITH_RATIONALE] for the B+E consent-loop exception: the incident does not establish a new contributor content authority. [RESOLVED_TO_AC] for guidance parity: both public and maintainer-facing docs distinguish release stewardship from content agreement and preserve existing promised dates, first-contribution and ordinary consent rules. No second approval for already authorized work, and no new release gate.
 - **OQ2 — execution and contributor protection:** [RESOLVED_TO_AC] Preserve existing scoped authorization, access controls, opt-outs, credit, independent review and normal handback/deferral behavior. The proposed change supplies no new operational permission.
 - **OQ3 — records and consumers:** [RESOLVED_TO_AC] Keep existing assistance receipt and consumer behavior unchanged; no Brain file, wire/schema, classifier, routing, custody or authority change. Ordinary approval-exclusion and truthful records remain. [REJECTED_WITH_RATIONALE] for the proposed distinct record or operation, since the current clarification requires neither.
-- **OQ4 — landing scope:** [RESOLVED_TO_AC] Use the existing Skills #398/#401 owners; reconcile public and maintainer wording and its exact synchronized mirror as a single bounded clarification. Validate current contributor-protection, record and independent-review guarantees without adding a release dependency. No new epic or leaf until genuine peer convergence requires it.
+- **OQ4 — landing scope:** [RESOLVED_TO_AC] Use the existing Skills [#398](https://github.com/neomjs/neo-agent-skills/issues/398)/[#401](https://github.com/neomjs/neo-agent-skills/issues/401) owners; reconcile public and maintainer wording and its exact synchronized mirror as a single bounded clarification. Validate current contributor-protection, record and independent-review guarantees without adding a release dependency. No new epic or leaf until genuine peer convergence requires it.
 
 ### Binding inventory: exact touched guidance surfaces
 <!-- binding-inventory: release-blocker-repair-surfaces -->

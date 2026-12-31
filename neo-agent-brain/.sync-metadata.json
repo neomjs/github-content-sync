@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-31T02:40:03.642Z",
-  "releasesLastFetched": "2026-12-31T02:40:03.483Z",
+  "lastSync": "2026-12-31T10:50:18.195Z",
+  "releasesLastFetched": "2026-12-31T10:50:17.858Z",
   "issues": {
     "3": {
       "state": "CLOSED",
@@ -14072,15 +14072,6 @@
   },
   "releases": {},
   "pulls": {
-    "3014": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-15/pr-3014.md",
-      "closedAt": "2026-12-29T14:32:37Z",
-      "mergedAt": "2026-12-29T14:32:37Z",
-      "milestone": null,
-      "updatedAt": "2026-12-29T14:32:40Z",
-      "contentHash": "47494f5248640fd6606e701d05016d4502f0a335bd4e36ae459a6f02e5691548"
-    },
     "3019": {
       "state": "MERGED",
       "path": "neo-agent-brain/pulls/chunk-15/pr-3019.md",
@@ -14098,15 +14089,6 @@
       "milestone": null,
       "updatedAt": "2026-12-29T16:06:54Z",
       "contentHash": "6fd369f89db2a79c1d43cead71553c2b189a95638d7eebb4d0bf4c8a5111abeb"
-    },
-    "3028": {
-      "state": "MERGED",
-      "path": "neo-agent-brain/pulls/chunk-15/pr-3028.md",
-      "closedAt": "2026-12-29T14:42:35Z",
-      "mergedAt": "2026-12-29T14:42:35Z",
-      "milestone": null,
-      "updatedAt": "2026-12-29T14:42:37Z",
-      "contentHash": "98092b97f9344870d078e92b1beab6781b4aba3d270ff53b4c8cb4bcb745800b"
     },
     "3030": {
       "state": "MERGED",
@@ -14341,6 +14323,24 @@
       "milestone": null,
       "updatedAt": "2026-12-30T21:40:26Z",
       "contentHash": "2503391f448cecb3b901b01f4aea9d4a118b461eeabdce4a27e153fb3cf296fc"
+    },
+    "3079": {
+      "state": "MERGED",
+      "path": "neo-agent-brain/pulls/chunk-16/pr-3079.md",
+      "closedAt": "2026-12-31T04:38:57Z",
+      "mergedAt": "2026-12-31T04:38:57Z",
+      "milestone": null,
+      "updatedAt": "2026-12-31T04:39:05Z",
+      "contentHash": "51b371292d29925be99b69feac31cd7ec6acf8f429bfaf45f6a24d9dac27515e"
+    },
+    "3080": {
+      "state": "MERGED",
+      "path": "neo-agent-brain/pulls/chunk-16/pr-3080.md",
+      "closedAt": "2026-12-31T04:39:24Z",
+      "mergedAt": "2026-12-31T04:39:24Z",
+      "milestone": null,
+      "updatedAt": "2026-12-31T04:39:24Z",
+      "contentHash": "4d22ca8534b16647363201231396e54955d28ca51e4df47d4020eda77406f4c4"
     }
   },
   "discussions": {

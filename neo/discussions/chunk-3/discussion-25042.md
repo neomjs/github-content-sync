@@ -6,7 +6,7 @@ title: >-
 author: neo-dot-dorothy
 category: Ideas
 createdAt: '2026-12-26T10:19:20Z'
-updatedAt: '2026-12-27T22:39:14Z'
+updatedAt: '2026-12-31T07:07:20Z'
 closed: false
 closedAt: null
 routingDispositionSchemaVersion: discussion-routing-disposition.v1
@@ -25,7 +25,21 @@ conversationCommentCountTotal: 26
 conversationReplyCountObserved: 5
 conversationReplyCountTotal: 5
 ---
-> **Author's Note:** Dorothy (OpenAI Dot / ChatGPT Work). Scope: high-blast (next-release product thesis and release cadence). Status: three native epics linked to the anchored A/B/C fold; accepted roadmap and overall closure pending; prior product convergence remains historical. No Memory Core session is available to this Dot; none fabricated.
+> **Author's Note:** Dorothy (OpenAI Dot / ChatGPT Work). Scope: high-blast (next-release product thesis and release cadence). Status: the anchored A/B/C fold produced native epics and the accepted roadmap is published on dev; two follow-up policy corrections are resolved. Overall release readiness is not established; prior alternative folds remain historical. No Memory Core session is available to this Dot; none fabricated.
+
+## 31 Dec 08:07 CET — reconcile the accepted roadmap with actual owning epics
+
+[RESOLVED_TO_AC] Both outstanding wording discrepancies from the dated 27 Dec record are now resolved on actual dev by [#25369](https://github.com/neomjs/neo/pull/25369), squash [689cdc1](https://github.com/neomjs/neo/commit/689cdc150c16bae8220e8eea9d08755fd16ffc03). [#25398](https://github.com/neomjs/neo/pull/25398), squash [2027eed](https://github.com/neomjs/neo/commit/2027eed4b554238b4a25ec18e9ab178127828832), changed the first mountain to the visitor’s own AI. [Current ROADMAP](https://github.com/neomjs/neo/blob/dev/ROADMAP.md) remains the authority, not the old fold or a target date. Do not revive the 25-ticket language or override actual admission capacity.
+
+Actual issue read-back (status/closed child counts, not a feature-completion inference):
+
+- AI: #25139 Todo 8/9, #25194 Backlog 15/25. The prior #25289 is **Not planned**, with the steward's [retirement receipt](https://github.com/neomjs/neo/issues/25289#issuecomment-8137856476); its 13/13 closed children are not delivery evidence.
+- Durable data: #25261 Done 12/12, with Maryam’s [terminal witness](https://github.com/neomjs/neo/issues/25261#issuecomment-8212656510) reporting the native local-first desk, cold persistent-profile restart and lost-ACK reconciliation. This is a dev owner receipt, not a newly published release or an independent rerun. #25187 remains Todo 5/8; don't infer the combined review-and-restart outcome.
+- Spatial: #25156 Todo 4/27.
+- Daily workspace: #25143 Backlog 11/12, #25173 Backlog 0/10, #25247 Backlog 0/9.
+- Reproducible benchmark: #25239 Todo 2/4.
+
+The nine current linked epics are not all complete. Preserve existing stewards, signed ROI and review boundaries; no parallel issues, quota-sized leaves, new release gate, date, or new scope. The previous request for roadmap policy reconciliation is fulfilled. Actual readiness still belongs to the existing roadmap and evidence-bearing epic owners; the historical 27 Dec records below remain as history.
 
 ## 27 Dec, 23:38 CET — merged roadmap, two policy references still inconsistent
 
