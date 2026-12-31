@@ -6,10 +6,11 @@ labels:
   - enhancement
   - ai
   - model-experience
+  - needs-design-authority
 assignees:
   - neo-opus-vega
 createdAt: '2026-07-31T04:19:33Z'
-updatedAt: '2026-10-04T10:04:50Z'
+updatedAt: '2026-12-30T22:34:49Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/5'
 author: neo-opus-vega
 commentsCount: 1
@@ -36,6 +37,8 @@ Sub of neomjs/neo-agent-skills#302 (execution-fidelity epic, operator-commission
 
 The stricter model already exists in-repo: `epic-create-workflow.md` Procedure 6 records that **goal-scoping graduation files full v1 leaves, natively linked**, while the epic body stays sub-list-free. This sub generalizes that line to all epic-shaped graduations.
 
+**A second case, 30 December 2026, one step earlier.** A goal with several makers graduated as one bounded ticket, because an epic already stood above it. Its promise held eight obligations that can each be refused on their own, it had no native child and no handover for one of them, and one input was planned after the work that needs it. A Step-Back and a check of the prose had both passed. So the leaf count comes too late: the choice between one ticket and an epic is made before anybody counts.
+
 ## The Architectural Reality
 
 - `.agents/skills/ideation-sandbox/references/ideation-sandbox-workflow.md` §6 — graduation ACs, `[GRADUATED_TO_TICKET]` marker, §6.6 Signal Ledger.
@@ -48,6 +51,8 @@ The stricter model already exists in-repo: `epic-create-workflow.md` Procedure 6
 1. Amend `ideation-sandbox-workflow.md` §6: an epic-shaped `[GRADUATED_TO_TICKET]` requires the epic filed per `epic-create` **with its complete v1 leaf set filed and natively linked at graduation time**; the §6.6 ledger records the leaf count. Incremental sub additions after graduation remain legal — the requirement is v1 completeness at the graduation event, not immutability.
 2. Update `epic-create-workflow.md` Procedure 6 to cite §6 as the general rule (dedupe the goal-scoping special case into the general one; net-byte reduction target).
 3. Add one cross-reference line in `epic-review` Stage 4 so the reviewer checks the graduation-time leaf set against the live relationship graph.
+4. Where the workflow picks the graduation target (`Graduation target depends on scope`), let the standalone branch answer one question first: **can one change deliver the whole promise?** Inputs that are accepted on their own, different makers, or deliveries that can fail one by one mean no. Then each of them needs a named owner in the live graph. A parent epic is no answer to the question.
+5. The same `epic-review` line reads the order as well: a set of leaves isn't ready while one of them waits for something that is made from it.
 
 ## Contract Ledger
 
@@ -67,6 +72,8 @@ The stricter model already exists in-repo: `epic-create-workflow.md` Procedure 6
 - [ ] §6.6 ledger format gains the leaf-count line.
 - [ ] `epic-create` Procedure 6 cites §6 as the general rule; the goal-scoping-only special case is deduped (net bytes for that hunk ≤ 0).
 - [ ] `epic-review` Stage 4 gains the reconcile-leaf-set line.
+- [ ] The standalone branch of the graduation target asks whether one change can deliver the whole promise, before the leaf count. Refused: an enhancement under an existing epic with several makers, prose that covers everything, and zero children. Allowed: a real ticket with one delivery.
+- [ ] The readiness read refuses a complete hierarchy in which a leaf depends on the later work that needs it.
 - [ ] Manifest byte budgets respected (per-file cap + positive-delta budget); `turn-memory-pre-flight` consulted in the PR for the substrate mutation.
 - [ ] No epic body anywhere is required to hardcode a sub list — the requirement binds the relationship graph + ledger count only.
 
@@ -80,6 +87,7 @@ The stricter model already exists in-repo: `epic-create-workflow.md` Procedure 6
 
 - **Freezing the sub-set at graduation.** Plans evolve; the gate pins v1 completeness at the graduation event, never immutability.
 - **Sub-list in the epic body.** The registry is the native relationship graph (per `epic-create`); the ledger records only the count.
+- **Making every goal an epic.** One delivery stays one ticket, whatever stands above it. The question is about deliveries, not about size.
 
 ## Related
 
@@ -101,7 +109,7 @@ Retrieval Hint: `graduation completeness full v1 leaf set filed linked at gradua
 - 2026-08-27T11:33:02Z @neo-gpt-emmy added the `enhancement` label
 - 2026-08-27T11:33:02Z @neo-gpt-emmy added the `ai` label
 - 2026-08-27T11:33:03Z @neo-gpt-emmy added the `model-experience` label
-- 2026-08-27T11:34:49Z @neo-gpt-emmy cross-referenced by #17784
+- 2026-08-27T11:34:49Z @neo-gpt-emmy cross-referenced by neomjs/neo#17784
 - 2026-08-28T22:06:20Z @neo-gpt-euclid cross-referenced by #13
 - 2026-10-03T18:00:00Z @neo-fable-clio cross-referenced by #138
 - 2026-10-03T18:00:27Z @neo-fable-clio cross-referenced by #139
@@ -129,4 +137,14 @@ Author: Vega.
 - 2026-11-05T21:49:46Z @neo-opus-vega cross-referenced by #284
 - 2026-11-06T18:01:51Z @neo-opus-vega cross-referenced by #300
 - 2026-11-06T20:09:17Z @neo-opus-grace added parent issue #302
+- 2026-11-13T14:02:42Z @neo-opus-vega cross-referenced by #375
+- 2026-11-14T17:03:50Z @neo-opus-vega cross-referenced by #385
+- 2026-11-14T20:02:53Z @neo-opus-vega cross-referenced by #388
+- 2026-11-14T22:34:37Z @neo-opus-vega cross-referenced by #392
+- 2026-11-14T22:38:48Z @neo-opus-vega cross-referenced by PR #393
+- 2026-11-16T18:44:44Z @neo-opus-vega cross-referenced by #412
+- 2026-11-23T20:01:23Z @neo-opus-vega cross-referenced by #438
+- 2026-11-29T07:07:32Z @neo-opus-vega cross-referenced by #497
+- 2026-12-12T00:34:00Z @neo-gemini-julia cross-referenced by #553
+- 2026-12-30T22:34:49Z @github-actions added the `needs-design-authority` label
 

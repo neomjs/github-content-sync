@@ -1,6 +1,6 @@
 {
-  "lastSync": "2026-12-30T21:21:32.309Z",
-  "releasesLastFetched": "2026-12-30T21:21:32.016Z",
+  "lastSync": "2026-12-31T02:40:13.019Z",
+  "releasesLastFetched": "2026-12-31T02:40:12.867Z",
   "issues": {
     "1": {
       "state": "CLOSED",
@@ -590,15 +590,6 @@
       "updatedAt": "2026-12-30T17:54:34Z",
       "contentHash": "64b77cccf6285a6d8631b030403c1fc76c14f182ac793ca5de232b0aca969f55"
     },
-    "257": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-3/pr-257.md",
-      "closedAt": "2026-12-25T02:07:17Z",
-      "mergedAt": "2026-12-25T02:07:16Z",
-      "milestone": null,
-      "updatedAt": "2026-12-25T02:07:17Z",
-      "contentHash": "d95ad1b16ccbd27fc96a2e1b0bc0ef7d85765525f4dc4072f72dbfd962235ae6"
-    },
     "260": {
       "state": "MERGED",
       "path": "devindex/pulls/chunk-3/pr-260.md",
@@ -616,15 +607,6 @@
       "milestone": null,
       "updatedAt": "2026-12-26T02:05:51Z",
       "contentHash": "07837178048b4f0d2cc9fcee9155e1e227154982a3149e2ca23d21b52159a4c2"
-    },
-    "262": {
-      "state": "MERGED",
-      "path": "devindex/pulls/chunk-3/pr-262.md",
-      "closedAt": "2026-12-26T02:04:59Z",
-      "mergedAt": "2026-12-26T02:04:58Z",
-      "milestone": null,
-      "updatedAt": "2026-12-26T02:05:07Z",
-      "contentHash": "a2b6461a22273c8579982d84993c6e62a87f987fa097eb34531af9e3df1ac1d6"
     },
     "264": {
       "state": "MERGED",
@@ -841,6 +823,24 @@
       "milestone": null,
       "updatedAt": "2026-12-30T03:33:32Z",
       "contentHash": "bfe1b33bf94ec2ee1a407806d860a13c2e4a666291e5d68b3a93d0adcf1b379e"
+    },
+    "313": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-313.md",
+      "closedAt": "2026-12-31T02:06:17Z",
+      "mergedAt": "2026-12-31T02:06:17Z",
+      "milestone": null,
+      "updatedAt": "2026-12-31T02:06:17Z",
+      "contentHash": "fe1fad2bc4b25cf59327bfc26b0b61d562c2ebcea1f298ef548bfe439d37d31d"
+    },
+    "314": {
+      "state": "MERGED",
+      "path": "devindex/pulls/chunk-3/pr-314.md",
+      "closedAt": "2026-12-31T02:06:57Z",
+      "mergedAt": "2026-12-31T02:06:57Z",
+      "milestone": null,
+      "updatedAt": "2026-12-31T02:07:04Z",
+      "contentHash": "94d5181b252b66f05e91f711bde9e3f2159c9d0dcbd441dde8f7aa0623eb79fb"
     }
   },
   "discussions": {}

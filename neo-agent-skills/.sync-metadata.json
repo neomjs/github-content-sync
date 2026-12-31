@@ -1,13 +1,13 @@
 {
-  "lastSync": "2026-12-30T21:21:28.604Z",
-  "releasesLastFetched": "2026-12-30T21:21:27.950Z",
+  "lastSync": "2026-12-31T02:40:10.028Z",
+  "releasesLastFetched": "2026-12-31T02:40:09.465Z",
   "issues": {
     "5": {
       "state": "OPEN",
       "path": "neo-agent-skills/issues/chunk-1/issue-5.md",
       "closedAt": null,
-      "updatedAt": "2026-10-04T10:04:50Z",
-      "contentHash": "f2ef823d66e2bdd605ea951d0fc0eb1f638a2b6e7bd3334ec9f6a9e741482d94",
+      "updatedAt": "2026-12-30T22:34:49Z",
+      "contentHash": "1729abe6c2028d609a302c5fed66347fce1669e80337408cb03235ddc885e5a4",
       "milestone": null,
       "commentsTotal": 1
     },
