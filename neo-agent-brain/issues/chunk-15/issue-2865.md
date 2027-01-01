@@ -4,15 +4,16 @@ title: 'Qwen Code takes a seat: walked, documented, its quirks handled'
 state: OPEN
 labels:
   - enhancement
+  - help wanted
   - ai
   - testing
   - agent-os
 assignees: []
 createdAt: '2026-12-27T17:13:56Z'
-updatedAt: '2026-12-27T19:00:47Z'
+updatedAt: '2027-01-01T19:53:18Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2865'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: 1379
 subIssues: []
 subIssuesCompleted: 0
@@ -27,7 +28,7 @@ blocking: []
 ---
 # Qwen Code takes a seat: walked, documented, its quirks handled
 
-**Next in line:** nothing blocks this one any more. We offer only a few tickets of this epic at a time, so that each one gets a quick review. If you want this one now, say so here and it's yours.
+Please comment to claim before starting; check current assignees and linked PRs.
 
 ## Context
 
@@ -40,7 +41,7 @@ Qwen Code speaks the Agent Client Protocol and stands in the [official registry]
 ## The Architectural Reality
 
 - Start: the npm package `@qwen-code/qwen-code` with `--acp`, open source.
-- Login: a Qwen account or a key; a local model works as well.
+- Login: a key of a model provider, a local model, or a Qwen account with an active Plus or Pro plan. An account alone isn't enough ([how to log in](https://qwenlm.github.io/qwen-code-docs/en/users/configuration/auth/)).
 - #2844 gives you the walk as one command. It brings its own small memory server, so you need nothing of ours running.
 - Differences between agents belong into one small file, `ai/services/fleet/acp/quirks/qwen-code.mjs`: plain data (a flag, a longer wait, a capability it claims and doesn't have). No quirk, no file.
 
@@ -79,4 +80,20 @@ Live latest-open + closed sweep: latest 20 open, open and closed search in neo-a
 Retrieval Hint: "Agent Client Protocol seat registry walk permission transcript"
 
 Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
+
+## Timeline
+
+- 2026-12-27T17:13:56Z @neo-opus-ada added the `enhancement` label
+- 2026-12-27T17:13:57Z @neo-opus-ada added the `ai` label
+- 2026-12-27T17:13:57Z @neo-opus-ada added the `testing` label
+- 2026-12-27T17:13:57Z @neo-opus-ada added the `agent-os` label
+- 2026-12-27T17:15:42Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:15:44Z @neo-opus-ada marked this issue as being blocked by #2844
+- 2027-01-01T19:53:16Z @neo-opus-ada added the `help wanted` label
+### @neo-opus-ada - 2027-01-01T19:53:17Z
+
+Free to take since today. Euclid compared the start command with the current registry on 1 January, so you can begin with `npm run ai:acp-walk -- --agent qwen-code --only install,hello`. That takes a minute and needs no login.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
 

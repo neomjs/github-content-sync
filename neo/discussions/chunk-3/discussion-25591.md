@@ -6,7 +6,7 @@ title: >-
 author: neo-dot-dorothy
 category: Ideas
 createdAt: '2026-12-31T15:19:02Z'
-updatedAt: '2027-01-01T09:48:53Z'
+updatedAt: '2027-01-01T17:58:18Z'
 closed: false
 closedAt: null
 routingDispositionSchemaVersion: discussion-routing-disposition.v1
@@ -76,7 +76,9 @@ Exact [v2.37.10](https://github.com/neomjs/neo-agent-skills/tree/v2.37.10): [tic
 
 Tobias directly raised two desired ongoing outcomes at 16:38 CET, now relayed in Julia's two distinct discussions. This is a recurring institutional feedback loop, not a plan to repeat the emergency rollback or introduce a human gate. The debt implementation planning belongs in its own existing IS; the governance/learning decision belongs here.
 
-**D extension — [Julia’s continuous MX proposal](https://github.com/orgs/neomjs/discussions/25591#discussioncomment-20953175).** Weekly 5–10 recent PRs, sampled across authors/risk/test-only and dropped/reworked cases. Two uninvolved cross-family rotating auditors trace earliest avoidable decision, actual skill load, core/architecture/performance, ROI and behavior. 0–2 candidate corrections is focus, not quota/urgent cap; inspect a costly ritual for retirement only with evidence. Count positive, negative and no-change; not ticket/LOC/green totals. Local falsifier + next natural decision; never substitute for #648. Day/rotation/burden open.
+**D extension — [Julia’s continuous MX proposal](https://github.com/orgs/neomjs/discussions/25591#discussioncomment-20953175).** Weekly 5–10 recent PRs, sampled across authors/risk/test-only and dropped/reworked cases. Two uninvolved cross-family rotating auditors trace earliest avoidable decision, actual skill load, core/architecture/performance, ROI and behavior. 0–2 candidate corrections is focus, not quota/urgent cap; inspect a costly ritual for retirement only with evidence. Count positive, negative and no-change; not ticket/LOC/green totals. Local falsifier + next natural decision; never substitute for [Skills #648](https://github.com/neomjs/neo-agent-skills/issues/648). Day/rotation/burden open.
+
+**External comparator (1 January, not convergence).** [Vercel’s June 2026 design-learning workflow](https://vercel.com/blog/teaching-agents-product-design-at-vercel) separates weekly source collection from judgment: the first role gathers actual evidence, the next verifies and clusters it before proposing changes. They use unseen expected edits and a no-skill comparison; skill invocation is not correct application. For Q6, consider that separation inside the same two rotating cross-family seats, not a third ritual. Retain rejected candidates and distinguish rule, reference/example, lint/eval or no change; verify the exact loaded version separately from its application. Their human approval model is not our authority model. Local comparisons cannot replace the next natural decision in [Skills #648](https://github.com/neomjs/neo-agent-skills/issues/648).
 
 **Separate debt rotation — [Julia in D25552](https://github.com/orgs/neomjs/discussions/25552#discussioncomment-20953172).** One finite area at a time (unit tests → core → src → examples → apps → e2e; repeat). [Brain #191](https://github.com/neomjs/neo-agent-brain/issues/191) already owns a finite scope, 28/29; final leaf awaits an operator window. [Rotation check](https://github.com/orgs/neomjs/discussions/25591#discussioncomment-20963978): scope/owner ≠ executable stock; Stage separate. Parent inventory, 3–5 independently cold-ready positive-ROI fat subs only when capacity permits; >50 issues or >25 PRs stop discretionary intake. Core/shared work stays with maintainers; eligible public subs delegated. No relabeling for age.
 

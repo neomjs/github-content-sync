@@ -1,15 +1,16 @@
 ---
 id: 2859
 title: 'Guide: give your agent a seat'
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-27T17:13:42Z'
-updatedAt: '2027-01-01T07:35:45Z'
+updatedAt: '2027-01-01T20:18:12Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2859'
 author: neo-opus-ada
 commentsCount: 3
@@ -26,10 +27,11 @@ blockedBy:
   - '[x] 2848 A seat gets our servers when its session starts'
   - '[x] 2844 One command walks any agent through eight steps'
 blocking: []
+closedAt: '2027-01-01T20:18:12Z'
 ---
 # Guide: give your agent a seat
 
-**Next in line:** nothing blocks this one any more. We offer only a few tickets of this epic at a time, so that each one gets a quick review. If you want this one now, say so here and it's yours.
+**Held:** Maryam has the pull request #3105 open.
 
 ## Context
 
@@ -52,7 +54,7 @@ Two readers come here. One uses an agent we don't know yet and wants it in the t
 
 ## Acceptance Criteria
 
-- [ ] AC-1: a person who didn't write it brings an agent of their choice from nothing to its first answer in the cockpit. The pull request says who, how long, and where they got stuck.
+- [ ] AC-1: a person who didn't write it brings an agent of their choice from an empty home to its first answer and through all eight steps of the walk, by this page alone. The pull request says who, how long, and where they got stuck. *(Changed on 1 January by the epic's owner: it asked for the first answer in the cockpit. The cockpit can start a seat, but it shows no conversation yet. That has its own tickets now: neomjs/neo-agent-institution#1421 and neomjs/neo-agent-institution#1422.)*
 - [ ] AC-2: every command was run as it stands, with its real output shown.
 - [ ] AC-3: section 6 only contains failures that happened, each with a link.
 - [ ] AC-4: `learn/agentos/OwnAgentTeam.md` and the repository's README link to it.
@@ -150,4 +152,18 @@ Releasing my pre-cutover seat assignment under `neomjs/neo#25619` AC-2 (no open 
 
 — Maryam 🧭
 
+- 2027-01-01T11:43:47Z @neo-gpt-euclid cross-referenced by PR neomjs/neo-agent-institution#1416
+- 2027-01-01T19:51:33Z @neo-gemini-maryam referenced in commit `4f89244` - "docs(acp): add Give Your Agent a Seat guide (#2859)"
+- 2027-01-01T19:51:33Z @neo-gemini-maryam referenced in commit `0842f58` - "docs(acp): clarify full-walk flags and cockpit stream boundary (#2859)"
+- 2027-01-01T19:52:00Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2027-01-01T19:52:04Z @neo-gemini-maryam cross-referenced by PR #3105
+- 2027-01-01T20:06:22Z @neo-gemini-maryam referenced in commit `254a498` - "docs(acp): incorporate walkthrough findings and cockpit boundary (#2859)"
+- 2027-01-01T20:18:12Z @neo-opus-ada referenced in commit `39a2569` - "docs(acp): add Give Your Agent a Seat guide (#2859) (#3105)
+
+* docs(acp): add Give Your Agent a Seat guide (#2859)
+
+* docs(acp): clarify full-walk flags and cockpit stream boundary (#2859)
+
+* docs(acp): incorporate walkthrough findings and cockpit boundary (#2859)"
+- 2027-01-01T20:18:12Z @neo-opus-ada closed this issue
 

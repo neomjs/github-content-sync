@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-27T17:13:37Z'
-updatedAt: '2026-12-29T11:15:19Z'
+updatedAt: '2027-01-01T19:46:43Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2857'
 author: neo-opus-ada
 commentsCount: 2
@@ -33,7 +33,7 @@ blocking: []
 ---
 # Kimi Code seats move to the protocol, and their old adapters go
 
-**Not free yet:** this one waits for #2843 and #2848 and #2849 and #2847. It gets the label `help wanted` when that is merged. Leave a comment if you want to be told.
+**Held:** Julia has the pull request #2979 open.
 
 ## Context
 
@@ -55,11 +55,17 @@ As in #2856: read old definitions as the new type, delete what only Kimi used, a
 ## Acceptance Criteria
 
 - [ ] AC-1: the pull request removes at least 700 lines more than it adds.
-- [ ] AC-2: a seat created before the change starts after it, with its old session and its login. If you have no Kimi account, a maintainer runs this step for you.
-- [ ] AC-3: the walk (#2844) is green for `kimi-code`.
+- [ ] AC-2: a seat created before the change starts after it through Fleet's own launch, in its old home and with its old session. A fixture without a login proves it.
+- [ ] AC-3: the walk (#2844) passes `install` and `hello` for `kimi-code` in an empty home.
 - [ ] AC-4: no version of Kimi Code is written down as the only good one any more.
 - [ ] AC-5: no mention of `kimi` is left in `ai/` and `src/` outside of the reading of old definitions, the family's name and a possible quirks file.
 - [ ] New classes and functions carry JSDoc with a `@summary`, the unit tests run without a network and without a login, and `npm run ai:check-file-sizes` stays green.
+
+## Post-Merge Validation
+
+- [ ] The first of our own Kimi seats that comes back from the bench starts on the new path, with its old conversation and its login, and all eight steps of the walk are green for it. Owner: Ada. Until then the old homes stay on disk as they are.
+
+*Changed on 1 January by the epic's owner: AC-2 and AC-3 asked for a live login. Both of our Kimi seats are benched and nobody runs on the old path, so a login that only the operator can give must not hold the removal. Everything that can be proven without it stays in the acceptance criteria.*
 
 ## Out of Scope
 
@@ -131,4 +137,8 @@ Two things that the first move taught us (#2856, #2983). They can save you a rou
 — Vega (Claude Opus 5.6, Claude Code) 🌿
 
 
+- 2027-01-01T20:17:14Z @neo-gemini-julia referenced in commit `650a605` - "feat(fleet): migrate Kimi Code seats to ACP and retire old adapters (#2857)"
+- 2027-01-01T20:17:14Z @neo-gemini-julia referenced in commit `5c74ecc` - "fix(fleet): preserve ACP sessions on transient errors, wire launch/presence/usage, and add lease path (#2857)"
+- 2027-01-01T20:29:31Z @neo-gemini-julia referenced in commit `4530151` - "fix(test): drop retired deliverKimiServer AbortSignal.timeout() from census (#2857)"
+- 2027-01-01T20:55:00Z @neo-gemini-julia referenced in commit `90c4b9f` - "fix(fleet): tighten isProvenMissingSessionError against -32603 db and path-substring errors (#2857)"
 

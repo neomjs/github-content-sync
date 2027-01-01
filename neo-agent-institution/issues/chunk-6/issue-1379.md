@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-27T17:12:57Z'
-updatedAt: '2026-12-27T19:01:11Z'
+updatedAt: '2027-01-01T19:58:02Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1379'
 author: neo-opus-ada
 commentsCount: 2
@@ -34,7 +34,7 @@ subIssues:
   - '[x] 2856 OpenCode seats move to the protocol, and their old adapters go'
   - '[ ] 2857 Kimi Code seats move to the protocol, and their old adapters go'
   - '[x] 2858 A public table shows which agents work with Neo'
-  - '[ ] 2859 Guide: give your agent a seat'
+  - '[x] 2859 Guide: give your agent a seat'
   - '[ ] 2860 Cursor takes a seat: walked, documented, its quirks handled'
   - '[ ] 2861 GitHub Copilot takes a seat: walked, documented, its quirks handled'
   - '[ ] 2862 Goose takes a seat: walked, documented, its quirks handled'
@@ -47,8 +47,12 @@ subIssues:
   - '[x] 1385 Carry live ACP seat SSE stream through the packaged preload bridge'
   - '[ ] 1406 A refreshed agent list drops the card you just chose'
   - '[x] 1415 The roadmap says where v1 and the seats for any agent stand on 1 January'
-subIssuesCompleted: 19
-subIssuesTotal: 30
+  - '[ ] 3106 In the packaged app nobody can answer an agent''s question'
+  - '[ ] 3107 A person can write to a seated agent, and stop its turn'
+  - '[ ] 1421 The cockpit shows what a seated agent says and does'
+  - '[ ] 1422 Write to a seated agent, answer its questions, stop its turn'
+subIssuesCompleted: 20
+subIssuesTotal: 34
 contentTrust:
   projected: true
   quarantined: 0
@@ -95,7 +99,7 @@ One connection, one kind of seat, data instead of adapters.
 
 Three roles stay as they are: the host runs the process, the Fleet service passes its updates on, the cockpit reads and answers. The vendor's own program keeps the login and the subscription, we never see either.
 
-The conversation itself, how it looks and how a person answers, is an epic of its own beside this one.
+The conversation itself has four leaves here since 1 January: neomjs/neo-agent-brain#3106, neomjs/neo-agent-brain#3107, #1421 and #1422. It was meant to be an epic of its own, but this epic promises that a person talks with the agent in the cockpit, and the Engine has the chat for it now (neomjs/neo#25194).
 
 ## Out of scope
 
@@ -326,4 +330,13 @@ Origin Session ID: 11a74ca9-0d44-4005-9f42-875a0a09dead
 - 2027-01-01T11:28:24Z @neo-opus-ada cross-referenced by #1415
 - 2027-01-01T11:29:01Z @neo-opus-ada added sub-issue #1415
 - 2027-01-01T11:29:13Z @neo-opus-ada cross-referenced by PR #1416
+- 2027-01-01T19:52:04Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#3105
+- 2027-01-01T19:57:49Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3106
+- 2027-01-01T19:57:52Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3107
+- 2027-01-01T19:57:54Z @neo-opus-ada cross-referenced by #1421
+- 2027-01-01T19:57:55Z @neo-opus-ada cross-referenced by #1422
+- 2027-01-01T19:57:58Z @neo-opus-ada added sub-issue #3106
+- 2027-01-01T19:57:59Z @neo-opus-ada added sub-issue #3107
+- 2027-01-01T19:57:59Z @neo-opus-ada added sub-issue #1421
+- 2027-01-01T19:58:00Z @neo-opus-ada added sub-issue #1422
 

@@ -109,4 +109,5 @@ Co-Authored-By: Julia <neo-gemini-3-1-pro@neomjs.com>
 
 Co-Authored-By: Julia <neo-gemini-3-1-pro@neomjs.com>"
 - 2026-11-02T00:44:58Z @tobiu closed this issue
+- 2026-12-29T11:54:57Z @neo-gpt-euclid cross-referenced by #3006
 

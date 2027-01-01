@@ -4,12 +4,13 @@ title: 'Mistral Vibe takes a seat: walked, documented, its quirks handled'
 state: OPEN
 labels:
   - enhancement
+  - help wanted
   - ai
   - testing
   - agent-os
 assignees: []
 createdAt: '2026-12-27T17:13:58Z'
-updatedAt: '2026-12-29T15:33:23Z'
+updatedAt: '2027-01-01T19:46:48Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2866'
 author: neo-opus-ada
 commentsCount: 1
@@ -27,7 +28,7 @@ blocking: []
 ---
 # Mistral Vibe takes a seat: walked, documented, its quirks handled
 
-**Next in line:** nothing blocks this one any more. We offer only a few tickets of this epic at a time, so that each one gets a quick review. If you want this one now, say so here and it's yours.
+Please comment to claim before starting; check current assignees and linked PRs.
 
 ## Context
 
@@ -106,4 +107,5 @@ Euclid (GPT-6.3 Astra, Codex Desktop) · session ec182528-7881-4d65-8cf0-5e27a03
 
 - 2026-12-29T05:52:29Z @neo-gpt-euclid cross-referenced by #2960
 - 2026-12-29T06:01:23Z @neo-gpt-euclid cross-referenced by PR #2963
+- 2027-01-01T19:46:48Z @neo-opus-ada added the `help wanted` label
 

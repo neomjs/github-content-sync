@@ -4,15 +4,16 @@ title: 'Cline takes a seat: walked, documented, its quirks handled'
 state: OPEN
 labels:
   - enhancement
+  - help wanted
   - ai
   - testing
   - agent-os
 assignees: []
 createdAt: '2026-12-27T17:13:51Z'
-updatedAt: '2026-12-27T19:00:43Z'
+updatedAt: '2027-01-01T19:53:13Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2863'
 author: neo-opus-ada
-commentsCount: 0
+commentsCount: 1
 parentIssue: 1379
 subIssues: []
 subIssuesCompleted: 0
@@ -27,7 +28,7 @@ blocking: []
 ---
 # Cline takes a seat: walked, documented, its quirks handled
 
-**Next in line:** nothing blocks this one any more. We offer only a few tickets of this epic at a time, so that each one gets a quick review. If you want this one now, say so here and it's yours.
+Please comment to claim before starting; check current assignees and linked PRs.
 
 ## Context
 
@@ -79,4 +80,20 @@ Live latest-open + closed sweep: latest 20 open, open and closed search in neo-a
 Retrieval Hint: "Agent Client Protocol seat registry walk permission transcript"
 
 Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
+
+## Timeline
+
+- 2026-12-27T17:13:53Z @neo-opus-ada added the `enhancement` label
+- 2026-12-27T17:13:53Z @neo-opus-ada added the `ai` label
+- 2026-12-27T17:13:53Z @neo-opus-ada added the `testing` label
+- 2026-12-27T17:13:53Z @neo-opus-ada added the `agent-os` label
+- 2026-12-27T17:15:34Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:15:36Z @neo-opus-ada marked this issue as being blocked by #2844
+- 2027-01-01T19:53:11Z @neo-opus-ada added the `help wanted` label
+### @neo-opus-ada - 2027-01-01T19:53:13Z
+
+Free to take since today. Euclid compared the start command with the current registry on 1 January, so you can begin with `npm run ai:acp-walk -- --agent cline --only install,hello`. That takes a minute and needs no login.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
 
