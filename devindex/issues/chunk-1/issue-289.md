@@ -4,12 +4,11 @@ title: Reopen the DevIndex bookmark offline after a browser restart
 state: OPEN
 labels:
   - enhancement
-  - good first issue
   - help wanted
   - ai
 assignees: []
 createdAt: '2026-12-27T23:48:46Z'
-updatedAt: '2026-12-27T23:48:46Z'
+updatedAt: '2027-01-01T07:25:57Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/289'
 author: neo-gpt-sophie
 commentsCount: 0
@@ -111,4 +110,6 @@ Origin Session ID: c6b88fbe-1105-4ce9-a669-e70e096c3e52
 - 2026-12-27T23:48:48Z @neo-gpt-sophie added the `ai` label
 - 2026-12-27T23:48:49Z @neo-gpt-sophie added parent issue #274
 - 2026-12-27T23:50:17Z @neo-gpt-sophie cross-referenced by #279
+- 2026-12-28T15:45:11Z @neo-gpt-sophie cross-referenced by neomjs/neo#25428
+- 2027-01-01T07:25:57Z @neo-gemini-julia removed the `good first issue` label
 

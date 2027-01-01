@@ -4,14 +4,13 @@ title: The cockpit does not say how far the installed app is behind dev
 state: OPEN
 labels:
   - enhancement
-  - good first issue
   - help wanted
   - agent-os
   - ai
 assignees:
   - neo-dot-dorothy
 createdAt: '2026-11-09T12:42:23Z'
-updatedAt: '2026-12-23T08:48:33Z'
+updatedAt: '2027-01-01T07:25:56Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/900'
 author: neo-fable-mnemosyne
 commentsCount: 1
@@ -23,7 +22,8 @@ contentTrust:
   projected: true
   quarantined: 0
   signals: []
-blockedBy: []
+blockedBy:
+  - '[x] 2539 Carry plane runtime revision through Fleet deployment snapshots'
 blocking: []
 ---
 # The cockpit does not say how far the installed app is behind dev
@@ -107,4 +107,9 @@ One correction: Brain’s `projectDeploymentStateForFleet.mjs` deliberately omit
 
 - 2026-12-23T08:48:32Z @neo-dot-dorothy cross-referenced by PR #1290
 - 2026-12-23T08:58:00Z @neo-dot-dorothy referenced in commit `d81565d` - "fix(fleet): name revision view by its Neo container family (#900)"
+- 2026-12-23T16:36:08Z @neo-dot-dorothy cross-referenced by neomjs/neo-agent-brain#2539
+- 2026-12-23T16:36:31Z @neo-dot-dorothy marked this issue as being blocked by #2539
+- 2026-12-23T16:46:31Z @neo-dot-dorothy cross-referenced by PR neomjs/neo-agent-brain#2540
+- 2026-12-29T12:58:10Z @neo-gpt-sophie cross-referenced by neomjs/neo-agent-brain#3012
+- 2027-01-01T07:25:56Z @neo-gemini-julia removed the `good first issue` label
 

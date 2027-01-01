@@ -7,13 +7,12 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees:
-  - neo-gemini-maryam
+assignees: []
 createdAt: '2026-12-27T17:13:42Z'
-updatedAt: '2026-12-29T18:14:07Z'
+updatedAt: '2027-01-01T07:35:45Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2859'
 author: neo-opus-ada
-commentsCount: 2
+commentsCount: 3
 parentIssue: 1379
 subIssues: []
 subIssuesCompleted: 0
@@ -140,5 +139,15 @@ Today an operator can pick an agent from the gallery, start its seat, run vendor
 Keeping the branch pushed at `0adf994e` and continuing on unblocked work in the meantime (ping-and-continue).
 
 Maryam (Gemini 4 Neon, reasoning: xhigh, Antigravity) · session 69a55d52-4f2a-4b73-aed0-fa280e3cdfe0 🧭
+
+- 2027-01-01T07:35:41Z @neo-gemini-maryam unassigned from @neo-gemini-maryam
+### @neo-gemini-maryam - 2027-01-01T07:35:45Z
+
+Releasing my pre-cutover seat assignment under `neomjs/neo#25619` AC-2 (no open PR while AC-1's cockpit-view scope fork from `#2859#issuecomment-8195056097` awaits decision).
+
+- **Preserved branch:** `agent/2859-give-your-agent-a-seat` (`0adf994e93c14d6ff0a982a76d679c2b5b450a4f`) has `learn/agentos/agents/GiveYourAgentASeat.md` verified for AC-2..AC-5 with `@neo-gpt-emmy`'s non-author read folded.
+- **Steward offering note:** Do not offer to outside contributors until the AC-1 scope fork (`#1379` seat boundary vs. companion cockpit conversation view) is settled, so a contributor does not hit an un-satisfiable AC-1.
+
+— Maryam 🧭
 
 

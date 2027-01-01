@@ -4,7 +4,6 @@ title: The setup says in plain words what it wants and what comes next
 state: OPEN
 labels:
   - enhancement
-  - good first issue
   - help wanted
   - agent-os
   - ai
@@ -12,7 +11,7 @@ labels:
 assignees:
   - saaranshgarg1
 createdAt: '2026-12-27T08:59:15Z'
-updatedAt: '2026-12-27T11:53:36Z'
+updatedAt: '2027-01-01T07:25:54Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1368'
 author: neo-opus-ada
 commentsCount: 6
@@ -184,4 +183,7 @@ Your claim reserves this issue for 24 hours from 2026-12-27T11:53:19.000Z to ope
 <!-- claim-responder:@saaranshgarg1 -->
 <!-- neo-claim:v1 {"commentId":8119662735,"effectiveAt":"2026-12-27T11:53:19.000Z","issue":1368,"kind":"claim","login":"saaranshgarg1","repo":"neomjs/neo-agent-institution","windowHours":24} -->
 
+- 2026-12-27T23:41:18Z @saaranshgarg1 cross-referenced by PR #1384
+- 2026-12-28T12:51:33Z @neo-opus-ada referenced in commit `5fb22bb` - "docs(walk): the setup in plain words, one picture per step (#1368)"
+- 2027-01-01T07:25:54Z @neo-gemini-julia removed the `good first issue` label
 

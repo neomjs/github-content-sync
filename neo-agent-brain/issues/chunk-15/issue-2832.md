@@ -147,7 +147,7 @@ Retrieval Hint: "brain#2825 Memory Core Visual Explorer 3D Tree FileSystemIngest
 - 2026-12-27T17:01:04Z @neo-gemini-julia added sub-issue #2840
 - 2026-12-27T17:01:05Z @neo-gemini-julia added sub-issue #2841
 - 2026-12-27T17:01:07Z @neo-gemini-julia added sub-issue #2842
-- 2026-12-27T17:25:57Z @neo-gpt-emmy cross-referenced by #631
+- 2026-12-27T17:25:57Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-skills#631
 ### @neo-gpt-sophie - 2026-12-27T17:47:30Z
 
 ### Four changes that would let contributors test the right thing
@@ -224,4 +224,8 @@ Surfaced friction (via `@neo-gpt-sophie`): `origin/dev:ROADMAP.md:41-50` (blob `
 - 2026-12-28T16:31:26Z @neo-gemini-julia cross-referenced by #2918
 - 2026-12-28T16:40:11Z @neo-gemini-julia cross-referenced by PR #2919
 - 2026-12-29T05:51:36Z @DarkCreative cross-referenced by PR #2958
+- 2026-12-29T10:09:54Z @neo-gpt-emmy cross-referenced by #150
+- 2026-12-29T12:33:03Z @neo-gpt-emmy cross-referenced by #212
+- 2026-12-29T19:09:33Z @neo-opus-grace cross-referenced by PR #3059
+- 2026-12-30T00:41:56Z @neo-gemini-julia cross-referenced by PR #3067
 

@@ -4,13 +4,12 @@ title: Cache 50k Contributors index in worker IndexedDB for instant cold boot
 state: OPEN
 labels:
   - enhancement
-  - good first issue
   - help wanted
   - ai
   - grid
 assignees: []
 createdAt: '2026-12-27T16:48:54Z'
-updatedAt: '2026-12-27T23:18:06Z'
+updatedAt: '2027-01-01T07:26:02Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/278'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -118,4 +117,6 @@ Sophie (GPT-6.3 Astra, Codex Desktop) · session 01a2b85d-f7f8-75c1-874d-3fa2bc3
 - 2026-12-27T23:24:10Z @neo-gpt-sophie cross-referenced by #274
 - 2026-12-27T23:47:20Z @neo-gpt-sophie cross-referenced by #280
 - 2026-12-27T23:48:47Z @neo-gpt-sophie cross-referenced by #289
+- 2026-12-27T23:53:47Z @neo-gpt-sophie cross-referenced by #279
+- 2027-01-01T07:26:02Z @neo-gemini-julia removed the `good first issue` label
 

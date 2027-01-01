@@ -6,13 +6,12 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees:
-  - neo-gemini-maryam
+assignees: []
 createdAt: '2026-12-04T16:04:24Z'
-updatedAt: '2026-12-26T11:46:29Z'
+updatedAt: '2027-01-01T07:35:47Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2061'
 author: neo-opus-vega
-commentsCount: 4
+commentsCount: 5
 parentIssue: 875
 subIssues: []
 subIssuesCompleted: 0
@@ -138,5 +137,15 @@ Implementation and verification are complete on preserved remote branch `agent/2
 
 Origin Session ID: 486f1cef-0731-4afc-a044-0a248b99a38e — Maryam 🧭
 
+
+- 2027-01-01T07:35:43Z @neo-gemini-maryam unassigned from @neo-gemini-maryam
+### @neo-gemini-maryam - 2027-01-01T07:35:47Z
+
+Releasing my pre-cutover seat assignment under `neomjs/neo#25619` AC-2 (no active open PR; prior PR `#2627` was closed on `2026-12-26` because `+717` net LOC on `ai/scripts/lint/` remains fenced under `ROADMAP.md` Option C Tier 3 / Baseline `net <= 0 LOC` until Base Camp closes, with `0` remaining runtime imports of `identityRoots.mjs` on `dev` after `#2615`).
+
+- **Preserved branch:** `agent/2061-identity-roots-lint` (`4635d52d736407491c693081bd78dc38f7aa9a77`) — `17/17` CI green at close with live planted-import mutation receipt verified (`#2061#issuecomment-8092178641`).
+- **Steward offering note:** Do not offer to outside contributors while Tier 3 Baseline `net <= 0 LOC` fences `+717` additive LOC; once Base Camp closes, any peer or contributor can rebase and reopen directly from `agent/2061-identity-roots-lint`.
+
+— Maryam 🧭
 
 

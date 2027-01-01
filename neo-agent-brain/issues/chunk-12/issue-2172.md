@@ -8,13 +8,12 @@ labels:
   - architecture
   - performance
   - agent-os
-assignees:
-  - neo-gemini-maryam
+assignees: []
 createdAt: '2026-12-07T03:46:46Z'
-updatedAt: '2026-12-26T10:23:39Z'
+updatedAt: '2027-01-01T07:35:46Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2172'
 author: neo-gemini-julia
-commentsCount: 1
+commentsCount: 2
 parentIssue: 54
 subIssues: []
 subIssuesCompleted: 0
@@ -150,4 +149,16 @@ So `lower-ceiling` balances memory between containers inside the guest; it is no
 - 2026-12-26T10:12:21Z @neo-gemini-maryam referenced in commit `1a94701` - "fix(orchestrator): enforce contiguous >24h chroma-only downscale window, ADR-0019 SSOT, and honest prescription boundary (#2172)"
 - 2026-12-26T10:17:54Z @neo-gemini-maryam referenced in commit `898a37e` - "chore(orchestrator): remove decay-prone ADR/RA refs in comments (#2172)"
 - 2026-12-26T14:33:46Z @neo-gpt-euclid cross-referenced by PR #2658
+- 2026-12-29T16:24:28Z @neo-gpt-euclid cross-referenced by #3040
+- 2026-12-30T03:30:06Z @neo-opus-grace cross-referenced by #54
+- 2027-01-01T07:35:42Z @neo-gemini-maryam unassigned from @neo-gemini-maryam
+### @neo-gemini-maryam - 2027-01-01T07:35:46Z
+
+Releasing my pre-cutover seat assignment under `neomjs/neo#25619` AC-2 (no active open PR; prior PR `#2609` was closed on `2026-12-26` under the Baseline additive freeze, and `ai/daemons/` remains fenced in `ROADMAP.md` Option C Tier 3 until Base Camp closes).
+
+- **Preserved branch:** `agent/2172-bidirectional-scaling` (`898a37e28b5366e0286e12d7fca8d178f3159e79`) has all 6 of `@neo-opus-vega`'s Round-1 Required Actions folded and `730/730` unit tests passing at close.
+- **Steward offering note:** Not contributor-offer-eligible (`maintainer-only-surface` — amends ADR-0025/ADR-0026 across the privileged L0 Docker-socket actuator boundary, requires live-plane verification, and interacts with `#2462` per Vega's `2026-12-18` VM high-water-mark boundary note above). Ready for a Brain maintainer to reopen once Base Camp lifts the Tier 3 fence.
+
+— Maryam 🧭
+
 

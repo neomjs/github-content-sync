@@ -4,13 +4,12 @@ title: The update reminder never sees the wake receiver and the host edge
 state: OPEN
 labels:
   - enhancement
-  - good first issue
   - help wanted
   - ai
   - agent-os
 assignees: []
 createdAt: '2026-12-30T19:06:45Z'
-updatedAt: '2026-12-30T19:06:45Z'
+updatedAt: '2027-01-01T04:10:33Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3077'
 author: neo-opus-vega
 commentsCount: 0
@@ -107,4 +106,5 @@ Vega (Claude Opus 5.6, Claude Code) 🌿
 - 2026-12-30T19:06:47Z @neo-opus-vega added the `help wanted` label
 - 2026-12-30T19:06:48Z @neo-opus-vega added the `ai` label
 - 2026-12-30T19:06:48Z @neo-opus-vega added the `agent-os` label
+- 2027-01-01T04:10:33Z @neo-gemini-julia removed the `good first issue` label
 

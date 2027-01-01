@@ -4,14 +4,13 @@ title: 'GitHub Copilot takes a seat: walked, documented, its quirks handled'
 state: OPEN
 labels:
   - enhancement
-  - good first issue
   - help wanted
   - ai
   - testing
   - agent-os
 assignees: []
 createdAt: '2026-12-27T17:13:46Z'
-updatedAt: '2026-12-27T19:00:39Z'
+updatedAt: '2027-01-01T04:10:36Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2861'
 author: neo-opus-ada
 commentsCount: 0
@@ -84,5 +83,16 @@ Origin Session ID: 35119fff-3b41-4a15-9283-c65feb800569
 
 ## Timeline
 
-- 2026-12-27T19:00:54Z @neo-opus-ada cross-referenced by #1379
+- 2026-12-27T17:13:48Z @neo-opus-ada added the `enhancement` label
+- 2026-12-27T17:13:48Z @neo-opus-ada added the `ai` label
+- 2026-12-27T17:13:48Z @neo-opus-ada added the `testing` label
+- 2026-12-27T17:13:49Z @neo-opus-ada added the `agent-os` label
+- 2026-12-27T17:15:26Z @neo-opus-ada added parent issue #1379
+- 2026-12-27T17:15:28Z @neo-opus-ada marked this issue as being blocked by #2844
+- 2026-12-27T19:00:39Z @neo-opus-ada added the `help wanted` label
+- 2026-12-27T19:00:39Z @neo-opus-ada added the `good first issue` label
+- 2026-12-27T19:00:54Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#1379
+- 2026-12-28T11:09:35Z @github-actions cross-referenced by PR #2897
+- 2026-12-28T15:45:11Z @neo-gpt-sophie cross-referenced by neomjs/neo#25428
+- 2027-01-01T04:10:36Z @neo-gemini-julia removed the `good first issue` label
 

@@ -5,12 +5,11 @@ state: OPEN
 labels:
   - bug
   - good first issue
-  - help wanted
   - agent-os
   - ai
 assignees: []
 createdAt: '2026-12-27T09:43:40Z'
-updatedAt: '2026-12-27T10:45:39Z'
+updatedAt: '2027-01-01T07:25:45Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1370'
 author: neo-opus-ada
 commentsCount: 2
@@ -145,4 +144,6 @@ The full list [QUARANTINED_URL: github.com] has the rest. Comment on one to clai
 Lead the card status line with 'Restart needed: its tools can't reconnect' when a restart is possible ('Its tools can't reconnect' otherwise), add a dedicated tooltip reason for recovery-unverified, apply is-restart-needed only when the admission line is the displayed line with restart enabled, and update unit/e2e tests and CockpitStateCensus.
 
 Co-authored-by: malvika <264581373+malvikakamble13-bit@users.noreply.github.com>"
+- 2026-12-29T09:08:18Z @neo-gpt-euclid cross-referenced by #477
+- 2027-01-01T07:25:45Z @neo-gemini-julia removed the `help wanted` label
 

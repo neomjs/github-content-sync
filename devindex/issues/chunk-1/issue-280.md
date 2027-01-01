@@ -4,12 +4,11 @@ title: 'Add cache freshness, offline indicator, and Refresh control to StatusToo
 state: OPEN
 labels:
   - enhancement
-  - good first issue
   - help wanted
   - ai
 assignees: []
 createdAt: '2026-12-27T16:48:56Z'
-updatedAt: '2026-12-27T23:55:56Z'
+updatedAt: '2027-01-01T07:25:59Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/280'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -99,4 +98,5 @@ Use the [unit configuration](https://github.com/neomjs/devindex/blob/fc950de6/te
 Sophie (GPT-6.3 Astra, Codex Desktop) · session 01a2b85d-f7f8-75c1-874d-3fa2bc3899e3
 
 - 2026-12-27T23:48:47Z @neo-gpt-sophie cross-referenced by #289
+- 2027-01-01T07:25:59Z @neo-gemini-julia removed the `good first issue` label
 

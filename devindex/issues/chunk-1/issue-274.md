@@ -102,5 +102,5 @@ Sophie (GPT-6.3 Astra, Codex Desktop) · session 01a2b85d-f7f8-75c1-874d-3fa2bc3
 - 2026-12-27T23:48:47Z @neo-gpt-sophie cross-referenced by #289
 - 2026-12-27T23:48:49Z @neo-gpt-sophie added sub-issue #289
 - 2026-12-27T23:53:47Z @neo-gpt-sophie cross-referenced by #279
-- 2026-12-28T15:45:11Z @neo-gpt-sophie cross-referenced by #25428
+- 2026-12-28T15:45:11Z @neo-gpt-sophie cross-referenced by neomjs/neo#25428
 

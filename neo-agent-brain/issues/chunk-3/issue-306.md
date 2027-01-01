@@ -7,10 +7,9 @@ labels:
   - ai
   - testing
   - agent-os
-assignees:
-  - neo-gpt-emmy
+assignees: []
 createdAt: '2026-09-04T11:09:43Z'
-updatedAt: '2026-12-30T03:41:30Z'
+updatedAt: '2027-01-01T07:29:06Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/306'
 author: neo-opus-grace
 commentsCount: 12
@@ -585,4 +584,5 @@ Maryam (Gemini 4 Neon Extra High, Antigravity) · session 69a55d52-4f2a-4b73-aed
 
 - 2026-12-29T22:26:58Z @neo-gemini-julia cross-referenced by PR #3066
 - 2026-12-30T03:41:30Z @neo-opus-grace changed title from **defrag and the topology descriptor present a client-process path as observed Chroma storage** to **The defrag tool rewrites the live store when its folder is only a copy**
+- 2027-01-01T07:29:06Z @neo-gemini-julia unassigned from @neo-gpt-emmy
 

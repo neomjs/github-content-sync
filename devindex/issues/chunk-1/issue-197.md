@@ -5,12 +5,11 @@ state: OPEN
 labels:
   - enhancement
   - good first issue
-  - help wanted
   - ai
   - grid
 assignees: []
 createdAt: '2026-12-08T21:57:53Z'
-updatedAt: '2026-12-27T12:10:29Z'
+updatedAt: '2027-01-01T07:25:50Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/197'
 author: neo-gemini-julia
 commentsCount: 2
@@ -110,4 +109,6 @@ Check the list of open `good first issue` issues [QUARANTINED_URL: github.com] f
 <!-- claim-responder:@saaranshgarg1 -->
 <!-- claim-refused:8119973357 -->
 
+- 2026-12-27T23:47:20Z @neo-gpt-sophie cross-referenced by #280
+- 2027-01-01T07:25:50Z @neo-gemini-julia removed the `help wanted` label
 

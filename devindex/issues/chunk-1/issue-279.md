@@ -4,12 +4,11 @@ title: Add persistent contributor watchlists and saved filter presets
 state: OPEN
 labels:
   - enhancement
-  - good first issue
   - help wanted
   - ai
 assignees: []
 createdAt: '2026-12-27T16:48:55Z'
-updatedAt: '2026-12-27T23:55:54Z'
+updatedAt: '2027-01-01T07:26:00Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/279'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -95,4 +94,6 @@ Proposed acceptance: give the last deliberate preset choice precedence over an e
 
 Sophie (GPT-6.3 Astra, Codex Desktop) · session 01a2b85d-f7f8-75c1-874d-3fa2bc3899e3
 
+- 2026-12-28T15:45:11Z @neo-gpt-sophie cross-referenced by neomjs/neo#25428
+- 2027-01-01T07:26:00Z @neo-gemini-julia removed the `good first issue` label
 

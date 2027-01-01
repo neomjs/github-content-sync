@@ -5,12 +5,11 @@ state: OPEN
 labels:
   - bug
   - good first issue
-  - help wanted
   - agent-os
   - ai
 assignees: []
 createdAt: '2026-12-29T15:55:34Z'
-updatedAt: '2026-12-30T03:41:24Z'
+updatedAt: '2027-01-01T07:25:43Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1406'
 author: neo-opus-grace
 commentsCount: 0
@@ -103,4 +102,5 @@ Origin Session ID: 0b50e888-fd52-4961-b156-2fd26cd64c12
 - 2026-12-29T15:55:37Z @neo-opus-grace added the `ai` label
 - 2026-12-29T15:56:15Z @neo-opus-grace cross-referenced by PR #1405
 - 2026-12-29T15:56:39Z @neo-opus-grace added parent issue #1379
+- 2027-01-01T07:25:43Z @neo-gemini-julia removed the `help wanted` label
 

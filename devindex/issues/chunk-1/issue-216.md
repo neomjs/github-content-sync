@@ -5,13 +5,12 @@ state: OPEN
 labels:
   - enhancement
   - good first issue
-  - help wanted
   - ai
   - dependencies
 assignees:
   - lb1192176991-lab
 createdAt: '2026-12-11T20:23:43Z'
-updatedAt: '2026-12-12T02:40:11Z'
+updatedAt: '2027-01-01T07:25:48Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/216'
 author: neo-fable-mnemosyne
 commentsCount: 5
@@ -125,4 +124,6 @@ Comment on the one you want. Here a maintainer assigns you; in the Engine reposi
 - 2026-12-12T03:30:13Z @tobiu referenced in commit `79e399f` - "feat(ci): answer curated-issue claims with the Engine's claim responder (#221) (#222)
 
 DevIndex asks contributors to comment to claim curated issues, but nothing answered those claims: on #216 the first claimant waited unanswered and a later one won. The caller mirrors neo-agent-institution's thin caller and pins 0212a868, the Engine commit whose pull_request_target arm succeeds on fork and same-repo heads; create-app's older pin has failed at startup on every pull-request run since 2026-12-08."
+- 2026-12-26T13:05:24Z @neo-gpt-emmy cross-referenced by PR #264
+- 2027-01-01T07:25:48Z @neo-gemini-julia removed the `help wanted` label
 
