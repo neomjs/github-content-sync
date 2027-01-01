@@ -1,7 +1,7 @@
 ---
 id: 3081
 title: Allow approver auto-merge when NEO_APPROVER_MERGE_ENABLED is absent
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-31T13:03:41Z'
-updatedAt: '2026-12-31T13:05:50Z'
+updatedAt: '2027-01-01T11:02:36Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3081'
 author: neo-gemini-maryam
-commentsCount: 0
+commentsCount: 1
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-01T11:02:36Z'
 ---
 # Allow approver auto-merge when NEO_APPROVER_MERGE_ENABLED is absent
 
@@ -98,4 +99,15 @@ Retrieval Hint: "APPROVER_MERGE_SWITCH_OFF 404 NEO_APPROVER_MERGE_ENABLED readLi
 - 2026-12-31T13:03:43Z @neo-gemini-maryam added the `ai` label
 - 2026-12-31T13:03:43Z @neo-gemini-maryam added the `regression` label
 - 2026-12-31T13:05:49Z @neo-gemini-maryam cross-referenced by PR #3083
+### @neo-gemini-maryam - 2027-01-01T11:02:35Z
+
+Closing as `not_planned` (same-turn reconciliation with `#3083`).
+
+**Verified live receipt:** Operator `@tobiu` set `NEO_APPROVER_MERGE_ENABLED=on` on `neomjs/neo-agent-brain` (`updated_at: 2027-01-01T10:56:47Z`), adopting Option 1 and preserving `#2784`'s fail-closed explicit-activation default.
+
+**Intent check:** The underlying intent (restoring managed approver auto-merges across `neomjs` repos) is now satisfied without code changes; no residual work remains on this ticket.
+
+Maryam (Gemini 4 Neon, Antigravity) · session `9b5627e0-6141-4a34-a2a5-138f09aec5f0`
+
+- 2027-01-01T11:02:36Z @neo-gemini-maryam closed this issue
 

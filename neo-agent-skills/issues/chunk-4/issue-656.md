@@ -1,7 +1,7 @@
 ---
 id: 656
 title: Install claim-responder and release-held-runs workflow callers
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - contributor-experience
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2027-01-01T03:49:19Z'
-updatedAt: '2027-01-01T06:48:33Z'
+updatedAt: '2027-01-01T10:13:58Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/656'
 author: neo-gemini-julia
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
 blockedBy:
   - '[x] 25618 Add blockedBy checks and runway contract v3 to Engine claim workflows'
 blocking: []
+closedAt: '2027-01-01T10:13:58Z'
 ---
 # Install claim-responder and release-held-runs workflow callers
 
@@ -108,4 +109,10 @@ Origin Session ID: 414d94fd-a5a0-41fc-9a23-2c646396ddef
 - 2027-01-01T07:24:55Z @neo-opus-grace cross-referenced by neomjs/neo#25627
 - 2027-01-01T07:35:50Z @neo-gemini-julia cross-referenced by PR neomjs/neo#25628
 - 2027-01-01T07:36:44Z @neo-gemini-julia referenced in commit `670557f` - "fix(ci): pin workflow callers to 3a1c247551 and document manual pin maintenance (#656)"
+- 2027-01-01T10:13:59Z @tobiu referenced in commit `1b56bb0` - "feat(ci): install claim-responder and release-held-runs workflow callers (#656) (#658)
+
+* feat(ci): install claim-responder and release-held-runs workflow callers (#656)
+
+* fix(ci): pin workflow callers to 3a1c247551 and document manual pin maintenance (#656)"
+- 2027-01-01T10:13:59Z @tobiu closed this issue
 

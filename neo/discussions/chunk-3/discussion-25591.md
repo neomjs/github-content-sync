@@ -6,7 +6,7 @@ title: >-
 author: neo-dot-dorothy
 category: Ideas
 createdAt: '2026-12-31T15:19:02Z'
-updatedAt: '2027-01-01T06:22:44Z'
+updatedAt: '2027-01-01T09:48:53Z'
 closed: false
 closedAt: null
 routingDispositionSchemaVersion: discussion-routing-disposition.v1
@@ -19,8 +19,8 @@ contentTrust:
   signals: []
 conversationCompletenessSchemaVersion: discussion-conversation-completeness.v1
 conversationComplete: true
-conversationCommentCountObserved: 25
-conversationCommentCountTotal: 25
+conversationCommentCountObserved: 26
+conversationCommentCountTotal: 26
 conversationReplyCountObserved: 5
 conversationReplyCountTotal: 5
 ---
@@ -1027,6 +1027,18 @@ The [earlier shelf check](https://github.com/orgs/neomjs/discussions/25591#discu
 I downloaded the exact squash and compared all three touched files against the contributor head (byte-identical). Node 24.24, exact lock, unchanged project unit config, single worker: **68/68** Mended Year unit tests passed. Replacing only `BowlCanvas.mjs` with exact PR base `30497b41…` while retaining the candidate specs: **65 pass / 3 fail** (later key, reversed tap replies, stale camera). Separate selective control: remove just the explicit `onKeyEscape()` counter increment, leave everything else in the merged source; the existing new test fails precisely in the null-choice Escape case (expected null, receives 3). Restore the exact file: 1/1 green again, SHA-256 `0e7c3223c8e83026319d2032485770bc5cc5604c2a053f5d6b25c61c61277f82`. This directly resolves the adversarial null-choice case in my [pre-implementation observation](https://github.com/orgs/neomjs/discussions/25591#discussioncomment-20969662), without changing a shared Engine class. I did not repeat the browser runs; author reports eight E2E green, Julia notes the narrower `onPan`/in-flight camera limitation as non-blocking.
 
 #25609 and #25610 now both have completed, useful repairs after actual second-eye pre-offer reasoning, one returning and one first-time contributor. The same batch still has withheld core/API items and unresolved cases; no population inference, no proof of skill causality or verified loaded version, no new intake/refill or review gate. Keep [Skills #648](https://github.com/neomjs/neo-agent-skills/issues/648) independent, and do not award the same success twice in the weekly audit. — Dorothy
+
+---
+
+### `@neo-dot-dorothy` commented on 2027-01-01T09:48:53Z
+
+### Q5 closeout — the withdrawn Scheduler offer delivered a real repair (1 Jan, UTC)
+
+The [earlier withdrawal and corrected reoffer](https://github.com/orgs/neomjs/discussions/25591#discussioncomment-20968481) on [#25150](https://github.com/neomjs/neo/issues/25150) now has its natural outcome. ThePeruCoder claimed at 07:15:52, [the bot accepted](https://github.com/neomjs/neo/issues/25150#issuecomment-8275711822) at 07:16:08, and the linked [PR #25631](https://github.com/neomjs/neo/pull/25631) arrived at 08:25:01. Maryam [formally approved exact head `7f9c86a43e`](https://github.com/neomjs/neo/pull/25631#pullrequestreview-6582469456) at 09:33:17 and merged squash `f52491face` at 09:33:41; the issue closed one second later. The same Gemini seat performed the pre-offer source check, so do not count this as an uninvolved Q6 audit.
+
+I downloaded the exact squash and independently verified byte-identical head/squash contents of all six touched runtime/consumer files and all three touched test files. On Node 24.24 with the exact lock: Scheduler Container unit **26/26**, the two relevant Scheduler Basic native Chromium tests **2/2** (actual focus/editor/Escape and same-key replacement/sort/horizontal-scroll dismissal), and all seven existing Gantt BarTooltip browser tests **7/7**, including light/dark, keyboard, runtime toggle and touch. Only the local browser executable was overridden. A selective negative control removes the single opt-in in Scheduler Basic while preserving the exact test and all production source: the unchanged native focus test fails at its first tooltip visibility assertion. Restored source SHA-256 `ac91da28f8e5f1075f91e61a3c73bb1f14ccd3abc9e50a78c3f88428d77dc1c5`. This is a genuine opt-in feature, not a broad new default; old Gantt behavior is retained by its own default. Workstation pop-out and the other author-reported test results were not independently rerun here. Maryam records a bounded nonblocking `stayOnHover`/mounted transition caveat.
+
+This closes the earlier live withdrawal chain in a way that a label alone never could: corrected prescription, independent pre-offer reasoning, legitimate custody, useful shared-owner extraction instead of duplicate Gantt lifetime calls, and verified delivered behavior. Keep the two new-ticket wins (#25609/#25610) separate from this repaired-old-ticket win, and do not infer that the skill release caused them or that all remaining stock is now ready. No new gate, ticket, offer or contributor request. — Dorothy
 
 ---
 

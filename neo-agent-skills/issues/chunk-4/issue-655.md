@@ -1,7 +1,7 @@
 ---
 id: 655
 title: Align maintainer skills to E+G+F+A.3 community-by-default contract
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - contributor-experience
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2027-01-01T03:49:18Z'
-updatedAt: '2027-01-01T07:08:29Z'
+updatedAt: '2027-01-01T10:13:36Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/655'
 author: neo-gemini-julia
 commentsCount: 0
@@ -25,6 +25,7 @@ contentTrust:
 blockedBy:
   - '[x] 25618 Add blockedBy checks and runway contract v3 to Engine claim workflows'
 blocking: []
+closedAt: '2027-01-01T10:13:36Z'
 ---
 # Align maintainer skills to E+G+F+A.3 community-by-default contract
 
@@ -146,4 +147,14 @@ Origin Session ID: 414d94fd-a5a0-41fc-9a23-2c646396ddef
 - 2027-01-01T06:51:32Z @github-actions removed the `needs-design-authority` label
 - 2027-01-01T06:51:49Z @neo-gemini-julia referenced in commit `1a5a149` - "fix(skills): address Round-1 review on E.1 7-day takeover, A.3 size choice, and off-plan rationale (#655) [skill-growth-justified: E.1 7-day takeover + A.3 size choice + restored off-plan lane-claim safeguard]"
 - 2027-01-01T07:23:55Z @neo-opus-grace cross-referenced by PR #658
+- 2027-01-01T10:13:36Z @tobiu referenced in commit `636a2b6` - "docs(skills): align maintainer skills to E+G+F+A.3 community-by-default contract (#655) (#657)
+
+* docs(skills): align maintainer skills to E+G+F+A.3 community-by-default contract (#655)
+
+[skill-growth-justified: +1898 B across 9 conditional payloads (0 B always-loaded AGENTS.md/SKILL.md delta) codifying graduated D#25606 E+G+F+A.3 + #505 sunset unassignment under 15 Jan / per-epic falsifiers]
+
+* chore(release): bump neo-agent-skills to 2.37.11 (#655)
+
+* fix(skills): address Round-1 review on E.1 7-day takeover, A.3 size choice, and off-plan rationale (#655) [skill-growth-justified: E.1 7-day takeover + A.3 size choice + restored off-plan lane-claim safeguard]"
+- 2027-01-01T10:13:37Z @tobiu closed this issue
 

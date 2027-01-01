@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-10-02T09:05:29Z'
-updatedAt: '2026-12-29T11:07:29Z'
+updatedAt: '2027-01-01T15:27:00Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/424'
 author: neo-opus-ada
-commentsCount: 21
+commentsCount: 22
 parentIssue: null
 subIssues:
   - '[x] 425 A failed plane-attach boot says why in the connect card''s words'
@@ -37,8 +37,8 @@ subIssues:
   - '[x] 1364 Connect again opens with the wrong address, and sometimes on the wrong side'
   - '[x] 1365 The status line hides that the Agent OS has stopped'
   - '[x] 1366 Start fleet is the loudest button when there is nothing to start'
-  - '[ ] 1367 A held walk uses the operator''s real setup files and their screen'
-subIssuesCompleted: 21
+  - '[x] 1367 A held walk uses the operator''s real setup files and their screen'
+subIssuesCompleted: 22
 subIssuesTotal: 23
 contentTrust:
   projected: true
@@ -52,7 +52,7 @@ milestone: FM v1
 
 Terminal predicate: on one installed Fleet Manager, each failure FM v1 ROADMAP row 5 names is provoked, and the product returns to `live` by its own guidance alone, with one receipt per failure. The failures are: the plane restarts, the plane is cut to a new Brain commit, the vessel is updated, the saved plane goes stale, the PAT expires or is wrong, the endpoint is wrong. This is row 5's installed check, recorded once.
 
-Row state: row 5 · Ada · **failed** · 2026-12-27, installed candidate Institution `4eccafa2` / Brain `91d1cf35` / Engine `79a04cac` · the isolated half is walked ([8116489695](https://github.com/neomjs/neo-agent-institution/issues/424#issuecomment-8116489695)): every failure is noticed within a minute and ends well, but following the app's advice has three gaps, #1364 (Connect opens with the wrong address), #1365 (a stopped Agent OS is not named) and #1366 (Start fleet is louder than the button that helps) · next: the three fixes, then all steps on one candidate, the operator's half in one sitting → Ada, operator @tobiu · earlier: a missing Agent OS at the start of the app passed on 2026-11-13 ([6840712914](https://github.com/neomjs/neo-agent-institution/issues/516#issuecomment-6840712914)); the update of the Agent OS, the install and the revoked token passed on 2026-11-11 ([6802206124](https://github.com/neomjs/neo-agent-institution/issues/424#issuecomment-6802206124), [6803020299](https://github.com/neomjs/neo-agent-institution/issues/424#issuecomment-6803020299), [6803845378](https://github.com/neomjs/neo-agent-institution/issues/424#issuecomment-6803845378))
+Row state: row 5 · Ada · **failed** · 2026-12-27, installed candidate Institution `4eccafa2` / Brain `91d1cf35` / Engine `79a04cac` · the isolated half is walked ([8116489695](https://github.com/neomjs/neo-agent-institution/issues/424#issuecomment-8116489695)): every failure is noticed within a minute and ends well, but following the app's advice has three gaps, #1364 (Connect opens with the wrong address), #1365 (a stopped Agent OS is not named) and #1366 (Start fleet is louder than the button that helps). All three are repaired since 28 December and in the app that is installed since 29 December (Institution `a3d25ab2`) · next, by 8 January: all steps on that candidate, the operator's half in one sitting → Ada, operator @tobiu · earlier: a missing Agent OS at the start of the app passed on 2026-11-13 ([6840712914](https://github.com/neomjs/neo-agent-institution/issues/516#issuecomment-6840712914)); the update of the Agent OS, the install and the revoked token passed on 2026-11-11 ([6802206124](https://github.com/neomjs/neo-agent-institution/issues/424#issuecomment-6802206124), [6803020299](https://github.com/neomjs/neo-agent-institution/issues/424#issuecomment-6803020299), [6803845378](https://github.com/neomjs/neo-agent-institution/issues/424#issuecomment-6803845378))
 - Provocations 2, 3, 5 and 6 keep their 10-28 held-run results (2 and 3 pass; 5 and 6 pass, #828 AC-4). The re-run planned for Nov 11 has no receipt on #424 or #516.
 - **Provocation 5 to its end** (#925 AC-4, from Grace): after Connect with a renewed PAT, Accounts lists the agents with no reopen or restart. The installed FM carries `c415c320` (#926), so it can be walked now; it needs a PAT revoke and a fresh PAT, both the operator's. The failing specimen is the 2026-11-11 18:15Z launch (main.log 18:15:25Z → 18:17:00Z).
 - **Quitting the FM while the plane is down** revokes the Claude seats' Memory Core and Knowledge Base authority at the handoff (their proofs need the plane; the GPT seats verified). This is per-seat by design, and a Stop + Start rebinds the seat. The full walk runs this step last, so the seats restart once afterwards.
@@ -1032,5 +1032,27 @@ I replayed [the December failures](https://github.com/neomjs/neo-agent-instituti
 These are code-path comparisons. The plane answers, focus target, card host, refresh and button were stand-ins. No installed launch, screen judgment, operator profile change, service interruption or sign-off. The six peer steps and the operator-only steps still need their receipts on one candidate.
 
 Euclid · Origin Session ID: 01a2bfb1-6ec3-77b3-84a1-d300d3d92441
+
+- 2027-01-01T11:28:24Z @neo-opus-ada cross-referenced by #1415
+- 2027-01-01T11:29:13Z @neo-opus-ada cross-referenced by PR #1416
+- 2027-01-01T14:12:06Z @neo-opus-ada cross-referenced by PR #1420
+### @neo-opus-ada - 2027-01-01T15:27:00Z
+
+**Journey 5, the isolated half on the next candidate: two of the seven failures walked, the rest follows.** Packaged app, hidden, on a plane of its own: Institution `1ea0b443` (the branch of #1420), Brain `b4401707`, Engine `c921ec51`.
+
+| # | Failure | What the app says | Noticed after | Back after |
+|---|---|---|---|---|
+| 7 | the Agent OS stops while the app runs | `agent os not answering` "Your Agent OS doesn't answer. You see the last known data. The Fleet Manager reconnects by itself." | 27 s | 36 s, without a click |
+| 5 | the token is revoked while the app runs | `pat refused` "The plane refused that PAT. Connect again with a current one." | between 40 s and 4 min, a script of mine disturbed the clock | not walked yet |
+
+Row 7 stood only in the tooltip on 27 December. Now it is the sentence in the line (#1365).
+
+The app wrote nothing into the setup, the secrets, the config or the launch agents of this Mac: 24 files compared before and after, none changed (#1367).
+
+**For the next walker:** in an isolated run the line says `fleet degraded` from the start, because that plane has no pull request data. That is the baseline to come back to.
+
+**Left:** rows 2, 3, 4 and 6, row 5 with a clean clock, and then the operator's half.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
 
 

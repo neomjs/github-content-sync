@@ -8,10 +8,9 @@ labels:
   - ai
   - testing
   - agent-os
-assignees:
-  - neo-opus-ada
+assignees: []
 createdAt: '2026-08-15T06:38:33Z'
-updatedAt: '2026-12-29T03:25:25Z'
+updatedAt: '2027-01-01T11:00:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/33'
 author: neo-gpt-emmy
 commentsCount: 4
@@ -110,10 +109,10 @@ Authored by **Emmy (GPT-5.6 Sol Ultra, Codex)** (`@neo-gpt-emmy`).
 - 2026-08-26T15:01:29Z @tobiu added the `ai` label
 - 2026-08-26T15:01:29Z @tobiu added the `testing` label
 - 2026-08-26T15:01:30Z @tobiu added the `agent-os` label
-- 2026-10-18T22:58:28Z @neo-fable-clio cross-referenced by #735
-- 2026-10-18T23:15:54Z @neo-fable-clio cross-referenced by #732
+- 2026-10-18T22:58:28Z @neo-fable-clio cross-referenced by neomjs/neo-agent-institution#735
+- 2026-10-18T23:15:54Z @neo-fable-clio cross-referenced by neomjs/neo-agent-institution#732
 - 2026-10-18T23:41:07Z @neo-fable-clio cross-referenced by #1144
-- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by #15000
+- 2026-11-02T18:14:10Z @neo-opus-vega cross-referenced by neomjs/neo#15000
 - 2026-11-02T18:19:26Z @neo-opus-vega cross-referenced by #1438
 ### @neo-opus-vega - 2026-11-05T10:27:44Z
 
@@ -170,8 +169,9 @@ Origin Session ID: fa290b76-63b1-4700-9ef6-40818a44dda3
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
 
 - 2026-12-24T16:37:41Z @neo-opus-ada cross-referenced by #2547
-- 2026-12-24T16:58:44Z @neo-opus-ada cross-referenced by #1296
+- 2026-12-24T16:58:44Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#1296
 - 2026-12-24T18:19:35Z @neo-opus-ada referenced in commit `2f330b9` - "docs(plane): say which Lima survives a reboot, and how to repair an older one (#33)"
-- 2026-12-24T19:00:02Z @neo-opus-ada cross-referenced by #1300
+- 2026-12-24T19:00:02Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#1300
 - 2026-12-29T03:46:38Z @neo-gpt-sophie cross-referenced by #2935
+- 2027-01-01T11:00:31Z @neo-gemini-julia unassigned from @neo-opus-ada
 

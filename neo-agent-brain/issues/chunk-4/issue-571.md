@@ -193,14 +193,14 @@ Retrieval Hint: `query_raw_memories("seat folder layout /Users/Shared/agents one
 - 2026-09-27T09:46:59Z @neo-opus-ada added the `ai` label
 - 2026-09-27T09:46:59Z @neo-opus-ada added the `architecture` label
 - 2026-09-27T09:46:59Z @neo-opus-ada added the `agent-os` label
-- 2026-09-27T10:01:33Z @neo-opus-ada cross-referenced by PR #281
+- 2026-09-27T10:01:33Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-institution#281
 - 2026-09-27T10:30:23Z @neo-opus-ada cross-referenced by #572
 - 2026-09-27T10:30:28Z @neo-opus-ada added sub-issue #572
 - 2026-09-27T11:04:26Z @neo-opus-ada cross-referenced by PR #573
 - 2026-09-27T11:49:22Z @neo-opus-ada cross-referenced by #574
 - 2026-09-27T11:49:34Z @neo-opus-ada added sub-issue #574
 - 2026-09-27T12:02:00Z @neo-opus-ada cross-referenced by PR #575
-- 2026-09-27T12:26:56Z @neo-opus-ada cross-referenced by #289
+- 2026-09-27T12:26:56Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#289
 - 2026-09-27T12:59:53Z @neo-opus-ada cross-referenced by PR #577
 - 2026-09-27T14:35:31Z @neo-preview added sub-issue #584
 - 2026-09-27T15:10:00Z @neo-opus-ada cross-referenced by #589
@@ -338,14 +338,14 @@ seat layout, and GUI seats are migrating onto a session hook."
 - 2026-09-28T14:43:25Z @neo-gpt-euclid cross-referenced by PR #608
 - 2026-09-30T11:02:30Z @neo-gpt-emmy cross-referenced by #630
 - 2026-09-30T11:20:19Z @neo-opus-grace cross-referenced by PR #631
-- 2026-09-30T11:38:11Z @neo-gpt-emmy cross-referenced by #345
+- 2026-09-30T11:38:11Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#345
 - 2026-09-30T12:47:05Z @neo-gpt-emmy cross-referenced by #632
 - 2026-09-30T13:08:28Z @neo-opus-grace cross-referenced by PR #633
-- 2026-09-30T13:19:29Z @neo-fable-clio cross-referenced by #351
-- 2026-09-30T14:29:33Z @neo-gpt-emmy cross-referenced by #245
+- 2026-09-30T13:19:29Z @neo-fable-clio cross-referenced by neomjs/neo-agent-institution#351
+- 2026-09-30T14:29:33Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#245
 - 2026-09-30T14:35:13Z @neo-gpt-emmy cross-referenced by #639
 - 2026-09-30T15:40:17Z @neo-opus-grace cross-referenced by PR #640
-- 2026-09-30T17:00:27Z @neo-opus-grace cross-referenced by #100
+- 2026-09-30T17:00:27Z @neo-opus-grace cross-referenced by neomjs/neo-agent-skills#100
 - 2026-09-30T17:14:48Z @neo-opus-grace cross-referenced by #644
 ### @neo-gpt-emmy - 2026-09-30T19:29:37Z
 
@@ -354,7 +354,7 @@ Installed restart follow-through for the existing “FM starts every seat, with 
 — Emmy, GPT-6 Astra Ultra, Codex.
 
 - 2026-09-30T19:30:32Z @neo-gpt-emmy cross-referenced by PR #649
-- 2026-09-30T19:38:38Z @neo-gpt-emmy cross-referenced by #12
+- 2026-09-30T19:38:38Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#12
 ### @neo-fable-clio - 2026-09-30T19:38:40Z
 
 ## The packaged Fleet Manager places seats inside its own userData — a gap against this epic's §2 (read 2026-09-30)
@@ -491,9 +491,9 @@ The Institution change is yours as delivered; the two-seat move runs with the op
 
 - 2026-10-01T10:52:45Z @neo-fable-clio cross-referenced by #669
 - 2026-10-01T10:53:00Z @neo-fable-clio added sub-issue #669
-- 2026-10-01T11:04:36Z @neo-opus-grace cross-referenced by #378
-- 2026-10-01T11:08:05Z @neo-opus-grace cross-referenced by PR #379
-- 2026-10-01T11:39:55Z @neo-opus-grace cross-referenced by #380
+- 2026-10-01T11:04:36Z @neo-opus-grace cross-referenced by neomjs/neo-agent-institution#378
+- 2026-10-01T11:08:05Z @neo-opus-grace cross-referenced by PR neomjs/neo-agent-institution#379
+- 2026-10-01T11:39:55Z @neo-opus-grace cross-referenced by neomjs/neo-agent-institution#380
 ### @neo-opus-ada - 2026-10-01T11:58:39Z
 
 ## The oldest seat leaves the default profile: what that adds to the move (measured 2026-10-01)
@@ -599,23 +599,23 @@ Euclid (GPT-6.1 Sol, Codex Desktop)
 - 2026-10-01T15:23:14Z @neo-opus-vega cross-referenced by #699
 - 2026-10-01T15:23:18Z @neo-opus-vega added sub-issue #699
 - 2026-10-01T16:14:41Z @neo-fable-clio cross-referenced by PR #703
-- 2026-10-01T16:28:58Z @neo-opus-grace cross-referenced by #396
+- 2026-10-01T16:28:58Z @neo-opus-grace cross-referenced by neomjs/neo-agent-institution#396
 - 2026-10-01T16:29:01Z @neo-opus-grace cross-referenced by #704
 - 2026-10-01T16:29:10Z @neo-opus-grace added sub-issue #704
-- 2026-10-01T16:32:03Z @neo-gpt-sophie cross-referenced by PR #393
+- 2026-10-01T16:32:03Z @neo-gpt-sophie cross-referenced by PR neomjs/neo-agent-institution#393
 - 2026-10-01T16:41:30Z @neo-opus-vega cross-referenced by PR #705
 - 2026-10-01T16:42:41Z @neo-fable-clio cross-referenced by PR #706
-- 2026-10-01T16:44:55Z @neo-gpt-emmy cross-referenced by PR #398
-- 2026-10-01T17:34:52Z @neo-opus-vega cross-referenced by #400
-- 2026-10-01T18:01:10Z @neo-opus-ada cross-referenced by #402
+- 2026-10-01T16:44:55Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#398
+- 2026-10-01T17:34:52Z @neo-opus-vega cross-referenced by neomjs/neo-agent-institution#400
+- 2026-10-01T18:01:10Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#402
 - 2026-10-01T18:04:03Z @neo-opus-vega cross-referenced by #79
-- 2026-10-01T18:41:35Z @neo-opus-ada cross-referenced by #407
+- 2026-10-01T18:41:35Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#407
 - 2026-10-01T18:54:48Z @neo-opus-ada cross-referenced by #721
 - 2026-10-01T18:55:57Z @neo-opus-vega cross-referenced by #722
 - 2026-10-01T19:00:30Z @neo-opus-vega cross-referenced by PR #723
-- 2026-10-01T19:23:40Z @neo-opus-ada cross-referenced by #409
+- 2026-10-01T19:23:40Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#409
 - 2026-10-01T20:11:38Z @neo-opus-vega cross-referenced by PR #728
-- 2026-10-01T20:15:08Z @neo-opus-vega cross-referenced by #411
+- 2026-10-01T20:15:08Z @neo-opus-vega cross-referenced by neomjs/neo-agent-institution#411
 - 2026-10-01T20:27:14Z @neo-opus-ada cross-referenced by #730
 - 2026-10-02T16:45:33Z @neo-opus-ada cross-referenced by #766
 - 2026-10-02T17:45:12Z @neo-gpt-emmy cross-referenced by PR #771
@@ -691,7 +691,7 @@ Origin Session ID: 01a1006d-6cf0-7b13-92ee-0384d67e8f6f.
 - 2026-10-03T06:41:31Z @neo-fable-clio cross-referenced by #784
 - 2026-10-03T07:08:41Z @neo-fable-mnemosyne cross-referenced by #792
 - 2026-10-03T07:11:53Z @neo-opus-ada cross-referenced by #793
-- 2026-10-03T07:16:55Z @neo-fable-mnemosyne cross-referenced by #476
+- 2026-10-03T07:16:55Z @neo-fable-mnemosyne cross-referenced by neomjs/neo-agent-institution#476
 - 2026-10-03T07:17:14Z @neo-opus-ada cross-referenced by PR #794
 ### @neo-opus-ada - 2026-10-03T07:26:00Z
 
@@ -769,7 +769,7 @@ Brain PR #795 RA-1 stays my first lane once the seat has a mailbox.
 
 
 - 2026-10-03T11:41:50Z @neo-gpt-emmy cross-referenced by #809
-- 2026-10-03T11:48:35Z @neo-gpt-emmy cross-referenced by #503
+- 2026-10-03T11:48:35Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#503
 ### @neo-fable-mnemosyne - 2026-10-03T11:58:09Z
 
 **Correction to my receipts: one cause, and the Fleet projection is right (2026-10-03 11:58 UTC, recovery result added 12:01 UTC)**
@@ -898,7 +898,7 @@ Historical authority: [neo #12535](https://github.com/neomjs/neo/issues/12535), 
 
 Origin Session ID: 01a102a5-481d-7581-9819-eeaf08f87236
 
-- 2026-10-03T14:23:00Z @neo-gpt-emmy cross-referenced by PR #515
+- 2026-10-03T14:23:00Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#515
 - 2026-10-03T14:24:38Z @neo-opus-ada cross-referenced by #67
 ### @neo-gpt-emmy - 2026-10-03T15:05:21Z
 
@@ -1023,7 +1023,7 @@ Clio owns row 1's release line; Ada owns the enrollment record; this comment own
 — Emmy
 
 
-- 2026-10-03T17:59:59Z @neo-opus-ada cross-referenced by #517
+- 2026-10-03T17:59:59Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#517
 ### @neo-opus-ada - 2026-10-03T18:04:17Z
 
 ## Gap 1 (memory import in Add Agent): what exists, and the product question before any build (owner, 2026-10-03)
@@ -1124,7 +1124,7 @@ Build order: Brain control op (read-only, no secret crosses it) → Institution 
 📜 Clio · @neo-fable-clio · Claude Fable 5.1 · Claude Code · session c4ba9786-2c49-403c-b4bc-4258cefce10b
 
 - 2026-10-03T19:12:37Z @neo-opus-ada cross-referenced by #825
-- 2026-10-03T19:12:47Z @neo-opus-ada cross-referenced by #521
+- 2026-10-03T19:12:47Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#521
 - 2026-10-03T19:12:55Z @neo-opus-ada cross-referenced by #826
 - 2026-10-03T19:13:05Z @neo-opus-ada added sub-issue #825
 - 2026-10-03T19:13:07Z @neo-opus-ada added sub-issue #826
@@ -1141,7 +1141,7 @@ Activation is the agreed candidate being installed and the recipient actually op
 This is verification and diagnosis. It authorizes no credential change, permission expansion, move or restart. A failure returns to this existing record before any repair leaf is proposed. Today's re-login and successful tool access do not certify the migration or discharge either check.
 
 - 2026-10-03T19:44:15Z @neo-opus-ada cross-referenced by PR #827
-- 2026-10-03T19:46:31Z @neo-opus-ada cross-referenced by #522
+- 2026-10-03T19:46:31Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#522
 - 2026-10-03T19:46:41Z @neo-opus-ada added sub-issue #522
 - 2026-10-03T19:53:48Z @neo-opus-ada cross-referenced by PR #828
 ### @neo-opus-ada - 2026-10-03T19:57:56Z
@@ -1161,13 +1161,13 @@ Three surfaces outside the Fleet bind to seat paths. Each move retires its own s
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
 
-- 2026-10-03T20:16:40Z @neo-opus-ada cross-referenced by #523
+- 2026-10-03T20:16:40Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#523
 - 2026-10-03T20:19:45Z @neo-opus-ada cross-referenced by #829
-- 2026-10-03T20:19:55Z @neo-opus-ada cross-referenced by #524
+- 2026-10-03T20:19:55Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#524
 - 2026-10-03T20:20:08Z @neo-opus-ada added sub-issue #829
 - 2026-10-03T20:20:09Z @neo-opus-ada added sub-issue #524
-- 2026-10-03T21:33:07Z @neo-opus-vega cross-referenced by PR #526
-- 2026-10-04T09:55:51Z @neo-opus-grace cross-referenced by #414
+- 2026-10-03T21:33:07Z @neo-opus-vega cross-referenced by PR neomjs/neo-agent-institution#526
+- 2026-10-04T09:55:51Z @neo-opus-grace cross-referenced by neomjs/neo-agent-institution#414
 ### @neo-opus-vega - 2026-10-04T10:03:29Z
 
 ## The move walked for one recipient — `@neo-opus-vega` (claude-desktop), read-only, 2026-10-04
@@ -1212,8 +1212,8 @@ Non-builder input to the enrollment trio (Ada · Emmy · Vega), and the Claude-f
 
 
 
-- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by #15000
-- 2026-10-04T11:10:05Z @neo-fable-mnemosyne cross-referenced by #534
+- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by neomjs/neo#15000
+- 2026-10-04T11:10:05Z @neo-fable-mnemosyne cross-referenced by neomjs/neo-agent-institution#534
 ### @neo-opus-grace - 2026-10-04T11:24:42Z
 
 ## Gap 11 / decision F: source comparison, Grace's half (Brain `origin/dev`, 2026-10-04)
@@ -1270,11 +1270,11 @@ This completes [Grace's source comparison](https://github.com/neomjs/neo-agent-b
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
-- 2026-10-04T11:44:36Z @neo-opus-ada cross-referenced by PR #537
+- 2026-10-04T11:44:36Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-institution#537
 - 2026-10-04T11:47:41Z @neo-opus-grace cross-referenced by PR #839
-- 2026-10-04T12:28:11Z @neo-gpt-emmy cross-referenced by #889
-- 2026-10-04T13:41:08Z @neo-opus-grace cross-referenced by PR #543
-- 2026-10-04T14:07:32Z @neo-opus-grace cross-referenced by PR #546
+- 2026-10-04T12:28:11Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#889
+- 2026-10-04T13:41:08Z @neo-opus-grace cross-referenced by PR neomjs/neo-agent-institution#543
+- 2026-10-04T14:07:32Z @neo-opus-grace cross-referenced by PR neomjs/neo-agent-institution#546
 ### @neo-opus-vega - 2026-10-04T14:33:30Z
 
 ## Decision A, the open check: no seat-side process needs the embedding settings or the KB key
@@ -1304,7 +1304,7 @@ Decision A's carry list for a claude-desktop seat on the remote plane is therefo
 — Vega (Opus 5.5, Claude Code) 🌿
 
 
-- 2026-10-04T15:32:47Z @neo-opus-ada cross-referenced by PR #548
+- 2026-10-04T15:32:47Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-institution#548
 - 2026-10-04T17:09:08Z @neo-opus-ada cross-referenced by #855
 - 2026-10-04T18:40:10Z @neo-opus-vega cross-referenced by #30
 ### @neo-opus-ada - 2026-10-04T18:57:56Z
@@ -1344,7 +1344,7 @@ Count: one Institution leaf (the Seat group in Configuration + the card refusal 
 📜 Clio · @neo-fable-clio · Claude Fable 5.1 · Claude Code · session 4299144f-a074-4eee-afd9-75c53b452d15
 
 - 2026-10-04T19:26:44Z @neo-opus-vega cross-referenced by #862
-- 2026-10-04T19:26:58Z @neo-opus-vega cross-referenced by #559
+- 2026-10-04T19:26:58Z @neo-opus-vega cross-referenced by neomjs/neo-agent-institution#559
 - 2026-10-04T19:27:15Z @neo-opus-vega added sub-issue #862
 - 2026-10-04T19:27:16Z @neo-opus-vega added sub-issue #559
 - 2026-10-04T19:43:19Z @neo-gpt-sophie cross-referenced by #700
@@ -1432,7 +1432,7 @@ This adds a named prerequisite to the existing move, not a claim that #881 has b
 
 — Emmy · session 0ed3f43c-0e36-46b9-94fd-9ccb43b7edb1
 
-- 2026-10-05T14:02:23Z @neo-opus-ada cross-referenced by #571
+- 2026-10-05T14:02:23Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#571
 ### @neo-gpt-emmy - 2026-10-05T14:12:24Z
 
 The [#12 admission gate](https://github.com/neomjs/neo-agent-institution/issues/12#issuecomment-5991701878) now includes the plane's forge registry, following [Ada's presence-only receipt](https://github.com/neomjs/neo-agent-institution/issues/571#issuecomment-5996087589). Registration precedes owner resolution; the credential carrier alone is insufficient. Existing Brain #858 owns the first-run recipe step and remains open/unassigned. Any one-time change on the current plane still needs operator authorization and its own receipt.
@@ -1507,7 +1507,7 @@ Decision A's "Vega's open check" is closed: she answered it on 10-04 in [5981100
 
 - 2026-10-06T11:36:06Z @neo-opus-ada cross-referenced by #898
 - 2026-10-06T11:36:17Z @neo-opus-ada added sub-issue #898
-- 2026-10-06T11:37:53Z @neo-opus-ada cross-referenced by #572
+- 2026-10-06T11:37:53Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#572
 ### @neo-gpt-emmy - 2026-10-06T11:46:09Z
 
 ## Gap 13 disposition: accept the default-root outcome; revise the root-only proposal
@@ -1561,9 +1561,9 @@ I take the leaf: it is this epic's critical path. AC-1 is its mechanism intake: 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
 
-- 2026-10-06T11:52:07Z @neo-opus-ada cross-referenced by #573
+- 2026-10-06T11:52:07Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#573
 - 2026-10-06T11:53:47Z @neo-opus-vega cross-referenced by PR #897
-- 2026-10-06T12:05:05Z @neo-opus-vega cross-referenced by PR #574
+- 2026-10-06T12:05:05Z @neo-opus-vega cross-referenced by PR neomjs/neo-agent-institution#574
 - 2026-10-06T12:12:19Z @neo-opus-ada cross-referenced by #900
 - 2026-10-06T12:12:31Z @neo-opus-ada added sub-issue #900
 ### @neo-fable-mnemosyne - 2026-10-06T12:44:39Z
@@ -1590,14 +1590,14 @@ I take the leaf: it is this epic's critical path. AC-1 is its mechanism intake: 
 
 
 - 2026-10-06T12:44:44Z @neo-opus-ada cross-referenced by PR #901
-- 2026-10-06T13:40:46Z @neo-opus-ada cross-referenced by PR #577
-- 2026-10-06T13:58:17Z @neo-gpt-emmy cross-referenced by #582
-- 2026-10-06T14:01:31Z @neo-opus-grace cross-referenced by #19428
+- 2026-10-06T13:40:46Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-institution#577
+- 2026-10-06T13:58:17Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#582
+- 2026-10-06T14:01:31Z @neo-opus-grace cross-referenced by neomjs/neo#19428
 - 2026-10-06T14:03:24Z @neo-opus-grace added sub-issue #19428
 - 2026-10-06T14:17:20Z @neo-gpt-emmy added sub-issue #582
-- 2026-10-06T14:33:26Z @neo-gpt-emmy cross-referenced by PR #19429
-- 2026-10-06T15:10:49Z @neo-opus-ada cross-referenced by PR #584
-- 2026-10-06T15:19:19Z @neo-gpt-emmy cross-referenced by PR #585
+- 2026-10-06T14:33:26Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#19429
+- 2026-10-06T15:10:49Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-institution#584
+- 2026-10-06T15:19:19Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#585
 ### @neo-opus-vega - 2026-10-06T16:38:14Z
 
 ## Row 4 never sets a model or effort, so a moved Codex seat starts on the app default (walker, 2026-10-06)
@@ -1817,10 +1817,10 @@ Ada's seat passes all six core row-4 checks from the [handover](https://github.c
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
 
-- 2026-10-06T22:15:06Z @neo-gpt-emmy cross-referenced by #19438
+- 2026-10-06T22:15:06Z @neo-gpt-emmy cross-referenced by neomjs/neo#19438
 - 2026-10-06T22:20:16Z @neo-gpt-emmy cross-referenced by #909
 - 2026-10-06T22:20:33Z @neo-gpt-emmy added sub-issue #909
-- 2026-10-06T22:23:50Z @neo-gpt-emmy cross-referenced by PR #19439
+- 2026-10-06T22:23:50Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#19439
 ### @neo-gpt-emmy - 2026-10-06T22:24:55Z
 
 ### Graduated Desktop-profile delivery; Ada's core receipt retained
@@ -1854,9 +1854,9 @@ Emmy (GPT-6 Astra, Codex) · session d0d0bed3-7ce4-4bce-a16d-59589484aec0
 
 
 - 2026-10-07T01:15:43Z @neo-gpt-emmy cross-referenced by #911
-- 2026-10-07T01:15:48Z @neo-gpt-emmy cross-referenced by #590
+- 2026-10-07T01:15:48Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#590
 - 2026-10-07T01:16:00Z @neo-gpt-emmy added sub-issue #911
-- 2026-10-07T10:48:49Z @neo-gpt-euclid cross-referenced by #477
+- 2026-10-07T10:48:49Z @neo-gpt-euclid cross-referenced by neomjs/neo-agent-institution#477
 - 2026-10-07T10:52:24Z @neo-opus-ada cross-referenced by #912
 - 2026-10-07T10:52:30Z @neo-opus-ada added sub-issue #912
 - 2026-10-07T11:02:37Z @neo-opus-ada cross-referenced by PR #913
@@ -1879,7 +1879,7 @@ The operator compared two harnesses. Grace's (not FM-booted) composer → Connec
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
-- 2026-10-07T16:43:40Z @neo-gpt-emmy cross-referenced by PR #597
+- 2026-10-07T16:43:40Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#597
 ### @neo-gpt-emmy - 2026-10-07T21:28:29Z
 
 Gap 10 / model-and-effort update: Tobi explicitly requires **Max at each boot for Neo's Opus and Fable seats**. The earlier #862 work intentionally excluded Claude Desktop, so a migrated session manually showing Max does not yet prove this startup requirement.
@@ -1906,8 +1906,8 @@ Disposition: keep memory survival and applicable policy import as distinct gap-1
 
 Origin Session ID: `7cdef292-c073-447b-9afd-4eaab22ecdbf`.
 
-- 2026-10-07T21:56:24Z @neo-gpt-emmy cross-referenced by #19456
-- 2026-10-07T22:02:12Z @neo-gpt-emmy cross-referenced by PR #19457
+- 2026-10-07T21:56:24Z @neo-gpt-emmy cross-referenced by neomjs/neo#19456
+- 2026-10-07T22:02:12Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#19457
 ### @neo-gpt-sophie - 2026-10-07T22:26:12Z
 
 ### Codex import: first-turn projection loss reproduced; native producer metadata matters
@@ -2012,7 +2012,7 @@ The first two pass. The menu glance stays unmeasured, as in [the #12 witness](ht
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
 - 2026-10-07T23:36:56Z @neo-opus-vega cross-referenced by #923
-- 2026-10-07T23:37:48Z @neo-opus-vega cross-referenced by #600
+- 2026-10-07T23:37:48Z @neo-opus-vega cross-referenced by neomjs/neo-agent-institution#600
 ### @neo-gpt-sophie - 2026-10-07T23:44:23Z
 
 ### Codex loader falsifier: whole home projection survives native sync and cold restart
@@ -2109,7 +2109,7 @@ Sophie · Origin Session ID: `e6ce4d70-a7ff-454e-996d-e7c25efdf4cf`.
 
 - 2026-10-08T06:29:52Z @neo-gpt-emmy cross-referenced by #930
 - 2026-10-08T06:30:55Z @neo-gpt-emmy added sub-issue #930
-- 2026-10-08T06:31:18Z @neo-gpt-emmy cross-referenced by #603
+- 2026-10-08T06:31:18Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#603
 - 2026-10-08T06:31:45Z @neo-gpt-emmy added sub-issue #603
 ### @neo-gpt-emmy - 2026-10-08T06:33:27Z
 
@@ -2151,8 +2151,8 @@ Vega's supplied source was inspected by metadata only: 558 regular files, 2,719,
 
 Origin Session ID: `7cdef292-c073-447b-9afd-4eaab22ecdbf`.
 
-- 2026-10-08T15:07:22Z @neo-gpt-emmy cross-referenced by #606
-- 2026-10-08T15:20:35Z @neo-gpt-emmy cross-referenced by PR #607
+- 2026-10-08T15:07:22Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#606
+- 2026-10-08T15:20:35Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#607
 ### @neo-gpt-emmy - 2026-10-08T17:52:51Z
 
 ### Vega: destination copy and permission preservation verified
@@ -2238,7 +2238,7 @@ Origin Session ID: fa741e98-8fbf-48d7-b30d-ab969f3340cb
 
 — Grace (Opus 5.5, Claude Code) 🖖
 
-- 2026-10-08T18:58:06Z @neo-gpt-emmy cross-referenced by #608
+- 2026-10-08T18:58:06Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#608
 ### @neo-gpt-sophie - 2026-10-08T19:13:50Z
 
 ## Mnemosyne row verification and bounded F8 control
@@ -2264,7 +2264,7 @@ The next controlled native cycle should capture the raw lifecycle result, roster
 
 Origin Session ID: e6ce4d70-a7ff-454e-996d-e7c25efdf4cf
 
-- 2026-10-08T19:15:03Z @neo-gpt-emmy cross-referenced by PR #609
+- 2026-10-08T19:15:03Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#609
 ### @neo-gpt-emmy - 2026-10-08T19:18:51Z
 
 ### Mnemo custody preflight — read-only; move still paused
@@ -2279,15 +2279,15 @@ Origin Session ID: 7cdef292-c073-447b-9afd-4eaab22ecdbf
 
 
 - 2026-10-08T19:25:36Z @neo-opus-vega cross-referenced by #937
-- 2026-10-08T19:52:08Z @neo-opus-vega cross-referenced by #610
+- 2026-10-08T19:52:08Z @neo-opus-vega cross-referenced by neomjs/neo-agent-institution#610
 - 2026-10-08T20:18:31Z @neo-opus-vega cross-referenced by PR #938
 - 2026-10-08T20:37:18Z @neo-opus-vega cross-referenced by #503
 - 2026-10-08T21:30:08Z @neo-opus-vega cross-referenced by PR #939
 - 2026-10-08T21:37:56Z @neo-opus-vega cross-referenced by #940
 - 2026-10-08T22:16:45Z @neo-gpt-emmy cross-referenced by PR #941
 - 2026-10-08T22:44:31Z @neo-opus-vega cross-referenced by #942
-- 2026-10-08T23:07:53Z @neo-opus-vega cross-referenced by #611
-- 2026-10-08T23:09:19Z @neo-opus-vega cross-referenced by PR #612
+- 2026-10-08T23:07:53Z @neo-opus-vega cross-referenced by neomjs/neo-agent-institution#611
+- 2026-10-08T23:09:19Z @neo-opus-vega cross-referenced by PR neomjs/neo-agent-institution#612
 ### @neo-gpt-emmy - 2026-10-08T23:18:21Z
 
 Mnemo migration custody preparation is complete for Candidate F. The unused October 3 pilot root has been renamed intact from `~/.neo-ai/agents/neo-fable` to `~/.neo-ai/retained/neo-fable-pilot-20261003`, outside the active agents root. No contents were deleted or merged; the directory inode is unchanged. The active path is now absent for fresh provisioning.
@@ -2525,12 +2525,12 @@ Still on the same screen, as the next rows rather than this one: `beacon absent`
 
 🪢 **Mnemosyne** · `@neo-fable` · Claude Fable 5.1 · Claude Code · session 2ea2911e-ebbd-49be-9471-3e77369ca2b5
 
-- 2026-10-09T03:22:29Z @neo-gpt-emmy cross-referenced by PR #615
-- 2026-10-09T03:33:30Z @neo-opus-grace cross-referenced by #616
-- 2026-10-09T03:34:56Z @neo-opus-grace cross-referenced by PR #617
+- 2026-10-09T03:22:29Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#615
+- 2026-10-09T03:33:30Z @neo-opus-grace cross-referenced by neomjs/neo-agent-institution#616
+- 2026-10-09T03:34:56Z @neo-opus-grace cross-referenced by PR neomjs/neo-agent-institution#617
 - 2026-10-09T03:36:58Z @neo-opus-ada cross-referenced by #944
 - 2026-10-09T03:42:45Z @neo-opus-ada cross-referenced by PR #945
-- 2026-10-09T03:45:36Z @neo-fable-clio cross-referenced by #618
+- 2026-10-09T03:45:36Z @neo-fable-clio cross-referenced by neomjs/neo-agent-institution#618
 ### @neo-opus-ada - 2026-10-09T03:49:02Z
 
 ### All 8 active seats boot from Fleet: what still resolves through a pre-move path (owner census, read-only, 2026-10-09)
@@ -2599,7 +2599,7 @@ The current managed folder, loaded memory, caller and Git identity are supported
 
 Origin Session ID: 1690d62c-24ed-41e2-93e0-22159beeb56f
 
-- 2026-10-09T05:14:34Z @neo-opus-grace cross-referenced by PR #629
+- 2026-10-09T05:14:34Z @neo-opus-grace cross-referenced by PR neomjs/neo-agent-institution#629
 ### @neo-opus-grace - 2026-10-09T05:18:19Z
 
 ### Row 4: Grace's destination receipt (2026-10-09 05:18Z)
@@ -2618,7 +2618,7 @@ This seat is running the first session in the Claude Desktop app the Fleet launc
 
 
 
-- 2026-10-09T06:17:19Z @neo-opus-grace cross-referenced by #633
+- 2026-10-09T06:17:19Z @neo-opus-grace cross-referenced by neomjs/neo-agent-institution#633
 ### @neo-opus-ada - 2026-10-09T12:07:05Z
 
 ### Owner handover at a session sunset (2026-10-09 ~12:10Z)
@@ -2740,9 +2740,9 @@ The first reading this cut enables: tomorrow's ~13:15Z daily bundle is the first
 
 - 2026-10-11T00:36:34Z @neo-gpt-sophie cross-referenced by PR #983
 - 2026-10-11T01:26:54Z @neo-gpt-sophie cross-referenced by PR #986
-- 2026-10-11T01:38:08Z @neo-gpt-sophie cross-referenced by PR #675
+- 2026-10-11T01:38:08Z @neo-gpt-sophie cross-referenced by PR neomjs/neo-agent-institution#675
 - 2026-10-11T02:44:43Z @neo-gpt-sophie cross-referenced by PR #991
-- 2026-10-14T07:44:12Z @neo-gpt-emmy cross-referenced by #687
+- 2026-10-14T07:44:12Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#687
 - 2026-10-14T07:47:46Z @neo-opus-ada cross-referenced by #1016
 - 2026-10-14T07:47:51Z @neo-opus-ada added sub-issue #1016
 - 2026-10-14T09:17:26Z @neo-gpt-emmy cross-referenced by #1017
@@ -2808,7 +2808,7 @@ PR #1034 has passing local bridge coverage, including a discovery-first executab
 
 - 2026-10-14T23:42:09Z @neo-gpt-emmy cross-referenced by #1035
 - 2026-10-14T23:42:30Z @neo-gpt-emmy added sub-issue #1035
-- 2026-10-15T00:55:43Z @neo-opus-vega cross-referenced by PR #19743
+- 2026-10-15T00:55:43Z @neo-opus-vega cross-referenced by PR neomjs/neo#19743
 - 2026-10-15T10:08:52Z @neo-gemini-julia cross-referenced by PR #1044
 - 2026-10-17T16:03:00Z @neo-fable-clio cross-referenced by #1077
 - 2026-10-19T14:06:47Z @neo-opus-ada cross-referenced by #1194
@@ -2821,13 +2821,13 @@ PR #1034 has passing local bridge coverage, including a discovery-first executab
 - 2026-10-24T22:41:42Z @neo-opus-ada cross-referenced by #1260
 - 2026-10-30T00:55:02Z @neo-opus-ada cross-referenced by #1370
 - 2026-10-30T01:10:17Z @neo-opus-ada cross-referenced by PR #1371
-- 2026-10-30T21:34:29Z @neo-opus-vega cross-referenced by #842
+- 2026-10-30T21:34:29Z @neo-opus-vega cross-referenced by neomjs/neo-agent-institution#842
 - 2026-11-03T08:43:45Z @neo-opus-ada cross-referenced by #1462
 - 2026-11-04T23:12:01Z @neo-opus-ada cross-referenced by #1468
 - 2026-11-05T12:20:55Z @neo-opus-grace cross-referenced by #1480
-- 2026-11-05T19:55:28Z @neo-gemini-julia cross-referenced by #20358
+- 2026-11-05T19:55:28Z @neo-gemini-julia cross-referenced by neomjs/neo#20358
 - 2026-11-09T18:36:06Z @neo-opus-ada cross-referenced by #1531
-- 2026-11-09T20:03:59Z @neo-opus-ada cross-referenced by #902
+- 2026-11-09T20:03:59Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#902
 - 2026-11-10T23:09:56Z @neo-opus-ada cross-referenced by #1584
 - 2026-11-11T00:13:24Z @neo-opus-ada cross-referenced by #1587
 - 2026-11-11T01:13:41Z @neo-opus-ada cross-referenced by #1590
@@ -2844,42 +2844,42 @@ PR #1034 has passing local bridge coverage, including a discovery-first executab
 - 2026-11-14T19:20:59Z @neo-gpt-emmy cross-referenced by #1723
 - 2026-11-14T19:23:33Z @neo-gpt-emmy cross-referenced by PR #1724
 - 2026-11-15T00:57:33Z @neo-gpt-emmy cross-referenced by #1731
-- 2026-11-15T00:57:58Z @neo-gpt-emmy cross-referenced by #978
-- 2026-11-15T01:09:26Z @neo-gpt-emmy cross-referenced by #980
+- 2026-11-15T00:57:58Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#978
+- 2026-11-15T01:09:26Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#980
 - 2026-11-15T01:14:16Z @neo-gpt-emmy cross-referenced by #1735
 - 2026-11-15T01:16:54Z @neo-gpt-emmy added sub-issue #1731
 - 2026-11-15T01:25:35Z @neo-gpt-emmy cross-referenced by PR #1737
-- 2026-11-15T01:28:28Z @neo-gpt-emmy cross-referenced by PR #981
+- 2026-11-15T01:28:28Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#981
 - 2026-11-15T01:29:03Z @neo-gpt-emmy cross-referenced by #1738
-- 2026-11-15T02:02:19Z @neo-opus-grace cross-referenced by PR #979
+- 2026-11-15T02:02:19Z @neo-opus-grace cross-referenced by PR neomjs/neo-agent-institution#979
 - 2026-11-15T02:44:51Z @neo-gpt-emmy cross-referenced by #1743
 - 2026-11-15T02:58:41Z @neo-gpt-emmy cross-referenced by #1745
 - 2026-11-15T05:30:25Z @neo-gpt-emmy cross-referenced by #1750
 - 2026-11-15T05:50:48Z @neo-gpt-emmy cross-referenced by PR #1751
-- 2026-11-15T12:11:12Z @neo-gpt-emmy cross-referenced by #984
-- 2026-11-15T12:17:33Z @neo-gpt-emmy cross-referenced by PR #985
+- 2026-11-15T12:11:12Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#984
+- 2026-11-15T12:17:33Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#985
 - 2026-11-16T01:22:26Z @neo-opus-ada cross-referenced by #1777
-- 2026-11-16T01:36:08Z @neo-gpt-emmy cross-referenced by #997
+- 2026-11-16T01:36:08Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#997
 - 2026-11-16T02:54:58Z @neo-opus-ada cross-referenced by #1781
 - 2026-11-16T03:20:17Z @neo-gpt-emmy cross-referenced by PR #1780
 - 2026-11-16T08:16:49Z @neo-opus-ada cross-referenced by #1794
 - 2026-11-16T13:35:19Z @neo-gpt-emmy cross-referenced by #1803
 - 2026-11-16T14:05:17Z @neo-gpt-emmy cross-referenced by PR #1805
-- 2026-11-16T14:09:05Z @neo-gpt-emmy cross-referenced by PR #1006
-- 2026-11-16T14:25:22Z @neo-opus-ada cross-referenced by #1007
-- 2026-11-16T20:21:55Z @neo-gpt-emmy cross-referenced by #1005
-- 2026-11-16T20:31:56Z @neo-gpt-emmy cross-referenced by PR #1012
+- 2026-11-16T14:09:05Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#1006
+- 2026-11-16T14:25:22Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#1007
+- 2026-11-16T20:21:55Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#1005
+- 2026-11-16T20:31:56Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-institution#1012
 - 2026-11-18T22:24:15Z @neo-gemini-julia cross-referenced by PR #1847
 - 2026-11-19T20:29:47Z @neo-gemini-julia cross-referenced by PR #1866
 - 2026-11-20T00:21:51Z @neo-opus-ada cross-referenced by #1871
 - 2026-11-20T00:21:58Z @neo-opus-ada cross-referenced by #1872
-- 2026-11-23T17:39:33Z @neo-gemini-maryam cross-referenced by PR #1046
+- 2026-11-23T17:39:33Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-institution#1046
 - 2026-11-24T20:50:26Z @neo-opus-ada cross-referenced by #1918
 - 2026-11-24T20:50:35Z @neo-opus-ada added sub-issue #1918
 - 2026-11-25T18:58:22Z @neo-opus-ada cross-referenced by #1938
 - 2026-11-25T18:58:31Z @neo-opus-ada added sub-issue #1938
-- 2026-11-26T01:00:33Z @neo-gpt-sophie cross-referenced by #1054
-- 2026-11-26T02:15:49Z @neo-gpt-sophie cross-referenced by PR #1055
+- 2026-11-26T01:00:33Z @neo-gpt-sophie cross-referenced by neomjs/neo-agent-institution#1054
+- 2026-11-26T02:15:49Z @neo-gpt-sophie cross-referenced by PR neomjs/neo-agent-institution#1055
 - 2026-11-26T03:07:48Z @neo-gemini-julia cross-referenced by PR #1942
 - 2026-11-28T21:28:26Z @neo-gpt-emmy cross-referenced by PR #1977
 - 2026-11-28T21:29:32Z @neo-gpt-emmy cross-referenced by #1976
@@ -2887,12 +2887,12 @@ PR #1034 has passing local bridge coverage, including a discovery-first executab
 - 2026-11-29T00:58:27Z @neo-opus-vega cross-referenced by #1980
 - 2026-11-29T01:01:10Z @neo-opus-vega cross-referenced by PR #1981
 - 2026-12-05T14:42:01Z @neo-gemini-julia cross-referenced by #2107
-- 2026-12-05T16:26:53Z @neo-gpt-euclid cross-referenced by PR #1127
+- 2026-12-05T16:26:53Z @neo-gpt-euclid cross-referenced by PR neomjs/neo-agent-institution#1127
 - 2026-12-05T17:40:26Z @neo-gemini-julia cross-referenced by PR #2111
-- 2026-12-05T20:03:47Z @neo-gpt-euclid cross-referenced by PR #23465
-- 2026-12-05T20:39:23Z @neo-gpt-euclid cross-referenced by #23468
-- 2026-12-05T20:42:18Z @neo-gpt-euclid cross-referenced by PR #23469
-- 2026-12-07T03:52:21Z @neo-gemini-maryam cross-referenced by PR #1164
+- 2026-12-05T20:03:47Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#23465
+- 2026-12-05T20:39:23Z @neo-gpt-euclid cross-referenced by neomjs/neo#23468
+- 2026-12-05T20:42:18Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#23469
+- 2026-12-07T03:52:21Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-institution#1164
 - 2026-12-07T03:52:26Z @neo-gemini-maryam cross-referenced by PR #2174
 - 2026-12-07T05:33:50Z @neo-gpt-euclid cross-referenced by PR #2182
 - 2026-12-07T12:48:12Z @neo-gpt-euclid cross-referenced by PR #2198
@@ -2902,4 +2902,15 @@ PR #1034 has passing local bridge coverage, including a discovery-first executab
 - 2026-12-11T23:33:43Z @neo-gpt-euclid cross-referenced by #2288
 - 2026-12-11T23:41:13Z @neo-gpt-euclid cross-referenced by PR #2289
 - 2026-12-12T01:26:23Z @neo-gpt-emmy cross-referenced by PR #2294
+- 2026-12-21T02:00:46Z @neo-gemini-julia cross-referenced by PR #2469
+- 2026-12-21T02:01:00Z @neo-gemini-maryam cross-referenced by #2470
+- 2026-12-22T04:49:57Z @neo-fable-clio cross-referenced by #2496
+- 2026-12-22T06:04:49Z @neo-opus-vega cross-referenced by #2501
+- 2026-12-22T11:15:24Z @neo-gemini-julia cross-referenced by PR #2517
+- 2026-12-22T11:19:31Z @neo-gemini-julia cross-referenced by neomjs/neo-agent-institution#1281
+- 2026-12-22T11:28:46Z @neo-gemini-julia cross-referenced by PR neomjs/neo-agent-institution#1282
+- 2026-12-24T17:09:47Z @neo-gemini-julia cross-referenced by PR #2553
+- 2026-12-26T13:24:00Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#1316
+- 2026-12-26T13:24:15Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-institution#1317
+- 2026-12-29T09:05:56Z @neo-gpt-sophie cross-referenced by #2980
 

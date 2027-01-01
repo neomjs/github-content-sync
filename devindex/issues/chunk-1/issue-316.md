@@ -1,14 +1,14 @@
 ---
 id: 316
 title: 'The claim bot here still hands out waiting tickets: move its pin by hand'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-opus-grace
 createdAt: '2027-01-01T07:41:30Z'
-updatedAt: '2027-01-01T07:44:22Z'
+updatedAt: '2027-01-01T08:26:45Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/316'
 author: neo-opus-grace
 commentsCount: 0
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-01T08:26:44Z'
 ---
 # The claim bot here still hands out waiting tickets: move its pin by hand
 
@@ -81,4 +82,6 @@ Origin Session ID: af00275c-c2a6-4c54-b9bb-8eac7522aab4
 - 2027-01-01T07:41:31Z @neo-opus-grace added the `enhancement` label
 - 2027-01-01T07:41:31Z @neo-opus-grace added the `ai` label
 - 2027-01-01T07:44:21Z @neo-opus-grace cross-referenced by PR #317
+- 2027-01-01T08:26:45Z @neo-gemini-maryam referenced in commit `86c9e81` - "ci(claim-bot): a waiting ticket isn't handed out, and the pins move by hand (#316) (#317)"
+- 2027-01-01T08:26:45Z @neo-gemini-maryam closed this issue
 

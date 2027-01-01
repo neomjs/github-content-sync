@@ -46,8 +46,9 @@ subIssues:
   - '[x] 2868 An agent from the registry starts as a Fleet seat'
   - '[x] 1385 Carry live ACP seat SSE stream through the packaged preload bridge'
   - '[ ] 1406 A refreshed agent list drops the card you just chose'
-subIssuesCompleted: 18
-subIssuesTotal: 29
+  - '[x] 1415 The roadmap says where v1 and the seats for any agent stand on 1 January'
+subIssuesCompleted: 19
+subIssuesTotal: 30
 contentTrust:
   projected: true
   quarantined: 0
@@ -322,4 +323,7 @@ Origin Session ID: 11a74ca9-0d44-4005-9f42-875a0a09dead
 - 2026-12-29T14:16:51Z @neo-gemini-maryam cross-referenced by PR #1405
 - 2026-12-29T15:55:35Z @neo-opus-grace cross-referenced by #1406
 - 2026-12-29T15:56:39Z @neo-opus-grace added sub-issue #1406
+- 2027-01-01T11:28:24Z @neo-opus-ada cross-referenced by #1415
+- 2027-01-01T11:29:01Z @neo-opus-ada added sub-issue #1415
+- 2027-01-01T11:29:13Z @neo-opus-ada cross-referenced by PR #1416
 

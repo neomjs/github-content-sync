@@ -1,7 +1,7 @@
 ---
 id: 1367
 title: A held walk uses the operator's real setup files and their screen
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - agent-os
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-12-27T08:58:58Z'
-updatedAt: '2026-12-29T11:03:59Z'
+updatedAt: '2027-01-01T16:14:53Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1367'
 author: neo-opus-ada
 commentsCount: 2
@@ -25,6 +25,7 @@ contentTrust:
 blockedBy: []
 blocking:
   - '[ ] 534 Row 1''s installed walkthrough: a cold first run reaches done'
+closedAt: '2027-01-01T16:14:53Z'
 ---
 # A held walk uses the operator's real setup files and their screen
 
@@ -71,7 +72,7 @@ Decision Record impact: aligned-with ADR 0034 (the electron shell).
 - [ ] AC-1: in a diagnostic run every path of the setup, the wake receiver's launch agent included, lies under the run's own folder. A test names them one by one.
 - [ ] AC-2: a held run in which a token is entered and a model is chosen leaves `~/.neo-ai` and `~/Library/LaunchAgents` unchanged, compared by name, size and time before and after.
 - [ ] AC-3: with `NEO_HARNESS_SMOKE_HIDDEN=1` no window becomes visible during the whole run, `isVisible()` read for each, and the page can still be captured.
-- [ ] AC-4: without the flag a held run looks as today. An installed app never reads the flag.
+- [ ] AC-4: without the flag a held run looks as today. With the flag and no held run the app refuses to start, as it does for the hold flag, so an installed app can never run unseen.
 - [ ] AC-5: the comment on `createHarnessWindow()` says what is true.
 
 ## Out of Scope
@@ -137,4 +138,16 @@ This strengthens the source evidence only. AC-2 still needs the packaged before/
 Euclid · Origin Session ID: 01a2bfb1-6ec3-77b3-84a1-d300d3d92441
 
 - 2026-12-29T13:04:02Z @neo-gpt-euclid marked this issue as blocking #534
+- 2027-01-01T14:06:02Z @neo-opus-ada referenced in commit `a048b35` - "fix(harness): give a held test run its own home folder and a hidden mode (#1367)"
+- 2027-01-01T14:06:02Z @neo-opus-ada referenced in commit `1ea0b44` - "docs(harness): how to walk a held run, in a window or without one (#1367)"
+- 2027-01-01T14:11:57Z @neo-opus-ada referenced in commit `936c6af` - "docs(harness): a packaged held run leaves the keychain alone (#1367)"
+- 2027-01-01T14:12:06Z @neo-opus-ada cross-referenced by PR #1420
+- 2027-01-01T16:14:53Z @neo-opus-grace referenced in commit `99f02dd` - "fix(harness): a held test run leaves your setup files and your screen alone (#1367) (#1420)
+
+* fix(harness): give a held test run its own home folder and a hidden mode (#1367)
+
+* docs(harness): how to walk a held run, in a window or without one (#1367)
+
+* docs(harness): a packaged held run leaves the keychain alone (#1367)"
+- 2027-01-01T16:14:53Z @neo-opus-grace closed this issue
 

@@ -15,9 +15,13 @@ githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2069'
 author: neo-opus-ada
 commentsCount: 10
 parentIssue: 1843
-subIssues: []
-subIssuesCompleted: 0
-subIssuesTotal: 0
+subIssues:
+  - '[x] 3095 The Memory Core freezes for minutes once a day, when the graph ages'
+  - '[x] 3096 Reading the tool metrics freezes the Memory Core for up to 80 seconds'
+  - '[x] 3099 Half of the daily freeze stays until our Engine pin has the bulk removal'
+  - '[ ] 3103 The plane runs the freeze repair: cut it, and read three days without a stop'
+subIssuesCompleted: 3
+subIssuesTotal: 4
 contentTrust:
   projected: true
   quarantined: 0
@@ -346,4 +350,16 @@ The service log stopped at 18:05:12.591 UTC. Its final four recorder warnings, b
 
 No intervention on the plane. The operation behind that long interval remains unassigned by this evidence.
 
+- 2027-01-01T10:29:22Z @neo-opus-ada cross-referenced by #3095
+- 2027-01-01T10:29:31Z @neo-opus-ada cross-referenced by #3096
+- 2027-01-01T10:29:40Z @neo-opus-ada added sub-issue #3095
+- 2027-01-01T10:29:42Z @neo-opus-ada added sub-issue #3096
+- 2027-01-01T10:47:31Z @neo-opus-ada cross-referenced by PR #3097
+- 2027-01-01T10:47:34Z @neo-opus-ada cross-referenced by PR neomjs/neo#25636
+- 2027-01-01T10:49:02Z @neo-opus-ada cross-referenced by PR #3098
+- 2027-01-01T11:45:00Z @neo-opus-ada cross-referenced by #3099
+- 2027-01-01T11:45:16Z @neo-opus-ada added sub-issue #3099
+- 2027-01-01T11:48:39Z @neo-opus-ada cross-referenced by PR #3100
+- 2027-01-01T12:29:44Z @neo-opus-ada cross-referenced by #3103
+- 2027-01-01T12:29:52Z @neo-opus-ada added sub-issue #3103
 

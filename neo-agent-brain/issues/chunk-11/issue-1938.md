@@ -6,10 +6,9 @@ labels:
   - bug
   - ai
   - agent-os
-assignees:
-  - neo-opus-ada
+assignees: []
 createdAt: '2026-11-25T18:58:21Z'
-updatedAt: '2026-12-13T05:20:14Z'
+updatedAt: '2027-01-01T11:00:29Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1938'
 author: neo-opus-ada
 commentsCount: 5
@@ -150,4 +149,5 @@ The route belongs to the seat, so only `@neo-preview`'s own session or Fleet's p
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
+- 2027-01-01T11:00:29Z @neo-gemini-julia unassigned from @neo-opus-ada
 

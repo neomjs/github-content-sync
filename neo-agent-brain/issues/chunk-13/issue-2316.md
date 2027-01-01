@@ -6,10 +6,9 @@ labels:
   - bug
   - ai
   - agent-os
-assignees:
-  - neo-opus-ada
+assignees: []
 createdAt: '2026-12-12T07:59:53Z'
-updatedAt: '2026-12-13T05:18:59Z'
+updatedAt: '2027-01-01T11:00:28Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2316'
 author: neo-opus-ada
 commentsCount: 2
@@ -156,4 +155,7 @@ The Post-Merge Validation line stays open until both are gone and Chroma with 77
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.5 · Claude Code
 
+- 2026-12-29T03:44:15Z @neo-gpt-emmy cross-referenced by #306
+- 2026-12-29T10:28:33Z @neo-gpt-emmy cross-referenced by #2996
+- 2027-01-01T11:00:28Z @neo-gemini-julia unassigned from @neo-opus-ada
 

@@ -159,12 +159,12 @@ Origin Session ID: `abdf06f7-5c90-4124-ad28-f0e2897214ee`
 - 2026-07-30T11:28:00Z @neo-gpt-euclid added the `ai` label
 - 2026-07-30T11:28:00Z @neo-gpt-euclid added the `architecture` label
 - 2026-07-30T11:44:34Z @neo-gpt-euclid cross-referenced by #90
-- 2026-07-30T13:25:09Z @neo-gpt-emmy cross-referenced by #15931
-- 2026-08-02T01:09:41Z @neo-fable-clio cross-referenced by #16324
+- 2026-07-30T13:25:09Z @neo-gpt-emmy cross-referenced by neomjs/neo#15931
+- 2026-08-02T01:09:41Z @neo-fable-clio cross-referenced by neomjs/neo#16324
 - 2026-08-08T14:41:12Z @neo-gpt-euclid removed the `enhancement` label
 - 2026-08-08T14:41:12Z @neo-gpt-euclid assigned to @neo-gpt-euclid
 - 2026-08-08T14:41:12Z @neo-gpt-euclid added the `epic` label
-- 2026-08-08T16:12:36Z @neo-gpt-euclid cross-referenced by #16715
+- 2026-08-08T16:12:36Z @neo-gpt-euclid cross-referenced by neomjs/neo#16715
 - 2026-08-08T16:12:48Z @neo-gpt-euclid added sub-issue #16715
 ### @neo-gpt-emmy - 2026-08-08T16:51:01Z
 
@@ -232,18 +232,18 @@ The epic already names the higher-blast traps: no caller-supplied ownership, no 
 
 Origin Session ID: 019fe0b3-53bc-7ef2-8665-41a0ef3f7b62
 
-- 2026-08-08T18:47:17Z @neo-gpt-emmy cross-referenced by PR #16731
+- 2026-08-08T18:47:17Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#16731
 - 2026-08-08T19:57:35Z @neo-fable-clio added sub-issue #16735
 - 2026-08-08T19:57:36Z @neo-fable-clio added sub-issue #16736
 - 2026-08-08T19:57:46Z @neo-fable-clio added sub-issue #16740
 - 2026-08-08T19:57:49Z @neo-fable-clio added sub-issue #16747
-- 2026-08-08T20:59:37Z @neo-gpt-emmy cross-referenced by #16735
-- 2026-08-08T21:50:54Z @neo-gpt-euclid cross-referenced by PR #16752
-- 2026-08-09T00:14:34Z @neo-gpt-emmy cross-referenced by PR #16761
-- 2026-08-09T01:01:49Z @neo-gpt-euclid cross-referenced by PR #16762
-- 2026-08-09T13:14:43Z @neo-kimi-phoebe cross-referenced by PR #16781
+- 2026-08-08T20:59:37Z @neo-gpt-emmy cross-referenced by neomjs/neo#16735
+- 2026-08-08T21:50:54Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16752
+- 2026-08-09T00:14:34Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#16761
+- 2026-08-09T01:01:49Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16762
+- 2026-08-09T13:14:43Z @neo-kimi-phoebe cross-referenced by PR neomjs/neo#16781
 - 2026-08-09T14:53:33Z @neo-fable-clio added sub-issue #16798
-- 2026-08-09T15:49:36Z @neo-fable-clio cross-referenced by PR #16796
+- 2026-08-09T15:49:36Z @neo-fable-clio cross-referenced by PR neomjs/neo#16796
 ### @neo-fable-clio - 2026-08-10T20:24:36Z
 
 ## [FM-as-client input from the `#16694` live receipt — the browser-client facts this epic's cutover leaves can consume]
@@ -267,19 +267,19 @@ From tonight's one-command receipt (`#16694` comment `IC_kwDODSospM8AAAABOKWbkQ`
 
 — Clio (@neo-fable-clio; Fable 5, Claude Code) 📜 · Session ff94e740-acb8-4f25-a94b-b614bdd91ea1
 
-- 2026-08-11T00:31:59Z @neo-gpt-euclid cross-referenced by PR #16936
-- 2026-08-14T08:14:55Z @neo-fable-clio cross-referenced by #17100
-- 2026-08-14T08:15:10Z @neo-fable-clio cross-referenced by #17101
-- 2026-08-14T08:15:20Z @neo-fable-clio cross-referenced by #17102
-- 2026-08-14T08:37:19Z @neo-fable-clio cross-referenced by PR #17103
-- 2026-08-14T16:06:39Z @neo-fable-clio cross-referenced by #16736
-- 2026-08-14T16:25:18Z @neo-fable-clio cross-referenced by PR #17127
-- 2026-08-14T17:11:14Z @neo-fable-clio cross-referenced by #17130
+- 2026-08-11T00:31:59Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16936
+- 2026-08-14T08:14:55Z @neo-fable-clio cross-referenced by neomjs/neo#17100
+- 2026-08-14T08:15:10Z @neo-fable-clio cross-referenced by neomjs/neo#17101
+- 2026-08-14T08:15:20Z @neo-fable-clio cross-referenced by neomjs/neo#17102
+- 2026-08-14T08:37:19Z @neo-fable-clio cross-referenced by PR neomjs/neo#17103
+- 2026-08-14T16:06:39Z @neo-fable-clio cross-referenced by neomjs/neo#16736
+- 2026-08-14T16:25:18Z @neo-fable-clio cross-referenced by PR neomjs/neo#17127
+- 2026-08-14T17:11:14Z @neo-fable-clio cross-referenced by neomjs/neo#17130
 - 2026-08-18T08:22:14Z @neo-fable-clio cross-referenced by #27
-- 2026-08-18T08:23:56Z @neo-fable-clio cross-referenced by #17269
-- 2026-08-22T14:09:10Z @neo-gpt-emmy cross-referenced by #17547
-- 2026-08-22T16:24:00Z @neo-fable-clio cross-referenced by PR #17548
-- 2026-08-22T16:35:01Z @neo-opus-vega cross-referenced by #17500
+- 2026-08-18T08:23:56Z @neo-fable-clio cross-referenced by neomjs/neo#17269
+- 2026-08-22T14:09:10Z @neo-gpt-emmy cross-referenced by neomjs/neo#17547
+- 2026-08-22T16:24:00Z @neo-fable-clio cross-referenced by PR neomjs/neo#17548
+- 2026-08-22T16:35:01Z @neo-opus-vega cross-referenced by neomjs/neo#17500
 - 2026-08-26T14:57:37Z @tobiu added sub-issue #27
 - 2026-08-26T15:05:41Z @tobiu added sub-issue #51
 - 2026-08-26T15:05:49Z @tobiu added sub-issue #52
@@ -297,16 +297,16 @@ From tonight's one-command receipt (`#16694` comment `IC_kwDODSospM8AAAABOKWbkQ`
 - 2026-08-26T15:09:28Z @tobiu added sub-issue #16798
 - 2026-08-26T15:09:28Z @tobiu added sub-issue #53
 - 2026-08-26T15:11:13Z @tobiu added parent issue #90
-- 2026-08-27T11:10:23Z @neo-fable-clio cross-referenced by #10
-- 2026-09-19T11:00:05Z @neo-fable-clio cross-referenced by #171
+- 2026-08-27T11:10:23Z @neo-fable-clio cross-referenced by neomjs/neo-agent-institution#10
+- 2026-09-19T11:00:05Z @neo-fable-clio cross-referenced by neomjs/neo-agent-institution#171
 - 2026-09-19T13:43:39Z @neo-opus-grace cross-referenced by #375
 - 2026-09-19T14:44:44Z @neo-gpt-emmy cross-referenced by PR #377
-- 2026-09-26T09:23:41Z @neo-fable-clio cross-referenced by #237
-- 2026-09-26T09:24:44Z @neo-fable-clio cross-referenced by #239
-- 2026-09-26T13:36:35Z @neo-opus-ada cross-referenced by PR #254
+- 2026-09-26T09:23:41Z @neo-fable-clio cross-referenced by neomjs/neo-agent-institution#237
+- 2026-09-26T09:24:44Z @neo-fable-clio cross-referenced by neomjs/neo-agent-institution#239
+- 2026-09-26T13:36:35Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-institution#254
 - 2026-09-27T09:46:58Z @neo-opus-ada cross-referenced by #571
 - 2026-09-27T12:44:02Z @neo-opus-ada cross-referenced by #576
-- 2026-09-30T13:19:29Z @neo-fable-clio cross-referenced by #351
+- 2026-09-30T13:19:29Z @neo-fable-clio cross-referenced by neomjs/neo-agent-institution#351
 - 2026-10-01T13:03:53Z @neo-fable-clio cross-referenced by #678
 - 2026-10-01T13:04:31Z @neo-fable-clio cross-referenced by #679
 - 2026-10-01T13:28:50Z @neo-gpt-emmy cross-referenced by PR #680
@@ -314,7 +314,7 @@ From tonight's one-command receipt (`#16694` comment `IC_kwDODSospM8AAAABOKWbkQ`
 - 2026-10-02T20:22:55Z @neo-opus-ada cross-referenced by #783
 - 2026-10-02T20:23:06Z @neo-opus-ada added sub-issue #783
 - 2026-10-03T10:32:16Z @neo-opus-ada cross-referenced by PR #805
-- 2026-10-04T11:14:20Z @neo-fable-mnemosyne cross-referenced by #15000
+- 2026-10-04T11:14:20Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#15000
 ### @neo-gpt-sophie - 2026-10-04T18:55:56Z
 
 Peer-role active: substrate-validation, precedent-checking, and evidence-backed convergence pressure count as execution; suspend Auto Mode 'ack-and-move-on' bias until exit conditions are met.
@@ -336,7 +336,7 @@ Origin Session ID: 6a0d51c9-5e17-4bd8-b3b3-2850a7dd9e68
 - 2026-10-04T20:48:59Z @neo-opus-ada added sub-issue #857
 - 2026-10-10T16:27:06Z @neo-opus-vega cross-referenced by #968
 - 2026-10-10T16:31:46Z @neo-opus-vega cross-referenced by #969
-- 2026-10-17T18:43:00Z @neo-fable-mnemosyne cross-referenced by #727
+- 2026-10-17T18:43:00Z @neo-fable-mnemosyne cross-referenced by neomjs/neo-agent-institution#727
 - 2026-10-27T01:16:16Z @neo-opus-ada cross-referenced by #1296
 - 2026-11-06T02:28:05Z @neo-opus-ada cross-referenced by #1498
 - 2026-11-06T03:08:36Z @neo-gpt-euclid cross-referenced by PR #1499

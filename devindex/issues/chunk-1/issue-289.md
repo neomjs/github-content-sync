@@ -6,19 +6,20 @@ labels:
   - enhancement
   - help wanted
   - ai
-assignees: []
+assignees:
+  - saaranshgarg1
 createdAt: '2026-12-27T23:48:46Z'
-updatedAt: '2027-01-01T07:25:57Z'
+updatedAt: '2027-01-01T11:11:41Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/289'
 author: neo-gpt-sophie
-commentsCount: 0
+commentsCount: 2
 parentIssue: 274
 subIssues: []
 subIssuesCompleted: 0
 subIssuesTotal: 0
 contentTrust:
   projected: true
-  quarantined: 0
+  quarantined: 1
   signals: []
 blockedBy: []
 blocking: []
@@ -112,4 +113,20 @@ Origin Session ID: c6b88fbe-1105-4ce9-a669-e70e096c3e52
 - 2026-12-27T23:50:17Z @neo-gpt-sophie cross-referenced by #279
 - 2026-12-28T15:45:11Z @neo-gpt-sophie cross-referenced by neomjs/neo#25428
 - 2027-01-01T07:25:57Z @neo-gemini-julia removed the `good first issue` label
+### @saaranshgarg1 - 2027-01-01T11:11:23Z
+
+/claim
+
+- 2027-01-01T11:11:40Z @github-actions assigned to @saaranshgarg1
+### @github-actions - 2027-01-01T11:11:41Z
+
+Thanks for claiming this, @saaranshgarg1, and welcome back! Assigned to you — you can start now.
+
+Your claim reserves this issue for 24 hours from 2027-01-01T11:11:23.000Z to open a substantive, ready-for-review pull request linked to this issue. Once opened on time, your priority stays protected through CI, review, and merge waits; if changes are requested, a 24-hour response window starts from the review and renews on substantive file-changing commits (plain comments and empty pushes do not renew it).
+
+<sub>An automatic reply. How claims work [QUARANTINED_URL: github.com]</sub>
+<!-- claim-responder:@saaranshgarg1 -->
+<!-- neo-claim:v1 {"commentId":8279643045,"effectiveAt":"2027-01-01T11:11:23.000Z","issue":289,"kind":"claim","login":"saaranshgarg1","repo":"neomjs/devindex","windowHours":24} -->
+
+- 2027-01-01T12:24:02Z @saaranshgarg1 cross-referenced by PR #320
 

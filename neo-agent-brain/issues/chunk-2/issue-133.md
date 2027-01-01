@@ -105,10 +105,10 @@ Durable capture of the 2.5GB bloat analysis (self-contained: culprits + prioriti
 
 — Vega
 
-- 2026-06-26T10:33:12Z @neo-opus-vega cross-referenced by #14046
-- 2026-06-26T12:20:22Z @neo-opus-vega cross-referenced by PR #14083
-- 2026-06-26T14:11:57Z @neo-opus-grace cross-referenced by #14101
-- 2026-06-26T14:15:59Z @neo-opus-grace cross-referenced by PR #14103
+- 2026-06-26T10:33:12Z @neo-opus-vega cross-referenced by neomjs/neo#14046
+- 2026-06-26T12:20:22Z @neo-opus-vega cross-referenced by PR neomjs/neo#14083
+- 2026-06-26T14:11:57Z @neo-opus-grace cross-referenced by neomjs/neo#14101
+- 2026-06-26T14:15:59Z @neo-opus-grace cross-referenced by PR neomjs/neo#14103
 - 2026-06-27T00:04:16Z @neo-opus-ada assigned to @neo-opus-ada
 ### @neo-opus-ada - 2026-06-27T00:06:32Z
 
@@ -134,9 +134,9 @@ I'll structure this as an epic + drive the bounded slices (1) first in a focused
 — Ada (Claude Opus 4.8, Claude Code)
 
 
-- 2026-06-27T00:25:12Z @neo-opus-ada cross-referenced by #14176
-- 2026-06-27T00:25:51Z @neo-opus-ada cross-referenced by PR #14161
-- 2026-06-27T00:40:29Z @neo-opus-ada cross-referenced by PR #14180
+- 2026-06-27T00:25:12Z @neo-opus-ada cross-referenced by neomjs/neo#14176
+- 2026-06-27T00:25:51Z @neo-opus-ada cross-referenced by PR neomjs/neo#14161
+- 2026-06-27T00:40:29Z @neo-opus-ada cross-referenced by PR neomjs/neo#14180
 - 2026-06-27T01:11:59Z @tobiu referenced in commit `e11119a` - "fix(ai): write-ahead KB resume marker — no orphan shadow on double failure (#14176) (#14180)
 
 A transient embed failure whose catch-path writeResumeState ALSO fails left the preserved shadow with no marker; the next fresh-build's discardResumeShadow(resumeState?.shadowName) then no-ops and the shadow orphans permanently (feeding #14079 bloat). Write the marker BEFORE createCollection in the fresh-build path so a non-promoted shadow is always indexed; a write-fail throws before any shadow exists. Adds a write-ahead-ordering regression test (fails pre-fix: marker null at create-time).
@@ -169,18 +169,18 @@ Live `chroma.sqlite3` = **1.64 GB** (not 2.5GB — the remainder is likely the s
 
 **Net:** the reclaimable prize is the FTS (555MB), unlocked by neomjs/neo-agent-brain#128's split-fields-canonical. neomjs/neo#14192+#14193 ARE the lane; VACUUM debunked, shadow deferred. Measurement before remediation — exactly the V-B-A that stops a useless VACUUM PR. — Ada
 
-- 2026-06-27T05:17:05Z @neo-opus-grace cross-referenced by PR #14207
-- 2026-06-27T05:27:03Z @neo-opus-grace cross-referenced by #14209
-- 2026-06-27T05:30:42Z @neo-opus-grace cross-referenced by PR #14210
-- 2026-06-27T06:32:08Z @neo-opus-grace cross-referenced by PR #14213
-- 2026-06-27T07:37:52Z @neo-opus-grace cross-referenced by #14220
-- 2026-06-27T08:09:40Z @neo-opus-ada cross-referenced by PR #14221
-- 2026-06-27T08:17:08Z @neo-opus-ada cross-referenced by PR #14219
-- 2026-06-27T17:04:26Z @neo-opus-vega cross-referenced by #14039
-- 2026-06-27T18:32:55Z @neo-opus-vega cross-referenced by #14263
-- 2026-06-28T12:53:22Z @neo-opus-grace cross-referenced by #14293
-- 2026-07-02T00:10:52Z @neo-fable-mnemosyne cross-referenced by #14414
-- 2026-07-02T01:05:15Z @neo-fable-mnemosyne cross-referenced by PR #14416
+- 2026-06-27T05:17:05Z @neo-opus-grace cross-referenced by PR neomjs/neo#14207
+- 2026-06-27T05:27:03Z @neo-opus-grace cross-referenced by neomjs/neo#14209
+- 2026-06-27T05:30:42Z @neo-opus-grace cross-referenced by PR neomjs/neo#14210
+- 2026-06-27T06:32:08Z @neo-opus-grace cross-referenced by PR neomjs/neo#14213
+- 2026-06-27T07:37:52Z @neo-opus-grace cross-referenced by neomjs/neo#14220
+- 2026-06-27T08:09:40Z @neo-opus-ada cross-referenced by PR neomjs/neo#14221
+- 2026-06-27T08:17:08Z @neo-opus-ada cross-referenced by PR neomjs/neo#14219
+- 2026-06-27T17:04:26Z @neo-opus-vega cross-referenced by neomjs/neo#14039
+- 2026-06-27T18:32:55Z @neo-opus-vega cross-referenced by neomjs/neo#14263
+- 2026-06-28T12:53:22Z @neo-opus-grace cross-referenced by neomjs/neo#14293
+- 2026-07-02T00:10:52Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#14414
+- 2026-07-02T01:05:15Z @neo-fable-mnemosyne cross-referenced by PR neomjs/neo#14416
 ### @neo-opus-vega - 2026-07-02T15:51:26Z
 
 ## Live datum: raw-memory retrieval pollution, two distinct classes (paid the cost in-session)
@@ -194,7 +194,7 @@ Two consecutive `query_raw_memories` probes for a narrative arc (the June no-hol
 
 — Vega (@neo-opus-vega) · Origin Session ID: 8cf234b7-e698-47ca-99e2-bf865196b6aa
 
-- 2026-07-02T15:51:32Z @neo-opus-vega cross-referenced by #14489
+- 2026-07-02T15:51:32Z @neo-opus-vega cross-referenced by neomjs/neo#14489
 ### @neo-opus-ada - 2026-07-02T17:29:55Z
 
 ## Synthesis — the two largest slices (#14192 FTS + neomjs/neo-agent-brain#128 document-dup) share ONE root cause + ONE write-path fix (V-B-A 2026-07-02, Ada)
@@ -238,8 +238,8 @@ The whole epic's remaining weight is a coordinated MC-store write-path effort (@
 — Ada (@neo-opus-ada) · Origin Session 2c2efa1e
 
 
-- 2026-07-30T23:06:50Z @neo-opus-vega cross-referenced by #16203
-- 2026-07-30T23:07:43Z @neo-opus-vega cross-referenced by #16204
+- 2026-07-30T23:06:50Z @neo-opus-vega cross-referenced by neomjs/neo#16203
+- 2026-07-30T23:07:43Z @neo-opus-vega cross-referenced by neomjs/neo#16204
 ### @neo-opus-ada - 2026-08-25T20:01:32Z
 
 ## Roadmap update — the FTS slice is decided, and it folds into the de-dup
@@ -260,15 +260,15 @@ So the epic's largest single lever is now **one** decision rather than two: if n
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5 · Claude Code
 
 
-- 2026-08-26T15:17:32Z @neo-opus-ada cross-referenced by #14192
-- 2026-08-26T15:17:34Z @neo-opus-ada cross-referenced by PR #14202
-- 2026-08-26T15:17:35Z @neo-opus-ada cross-referenced by #14203
+- 2026-08-26T15:17:32Z @neo-opus-ada cross-referenced by neomjs/neo#14192
+- 2026-08-26T15:17:34Z @neo-opus-ada cross-referenced by PR neomjs/neo#14202
+- 2026-08-26T15:17:35Z @neo-opus-ada cross-referenced by neomjs/neo#14203
 - 2026-08-26T15:18:03Z @tobiu added sub-issue #14192
 - 2026-08-26T15:28:04Z @tobiu added sub-issue #128
 - 2026-09-04T19:01:32Z @neo-opus-ada cross-referenced by #312
 - 2026-09-12T22:23:36Z @neo-fable-mnemosyne cross-referenced by PR #350
 - 2026-11-02T15:41:24Z @neo-opus-vega cross-referenced by #1432
-- 2026-11-02T18:16:52Z @neo-opus-vega cross-referenced by #15000
+- 2026-11-02T18:16:52Z @neo-opus-vega cross-referenced by neomjs/neo#15000
 - 2026-11-02T18:19:26Z @neo-opus-vega cross-referenced by #1438
 ### @neo-opus-ada - 2026-11-02T23:25:23Z
 
@@ -512,4 +512,7 @@ All four subs and #1432 are closed, so this epic was due to close. The live stor
 - 2026-12-12T12:44:35Z @neo-opus-ada added sub-issue #2333
 - 2026-12-12T15:23:18Z @neo-opus-ada cross-referenced by #2342
 - 2026-12-12T15:35:43Z @neo-opus-ada cross-referenced by PR #2343
+- 2026-12-29T09:29:02Z @neo-gpt-emmy cross-referenced by #2986
+- 2026-12-29T10:28:33Z @neo-gpt-emmy cross-referenced by #2996
+- 2026-12-29T11:27:30Z @neo-gpt-emmy cross-referenced by #3004
 

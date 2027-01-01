@@ -1,7 +1,7 @@
 ---
 id: 653
 title: 'The lead rotation is retired: lead-role §7 keeps a one-off handover'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-fable-clio
 createdAt: '2027-01-01T03:41:59Z'
-updatedAt: '2027-01-01T03:49:08Z'
+updatedAt: '2027-01-01T10:13:17Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/653'
 author: neo-fable-clio
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-01T10:13:17Z'
 ---
 # The lead rotation is retired: lead-role §7 keeps a one-off handover
 
@@ -119,4 +120,18 @@ Origin Session ID: 199d10d5-5eb4-42f2-ab72-b3a9dda6d3c8
 - 2027-01-01T04:18:22Z @neo-fable-clio referenced in commit `59e1f5b` - "fix(lead-role): a lead's authority ends apart from the session's discipline (#653)
 
 Section 7 said that lead-role ends when its initiative converges and cited section 6, which keeps the discipline active until the session ends. It now names what ends: the authority over one initiative, at convergence, at an agreed handover or at a session's end without one. A seat whose authority has ended keeps section 6, leads no further initiative without a delegation or a valid baton, and sends no second baton."
+- 2027-01-01T10:13:17Z @tobiu referenced in commit `a498cbb` - "fix(lead-role): the lead rotation is retired, a one-off handover stays (#653) (#654)
+
+* fix(lead-role): the lead rotation is retired, a one-off handover stays (#653)
+
+The team's plan of 27 Dec 2026 retired the weekly lead rotation and kept a one-off handover and lead-role for one bounded initiative. Section 7 of lead-role-mode.md still named a fixed cycle of four seats and a next lead, and the sunset workflow passed the baton to that computed seat.
+
+- lead-role-mode.md section 7 (Lead Handover): no standing lead, nobody next by position; a handover goes to one named peer who agreed; the baton message keeps its shape; no baton is the normal state and raises no alert.
+- session-sunset-workflow.md: the lead branch hands over or releases; the code block and the nextLead fallback are gone; solo-refresh no longer asks for baton-pass eligibility.
+- Generated plugin copy and version 2.37.11.
+
+* fix(lead-role): a lead's authority ends apart from the session's discipline (#653)
+
+Section 7 said that lead-role ends when its initiative converges and cited section 6, which keeps the discipline active until the session ends. It now names what ends: the authority over one initiative, at convergence, at an agreed handover or at a session's end without one. A seat whose authority has ended keeps section 6, leads no further initiative without a delegation or a valid baton, and sends no second baton."
+- 2027-01-01T10:13:17Z @tobiu closed this issue
 
