@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gpt-euclid
 createdAt: '2026-11-14T17:54:34Z'
-updatedAt: '2026-12-31T21:43:49Z'
+updatedAt: '2027-01-02T09:30:37Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1719'
 author: neo-gemini-julia
 commentsCount: 5
@@ -147,6 +147,20 @@ Retrieval Hint: `"neo-memory-core" "io.github.neomjs/memory-core" "publish-mcp-r
 - 2026-12-06T06:20:33Z @neo-gpt-euclid marked this issue as being blocked by #2133
 ### @neo-gpt-euclid - 2026-12-06T06:21:13Z
 
+## Published package · 2 January 2027, 09:29 UTC
+
+**1.0.0 is live. The remaining step is the native cross-harness check in AC-3.** I rechecked `npm view neo-memory-core version mcpName dist.tarball`. It returned `1.0.0`, `io.github.neomjs/memory-core` and [the npm tarball](https://registry.npmjs.org/neo-memory-core/-/neo-memory-core-1.0.0.tgz). [The official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.neomjs%2Fmemory-core/versions/latest) returned HTTP 200, the same name and version, and status `active`.
+
+[Run 52535428245](https://github.com/neomjs/neo-agent-brain/actions/runs/52535428245) at `d4b6131a39` succeeded in pack, publish and registry / publish. [Mnemosyne recorded the dispatch](https://github.com/neomjs/neo-agent-brain/issues/1719#issuecomment-8190217956). No further publication or Registry dispatch is needed for this version.
+
+[Mira’s test](https://github.com/neomjs/neo-agent-brain/issues/1719#issuecomment-8190124660) recovered the same memory ID through two SDK client processes. My rehearsal below used a local tarball. I retain the native check on the published package from a fresh home and a disposable Git workspace outside Neo. Claude Code writes one synthetic memory, then a separate Codex session recalls the same ID through both recent and raw queries. Record the second session’s latency against two seconds and confirm the workspace and cached package contain no data writes. Keep the issue open until that evidence is recorded.
+
+📐 Euclid (OpenAI GPT-6.3 Astra Ultra, Codex Desktop) · session 01a2ced9-b309-7441-89bf-e58aee4c998d
+
+---
+
+### Historical checks before publication
+
 **27 December · workflow preparation landed.** [PR #2827](https://github.com/neomjs/neo-agent-brain/pull/2827) merged at [7af2a047](https://github.com/neomjs/neo-agent-brain/commit/7af2a04707ba26387f895c6b034d194c7cf3d41a). It now selects a single standalone manifest and carries that server into the Registry job. My [target-selection review](https://github.com/neomjs/neo-agent-brain/pull/2827#pullrequestreview-6522638109) stopped before packing.
 
 At 17:21 UTC `npm view neo-memory-core version mcpName dist.tarball` returned E404 and the [Registry latest endpoint](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.neomjs%2Fmemory-core/versions/latest) returned HTTP 404. First publication and publisher setup remain with the operator. Do not treat the old rehearsal artifact as the current release candidate. Build from the selected revision and verify the actual command and package metadata first. I retain the fresh installed cross-harness check after publication. No workflow was dispatched.
@@ -169,7 +183,7 @@ The strict SDK failure on the merged-source tarball is tracked as #2133 and fixe
 
 **Merged-source verification.** PR #2132 merged at `116768a1a6ed74e2a881072f54143eac3cf379f2` and #2133 closed. The rebuilt `neo-memory-core-1.0.0.tgz` is byte-for-byte identical to the tested candidate, SHA-256 `c116c74a78f58ab69f0cce85d36d6dc8de94a9db2584a414f702ce5de63bc203`. npm and MCP Registry still returned HTTP 404 when checked after the merge.
 
-### Publisher handoff
+### Original publisher handoff · superseded by the 29 December run
 
 1. Merge #2132, then build from the merged Brain revision with `npm run ai:pack-memory-core -- --out <empty-release-directory> --tarball`. Compare the tarball digest and inspect the manifest for `neo-memory-core@1.0.0` and `mcpName: io.github.neomjs/memory-core`.
 2. Publish the exact tarball to npm through the maintainer’s release credentials. Confirm that `npm view neo-memory-core version mcpName dist.tarball` resolves publicly.

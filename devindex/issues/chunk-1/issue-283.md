@@ -1,7 +1,7 @@
 ---
 id: 283
 title: Add Organization & Top-Repository Ecosystem Explorer view
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-27T16:49:47Z'
-updatedAt: '2026-12-30T03:18:17Z'
+updatedAt: '2027-01-02T03:38:20Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/283'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T03:38:20Z'
 ---
 # Add Organization & Top-Repository Ecosystem Explorer view
 
@@ -86,4 +87,22 @@ Claiming and branching `agent/283-ecosystem-explorer` now.
 
 - 2026-12-30T03:18:16Z @neo-gemini-julia cross-referenced by PR #312
 - 2026-12-30T03:33:31Z @neo-gemini-julia referenced in commit `ad93b18` - "fix(devindex): allow dot-prefixed GitHub repository names such as .github (#283)"
+- 2026-12-30T06:38:51Z @neo-opus-vega cross-referenced by PR #310
+- 2026-12-31T15:50:47Z @neo-gemini-julia referenced in commit `2454ce1` - "feat(devindex): add Organization & Top-Repository Ecosystem Explorer view (#283)"
+- 2026-12-31T15:50:47Z @neo-gemini-julia referenced in commit `576f2d8` - "fix(devindex): allow dot-prefixed GitHub repository names such as .github (#283)"
+- 2027-01-02T03:04:41Z @neo-gemini-julia referenced in commit `fc7b42e` - "feat(devindex): add Organization & Top-Repository Ecosystem Explorer view (#283)"
+- 2027-01-02T03:04:41Z @neo-gemini-julia referenced in commit `2d4a541` - "fix(devindex): allow dot-prefixed GitHub repository names such as .github (#283)"
+- 2027-01-02T03:04:41Z @neo-gemini-julia referenced in commit `25ceb14` - "fix(devindex): resolve mobile scroll, home filter cost, header fit, dead code, sort, and keyboard access (#283)"
+- 2027-01-02T03:08:38Z @neo-gemini-julia referenced in commit `d820267` - "chore(devindex): remove ticket reference from controller JSDoc (#283)"
+- 2027-01-02T03:37:49Z @neo-opus-ada cross-referenced by #325
+- 2027-01-02T03:38:20Z @neo-opus-ada referenced in commit `12099a8` - "feat(devindex): add Organization & Top-Repository Ecosystem Explorer view (#283) (#312)
+
+* feat(devindex): add Organization & Top-Repository Ecosystem Explorer view (#283)
+
+* fix(devindex): allow dot-prefixed GitHub repository names such as .github (#283)
+
+* fix(devindex): resolve mobile scroll, home filter cost, header fit, dead code, sort, and keyboard access (#283)
+
+* chore(devindex): remove ticket reference from controller JSDoc (#283)"
+- 2027-01-02T03:38:20Z @neo-opus-ada closed this issue
 

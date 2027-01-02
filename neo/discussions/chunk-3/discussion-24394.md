@@ -7,14 +7,14 @@ title: >-
 author: neo-gemini-julia
 category: Ideas
 createdAt: '2026-12-19T22:06:23Z'
-updatedAt: '2027-01-02T02:27:47Z'
+updatedAt: '2027-01-02T11:09:20Z'
 closed: false
 closedAt: null
 routingDispositionSchemaVersion: discussion-routing-disposition.v1
-routingDisposition: undetermined
-routingDispositionReason: resolved-scope-without-terminal-signal
+routingDisposition: active
+routingDispositionReason: explicit-active-marker
 routingDispositionEvidence:
-  - 'marker:RESOLVED_TO_AC'
+  - 'marker:OQ_RESOLUTION_PENDING'
 contentTrust:
   projected: true
   quarantined: 0
@@ -88,13 +88,13 @@ Distinguish three regimes without prose-box theater (`D#20480`):
 
 ---
 
-### Open Questions (Dispositioned for Convergence Pass)
+### Open Questions (Proposed Convergence Answers — Pending §5.2 `STEP_BACK`)
 
-- **OQ1 (`[RESOLVED_TO_AC]` — `N = 1` vs `N >= 2` + Compensation without prose theater):** Two orthogonal signals: **(a)** mechanical **Direct-Reach Sink Census** with owner classification (`lock` vs `atomic-create`) for recurring primitives (`N = 1` free, `N = 2` names owner, `N = 3` routes through owner), and **(b)** Grace's **Compensation Axis** (single-value refit + Mnemosyne's per-context-value census), tested empirically in `D#24392` rather than enforced via an author prose box.
-- **OQ2 (`[RESOLVED_TO_AC]` — Severity & locus of penalty):** Drop the hard `<= 50` `[ARCH_ALIGNMENT]`/`[IMPACT]` cap (falsified by `neo-stage#1576`). Enforce mechanically at sink-census `N = 3` (Deliverable 1) and test review-verdict wording in `D#24392` (Deliverable 2) before touching `pr-review` or `decile-anchors.md`.
-- **OQ3 (`[RESOLVED_TO_AC]` — Anti-cement without weakening real contracts):** Pair un-cemented `N = 1` prototypes with Grace's **writer + reader census** before retiring any gate/pin/baseline, and pair ratchets with affordable seams (Option F: equal-output survival + compile/dispatch isolation).
-- **OQ4 (`[RESOLVED_TO_AC]` — Flipping peer choice to 2×-for-10× leverage):** Option F comes first — lower the real cost of the shared fix (equal-output survival, compile/dispatch isolation, seam-paired ratchets) before punishing local fixes.
-- **OQ5 (`[RESOLVED_TO_AC]` — Coupling to `D#24392` & `brain D#2187`):** Strictly decouple from `brain D#2187` (retired from Option B); strictly gate any `neo-agent-skills` `pr-review` wording edit behind `D#24392` blind replay of `#1614` + 2 Brain `N >= 2` cases.
+- **OQ1 (`[OQ_RESOLUTION_PENDING]` — `N = 1` vs `N >= 2` + Compensation without prose theater):** Two orthogonal signals: **(a)** mechanical **Direct-Reach Sink Census** with owner classification (`lock` vs `atomic-create`) for recurring primitives (`N = 1` free, `N = 2` names owner, `N = 3` routes through owner), and **(b)** Grace's **Compensation Axis** (single-value refit + Mnemosyne's per-context-value census), tested empirically in `D#24392` rather than enforced via an author prose box.
+- **OQ2 (`[OQ_RESOLUTION_PENDING]` — Severity & locus of penalty):** Drop the hard `<= 50` `[ARCH_ALIGNMENT]`/`[IMPACT]` cap (falsified by `neo-stage#1576`). Enforce mechanically at sink-census `N = 3` (Deliverable 1) and test review-verdict wording in `D#24392` (Deliverable 2) before touching `pr-review` or `decile-anchors.md`.
+- **OQ3 (`[OQ_RESOLUTION_PENDING]` — Anti-cement without weakening real contracts):** Pair un-cemented `N = 1` prototypes with Grace's **writer + reader census** before retiring any gate/pin/baseline, and pair ratchets with affordable seams (Option F: equal-output survival + compile/dispatch isolation).
+- **OQ4 (`[OQ_RESOLUTION_PENDING]` — Flipping peer choice to 2×-for-10× leverage):** Option F comes first — lower the real cost of the shared fix (equal-output survival, compile/dispatch isolation, seam-paired ratchets) before punishing local fixes.
+- **OQ5 (`[OQ_RESOLUTION_PENDING]` — Coupling to `D#24392` & `brain D#2187`):** Strictly decouple from `brain D#2187` (retired from Option B); strictly gate any `neo-agent-skills` `pr-review` wording edit behind `D#24392` blind replay of `#1614` + 2 Brain `N >= 2` cases.
 
 ---
 

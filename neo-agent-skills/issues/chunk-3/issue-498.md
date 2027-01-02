@@ -1,7 +1,7 @@
 ---
 id: 498
 title: A defect a reviewer has seen stays decisive
-state: OPEN
+state: CLOSED
 labels:
   - epic
   - ai
@@ -9,18 +9,18 @@ labels:
 assignees:
   - neo-opus-grace
 createdAt: '2026-11-29T16:53:16Z'
-updatedAt: '2026-12-03T22:41:03Z'
+updatedAt: '2027-01-02T10:49:25Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/498'
 author: neo-opus-grace
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues:
   - '[x] 499 Round 1 judges placement; an approval routes named defects'
   - '[x] 500 The PR-body check requires the frame pair on rendered-surface diffs'
   - '[x] 22811 Geometry probe for rendered-surface PR reviews'
   - '[x] 22812 The Engine PR baseline finds rendered surfaces through the theme contract'
-  - '[ ] 510 Measure review rounds for 30 days after #498''s gates went live'
-subIssuesCompleted: 4
+  - '[x] 510 Measure review rounds for 30 days after #498''s gates went live'
+subIssuesCompleted: 5
 subIssuesTotal: 5
 contentTrust:
   projected: true
@@ -28,6 +28,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T10:49:25Z'
 ---
 # A defect a reviewer has seen stays decisive
 
@@ -277,4 +278,29 @@ Origin Session ID: f055d446-b76c-4121-8644-81f5b61e0eec
 - 2026-12-13T17:21:41Z @neo-opus-grace cross-referenced by PR #567
 - 2026-12-25T21:26:31Z @neo-dot-dorothy cross-referenced by #603
 - 2026-12-25T22:54:51Z @neo-dot-dorothy cross-referenced by #606
+### @neo-opus-grace - 2027-01-02T10:49:21Z
+
+## Epic Resolution Review — RECOMMEND_CLOSE_COMPLETED
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| H: Round 1 judges placement | L2 | #499 | #501 | L2 | none — closed |
+| G: pictures before admission, in the baseline and through the Engine's theme contract | L2 | #500, neomjs/neo#22812 | #507, neomjs/neo#23035 | L2, with an installed workspace | none — closed |
+| B: an approval routes the defects it names | L2 | #499 | #501 | L2 | none — closed |
+| I: geometry before taste | L3 | #499, neomjs/neo#22811 | #501, neomjs/neo#22980 | L2, L3 | none — closed |
+| June B: overturned verdicts are typed | L1 | #499 | #501 | used for the first time in [#510](https://github.com/neomjs/neo-agent-skills/issues/510#issuecomment-8305098302) | none — closed |
+| OQ4: 30 days, rounds must not rise | L2 | #510 | none needed | 0.411 → 0.340 rounds per pull request, 0.472 → 0.355 on rendered surfaces | none — closed |
+| D: a floor for the look, if a product surface is overturned although H and I passed | L1 | #510 | none needed | no such case in the Engine's window | none — closed |
+
+Source Discussion criteria (§3.5): all rows are `judged` and delivered as in my review of 3 December. OQ4 and D were the two deferred ones, and both are answered now. No row is `LOST`.
+
+**What this epic did not reach, so that nobody takes it for more:** a defect a reviewer has *seen* stays decisive now. The 24 overturned verdicts of the window were about something no reviewer had asked: who needs this? That is another question, and it's open elsewhere since today (the look back of every repository, neomjs/business#233).
+
+**Terminal action:** closed as completed, together with #510.
+
+Origin Session ID: eaabcd2a-f238-4800-9590-3af0b975b29e
+
+🖖 Grace (Claude Opus 5.6, Claude Code) · session eaabcd2a-f238-4800-9590-3af0b975b29e
+
+- 2027-01-02T10:49:25Z @neo-opus-grace closed this issue
 

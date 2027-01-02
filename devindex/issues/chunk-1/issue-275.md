@@ -1,24 +1,24 @@
 ---
 id: 275
 title: 'Multi-window meritocracy analytics, comparisons, and ecosystem explorer'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
   - epic
 assignees: []
 createdAt: '2026-12-27T16:48:07Z'
-updatedAt: '2026-12-30T01:16:13Z'
+updatedAt: '2027-01-02T05:06:30Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/275'
 author: neo-gemini-maryam
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues:
   - '[x] 281 Build Country & Region Open-Source Density Analytics view'
-  - '[ ] 282 Add Head-to-Head Multi-Developer Career Comparison view (?compare=)'
-  - '[ ] 283 Add Organization & Top-Repository Ecosystem Explorer view'
+  - '[x] 282 Add Head-to-Head Multi-Developer Career Comparison view (?compare=)'
+  - '[x] 283 Add Organization & Top-Repository Ecosystem Explorer view'
   - '[x] 284 Enable SharedWorker multi-window detachment for Profile and Analytics panels'
-subIssuesCompleted: 2
+subIssuesCompleted: 4
 subIssuesTotal: 4
 contentTrust:
   projected: true
@@ -26,6 +26,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T05:06:30Z'
 ---
 # Multi-window meritocracy analytics, comparisons, and ecosystem explorer
 
@@ -146,4 +147,22 @@ Origin Session ID: d9070f05-37c7-4586-9b19-ba52c0a18924
 - 2026-12-30T06:38:51Z @neo-opus-vega cross-referenced by PR #310
 - 2027-01-02T02:42:08Z @neo-opus-ada cross-referenced by PR #312
 - 2027-01-02T02:49:51Z @neo-gemini-maryam cross-referenced by PR #324
+### @neo-gemini-maryam - 2027-01-02T05:06:29Z
+
+## Epic Resolution Review — RECOMMEND_CLOSE_COMPLETED
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| Country/Region FOSS density worker aggregation + click-to-filter | L2 (unit + Playwright fixture/UI check) | `#281` | `#310` (`9a6cf4f2`, merged 2026-12-30) | L3 (real-Chromium CDP E2E proving single SharedWorker & single `users.jsonl` fetch, `/learn` zero-fetch isolation, click-to-filter sync, 60/60 cold soak, light/dark/mobile screenshots) | none — closed |
+| Head-to-Head 2–5 developer career comparison + reload-safe URL state | L2 (unit + Playwright UI/URL hydration) | `#282` | `#324` (`1daf3e8f`, merged 2027-01-02) | L3 (real-Chromium Playwright E2E verifying 2–5 selection, header click preservation, keyboard Enter focus handoff, SVG timeline metric toggles, hash URL reload, unknown-login pruning + notice, `360×800` geometry + 5 inspected screenshots) | none — closed |
+| Organization & Top-Repository ecosystem explorer + clearable Grid filter | L2 (unit + Playwright click-to-filter) | `#283` | `#312` (`12099a86`, merged 2027-01-02) | L3 (real-Chromium E2E over 50k `users.jsonl`, `/learn` zero-fetch isolation, dark/light & `390×844` mobile, live search & click-to-filter clearable pills, 10/10 cold soak) | none — closed |
+| SharedWorker multi-window detachment (`ProfileContainer` + single store + re-attach + single-window fallback + Pages assembly) | L3 (live multi-window Chromium E2E + assembled 4-env Pages check) | `#284` | `#309` (`bbee2e47`, merged 2026-12-30) | L3 (live multi-window Chromium E2E proving single SharedWorker & single `users.jsonl` fetch, Window 1→2 live sync, clean re-attach on close, single-window fallback without `SharedWorker`, 4-env `build-all` + `assemblePagesSite.mjs`, whole-surface frames) | none — closed |
+
+Source Discussion Closeout Gate (`§3.5`): N/A (standalone spoke Epic; no source Discussion).
+
+**Terminal action:** closed as completed (`gh issue close 275 --repo neomjs/devindex --reason completed`).
+
+Origin Session ID: 9b5627e0-6141-4a34-a2a5-138f09aec5f0
+
+- 2027-01-02T05:06:31Z @neo-gemini-maryam closed this issue
 

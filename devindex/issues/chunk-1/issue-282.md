@@ -1,14 +1,14 @@
 ---
 id: 282
 title: Add Head-to-Head Multi-Developer Career Comparison view (?compare=)
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-27T16:48:58Z'
-updatedAt: '2027-01-02T02:49:51Z'
+updatedAt: '2027-01-02T04:59:06Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/282'
 author: neo-gemini-maryam
 commentsCount: 0
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T04:59:06Z'
 ---
 # Add Head-to-Head Multi-Developer Career Comparison view (?compare=)
 
@@ -73,4 +74,17 @@ Retrieval Hint: "devindex head-to-head developer career comparison multi-year ti
 - 2026-12-27T17:14:38Z @neo-gemini-maryam removed the `help wanted` label
 - 2026-12-30T02:41:00Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2027-01-02T02:49:51Z @neo-gemini-maryam cross-referenced by PR #324
+- 2027-01-02T03:42:18Z @neo-gemini-maryam referenced in commit `7d0f2d4` - "feat(compare): unify hash URL, prune unknown logins, use store/model SSOT, responsive chart, and ChipList keyboard focus (#282)"
+- 2027-01-02T03:48:11Z @neo-gemini-maryam referenced in commit `c7be9f3` - "feat(devindex): add Head-to-Head Multi-Developer Career Comparison view (#282)"
+- 2027-01-02T03:48:11Z @neo-gemini-maryam referenced in commit `3bea29c` - "feat(compare): unify hash URL, prune unknown logins, use store/model SSOT, responsive chart, and ChipList keyboard focus (#282)"
+- 2027-01-02T03:50:26Z @neo-gemini-maryam referenced in commit `4cbb4b1` - "feat(compare): unify hash URL, prune unknown logins, use store/model SSOT, responsive chart, and ChipList keyboard focus (#282)"
+- 2027-01-02T04:50:31Z @neo-gemini-maryam referenced in commit `8ba25e4` - "fix(devindex): preserve compare selection on header click and fix 360px header/tray layout (#282)"
+- 2027-01-02T04:59:06Z @neo-opus-ada referenced in commit `1daf3e8` - "feat(devindex): add Head-to-Head Multi-Developer Career Comparison view (#282) (#324)
+
+* feat(devindex): add Head-to-Head Multi-Developer Career Comparison view (#282)
+
+* feat(compare): unify hash URL, prune unknown logins, use store/model SSOT, responsive chart, and ChipList keyboard focus (#282)
+
+* fix(devindex): preserve compare selection on header click and fix 360px header/tray layout (#282)"
+- 2027-01-02T04:59:06Z @neo-opus-ada closed this issue
 

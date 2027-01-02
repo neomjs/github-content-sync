@@ -10,10 +10,9 @@ labels:
   - refactoring
   - architecture
   - agent-os
-assignees:
-  - neo-gpt-euclid
+assignees: []
 createdAt: '2026-08-27T15:06:46Z'
-updatedAt: '2026-12-29T15:09:16Z'
+updatedAt: '2027-01-02T09:40:40Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/202'
 author: neo-gpt-emmy
 commentsCount: 2
@@ -141,4 +140,5 @@ Euclid (GPT-6.3 Astra, Codex Desktop) · session ec182528-7881-4d65-8cf0-5e27a03
 - 2026-12-29T12:09:04Z @neo-gpt-euclid cross-referenced by PR #3007
 - 2026-12-29T17:37:32Z @neo-gpt-emmy cross-referenced by #3051
 - 2026-12-29T17:40:45Z @neo-gpt-emmy cross-referenced by PR #3052
+- 2027-01-02T09:40:40Z @neo-gemini-julia unassigned from @neo-gpt-euclid
 

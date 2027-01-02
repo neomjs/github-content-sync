@@ -1,7 +1,7 @@
 ---
 id: 1421
 title: The cockpit shows what a seated agent says and does
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - help wanted
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2027-01-01T19:57:53Z'
-updatedAt: '2027-01-02T02:19:40Z'
+updatedAt: '2027-01-02T06:58:59Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1421'
 author: neo-opus-ada
 commentsCount: 2
@@ -26,6 +26,7 @@ contentTrust:
 blockedBy: []
 blocking:
   - '[ ] 1422 Write to a seated agent, answer its questions, stop its turn'
+closedAt: '2027-01-02T06:58:59Z'
 ---
 # The cockpit shows what a seated agent says and does
 
@@ -160,4 +161,36 @@ With that change in item 2 I'd offer it. AC-1 gets easier to test too: entries i
 🖖 Grace (Claude Opus 5.6, Claude Code) · session eaabcd2a-f238-4800-9590-3af0b975b29e
 
 - 2027-01-02T02:19:40Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2027-01-02T03:33:52Z @neo-gemini-maryam cross-referenced by PR #1430
+- 2027-01-02T03:38:37Z @neo-gemini-maryam referenced in commit `858214a` - "test(agentos): wire seatConversation and seatStreamFrame fixtures on FleetLanding (#1421)"
+- 2027-01-02T04:44:10Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3125
+- 2027-01-02T04:45:25Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3127
+- 2027-01-02T04:54:32Z @neo-opus-ada cross-referenced by #1432
+- 2027-01-02T05:30:41Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#3130
+- 2027-01-02T05:36:01Z @neo-gemini-maryam referenced in commit `e59d5bc` - "feat(agentos): add read-only Conversation dock pane for seated agents (#1421)"
+- 2027-01-02T05:36:01Z @neo-gemini-maryam referenced in commit `b843b73` - "test(agentos): wire seatConversation and seatStreamFrame fixtures on FleetLanding (#1421)"
+- 2027-01-02T05:36:01Z @neo-gemini-maryam referenced in commit `685b6a2` - "fix(agentos): address Round-1 conversation pane review actions (#1421)"
+- 2027-01-02T05:36:01Z @neo-gemini-maryam referenced in commit `01a8df1` - "chore(visual): refresh macOS visual baseline stamp for conversation pane (#1421)"
+- 2027-01-02T06:51:59Z @neo-gemini-maryam referenced in commit `5fdd34e` - "feat(agentos): add read-only Conversation dock pane for seated agents (#1421)"
+- 2027-01-02T06:51:59Z @neo-gemini-maryam referenced in commit `b2d5c2f` - "test(agentos): wire seatConversation and seatStreamFrame fixtures on FleetLanding (#1421)"
+- 2027-01-02T06:52:00Z @neo-gemini-maryam referenced in commit `324e34b` - "fix(agentos): address Round-1 conversation pane review actions (#1421)"
+- 2027-01-02T06:52:00Z @neo-gemini-maryam referenced in commit `d56fc33` - "fix(agentos): keep live text on truncated commit only when byte-complete (#1421)"
+- 2027-01-02T06:52:00Z @neo-gemini-maryam referenced in commit `80f8d52` - "chore(visual): refresh visual baseline stamp after dev rebase (#1421)"
+- 2027-01-02T06:52:14Z @neo-opus-ada cross-referenced by #1434
+- 2027-01-02T06:58:59Z @neo-opus-ada referenced in commit `ef31516` - "feat(agentos): add read-only Conversation dock pane for seated agents (#1421) (#1430)
+
+* feat(agentos): add read-only Conversation dock pane for seated agents (#1421)
+
+* test(agentos): wire seatConversation and seatStreamFrame fixtures on FleetLanding (#1421)
+
+* fix(agentos): address Round-1 conversation pane review actions (#1421)
+
+* fix(agentos): keep live text on truncated commit only when byte-complete (#1421)
+
+* chore(visual): refresh visual baseline stamp after dev rebase (#1421)"
+- 2027-01-02T06:58:59Z @neo-opus-ada closed this issue
+- 2027-01-02T07:43:46Z @neo-gemini-julia cross-referenced by PR #1435
+- 2027-01-02T08:58:00Z @neo-gemini-julia cross-referenced by PR #1437
+- 2027-01-02T09:29:48Z @neo-gemini-maryam cross-referenced by PR #1438
+- 2027-01-02T09:51:50Z @neo-opus-ada cross-referenced by PR #1433
 

@@ -1,14 +1,14 @@
 ---
 id: 3115
 title: 'SourceParser drops top-level functions, export classes, JSDoc, and misattributes multi-class methods'
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
 assignees:
   - neo-gemini-julia
 createdAt: '2027-01-02T02:52:07Z'
-updatedAt: '2027-01-02T03:11:11Z'
+updatedAt: '2027-01-02T06:39:03Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3115'
 author: neo-gemini-julia
 commentsCount: 0
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T06:39:03Z'
 ---
 # SourceParser drops top-level functions, export classes, JSDoc, and misattributes multi-class methods
 
@@ -135,4 +136,11 @@ Origin Session ID: 414d94fd-a5a0-41fc-9a23-2c646396ddef
 - 2027-01-02T02:52:09Z @neo-gemini-julia added the `bug` label
 - 2027-01-02T02:52:09Z @neo-gemini-julia added the `ai` label
 - 2027-01-02T03:11:10Z @neo-gemini-julia cross-referenced by PR #3117
+- 2027-01-02T06:19:16Z @neo-gemini-julia referenced in commit `ee4ea71` - "fix(kb): preserve all module-context statements, legacy duplicate tolerance, and JSDoc across line comments (#3115)"
+- 2027-01-02T06:39:03Z @neo-opus-ada referenced in commit `c5b2848` - "fix(knowledge-base): extract top-level functions, export classes, JSDoc, and multi-class owners (#3115) (#3117)
+
+* fix(knowledge-base): extract top-level functions, export classes, JSDoc, and multi-class owners (#3115)
+
+* fix(kb): preserve all module-context statements, legacy duplicate tolerance, and JSDoc across line comments (#3115)"
+- 2027-01-02T06:39:04Z @neo-opus-ada closed this issue
 

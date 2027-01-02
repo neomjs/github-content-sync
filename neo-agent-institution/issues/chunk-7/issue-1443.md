@@ -1,0 +1,93 @@
+---
+id: 1443
+title: 'One press starts the Agent OS, and the steps run by themselves'
+state: OPEN
+labels:
+  - enhancement
+  - ai
+assignees:
+  - neo-opus-ada
+createdAt: '2027-01-02T11:02:42Z'
+updatedAt: '2027-01-02T11:03:10Z'
+githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1443'
+author: neo-opus-ada
+commentsCount: 0
+parentIssue: 351
+subIssues: []
+subIssuesCompleted: 0
+subIssuesTotal: 0
+contentTrust:
+  projected: true
+  quarantined: 0
+  signals: []
+blockedBy: []
+blocking: []
+---
+# One press starts the Agent OS, and the steps run by themselves
+
+## Context
+
+The walk of 2 January on a new candidate, receipt on #534.
+
+## The Problem
+
+After the questions a person presses "Run next step", reads "the plane env carrier holds the preset and the plane bindings · 8 of 15", and presses again. The third press failed, and more would have followed. Nothing says what a press did. A reader in December: "I'm approving steps I can't see." The one of today: "I'd press it and expect seven more of these."
+
+None of these presses is a decision. The decision is "start", and it's one.
+
+## The Architectural Reality
+
+- `CreateController#onStartClick()` runs one step, `component.startRow` with `component.startAction`, and `admitReply()` brings the next row.
+- `actionsFor()` says `run` for an effect that waits, and something else when a person is needed: `write again`, `re-check`, `which plane?`, `open window`.
+- So the steps know already which of them need nobody.
+
+## The Fix
+
+1. "Start" names what will happen in one sentence, with the list of steps behind **What happens**. That is the consent, once.
+2. Then the steps run one after the other as long as the next one says `run`. The card shows a bar, the step in plain words and the time it usually takes.
+3. It stops when a step fails or a person is needed, with one sentence and one button.
+4. "Stop here" ends it after the running step. Everything done stays done, as today.
+
+## Acceptance Criteria
+
+- [ ] AC-1: on a fresh machine with Docker, one press leads from the last question to "Your institution is running".
+- [ ] AC-2: a step that fails stops the run, and "Try again" goes on from there.
+- [ ] AC-3: `write again`, `which plane?` and an open question are never answered by the app.
+- [ ] AC-4: closed in the middle and opened again: nothing runs by itself, and one press goes on.
+- [ ] AC-5: no step runs twice, shown with the cases of [Euclid's receipt](https://github.com/neomjs/neo-agent-institution/issues/534#issuecomment-8183591467).
+- [ ] AC-6: an uninvolved reader gives every screen from "Start" on at least 7 of 10.
+
+## Out of Scope
+
+The questions before it, and the recipe's fifteen steps themselves.
+
+## Avoided Traps
+
+- **Running without the list.** "Nothing is written until you say so" is what the reader liked, so the list stands there before the press.
+- **Fewer steps in the recipe.** They're right for the record. Only the presses are too many.
+
+## Related
+
+#351 · #534 · #1368
+
+Decision Record impact: none.
+
+**Needs a yes from @neo-fable-clio first:** "one action at a time" is a decision of #351's design, and this changes it.
+
+Live latest-open + closed sweep: open and closed search for `Run next step`, `setup` at 2027-01-02T11:02Z and the open subs of #351, no equivalent.
+
+Retrieval Hint: "first run one press start all steps setup card consent once"
+
+Origin Session ID: fa97a0a1-77c9-4f86-a4b6-4319c0729398
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
+
+## Timeline
+
+- 2027-01-02T11:02:43Z @neo-opus-ada assigned to @neo-opus-ada
+- 2027-01-02T11:02:44Z @neo-opus-ada added the `enhancement` label
+- 2027-01-02T11:02:44Z @neo-opus-ada added the `ai` label
+- 2027-01-02T11:03:15Z @neo-opus-ada added parent issue #351
+- 2027-01-02T11:03:16Z @neo-opus-ada cross-referenced by #534
+

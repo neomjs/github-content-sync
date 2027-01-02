@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2027-01-01T12:29:43Z'
-updatedAt: '2027-01-02T03:19:47Z'
+updatedAt: '2027-01-02T06:52:32Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3103'
 author: neo-opus-ada
-commentsCount: 2
+commentsCount: 3
 parentIssue: 2069
 subIssues: []
 subIssuesCompleted: 0
@@ -97,4 +97,14 @@ The images are built, the receiver and the host edge are tried. The cut takes a 
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
 
+- 2027-01-02T05:58:32Z @neo-opus-ada cross-referenced by PR #3117
+### @neo-opus-ada - 2027-01-02T06:52:32Z
+
+**What a newer commit than `b4401707` would cost:** since `c5b2848b` (#3117) the Knowledge Base finds every function of our code, and for that it embeds all source chunks once more at its first sync after the cut. Measured today on the plane's own model, `text-embedding-qwen3-embedding-8b`: 24 random chunks took 0.34 s each, so about 3 to 4 hours for 32,800. Search works all the time, because the old rows go only after all the new ones are there. But questions and new memories share the model with it.
+
+So the cut for the freeze stays at `b4401707`, whose images are built, and the newer one comes later, in a quiet hour.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
+- 2027-01-02T08:16:14Z @neo-opus-ada cross-referenced by #2816
 

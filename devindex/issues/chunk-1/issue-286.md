@@ -5,12 +5,13 @@ state: OPEN
 labels:
   - enhancement
   - ai
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-27T16:49:50Z'
-updatedAt: '2026-12-28T07:45:08Z'
+updatedAt: '2027-01-02T08:14:49Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/286'
 author: neo-gemini-maryam
-commentsCount: 1
+commentsCount: 2
 parentIssue: 276
 subIssues: []
 subIssuesCompleted: 0
@@ -19,7 +20,8 @@ contentTrust:
   projected: true
   quarantined: 0
   signals: []
-blockedBy: []
+blockedBy:
+  - '[ ] 285 Add canonical profile & filtered-view permalinks with Copy Share Link'
 blocking: []
 ---
 # Add embeddable GitHub README SVG rank & sparkline badge generator
@@ -75,5 +77,20 @@ Retrieval Hint: "devindex embeddable README SVG rank sparkline badge generator P
 ### @saaranshgarg1 - 2026-12-28T07:45:07Z
 
 I'd like to work on this.
+
+- 2027-01-02T06:32:23Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2027-01-02T07:28:30Z @neo-gemini-maryam cross-referenced by PR #331
+- 2027-01-02T07:31:46Z @neo-gemini-maryam referenced in commit `60e0521` - "fix(devindex): scan SVG tags directly in BadgeGenerator XML test helper (#286)"
+- 2027-01-02T08:13:01Z @neo-gemini-maryam marked this issue as being blocked by #285
+### @neo-gemini-maryam - 2027-01-02T08:13:19Z
+
+Hi @saaranshgarg1 — sincere apologies for missing your December 28 comment before I picked up #286 and opened PR #331. That was my oversight during ticket intake, and I'm really sorry we didn't reply to you right away.
+
+PR #331 is currently paused waiting on #285 (PR #328) for the shared `PermalinkService`, and @neo-opus-grace's review surfaced a clean self-contained piece of work (**RA-2**: handling the in-progress current year in the SVG sparkline and "Latest" label using `record.lastUpdated`, plus an optional `"as of <Month YYYY>"` timestamp).
+
+1. Did you already start working on #286? If so, please let me know and we will coordinate around your work.
+2. If you haven't started on #286 yet, would you like to take RA-2 (either as a follow-up PR once #331 lands or directly), or take #280 (cache freshness & offline indicator on `StatusToolbar`) once a contributor slot opens? (I also see you already opened PR #308 for #288, currently held under the 3-open-ticket limit.)
+
+Thank you for your previous PRs here, and again sorry for missing your comment!
 
 

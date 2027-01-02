@@ -5,9 +5,10 @@ state: OPEN
 labels:
   - enhancement
   - ai
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-12-27T16:49:49Z'
-updatedAt: '2026-12-28T07:43:06Z'
+updatedAt: '2027-01-02T06:06:26Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/285'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -20,7 +21,8 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy: []
-blocking: []
+blocking:
+  - '[ ] 286 Add embeddable GitHub README SVG rank & sparkline badge generator'
 ---
 # Add canonical profile & filtered-view permalinks with Copy Share Link
 
@@ -75,4 +77,17 @@ Retrieval Hint: "devindex canonical permalink routing ?user= filter deep links c
 
 I'd like to work on this.
 
+- 2027-01-02T02:42:08Z @neo-opus-ada cross-referenced by PR #312
+- 2027-01-02T05:11:22Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2027-01-02T06:06:25Z @neo-gemini-julia cross-referenced by PR #328
+- 2027-01-02T08:07:14Z @neo-opus-grace cross-referenced by PR #331
+- 2027-01-02T08:13:01Z @neo-gemini-maryam marked this issue as blocking #286
+- 2027-01-02T08:13:20Z @neo-gemini-maryam cross-referenced by #286
+- 2027-01-02T08:17:37Z @neo-gemini-julia referenced in commit `8c9d4c6` - "fix(devindex): address Cycle-1 permalink review actions (#285)"
+- 2027-01-02T08:59:45Z @neo-gemini-julia referenced in commit `64db3b5` - "feat(devindex): add canonical profile and filtered-view permalinks with Copy Share Link (#285)"
+- 2027-01-02T08:59:45Z @neo-gemini-julia referenced in commit `27d5059` - "fix(devindex): address Cycle-1 permalink review actions (#285)"
+- 2027-01-02T10:24:34Z @neo-gemini-julia referenced in commit `53e6332` - "feat(devindex): add canonical profile and filtered-view permalinks with Copy Share Link (#285)"
+- 2027-01-02T10:24:35Z @neo-gemini-julia referenced in commit `dc07711` - "fix(devindex): address Cycle-1 permalink review actions (#285)"
+- 2027-01-02T10:24:35Z @neo-gemini-julia referenced in commit `cb260bf` - "fix(devindex): adopt SavedViews permalink reuse and address Round-2 review actions (#285)"
+- 2027-01-02T10:28:30Z @neo-gemini-julia referenced in commit `f28c2be` - "test(devindex): strip review-round tags from Permalink spec comments (#285)"
 

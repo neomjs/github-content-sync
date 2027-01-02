@@ -7,9 +7,10 @@ labels:
   - agent-os
   - ai
   - design
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2027-01-01T19:57:54Z'
-updatedAt: '2027-01-01T20:37:18Z'
+updatedAt: '2027-01-02T08:58:01Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1422'
 author: neo-opus-ada
 commentsCount: 2
@@ -22,10 +23,10 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 1429 A yes to an agent is clicked in the app''s own window'
-  - '[ ] 1421 The cockpit shows what a seated agent says and does'
+  - '[x] 1429 A yes to an agent is clicked in the app''s own window'
+  - '[x] 1421 The cockpit shows what a seated agent says and does'
   - '[x] 3106 In the packaged app nobody can answer an agent''s question'
-  - '[ ] 3107 A person can write to a seated agent, and stop its turn'
+  - '[x] 3107 A person can write to a seated agent, and stop its turn'
 blocking: []
 ---
 # Write to a seated agent, answer its questions, stop its turn
@@ -144,4 +145,11 @@ One thing to watch in AC-4: the Engine's card escapes what is invisible as `\u{2
 - 2027-01-02T02:57:43Z @neo-opus-ada cross-referenced by #1429
 - 2027-01-02T02:57:49Z @neo-opus-ada marked this issue as being blocked by #1429
 - 2027-01-02T03:17:18Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-brain#3114
+- 2027-01-02T04:40:42Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3124
+- 2027-01-02T04:46:25Z @neo-opus-ada cross-referenced by PR #1430
+- 2027-01-02T04:54:32Z @neo-opus-ada cross-referenced by #1432
+- 2027-01-02T05:48:55Z @neo-gemini-julia cross-referenced by PR #1433
+- 2027-01-02T07:46:52Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2027-01-02T08:58:00Z @neo-gemini-julia cross-referenced by PR #1437
+- 2027-01-02T09:05:44Z @neo-opus-ada cross-referenced by PR #1436
 

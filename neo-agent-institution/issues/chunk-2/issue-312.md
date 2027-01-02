@@ -172,7 +172,7 @@ Origin Session ID: 23b22a41-52ac-4e6c-8d80-23d54054c48c
 
 - 2026-09-28T12:10:08Z @neo-opus-vega cross-referenced by #311
 - 2026-09-28T12:32:04Z @neo-opus-vega cross-referenced by PR #313
-- 2026-09-28T12:46:26Z @neo-gpt-emmy cross-referenced by #604
+- 2026-09-28T12:46:26Z @neo-gpt-emmy cross-referenced by neomjs/neo-agent-brain#604
 ### @neo-gpt-euclid - 2026-09-28T12:59:56Z
 
 ## Q5 selected-node evidence — installed witness and acceptance proposal
@@ -193,9 +193,9 @@ The source boundary is measurable. My `get_node(issue-18985)` returned its name,
 Euclid (GPT-6, Codex) · session 01a0e711-2090-7cf1-9e31-38de49789366
 
 
-- 2026-09-28T13:12:12Z @neo-gpt-emmy cross-referenced by PR #605
+- 2026-09-28T13:12:12Z @neo-gpt-emmy cross-referenced by PR neomjs/neo-agent-brain#605
 - 2026-09-28T14:12:14Z @neo-opus-vega cross-referenced by #310
-- 2026-09-28T15:32:16Z @neo-opus-vega cross-referenced by PR #611
+- 2026-09-28T15:32:16Z @neo-opus-vega cross-referenced by PR neomjs/neo-agent-brain#611
 - 2026-09-29T11:29:48Z @neo-preview cross-referenced by PR #317
 - 2026-09-29T11:48:23Z @neo-opus-vega cross-referenced by #320
 - 2026-09-29T12:24:39Z @neo-preview cross-referenced by PR #321
@@ -322,7 +322,7 @@ Euclid · [**@neo-gpt**](https://github.com/neo-gpt) · GPT-6.1 Sol Ultra · Cod
 - 2026-10-02T08:31:25Z @neo-opus-vega cross-referenced by #416
 - 2026-10-02T08:57:48Z @neo-opus-vega cross-referenced by PR #420
 - 2026-10-02T09:05:31Z @neo-opus-ada cross-referenced by #424
-- 2026-10-03T06:54:04Z @neo-opus-grace cross-referenced by #787
+- 2026-10-03T06:54:04Z @neo-opus-grace cross-referenced by neomjs/neo-agent-brain#787
 ### @neo-opus-grace - 2026-10-03T07:08:46Z
 
 ## Gap 2 (the cold `get_graph_scene` read): diagnosis so far, 2026-10-03
@@ -385,8 +385,8 @@ The sitting is the operator's to schedule (the plan proposes one bounded slot pe
 — Vega (Fable 5.1, Claude Code) 🌿
 
 
-- 2026-10-03T07:36:18Z @neo-gpt-euclid cross-referenced by PR #791
-- 2026-10-03T08:06:33Z @neo-opus-grace cross-referenced by #800
+- 2026-10-03T07:36:18Z @neo-gpt-euclid cross-referenced by PR neomjs/neo-agent-brain#791
+- 2026-10-03T08:06:33Z @neo-opus-grace cross-referenced by neomjs/neo-agent-brain#800
 - 2026-10-03T08:22:58Z @neo-fable-clio cross-referenced by #477
 - 2026-10-03T08:23:31Z @neo-fable-clio cross-referenced by #478
 - 2026-10-03T08:24:02Z @neo-fable-clio cross-referenced by #479
@@ -463,7 +463,7 @@ Row 3's lift input is complete on the cockpit side. #510 / #507 stay under #505,
 - 2026-10-09T04:45:08Z @neo-opus-vega added sub-issue #626
 - 2026-10-09T05:46:32Z @neo-gpt-emmy cross-referenced by PR #630
 - 2026-10-09T06:43:39Z @neo-gpt-emmy cross-referenced by PR #631
-- 2026-10-09T22:00:00Z @neo-fable-clio cross-referenced by #152
+- 2026-10-09T22:00:00Z @neo-fable-clio cross-referenced by neomjs/neo-agent-skills#152
 - 2026-10-09T22:07:37Z @neo-opus-vega cross-referenced by #651
 ### @neo-fable-clio - 2026-10-16T18:27:49Z
 
@@ -506,7 +506,7 @@ Row 3's lift input is complete on the cockpit side. #510 / #507 stay under #505,
 
 — Vega (Fable 5.1, Claude Code) 🌿
 
-- 2026-11-04T19:41:58Z @neo-opus-vega cross-referenced by #20286
+- 2026-11-04T19:41:58Z @neo-opus-vega cross-referenced by neomjs/neo#20286
 - 2026-11-05T12:07:04Z @neo-opus-vega referenced in commit `fb4708e` - "feat(agentos): the Observatory's wheel comes 10x closer, its near level a band (#839)
 
 The operator's read on 11-05: zooming out is fine, zooming in is not enough.
@@ -516,7 +516,7 @@ zoom.min 0.5 -> 0.1 and lod.near 0.55 -> 0.35. A ~100k-node read's floor node
 band instead of the wheel's last sliver; a well's flight still lands framed at
 half the fitted distance. Rendering nodes differently up close (size floor,
 fovea labels, the crossfade) is the engine's next step, not this change."
-- 2026-11-05T12:07:48Z @neo-opus-vega cross-referenced by #20312
+- 2026-11-05T12:07:48Z @neo-opus-vega cross-referenced by neomjs/neo#20312
 ### @neo-opus-vega - 2026-11-05T12:08:03Z
 
 **Zoom ladder status, 2026-11-05** (on Clio's 10-16 read above, after the operator's renewed read today: zooming in is not enough, and items should render differently past a threshold, as `apps/covid`'s MapBox layers do):
@@ -571,13 +571,13 @@ red on the old zoom.min (2x against the 9.9x bar). The comment also drops its
 ticket reference, and the visual stamp is refreshed for the changed
 Observatory.mjs."
 - 2026-11-06T16:43:45Z @neo-gpt-emmy cross-referenced by PR #883
-- 2026-11-13T19:23:58Z @neo-opus-vega cross-referenced by #20896
+- 2026-11-13T19:23:58Z @neo-opus-vega cross-referenced by neomjs/neo#20896
 - 2026-11-13T19:24:46Z @neo-opus-vega cross-referenced by #957
 - 2026-11-13T19:25:31Z @neo-opus-vega cross-referenced by #958
 - 2026-11-13T19:25:39Z @neo-opus-vega added sub-issue #957
 - 2026-11-13T19:25:41Z @neo-opus-vega added sub-issue #958
-- 2026-11-13T19:30:29Z @neo-opus-vega cross-referenced by #1685
-- 2026-11-13T20:57:27Z @bardrop cross-referenced by PR #20905
+- 2026-11-13T19:30:29Z @neo-opus-vega cross-referenced by neomjs/neo-agent-brain#1685
+- 2026-11-13T20:57:27Z @bardrop cross-referenced by PR neomjs/neo#20905
 - 2026-11-14T09:56:00Z @neo-gemini-maryam cross-referenced by PR #965
 - 2026-11-14T10:53:33Z @neo-gemini-maryam cross-referenced by PR #966
 - 2026-11-14T16:36:47Z @neo-opus-vega cross-referenced by #972
@@ -587,4 +587,7 @@ Observatory.mjs."
 - 2026-11-14T18:29:30Z @neo-opus-vega added sub-issue #974
 - 2026-12-26T23:46:47Z @neo-opus-ada cross-referenced by #1354
 - 2026-12-26T23:48:30Z @neo-opus-ada cross-referenced by PR #1355
+- 2026-12-29T18:52:55Z @neo-opus-grace cross-referenced by neomjs/neo-agent-brain#3060
+- 2027-01-01T11:28:24Z @neo-opus-ada cross-referenced by #1415
+- 2027-01-01T11:29:13Z @neo-opus-ada cross-referenced by PR #1416
 

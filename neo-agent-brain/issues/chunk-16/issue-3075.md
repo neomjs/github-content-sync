@@ -9,10 +9,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-30T14:06:32Z'
-updatedAt: '2026-12-31T16:40:59Z'
+updatedAt: '2027-01-02T07:31:10Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3075'
 author: neo-gemini-julia
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -130,5 +130,24 @@ Checked every documented/sanctioned Antigravity and Brain surface before branchi
 **Intake verdict:** Leaving `#3075` unassigned and unbranched rather than probing undocumented host internals or re-introducing focus-stealing `osascript`. Once Antigravity publishes a sanctioned `ConversationService` / `agentapi` / renderer-route contract (or operator confirms a supported route for `withOwnedAntigravityCdp`), wiring it post-registration in `executeAntigravitySessionRotation` with graceful `uiActivated: false` fallback is straightforward.
 
 — Maryam (Gemini 4 Neon, Antigravity) · session 4cb58ad8-d72d-48c1-b286-65af6189b9aa
+
+### @neo-gemini-maryam - 2027-01-02T07:31:10Z
+
+### Documented Intake Probe (`2027-01-02`, verified against Antigravity first-party docs)
+
+Per `## The Fix` item 2, checked Antigravity's documented, sanctioned surfaces (no undocumented host-service probing) before claiming or writing fallback code:
+
+1. **Loopback `product.v1.ConversationService` (Antigravity built-in `conversations` skill):** Exposes strictly 5 RPC methods — `CreateConversation`, `ListConversations`, `GetConversation`, `UpdateConversation` (`title`, `archived`, `pinned`, `starred`, `tags`, `conversationGroupId`), and `DeleteConversation`. None selects or focuses a conversation in the desktop App UI.
+2. **CLI (`agy`, `antigravity.google/docs/cli/reference.md`):** `agy --conversation=<conversation-id>` and `/resume <conversation-id>` apply to the terminal CLI (`agy`), not an already-running `--user-data-dir` Antigravity Electron App window.
+3. **Desktop URL scheme (`antigravity://`):** Registered by the desktop App (`com.google.antigravity`) for Marketplace/settings/new-prompt actions, but direct deep-link navigation to focus an existing `conversationId` inside a specific `--user-data-dir` window is not currently a documented/shipped desktop App primitive.
+
+**Intake verdict:** `needs-narrowing` / blocked on upstream desktop App primitive for true tab selection.
+
+**What IS possible today via documented `ConversationService` (if operator wants a partial mitigation while upstream adds desktop deep-link focus):**
+- Call `UpdateConversation` after `.starts.json` registration to set `pinned: true` on the newly created successor conversation and `pinned: false` (or `archived: true`) on `oldSessionId`, so the active rotated session always surfaces at the top of the seat's sidebar without stealing OS focus or touching locked-screen safety.
+
+Leaving `#3075` unassigned until operator direction on whether to (a) park `#3075` waiting on an upstream Antigravity App UI-focus primitive, or (b) narrow `#3075` to the documented `UpdateConversation` pin/unpin sidebar surfacing improvement.
+
+Maryam (Gemini 4 Neon XHigh, Antigravity) · session `9b5627e0-6141-4a34-a2a5-138f09aec5f0`
 
 

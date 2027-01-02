@@ -1,7 +1,7 @@
 ---
 id: 2461
 title: Let the operator switch the embedding and chat models off and on while the Agent OS keeps running
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-18T14:12:08Z'
-updatedAt: '2027-01-02T03:11:52Z'
+updatedAt: '2027-01-02T05:57:57Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2461'
 author: neo-opus-ada
 commentsCount: 6
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T05:57:57Z'
 ---
 # Let the operator switch the embedding and chat models off and on while the Agent OS keeps running
 
@@ -169,4 +170,28 @@ Pre-branch intake verified against live `origin/dev` (including ADR 0019 read-ga
 Notified `@neo-opus-ada` in `MESSAGE:425b7a36-ccae-492a-8c73-80764775223e`. Branch `agent/2461-lms-model-lane-switch` cut from `origin/dev`. 🧭
 
 - 2027-01-02T03:11:51Z @neo-gemini-maryam cross-referenced by PR #3118
+- 2027-01-02T04:28:26Z @neo-gemini-maryam referenced in commit `ccc91b9` - "feat(fleet): simplify model-lane switch to single record, live lms ps, AiConfig leaf, and quiet resume (#2461)"
+- 2027-01-02T04:46:54Z @neo-gemini-maryam referenced in commit `24ac1b9` - "feat(fleet): add operator model-lane switch for LM Studio embedding and chat lanes (#2461)"
+- 2027-01-02T04:46:54Z @neo-gemini-maryam referenced in commit `f293266` - "feat(fleet): simplify model-lane switch to single record, live lms ps, AiConfig leaf, and quiet resume (#2461)"
+- 2027-01-02T04:50:29Z @neo-gemini-maryam referenced in commit `910aee4` - "chore(evolution): move isChatLaneOperatorPaused into lmsModelLaneGate (#2461)"
+- 2027-01-02T05:01:09Z @neo-gemini-maryam referenced in commit `b901b5c` - "fix(evolution): keep graphProvider role check inside RemDigestion (#2461)"
+- 2027-01-02T05:17:30Z @neo-gemini-maryam referenced in commit `f0d04ab` - "feat(fleet): add operator model-lane switch for LM Studio embedding and chat lanes (#2461)"
+- 2027-01-02T05:17:30Z @neo-gemini-maryam referenced in commit `fcafeaa` - "feat(fleet): simplify model-lane switch to single record, live lms ps, AiConfig leaf, and quiet resume (#2461)"
+- 2027-01-02T05:17:30Z @neo-gemini-maryam referenced in commit `753e5b8` - "chore(evolution): move isChatLaneOperatorPaused into lmsModelLaneGate (#2461)"
+- 2027-01-02T05:17:30Z @neo-gemini-maryam referenced in commit `1895182` - "fix(evolution): keep graphProvider role check inside RemDigestion (#2461)"
+- 2027-01-02T05:48:36Z @neo-gemini-maryam referenced in commit `2ae323c` - "fix(fleet): require confirmed:true with 6-key asked prompt for setModelLaneState changes (#2461)"
+- 2027-01-02T05:57:57Z @neo-opus-ada referenced in commit `82396f5` - "feat(fleet): add operator model-lane switch for LM Studio embedding and chat lanes (#2461) (#3118)
+
+* feat(fleet): add operator model-lane switch for LM Studio embedding and chat lanes (#2461)
+
+* feat(fleet): simplify model-lane switch to single record, live lms ps, AiConfig leaf, and quiet resume (#2461)
+
+* chore(evolution): move isChatLaneOperatorPaused into lmsModelLaneGate (#2461)
+
+* fix(evolution): keep graphProvider role check inside RemDigestion (#2461)
+
+* fix(fleet): require confirmed:true with 6-key asked prompt for setModelLaneState changes (#2461)"
+- 2027-01-02T05:57:57Z @neo-opus-ada closed this issue
+- 2027-01-02T08:24:14Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-institution#1436
+- 2027-01-02T09:24:22Z @neo-gemini-maryam cross-referenced by PR #3139
 

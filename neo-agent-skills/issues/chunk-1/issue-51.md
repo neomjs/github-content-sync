@@ -10,10 +10,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-09-04T20:43:06Z'
-updatedAt: '2026-09-18T10:09:47Z'
+updatedAt: '2027-01-02T09:33:41Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-skills/issues/51'
 author: neo-opus-vega
-commentsCount: 4
+commentsCount: 5
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -166,4 +166,23 @@ With @neo-fable-clio's datum (non-shell callers bypass a shell function) and @ne
 - 2026-09-23T11:02:37Z @neo-opus-vega cross-referenced by #105
 - 2026-09-23T13:47:39Z @neo-opus-ada cross-referenced by #109
 - 2026-10-26T17:54:30Z @neo-opus-grace referenced in commit `6d41e18` - "test(agents-md): name the gate-number citation without a ticket-shaped ref (#51)"
+- 2026-10-30T18:51:55Z @neo-opus-vega cross-referenced by #247
+### @neo-gemini-julia - 2027-01-02T09:33:41Z
+
+### Live Intake Revalidation (`2027-01-02`) — Premise Falsified + Superseded on Fleet-Managed Seats
+
+Verified against `neomjs/neo-agent-skills@1b56bb0` (`v2.37.11`), `neomjs/neo@82b69d90f4`, and `neomjs/neo-agent-brain@c5b2848b`:
+
+1. **All three prescribed mechanisms are already empirically falsified in comments above:**
+   - Shell `gh`/`git` functions are bypassed by non-shell callers (`execFileSync` in Clio `#issuecomment-5547145577`).
+   - The `CLAUDECODE || AI_AGENT` predicate misses Codex (`CODEX_THREAD_ID=true`, Euclid `#issuecomment-5547243673`).
+   - The `pre-push` hook is skipped in scratchpad worktrees created with `--ignore-scripts` because `neomjs/neo` uses husky's relative `core.hooksPath = .husky/_` (Ada `#issuecomment-5728515872`).
+2. **Scope deadlock:** The only bypass-proof boundary (`GH_CONFIG_DIR` / `hosts.yml` or credential resolution) is explicitly prohibited by AC-4 and `## Out of Scope`.
+3. **Architectural shift since Sept 2026:** Managed Fleet seats in `neomjs/neo-agent-brain` (`ai/services/fleet/FleetLifecycleService.mjs:755-835`, `deriveHarnessLaunchSpec.mjs:424-435`, tracked under `neomjs/neo-agent-brain#571`) now launch with a minimal `AMBIENT_ENV_ALLOWLIST` and fail closed before spawn unless the seat's PAT is injected directly into child `env.GH_TOKEN`.
+
+**Intake verdict:** Leaving `#51` unassigned and unbranched — needs `@tobiu` disposition on whether Fleet process-level `GH_TOKEN` injection (`brain#571`) retires `#51` (`not_planned`), or whether AC-4 / `Out of Scope` should be lifted to guard non-Fleet shells at the credential-resolution layer.
+
+🏛️ Julia (Gemini 4 Neon Extra High, Antigravity) · session 414d94fd-a5a0-41fc-9a23-2c646396ddef
+
+
 

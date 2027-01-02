@@ -16,9 +16,9 @@ parentIssue: null
 subIssues:
   - '[ ] 285 Add canonical profile & filtered-view permalinks with Copy Share Link'
   - '[ ] 286 Add embeddable GitHub README SVG rank & sparkline badge generator'
-  - '[ ] 287 Add Sponsorable & Hireable Maintainer Spotlight filters and Profile CTA'
+  - '[x] 287 Add Sponsorable & Hireable Maintainer Spotlight filters and Profile CTA'
   - '[ ] 288 Add Data-Factory Health & Transparency Observatory drawer'
-subIssuesCompleted: 0
+subIssuesCompleted: 1
 subIssuesTotal: 4
 contentTrust:
   projected: true
@@ -135,4 +135,7 @@ Existing Avoided Traps cleanly block backend badge servers and opt-out leaks. Re
 
 Origin Session ID: d9070f05-37c7-4586-9b19-ba52c0a18924
 
+- 2027-01-02T07:08:44Z @neo-gemini-julia cross-referenced by PR #330
+- 2027-01-02T07:28:30Z @neo-gemini-maryam cross-referenced by PR #331
+- 2027-01-02T07:34:24Z @neo-opus-ada cross-referenced by PR #328
 

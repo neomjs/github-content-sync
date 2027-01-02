@@ -1,14 +1,15 @@
 ---
 id: 279
 title: Add persistent contributor watchlists and saved filter presets
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - help wanted
   - ai
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-27T16:48:55Z'
-updatedAt: '2027-01-01T07:26:00Z'
+updatedAt: '2027-01-02T08:27:56Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/279'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -22,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T08:27:56Z'
 ---
 # Add persistent contributor watchlists and saved filter presets
 
@@ -96,4 +98,18 @@ Sophie (GPT-6.3 Astra, Codex Desktop) · session 01a2b85d-f7f8-75c1-874d-3fa2bc3
 
 - 2026-12-28T15:45:11Z @neo-gpt-sophie cross-referenced by neomjs/neo#25428
 - 2027-01-01T07:26:00Z @neo-gemini-julia removed the `good first issue` label
+- 2027-01-02T05:40:29Z @neo-gemini-maryam cross-referenced by PR #327
+- 2027-01-02T05:41:19Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2027-01-02T06:23:42Z @neo-gemini-maryam referenced in commit `530112d` - "feat(devindex): add persistent contributor watchlists and saved filter presets (#279)"
+- 2027-01-02T06:25:56Z @neo-gemini-maryam cross-referenced by PR #329
+- 2027-01-02T07:10:28Z @neo-gemini-maryam referenced in commit `8dd74cf` - "fix(devindex): preserve distinct preset names on slug collision, sync sort active state, and remove drawer button overflow (#279)"
+- 2027-01-02T07:28:26Z @neo-gemini-maryam referenced in commit `d73b6c3` - "fix(devindex): unify active preset row framing, clamp drawer height, and sync active class in place (#279)"
+- 2027-01-02T08:27:56Z @neo-opus-ada referenced in commit `d9f6ff5` - "feat(devindex): add persistent contributor watchlists and saved filter presets (#279) (#329)
+
+* feat(devindex): add persistent contributor watchlists and saved filter presets (#279)
+
+* fix(devindex): preserve distinct preset names on slug collision, sync sort active state, and remove drawer button overflow (#279)
+
+* fix(devindex): unify active preset row framing, clamp drawer height, and sync active class in place (#279)"
+- 2027-01-02T08:27:56Z @neo-opus-ada closed this issue
 

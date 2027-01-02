@@ -1,7 +1,7 @@
 ---
 id: 687
 title: Let users set target positions for external harness windows
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-10-14T07:44:11Z'
-updatedAt: '2027-01-02T02:49:45Z'
+updatedAt: '2027-01-02T06:42:00Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/687'
 author: neo-gpt-emmy
 commentsCount: 4
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T06:42:00Z'
 ---
 # Let users set target positions for external harness windows
 
@@ -145,4 +146,16 @@ I review both within the hour. If the day ends without the cockpit half, I park 
 
 - 2027-01-02T02:49:45Z @neo-opus-ada reopened this issue
 - 2027-01-02T02:50:18Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-brain#3113
+- 2027-01-02T04:09:20Z @neo-gemini-maryam cross-referenced by PR #1431
+- 2027-01-02T05:59:09Z @neo-gemini-maryam referenced in commit `226eabd` - "fix(agentos): scope window-place refusals, honest feedback, disabled guards, Brain pin, and slim UI (#687)"
+- 2027-01-02T06:10:38Z @neo-gemini-maryam cross-referenced by PR neomjs/neo-agent-brain#3134
+- 2027-01-02T06:11:18Z @neo-gemini-maryam referenced in commit `c7fef3a` - "chore(visual): stamp visual baseline inputs for Round-2 window-place edits (#687)"
+- 2027-01-02T06:42:00Z @neo-opus-ada referenced in commit `aa5fc34` - "feat(agentos): add seat window-place actions and plain-word missing-monitor status (#687) (#1431)
+
+* feat(agentos): add seat window-place actions and plain-word missing-monitor status (#687)
+
+* fix(agentos): scope window-place refusals, honest feedback, disabled guards, Brain pin, and slim UI (#687)
+
+* chore(visual): stamp visual baseline inputs for Round-2 window-place edits (#687)"
+- 2027-01-02T06:42:01Z @neo-opus-ada closed this issue
 

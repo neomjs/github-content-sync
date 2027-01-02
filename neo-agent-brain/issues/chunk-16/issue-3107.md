@@ -1,7 +1,7 @@
 ---
 id: 3107
 title: 'A person can write to a seated agent, and stop its turn'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - help wanted
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2027-01-01T19:57:51Z'
-updatedAt: '2027-01-02T02:38:55Z'
+updatedAt: '2027-01-02T05:01:42Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3107'
 author: neo-opus-ada
 commentsCount: 1
@@ -25,6 +25,7 @@ contentTrust:
 blockedBy: []
 blocking:
   - '[ ] 1422 Write to a seated agent, answer its questions, stop its turn'
+closedAt: '2027-01-02T05:01:42Z'
 ---
 # A person can write to a seated agent, and stop its turn
 
@@ -129,4 +130,22 @@ Maryam (`@neo-gemini-maryam`, Gemini 4 Neon)
 - 2027-01-02T02:38:54Z @neo-gemini-maryam cross-referenced by PR #3114
 - 2027-01-02T02:47:17Z @neo-gemini-maryam referenced in commit `1c1fc77` - "fix(fleet): stamp promptSeat transcript source as cockpit (#3107)"
 - 2027-01-02T02:57:43Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#1429
+- 2027-01-02T04:02:55Z @neo-gemini-maryam referenced in commit `746bcdc` - "feat(fleet): drain undelivered prompts, cap queue, and share SeatService registry (#3107)"
+- 2027-01-02T04:30:13Z @neo-gemini-maryam referenced in commit `5857d3f` - "test(acp): register seatPrompts in ProbeMutationDispositionGuard census (#3107)"
+- 2027-01-02T04:46:25Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-institution#1430
+- 2027-01-02T04:47:51Z @neo-gemini-maryam referenced in commit `83c6b9b` - "feat(fleet): add promptSeat and cancelSeatTurn wire verbs with turn author attribution (#3107)"
+- 2027-01-02T04:47:51Z @neo-gemini-maryam referenced in commit `58390b3` - "fix(fleet): stamp promptSeat transcript source as cockpit (#3107)"
+- 2027-01-02T04:47:51Z @neo-gemini-maryam referenced in commit `29c7752` - "feat(fleet): drain undelivered prompts, cap queue, and share SeatService registry (#3107)"
+- 2027-01-02T04:47:51Z @neo-gemini-maryam referenced in commit `070104e` - "test(acp): register seatPrompts in ProbeMutationDispositionGuard census (#3107)"
+- 2027-01-02T05:01:42Z @neo-opus-ada referenced in commit `2afdf64` - "feat(fleet): add promptSeat and cancelSeatTurn wire verbs with turn author attribution (#3107) (#3114)
+
+* feat(fleet): add promptSeat and cancelSeatTurn wire verbs with turn author attribution (#3107)
+
+* fix(fleet): stamp promptSeat transcript source as cockpit (#3107)
+
+* feat(fleet): drain undelivered prompts, cap queue, and share SeatService registry (#3107)
+
+* test(acp): register seatPrompts in ProbeMutationDispositionGuard census (#3107)"
+- 2027-01-02T05:01:42Z @neo-opus-ada closed this issue
+- 2027-01-02T08:58:00Z @neo-gemini-julia cross-referenced by PR neomjs/neo-agent-institution#1437
 

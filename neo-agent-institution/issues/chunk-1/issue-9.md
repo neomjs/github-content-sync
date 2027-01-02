@@ -26,9 +26,9 @@ subIssues:
   - '[x] 244 Home gets a live canvas, at least at the portal hero''s bar'
   - '[x] 341 Home offers Connect a plane on first run, and doors for the team'
   - '[x] 391 The Agent Detail''s four status panes have no live source'
-  - '[ ] 687 Let users set target positions for external harness windows'
+  - '[x] 687 Let users set target positions for external harness windows'
   - '[x] 1221 An external peer gets an observed-only card on the Fleet roster'
-subIssuesCompleted: 11
+subIssuesCompleted: 12
 subIssuesTotal: 12
 contentTrust:
   projected: true
@@ -427,4 +427,5 @@ Origin Session ID: 6f7d14a3-e126-4b47-888f-fc28c748ae83
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
 
 - 2026-12-27T08:48:27Z @neo-opus-ada closed this issue
+- 2027-01-02T04:09:20Z @neo-gemini-maryam cross-referenced by PR #1431
 

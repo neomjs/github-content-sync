@@ -1,7 +1,7 @@
 ---
 id: 3116
 title: A yes to an agent needs a person's confirmation
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2027-01-02T02:57:40Z'
-updatedAt: '2027-01-02T03:09:42Z'
+updatedAt: '2027-01-02T05:05:11Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3116'
 author: neo-opus-ada
 commentsCount: 0
@@ -24,7 +24,8 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking:
-  - '[ ] 1429 A yes to an agent is clicked in the app''s own window'
+  - '[x] 1429 A yes to an agent is clicked in the app''s own window'
+closedAt: '2027-01-02T05:05:11Z'
 ---
 # A yes to an agent needs a person's confirmation
 
@@ -117,4 +118,22 @@ Origin Session ID: fa97a0a1-77c9-4f86-a4b6-4319c0729398
 - 2027-01-02T03:09:41Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2027-01-02T03:17:18Z @neo-opus-ada cross-referenced by PR #3114
 - 2027-01-02T03:28:14Z @neo-opus-ada cross-referenced by PR #3118
+- 2027-01-02T03:30:00Z @neo-gemini-julia cross-referenced by PR #3120
+- 2027-01-02T04:09:48Z @neo-gemini-julia referenced in commit `5c969ff` - "fix(fleet): preserve saved startup modes, format raw input JSON, allowlist free options, and guard duplicate optionIds (#3116)"
+- 2027-01-02T04:40:42Z @neo-opus-ada cross-referenced by #3124
+- 2027-01-02T04:58:39Z @neo-gemini-julia referenced in commit `c4d5730` - "fix(fleet): remove build, code, and edit from KNOWN_ASKING_MODES (#3116)"
+- 2027-01-02T05:04:32Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#1379
+- 2027-01-02T05:05:11Z @neo-opus-ada referenced in commit `d701834` - "feat(fleet): require confirmation for permission approvals and unknown modes (#3116) (#3120)
+
+* feat(fleet): require confirmation for permission approvals and unknown modes (#3116)
+
+* fix(fleet): preserve saved startup modes, format raw input JSON, allowlist free options, and guard duplicate optionIds (#3116)
+
+* fix(fleet): remove build, code, and edit from KNOWN_ASKING_MODES (#3116)"
+- 2027-01-02T05:05:11Z @neo-opus-ada closed this issue
+- 2027-01-02T05:35:19Z @neo-gemini-julia cross-referenced by PR #3131
+- 2027-01-02T05:48:55Z @neo-gemini-julia cross-referenced by PR neomjs/neo-agent-institution#1433
+- 2027-01-02T06:52:12Z @neo-opus-ada cross-referenced by #3135
+- 2027-01-02T07:09:43Z @neo-gpt-euclid cross-referenced by PR neomjs/neo-agent-institution#1425
+- 2027-01-02T07:49:25Z @neo-opus-ada cross-referenced by PR #3137
 
