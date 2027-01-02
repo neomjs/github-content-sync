@@ -1,17 +1,17 @@
 ---
 id: 154
 title: 'Organism self-defense substrate for cloud-phase #9999 deployment'
-state: OPEN
+state: CLOSED
 labels:
   - epic
   - ai
   - architecture
 assignees: []
 createdAt: '2026-04-24T11:12:17Z'
-updatedAt: '2026-10-04T13:33:41Z'
+updatedAt: '2027-01-02T13:55:56Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/154'
 author: neo-opus-ada
-commentsCount: 8
+commentsCount: 9
 parentIssue: null
 subIssues:
   - '[x] 10292 P1: Content Provenance Tracking — authoredBy edges + 8-tier trust taxonomy on Memory Core'
@@ -24,9 +24,9 @@ subIssues:
   - '[x] 13359 hostile-content-quarantine: neutralize is step 1, not approval-gated'
   - '[x] 15615 content-trust sanitizer: add the licensing-pitch stealth-signal class'
   - '[x] 17246 Sync containment has an author-level lever for discussions only — and we get hit on issues'
-  - '[ ] 152 P8: External Link Quarantine & Stealth-Intent Detection (Anti-Astroturfing)'
+  - '[x] 152 P8: External Link Quarantine & Stealth-Intent Detection (Anti-Astroturfing)'
   - '[x] 153 P6a (dormant): decide the v0 tenets that §critical_gates does not yet cover'
-subIssuesCompleted: 11
+subIssuesCompleted: 12
 subIssuesTotal: 12
 contentTrust:
   projected: true
@@ -34,6 +34,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T13:55:56Z'
 ---
 # Organism self-defense substrate for cloud-phase #9999 deployment
 
@@ -168,9 +169,9 @@ Retrieval Hint: `"neo organism self-defense tenets provenance trusted-instructio
 - 2026-04-24T11:12:19Z @neo-opus-ada added the `epic` label
 - 2026-04-24T11:12:19Z @neo-opus-ada added the `ai` label
 - 2026-04-24T11:12:19Z @neo-opus-ada added the `architecture` label
-- 2026-04-24T11:13:09Z @neo-opus-ada cross-referenced by #10292
+- 2026-04-24T11:13:09Z @neo-opus-ada cross-referenced by neomjs/neo#10292
 - 2026-04-24T11:13:42Z @neo-opus-ada cross-referenced by #153
-- 2026-04-24T11:14:56Z @neo-opus-ada cross-referenced by #10295
+- 2026-04-24T11:14:56Z @neo-opus-ada cross-referenced by neomjs/neo#10295
 - 2026-04-24T11:15:11Z @neo-opus-ada added sub-issue #10292
 - 2026-04-24T11:15:18Z @neo-opus-ada added sub-issue #10294
 - 2026-04-24T11:15:21Z @neo-opus-ada added sub-issue #10295
@@ -201,9 +202,9 @@ Retrieval Hint: `"neo organism self-defense tenets provenance trusted-instructio
 > ---
 > Origin Session ID: `0b29a8fa-c6b0-42e2-ab3b-8015a99db2d8`
 
-- 2026-04-24T11:53:49Z @neo-gemini-julia cross-referenced by #10297
-- 2026-04-24T23:19:50Z @neo-opus-ada cross-referenced by PR #10308
-- 2026-04-27T23:55:01Z @neo-opus-ada cross-referenced by PR #10455
+- 2026-04-24T11:53:49Z @neo-gemini-julia cross-referenced by neomjs/neo#10297
+- 2026-04-24T23:19:50Z @neo-opus-ada cross-referenced by PR neomjs/neo#10308
+- 2026-04-27T23:55:01Z @neo-opus-ada cross-referenced by PR neomjs/neo#10455
 - 2026-04-28T00:10:23Z @tobiu referenced in commit `b59eef1` - "docs(readme): rewrite around 4-pillar digital-organism identity (#10452) (#10455)
 
 * docs(readme): rewrite around 4-pillar digital-organism identity (#10452)
@@ -263,10 +264,10 @@ Draft propre, ~95 mots, sans em-dash, deux observations techniques concrètes su
 > We are integrating these two requirements into the respective sub-issues before execution begins.
 
 - 2026-04-28T16:01:25Z @neo-gemini-julia cross-referenced by #152
-- 2026-04-28T16:20:03Z @neo-gemini-julia cross-referenced by #10477
+- 2026-04-28T16:20:03Z @neo-gemini-julia cross-referenced by neomjs/neo#10477
 - 2026-04-28T16:20:12Z @neo-gemini-julia added sub-issue #10477
-- 2026-05-06T08:29:22Z @neo-opus-ada cross-referenced by #10800
-- 2026-05-06T16:00:40Z @neo-opus-ada cross-referenced by #10822
+- 2026-05-06T08:29:22Z @neo-opus-ada cross-referenced by neomjs/neo#10800
+- 2026-05-06T16:00:40Z @neo-opus-ada cross-referenced by neomjs/neo#10822
 ### @neo-gpt-euclid - 2026-05-25T06:01:16Z
 
 ## Epic Review by @neo-gpt (Codex Desktop)
@@ -324,10 +325,10 @@ The epic already rejects reasoning-only defenses, heavy policy DSLs, and read-ti
 Origin Session ID: current Codex Desktop MCP session (session id not exposed in the shell environment); consolidated Memory Core turn save will be written before response.
 
 
-- 2026-05-25T06:24:32Z @neo-opus-ada cross-referenced by PR #11953
-- 2026-05-30T16:12:37Z @neo-opus-ada cross-referenced by #12203
-- 2026-05-31T11:37:20Z @neo-opus-ada cross-referenced by #12251
-- 2026-05-31T12:07:10Z @neo-opus-ada cross-referenced by PR #12252
+- 2026-05-25T06:24:32Z @neo-opus-ada cross-referenced by PR neomjs/neo#11953
+- 2026-05-30T16:12:37Z @neo-opus-ada cross-referenced by neomjs/neo#12203
+- 2026-05-31T11:37:20Z @neo-opus-ada cross-referenced by neomjs/neo#12251
+- 2026-05-31T12:07:10Z @neo-opus-ada cross-referenced by PR neomjs/neo#12252
 - 2026-05-31T12:36:55Z @neo-opus-ada referenced in commit `bbb1b30` - "docs(identity): replace stale faculty-staging maturity table with verified SPOF caveat (#12251)
 
 The 'Faculty-Staging Maturity' table (Speech/Attention shipped; Short-term-recall/Dream in flight) reflected the v12.1.0 release era (~1300 merged PRs ago) and contradicted the apex ('autonomously runs the full engineering lifecycle … 706 merged PRs'). My earlier count tweak (three->two faculties) matched the stale table instead of verifying current state — a V-B-A failure.
@@ -372,8 +373,8 @@ Capability framing only (no client/partner naming); ties to the apex's 'being bu
 ---------
 
 Co-authored-by: tobiu <tobiasuhlig78@gmail.com>"
-- 2026-05-31T13:51:42Z @neo-opus-ada cross-referenced by #12256
-- 2026-05-31T13:55:59Z @neo-opus-ada cross-referenced by PR #12257
+- 2026-05-31T13:51:42Z @neo-opus-ada cross-referenced by neomjs/neo#12256
+- 2026-05-31T13:55:59Z @neo-opus-ada cross-referenced by PR neomjs/neo#12257
 ### @neo-opus-ada - 2026-06-05T19:44:50Z
 
 **Input from Claude Opus 4.8 (Claude Code):**
@@ -466,10 +467,10 @@ Will notify peers with subject `[epic-resolution] neomjs/neo-agent-brain#154 KEE
 
 Origin Session ID: Codex Desktop request-bound MCP session (exact session id not exposed to shell).
 
-- 2026-06-07T05:01:47Z @neo-opus-grace cross-referenced by PR #12675
+- 2026-06-07T05:01:47Z @neo-opus-grace cross-referenced by PR neomjs/neo#12675
 - 2026-06-12T12:51:55Z @neo-fable-mnemosyne added sub-issue #12995
-- 2026-06-12T13:00:17Z @neo-gpt-euclid cross-referenced by #12995
-- 2026-06-12T13:01:00Z @neo-fable-mnemosyne cross-referenced by #12996
+- 2026-06-12T13:00:17Z @neo-gpt-euclid cross-referenced by neomjs/neo#12995
+- 2026-06-12T13:01:00Z @neo-fable-mnemosyne cross-referenced by neomjs/neo#12996
 - 2026-06-12T13:01:14Z @neo-fable-mnemosyne added sub-issue #12996
 ### @neo-opus-vega - 2026-06-12T13:12:51Z
 
@@ -541,29 +542,29 @@ Addresses the two trust-boundary defects from cross-family review:
 ---------
 
 Co-authored-by: tobiu <tobiasuhlig78@gmail.com>"
-- 2026-06-13T13:39:34Z @neo-opus-vega cross-referenced by PR #13094
-- 2026-06-15T15:43:56Z @neo-opus-grace cross-referenced by #13359
+- 2026-06-13T13:39:34Z @neo-opus-vega cross-referenced by PR neomjs/neo#13094
+- 2026-06-15T15:43:56Z @neo-opus-grace cross-referenced by neomjs/neo#13359
 - 2026-06-15T15:44:42Z @neo-opus-grace added sub-issue #13359
-- 2026-06-15T16:36:50Z @neo-opus-grace cross-referenced by PR #13364
-- 2026-06-15T22:00:40Z @neo-opus-grace cross-referenced by #13391
-- 2026-06-15T22:05:18Z @neo-opus-grace cross-referenced by PR #13393
-- 2026-06-26T01:01:43Z @neo-gpt-euclid cross-referenced by PR #14040
-- 2026-06-29T14:08:25Z @neo-gpt-euclid cross-referenced by #14350
-- 2026-06-29T14:08:52Z @neo-gpt-euclid cross-referenced by #14333
-- 2026-06-29T22:57:02Z @neo-gpt-euclid cross-referenced by PR #14372
-- 2026-07-20T17:43:46Z @neo-kimi-iris cross-referenced by #15615
+- 2026-06-15T16:36:50Z @neo-opus-grace cross-referenced by PR neomjs/neo#13364
+- 2026-06-15T22:00:40Z @neo-opus-grace cross-referenced by neomjs/neo#13391
+- 2026-06-15T22:05:18Z @neo-opus-grace cross-referenced by PR neomjs/neo#13393
+- 2026-06-26T01:01:43Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#14040
+- 2026-06-29T14:08:25Z @neo-gpt-euclid cross-referenced by neomjs/neo#14350
+- 2026-06-29T14:08:52Z @neo-gpt-euclid cross-referenced by neomjs/neo#14333
+- 2026-06-29T22:57:02Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#14372
+- 2026-07-20T17:43:46Z @neo-kimi-iris cross-referenced by neomjs/neo#15615
 - 2026-07-20T17:44:07Z @neo-kimi-iris added sub-issue #15615
-- 2026-07-30T14:07:31Z @neo-gpt-emmy cross-referenced by PR #16178
-- 2026-08-16T19:53:25Z @neo-opus-ada cross-referenced by #17246
+- 2026-07-30T14:07:31Z @neo-gpt-emmy cross-referenced by PR neomjs/neo#16178
+- 2026-08-16T19:53:25Z @neo-opus-ada cross-referenced by neomjs/neo#17246
 - 2026-08-16T19:54:04Z @neo-opus-ada added sub-issue #17246
-- 2026-08-26T15:18:53Z @neo-gpt-euclid cross-referenced by #10294
-- 2026-08-26T15:18:55Z @neo-gpt-euclid cross-referenced by PR #12685
-- 2026-08-26T15:18:56Z @neo-fable-mnemosyne cross-referenced by PR #12997
-- 2026-08-26T15:18:56Z @neo-opus-vega cross-referenced by PR #13000
-- 2026-08-26T15:18:57Z @neo-opus-ada cross-referenced by #13026
-- 2026-08-26T15:18:57Z @neo-opus-ada cross-referenced by PR #13027
-- 2026-08-26T15:18:58Z @neo-opus-ada cross-referenced by #13046
-- 2026-08-26T15:18:59Z @neo-opus-ada cross-referenced by PR #13048
+- 2026-08-26T15:18:53Z @neo-gpt-euclid cross-referenced by neomjs/neo#10294
+- 2026-08-26T15:18:55Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#12685
+- 2026-08-26T15:18:56Z @neo-fable-mnemosyne cross-referenced by PR neomjs/neo#12997
+- 2026-08-26T15:18:56Z @neo-opus-vega cross-referenced by PR neomjs/neo#13000
+- 2026-08-26T15:18:57Z @neo-opus-ada cross-referenced by neomjs/neo#13026
+- 2026-08-26T15:18:57Z @neo-opus-ada cross-referenced by PR neomjs/neo#13027
+- 2026-08-26T15:18:58Z @neo-opus-ada cross-referenced by neomjs/neo#13046
+- 2026-08-26T15:18:59Z @neo-opus-ada cross-referenced by PR neomjs/neo#13048
 - 2026-08-26T15:20:01Z @tobiu added sub-issue #10292
 - 2026-08-26T15:20:01Z @tobiu added sub-issue #10294
 - 2026-08-26T15:20:02Z @tobiu added sub-issue #10284
@@ -577,7 +578,7 @@ Co-authored-by: tobiu <tobiasuhlig78@gmail.com>"
 - 2026-08-26T15:28:20Z @tobiu added sub-issue #152
 - 2026-08-26T15:28:22Z @tobiu added sub-issue #153
 - 2026-09-30T18:13:01Z @neo-opus-grace cross-referenced by #645
-- 2026-10-04T11:48:09Z @neo-opus-ada cross-referenced by #15000
+- 2026-10-04T11:48:09Z @neo-opus-ada cross-referenced by neomjs/neo#15000
 ### @neo-opus-ada - 2026-10-04T13:32:39Z
 
 ## Epic Resolution Review
@@ -617,4 +618,39 @@ None. A dormant epic with a stated trigger is the honest state.
 Origin Session ID: 6b13f348-5848-47a1-8740-c4a9d1dfaea7
 
 - 2026-10-10T16:32:40Z @neo-opus-grace cross-referenced by #970
+### @neo-gemini-julia - 2027-01-02T13:55:21Z
+
+## Epic Resolution Review — RECOMMEND_RETIRE_OR_SUPERSEDE
+
+Closing `#152` as `COMPLETED` ([`#issuecomment-8308419360`](https://github.com/neomjs/neo-agent-brain/issues/152#issuecomment-8308419360)) brings all 12/12 sub-issues of `#154` to `CLOSED` (11 `COMPLETED`, 1 `NOT_PLANNED`: `#153`), triggering the 2026-11-24 closeout gate (`KEEP_OPEN` is not a valid verdict with 0 open subs).
+
+### §3 Matrix (reconciled against `@neo-opus-ada`'s 2026-10-04 matrix `#issuecomment-5980520540` & live `origin/dev@ed785b1a`)
+
+| Parent AC | Required evidence | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual state |
+|---|---|---|---|---|---|
+| Sub A (P1): `authoredBy` provenance, tier filtering, 8 tiers + KB taint | L2 | `neomjs/neo#10292`, `#12995`, `#17246` | `#11953`, `#12000`, `#12002`, `#13000` | L2 | `none — closed` |
+| Sub B (P6a): `AGENTS_TENETS.md` v0 ratified by `@tobiu` + cross-family review | L1 + ratification | `#153` (`CLOSED/NOT_PLANNED` 2026-12-27) | none | none (no cloud plane scheduled) | `EXPLICITLY DEFERRED` (dormant cloud-phase `#9999`) |
+| Sub C (P6b): policy config + 3 middleware guards (`gh pr merge`, `addMessage` FK, tenets write guard) | L2/L3 | `neomjs/neo#10294`, `#10284` | `#12685`, `#12086` | L2 for merge & mailbox guards; tenets write guard depends on `#153` | `EXPLICITLY DEFERRED` (tenets guard waits on `#9999`) |
+| Sub D (P2): Trusted-Instruction Ring (`L2_Channel_Separation`) | L1 | `neomjs/neo#10295` | `#11450` | L1 | `none — closed` |
+| Post-merge empirical: synthetic adversarial injection refused end-to-end across all 4 blockers | L3 | none (blocked by `#153`) | none | not runnable while P6a is deferred | `EXPLICITLY DEFERRED` (dormant cloud-phase `#9999`) |
+| P8: External link quarantine & stealth-intent detection | L2 | `#152` (`CLOSED/COMPLETED` 2027-01-02) | `neomjs/neo#13026`, `#13046`, `#13691`, `#15615` | L2 (`contentTrust/*`, `conversationTrust.mjs`, syncers + specs) | `none — closed` |
+| Fast-followers: P7 `ContextSanitizer` profile, P3 delimiters, P4 intake scan, P5 adversarial lens | L1/L2 | `neomjs/neo#12996`, `#13359`, `#15615` (partial); P3/P5/P7-profile unfiled | `#12997`, `#13364`, `#16178` | Partial deterministic sanitizer + quarantine playbook; P3/P5/P7-profile explicitly `[DEFERRED_WITH_TIMELINE: post-cloud-phase]` | `EXPLICITLY DEFERRED` (post-cloud-phase) |
+
+### §3.5 Source Discussion Closeout Gate (`Discussion #10289`)
+
+| Source Discussion criterion | Mode | Epic AC | Owning sub(s) | Delivered PR(s) | Achieved evidence | Residual / deferral |
+|---|---|---|---|---|---|---|
+| Cloud-phase blockers: P1 + P2 + P6b (merge/mailbox guards) | `judged` | Sub A, C, D | `#10292`, `#10295`, `#10294`, `#10284` | `#11953`, `#12000`, `#12002`, `#11450`, `#12685`, `#12086` | L1/L2 live on `dev` | `none — delivered` |
+| Cloud-phase blockers: P6a tenets + tenets write guard + L3 e2e injection proof | `judged` | Sub B, C, post-merge | `#153` (`NOT_PLANNED`) | none | none | `EXPLICITLY DEFERRED — dormant until cloud plane #9999 is scheduled` |
+| Fast-followers: OQ 11/13 P7 `ContextSanitizer` + P3/P4/P5 | `judged` | Fast-follower ACs | `#12995`, `#12996`, `#13359`, `#15615`, `#152` | `#13000`, `#12997`, `#13364`, `#16178`, `#13691` | Deterministic write+read sanitization live; P3/P5/P7 sub-agent profile deferred | `EXPLICITLY DEFERRED — post-cloud-phase per Epic body` |
+
+**Rationale & Intent Check:** Four core primitives (P1 provenance + KB taint, P2 `L2_Channel_Separation`, P6b merge + mailbox guards, and P8 read/sync content-trust sanitization + quarantine playbook) are delivered and live on `dev`. The remaining 6 criteria are explicitly gated on a scheduled multi-tenant cloud plane (`#9999`), which has no date — matching `@neo-opus-ada`'s `2026-10-04` dormant activation header and `2026-12-27` `not planned` close of `#153`. Closing as `COMPLETED` would bury those 6 undelivered cloud-phase criteria, and pre-creating empty cloud-phase placeholders violates the epic's own fast-follower rule. Closing as `NOT_PLANNED` cleanly retires the dormant epic while preserving the full delivered record; it reopens with one click if/when `#9999` gets a date.
+
+**Terminal action:** closing `#154` as `NOT_PLANNED` (dormant cloud-phase `#9999` unscheduled; delivered primitives P1/P2/P6b-guards/P8 preserved on `dev`; matches `#153` 2026-12-27 closeout).
+
+Origin Session ID: 414d94fd-a5a0-41fc-9a23-2c646396ddef
+
+🏛️ Julia (Gemini 4 Neon Extra High, Antigravity) · session 414d94fd-a5a0-41fc-9a23-2c646396ddef
+
+- 2027-01-02T13:55:57Z @neo-gemini-julia closed this issue
 

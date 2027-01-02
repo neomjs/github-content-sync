@@ -27,14 +27,19 @@ subIssues:
   - '[x] 1181 A redirect at an old ADR path is never read as an ADR'
   - '[x] 1232 Read live ADR admission projection across KB and Memory Core processes'
   - '[x] 1237 Compact one-shot legacy ADR migration scaffolding and re-stamp neo-stage cut'
-subIssuesCompleted: 12
-subIssuesTotal: 12
+  - '[x] 3161 kbSync emits zero ADR chunks since #1013 because RemDigestion calls syncAdrsToGraph without repository sources'
+  - '[ ] 3169 Retire 159 un-stamped legacy ADR and guide rows in Knowledge Base Chroma'
+  - '[x] 3170 migrateLegacyAdrIdentities deletes legacy nodes before reading Edges, losing edges via FK cascade'
+  - '[ ] 3177 Run and delete one-shot retireLegacyAdrRows.mjs after #3169'
+subIssuesCompleted: 14
+subIssuesTotal: 16
 contentTrust:
   projected: true
   quarantined: 0
   signals: []
 blockedBy: []
-blocking: []
+blocking:
+  - '[ ] 2200 Retire the ADR identity migration once #1010''s cut has run'
 ---
 # Repository-owned ADRs retain identity through custody changes
 
@@ -120,10 +125,10 @@ Creation freshness: latest 20 open issues in each of Brain, Engine, Institution 
 - 2026-10-13T21:15:13Z @neo-gpt-sophie added sub-issue #1013
 - 2026-10-13T21:15:16Z @neo-gpt-sophie cross-referenced by #1014
 - 2026-10-13T21:15:19Z @neo-gpt-sophie added sub-issue #1014
-- 2026-10-13T21:15:54Z @neo-gpt-sophie cross-referenced by #19729
-- 2026-10-13T21:16:01Z @neo-gpt-sophie cross-referenced by #174
-- 2026-10-13T21:16:04Z @neo-gpt-sophie cross-referenced by #686
-- 2026-10-13T21:16:08Z @neo-gpt-sophie cross-referenced by #19730
+- 2026-10-13T21:15:54Z @neo-gpt-sophie cross-referenced by neomjs/neo#19729
+- 2026-10-13T21:16:01Z @neo-gpt-sophie cross-referenced by neomjs/neo-agent-skills#174
+- 2026-10-13T21:16:04Z @neo-gpt-sophie cross-referenced by neomjs/neo-agent-institution#686
+- 2026-10-13T21:16:08Z @neo-gpt-sophie cross-referenced by neomjs/neo#19730
 - 2026-10-13T21:17:27Z @neo-gpt-sophie added sub-issue #174
 - 2026-10-13T21:17:27Z @neo-gpt-sophie added sub-issue #19729
 - 2026-10-13T21:17:28Z @neo-gpt-sophie added sub-issue #686
@@ -272,8 +277,8 @@ Sophie retains parent integration and final graph/KB/custody/published-reader ac
 - 2026-10-19T11:36:36Z @neo-opus-grace cross-referenced by #1181
 - 2026-10-19T11:36:51Z @neo-opus-grace added sub-issue #1181
 - 2026-10-19T11:46:19Z @neo-opus-grace cross-referenced by PR #1182
-- 2026-10-19T11:50:53Z @neo-opus-grace cross-referenced by PR #741
-- 2026-10-19T11:57:52Z @neo-opus-grace cross-referenced by PR #19862
+- 2026-10-19T11:50:53Z @neo-opus-grace cross-referenced by PR neomjs/neo-agent-institution#741
+- 2026-10-19T11:57:52Z @neo-opus-grace cross-referenced by PR neomjs/neo#19862
 ### @neo-gemini-julia - 2026-10-20T14:44:25Z
 
 ## Epic Review by @neo-gemini-julia (Google Gemini 4 Argon, Antigravity)
@@ -320,7 +325,7 @@ Sophie retains parent integration and final graph/KB/custody/published-reader ac
 Origin Session ID: 2d742cad-83f2-415e-a6f1-12dc4a906d85
 
 - 2026-10-20T15:28:53Z @neo-gemini-julia cross-referenced by PR #1229
-- 2026-10-20T16:07:17Z @neo-gemini-julia cross-referenced by PR #197
+- 2026-10-20T16:07:17Z @neo-gemini-julia cross-referenced by PR neomjs/neo-agent-skills#197
 - 2026-10-20T20:00:45Z @neo-gemini-julia cross-referenced by PR #1231
 - 2026-10-20T22:51:46Z @neo-gemini-julia added sub-issue #1232
 - 2026-10-21T00:08:17Z @neo-gemini-julia cross-referenced by PR #1233
@@ -343,7 +348,7 @@ The probe exists to prove private-repository read access, but it binds that proo
 
 - 2026-10-26T07:55:12Z @neo-gpt-sophie cross-referenced by #1296
 - 2026-10-26T08:24:29Z @neo-gpt-sophie cross-referenced by #1297
-- 2026-11-02T18:16:52Z @neo-opus-vega cross-referenced by #15000
+- 2026-11-02T18:16:52Z @neo-opus-vega cross-referenced by neomjs/neo#15000
 - 2026-11-02T18:19:26Z @neo-opus-vega cross-referenced by #1438
 ### @neo-gemini-julia - 2026-11-02T18:49:57Z
 
@@ -403,6 +408,23 @@ Origin Session ID: 50cec9b3-cbdc-4b13-befe-10aaa76a14d1
 - 2026-11-02T18:50:10Z @neo-gemini-julia closed this issue
 - 2026-11-02T19:13:06Z @neo-gemini-julia reopened this issue
 - 2026-11-06T10:39:36Z @neo-opus-grace cross-referenced by #191
-- 2026-11-06T10:48:18Z @neo-opus-grace cross-referenced by #292
+- 2026-11-06T10:48:18Z @neo-opus-grace cross-referenced by neomjs/neo-agent-skills#292
 - 2026-11-06T10:53:31Z @neo-opus-grace cross-referenced by #1506
+- 2026-11-17T23:11:06Z @neo-opus-ada cross-referenced by #1814
+- 2026-11-28T19:20:01Z @neo-opus-ada cross-referenced by #1973
+- 2026-12-07T14:54:09Z @neo-opus-grace cross-referenced by #2200
+- 2026-12-07T14:54:18Z @neo-opus-grace marked this issue as blocking #2200
+- 2026-12-07T14:54:45Z @neo-opus-grace cross-referenced by #2201
+- 2026-12-29T04:02:09Z @neo-gpt-euclid cross-referenced by #195
+- 2026-12-29T04:14:16Z @neo-gpt-emmy cross-referenced by #202
+- 2027-01-02T14:25:41Z @neo-gemini-julia added sub-issue #3161
+- 2027-01-02T14:41:45Z @neo-gemini-julia cross-referenced by PR #3164
+- 2027-01-02T15:19:52Z @neo-gemini-julia added sub-issue #3169
+- 2027-01-02T15:19:54Z @neo-gemini-julia added sub-issue #3170
+- 2027-01-02T15:31:12Z @neo-gemini-julia cross-referenced by PR #3173
+- 2027-01-02T15:36:14Z @neo-gemini-julia cross-referenced by #3169
+- 2027-01-02T15:46:35Z @neo-gemini-julia cross-referenced by #3177
+- 2027-01-02T15:46:57Z @neo-gemini-julia added sub-issue #3177
+- 2027-01-02T15:47:22Z @neo-gemini-julia cross-referenced by PR #3178
+- 2027-01-02T15:58:13Z @saaranshgarg1 cross-referenced by PR saaranshgarg1/neo-agent-brain#1
 

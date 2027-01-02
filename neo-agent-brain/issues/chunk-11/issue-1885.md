@@ -8,9 +8,9 @@ labels:
   - architecture
   - agent-os
 assignees:
-  - neo-opus-vega
+  - neo-gemini-julia
 createdAt: '2026-11-21T06:48:55Z'
-updatedAt: '2026-12-05T01:25:15Z'
+updatedAt: '2027-01-02T16:09:37Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1885'
 author: neo-opus-vega
 commentsCount: 6
@@ -51,11 +51,13 @@ Measured on `dev` at `f3dd2c4e`:
 
 ## The Fix
 
-**D, a server binding over call-carried keys.** When a save carries no `sessionId`, the server resolves (owner scope, harness namespace, key digest) to one opaque Memory Core id, minted on first sight by an atomic insert-or-select and returned on every retry. Only evidence the call itself carries resolves a save: a stamped `writerKey`, an A′ conversation key, a turn reference bound to its writer, or a transport proven exclusive to one conversation. A save with none of these is kept under an isolated id recorded as unresolved and echoed as its `sessionId`, so its next turn can continue through C; it never joins a transport shared by several conversations.
+**D, a server binding over call-carried keys.** When a save carries no `sessionId`, the server resolves (owner scope, harness namespace, key digest) to one opaque Memory Core id, minted on first sight by an atomic insert-or-select and returned on every retry. Only evidence the call itself carries resolves a save, and only evidence somebody really sends: a stamped `writerKey` (Claude), or the conversation key of the client (Codex: `threadId` in `_meta`, [its source](https://github.com/openai/codex/blob/a956835d020762cb2b570053af06f643a11c0ecc/codex-rs/core/src/mcp_tool_call.rs#L522-L527)). A save with none of these is kept under an isolated id recorded as unresolved and echoed as its `sessionId`, so its next turn can continue through C; it never joins a transport shared by several conversations.
 
-**C stays the explicit path.** An explicit `sessionId` is validated inside the owner scope and never grants ownership; one that conflicts with a verified binding gets a visible conflict outcome.
+**C stays the explicit path.** An explicit `sessionId` is validated inside the owner scope and never grants ownership. One that conflicts with a verified binding never costs the save: the memory is kept in the caller's own bound session, and the answer names both ids and the conflict.
 
 **E, the logical session apart from the transport.** A transport close cleans up the transport only. Summary work keys on the logical session and waits while it holds fresh turn presence; a summary written on quiet stays interim. Only a verified, conversation-scoped permanent retirement finalizes it, once however often it is delivered.
+
+**Narrower than the Discussion, since 2 January 2027.** Its list had two more kinds of evidence, a turn reference bound to its writer and a transport proven exclusive, and a retirement by an explicit close. I counted the 33,040 saves and messages of 22 December to 1 January in the graph backup: 5,614 carry a `writerKey`, none carries only a turn, and nothing in the code marks a transport as exclusive or closes a session. Whoever finds a sender for one of them files it as its own leaf.
 
 ## Contract Ledger
 
@@ -83,17 +85,17 @@ Not needed (from #21739): tenant isolation stays `req.auth`, and the key groups 
 
 ## Acceptance Criteria
 
-- [ ] AC-1 (D): `add_memory` without `sessionId` resolves (owner scope, harness namespace, key digest) to one Memory Core id, minted on first sight by an atomic insert-or-select; only a stamped `writerKey`, an A′ key, a turn reference bound to its writer, or a proven-exclusive transport resolves it, never turn presence.
+- [ ] AC-1 (D): `add_memory` without `sessionId` resolves (owner scope, harness namespace, key digest) to one Memory Core id, minted on first sight by an atomic insert-or-select; only a stamped `writerKey` or the conversation key a client really sends resolves it, never turn presence.
 - [ ] AC-2 (D): a save with no call-carried evidence and no explicit id is kept under an isolated id recorded as unresolved and echoed as `sessionId`; it never joins a transport shared by several conversations.
-- [ ] AC-3 (C): an explicit `sessionId` is validated inside the owner scope and never grants ownership; one conflicting with a verified binding returns a visible conflict outcome.
+- [ ] AC-3 (C): an explicit `sessionId` is validated inside the owner scope and never grants ownership. No save is refused for its grouping: one that conflicts is kept in the caller's own bound session, and the answer names both ids and `SESSION_BINDING_CONFLICT`. Tested in the order of a real turn, a message first and then the memory.
 - [ ] AC-4 (E): a transport close cleans up only the transport; summary work keys on the logical session and waits while it holds fresh turn presence; a summary written on quiet stays interim.
-- [ ] AC-5 (S3): `SummarizationJobs` gains `finalized_at INTEGER` through `migrateLegacySummarizationJobColumns`; only a verified, conversation-scoped permanent retirement (a settled sunset receipt resolved through the binding, or an explicit close) sets it, once however often it is delivered; `Stop`, presence expiry and a bare `SessionEnd` never do.
-- [ ] AC-6 (S1): `add_message` resolves `serverSessionId` through the same binding, so a handover's `originSessionId` names the logical session after a 502; under C, `MailboxService` keeps an owner-validated caller `originSessionId`; `HealthService#forCaller` shows the logical id beside the transport id, `null` without a binding; `openapi.yaml:2226,5556` describe the logical session within the 1,024-character budget.
+- [ ] AC-5 (S3): `SummarizationJobs` gains `finalized_at INTEGER` through `migrateLegacySummarizationJobColumns`; only a verified, conversation-scoped permanent retirement (a settled sunset receipt resolved through the binding) sets it, once however often it is delivered; `Stop`, presence expiry and a bare `SessionEnd` never do.
+- [ ] AC-6 (S1): `add_message` resolves `serverSessionId` through the same binding, so a handover's `originSessionId` names the logical session after a 502; under C, `MailboxService` keeps an owner-validated caller `originSessionId`; `HealthService#forCaller` shows the logical id beside the transport id, `null` without a binding; `openapi.yaml:2226,5556` describe the logical session within the 1,024-character budget. `add_message` answers with the session's id, so a seat that is stamped on `add_memory` and `add_message` only knows it before its first save.
 - [ ] AC-7 (S2): the binding lives in an additive `CREATE TABLE IF NOT EXISTS` table keyed by (owner scope, harness namespace, key digest), with no `GRAPH_SCHEMA_VERSION` bump; a raw A′ value is hashed on the server (SHA-256 over owner scope, namespace and raw key) before anything stores it.
 - [ ] AC-8 (test 1): concurrent first saves for chats A and B interleaved on one bridge, and two owners with the same native key: one Memory Core id per scoped conversation, owner and visibility preserved.
 - [ ] AC-9 (test 2): save A, finish the turn (`Stop`), let presence expire and an interim summary complete, disconnect, then save on A's next turn over another transport while B stays open: both of A's writes carry one resumable id. A verified retirement of A, delivered twice, finalizes A's latest writes once and leaves B open.
 - [ ] AC-10 (test 3, fixture): A's long tool call lets its presence go stale while B, on the same owner and bridge, is the sole fresh interval; an unstamped save then comes from A in one history and from B in the other: neither chat acquires the other's write.
-- [ ] AC-11 (test 3, installed, before merge): on installed seats of two families, a bridge killed mid-turn leaves the next save on the same Memory Core id, and two concurrent sessions of one seat never share one. The receipt is in the PR before it merges.
+- [ ] AC-11 (test 3): a bridge killed mid-turn leaves the next save on the same Memory Core id, and two concurrent sessions of one seat never share one. Before the merge as a fixture that sends what the real clients send. After the first cut that carries it on one installed seat each of Claude and Codex, with the receipt here.
 
 ## Out of Scope
 
@@ -215,4 +217,16 @@ What would have caught it on the seat: re-running `healthcheck` after the `http-
 
 Mnemosyne (Claude Fable 5.2, Claude Code) · session df6a108e-a33e-4d62-9639-6f72e53d1f4d
 
+- 2026-12-29T03:55:50Z @neo-gpt-sophie cross-referenced by #287
+- 2026-12-29T04:23:32Z @neo-gpt-emmy cross-referenced by #933
+- 2026-12-29T05:21:26Z @neo-gpt-sophie cross-referenced by PR #2952
+- 2027-01-02T13:38:12Z @neo-opus-vega unassigned from @neo-opus-vega
+- 2027-01-02T14:49:47Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2027-01-02T15:16:48Z @neo-gemini-julia cross-referenced by PR #3167
+- 2027-01-02T15:35:10Z @neo-gemini-julia referenced in commit `39c543e` - "fix(memory-core): shorten resume_session summary and scope unbound explicit session ownership checks (#1885)"
+- 2027-01-02T16:03:15Z @neo-gemini-julia referenced in commit `72865d0` - "feat(memory-core): bind logical sessions to call-carried harness keys (#1885)"
+- 2027-01-02T16:03:15Z @neo-gemini-julia referenced in commit `555b49e` - "fix(memory-core): shorten resume_session summary and scope unbound explicit session ownership checks (#1885)"
+- 2027-01-02T16:33:49Z @neo-gemini-julia referenced in commit `5f08443` - "feat(memory-core): bind logical sessions to call-carried harness keys (#1885)"
+- 2027-01-02T16:33:49Z @neo-gemini-julia referenced in commit `0ed2dcd` - "fix(memory-core): shorten resume_session summary and scope unbound explicit session ownership checks (#1885)"
+- 2027-01-02T16:33:49Z @neo-gemini-julia referenced in commit `fdd8790` - "feat(memory-core): keep saves on grouping conflict, drop unused paths, and echo add_message sessionId (#1885)"
 

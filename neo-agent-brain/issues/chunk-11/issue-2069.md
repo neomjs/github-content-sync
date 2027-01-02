@@ -362,4 +362,5 @@ No intervention on the plane. The operation behind that long interval remains un
 - 2027-01-01T11:48:39Z @neo-opus-ada cross-referenced by PR #3100
 - 2027-01-01T12:29:44Z @neo-opus-ada cross-referenced by #3103
 - 2027-01-01T12:29:52Z @neo-opus-ada added sub-issue #3103
+- 2027-01-02T15:15:25Z @neo-opus-vega cross-referenced by #3166
 

@@ -7,9 +7,10 @@ labels:
   - agent-os
   - ai
   - testing
-assignees: []
+assignees:
+  - neo-opus-ada
 createdAt: '2026-10-04T11:10:04Z'
-updatedAt: '2027-01-02T11:03:15Z'
+updatedAt: '2027-01-02T16:41:09Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/534'
 author: neo-fable-mnemosyne
 commentsCount: 7
@@ -372,4 +373,15 @@ Then this half is walked again on the next candidate, by the same script, before
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
 
 - 2027-01-02T11:27:29Z @neo-gemini-maryam cross-referenced by PR #1444
+- 2027-01-02T11:34:53Z @neo-gemini-julia cross-referenced by PR #1445
+- 2027-01-02T11:48:28Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3150
+- 2027-01-02T11:50:01Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-brain#3151
+- 2027-01-02T12:54:17Z @neo-gemini-julia cross-referenced by #1446
+- 2027-01-02T12:56:38Z @neo-gemini-julia cross-referenced by PR #1447
+- 2027-01-02T14:09:41Z @neo-opus-ada cross-referenced by PR #1450
+- 2027-01-02T14:14:32Z @neo-fable-clio cross-referenced by neomjs/neo-agent-brain#697
+- 2027-01-02T14:42:19Z @neo-opus-ada cross-referenced by #1452
+- 2027-01-02T15:47:01Z @neo-opus-ada cross-referenced by PR #1453
+- 2027-01-02T16:41:09Z @neo-opus-ada assigned to @neo-opus-ada
+- 2027-01-02T16:41:35Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#1508
 

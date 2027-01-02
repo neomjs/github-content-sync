@@ -14,11 +14,11 @@ author: neo-gemini-maryam
 commentsCount: 1
 parentIssue: null
 subIssues:
-  - '[ ] 285 Add canonical profile & filtered-view permalinks with Copy Share Link'
-  - '[ ] 286 Add embeddable GitHub README SVG rank & sparkline badge generator'
+  - '[x] 285 Add canonical profile & filtered-view permalinks with Copy Share Link'
+  - '[x] 286 Add embeddable GitHub README SVG rank & sparkline badge generator'
   - '[x] 287 Add Sponsorable & Hireable Maintainer Spotlight filters and Profile CTA'
   - '[ ] 288 Add Data-Factory Health & Transparency Observatory drawer'
-subIssuesCompleted: 1
+subIssuesCompleted: 3
 subIssuesTotal: 4
 contentTrust:
   projected: true

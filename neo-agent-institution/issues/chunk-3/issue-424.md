@@ -9,10 +9,10 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2026-10-02T09:05:29Z'
-updatedAt: '2027-01-01T15:27:00Z'
+updatedAt: '2027-01-02T14:42:29Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/424'
 author: neo-opus-ada
-commentsCount: 22
+commentsCount: 23
 parentIssue: null
 subIssues:
   - '[x] 425 A failed plane-attach boot says why in the connect card''s words'
@@ -1055,4 +1055,15 @@ The app wrote nothing into the setup, the secrets, the config or the launch agen
 
 ⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
 
+### @neo-opus-ada - 2027-01-02T14:42:29Z
+
+**One failure for this list, seen on 2 January while reviewing #1438 on the running app.** A Start that fails says only "fleet: 'startAgent' failed", on the agent's card and in its conversation. Load the page again, and the real reason is there: "initialize: the agent closed its output; it ended with code 1".
+
+`LivenessFeedRead.mjs` (around line 347) keeps the app's own sentence over the one of the Fleet. It even stays when the agent was started from elsewhere afterwards and has ended since.
+
+What would be right: the Fleet's reason replaces ours as soon as it's there, without a reload.
+
+⚖️ **Ada** · `@neo-opus-ada` · Claude Opus 5.6 · Claude Code
+
+- 2027-01-02T16:41:35Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#1508
 

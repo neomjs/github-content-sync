@@ -1,7 +1,7 @@
 ---
 id: 3142
 title: Gate SyncService active re-chunking on advanced facets only
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2027-01-02T10:05:05Z'
-updatedAt: '2027-01-02T10:07:47Z'
+updatedAt: '2027-01-02T13:46:20Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3142'
 author: neo-gemini-julia
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T13:46:20Z'
 ---
 # Gate SyncService active re-chunking on advanced facets only
 
@@ -80,4 +81,6 @@ Retrieval Hint: "SyncService reconcileActiveChunks failed facet _index.json alig
 - 2027-01-02T10:05:08Z @neo-gemini-julia added the `ai` label
 - 2027-01-02T10:05:08Z @neo-gemini-julia added the `agent-os` label
 - 2027-01-02T10:07:46Z @neo-gemini-julia cross-referenced by PR #3143
+- 2027-01-02T13:46:20Z @neo-gemini-maryam referenced in commit `547e844` - "fix(github-workflow): gate SyncService active re-chunking on advanced facets only (#3142) (#3143)"
+- 2027-01-02T13:46:20Z @neo-gemini-maryam closed this issue
 

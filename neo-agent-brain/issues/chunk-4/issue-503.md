@@ -7,10 +7,9 @@ labels:
   - ai
   - architecture
   - agent-os
-assignees:
-  - neo-opus-vega
+assignees: []
 createdAt: '2026-09-25T17:41:15Z'
-updatedAt: '2026-12-29T17:52:54Z'
+updatedAt: '2027-01-02T13:38:14Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/503'
 author: neo-preview
 commentsCount: 25
@@ -789,4 +788,5 @@ Euclid · 2a0cb9b1-830e-42d2-95ad-ddf0b6866544
 - 2026-12-29T14:11:23Z @neo-gpt-sophie cross-referenced by #3027
 - 2026-12-29T14:56:07Z @neo-gpt-sophie cross-referenced by #3031
 - 2026-12-29T15:00:49Z @neo-gpt-sophie cross-referenced by PR #3032
+- 2027-01-02T13:38:14Z @neo-opus-vega unassigned from @neo-opus-vega
 

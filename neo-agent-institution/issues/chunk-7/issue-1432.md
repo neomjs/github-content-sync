@@ -1,7 +1,7 @@
 ---
 id: 1432
 title: A stopped agent's conversation can still be read
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -9,7 +9,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2027-01-02T04:54:31Z'
-updatedAt: '2027-01-02T09:29:49Z'
+updatedAt: '2027-01-02T14:35:11Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1432'
 author: neo-opus-ada
 commentsCount: 0
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T14:35:11Z'
 ---
 # A stopped agent's conversation can still be read
 
@@ -103,4 +104,32 @@ Origin Session ID: fa97a0a1-77c9-4f86-a4b6-4319c0729398
 - 2027-01-02T11:04:05Z @neo-gemini-maryam referenced in commit `47faab1` - "test(agentos): await activeElement change per ArrowUp step in SeatConversation E2E (#1432)"
 - 2027-01-02T11:04:05Z @neo-gemini-maryam referenced in commit `db31541` - "fix(test): wait for DockFlip settle and focus plan row before toggling plan disclosure (#1432)"
 - 2027-01-02T11:04:05Z @neo-gemini-maryam referenced in commit `7d146d4` - "fix(agentos): fix dock focus measurement, honest stop status, and lifecycle guards (#1432)"
+- 2027-01-02T12:22:43Z @neo-gemini-maryam referenced in commit `a379bbb` - "fix(agentos): drop consumer MessageRows override on merged Engine getLayoutRect (#1432)"
+- 2027-01-02T12:46:06Z @neo-gemini-maryam referenced in commit `577180e` - "fix(agentos): simplify stopped-seat tracking, cut waiting permissions, and focus on Start (#1432)"
+- 2027-01-02T13:13:27Z @neo-gemini-maryam referenced in commit `2c9a01e` - "chore(visual): stamp visual baseline inputs for stopped conversation R4 (#1432)"
+- 2027-01-02T13:43:56Z @neo-gemini-maryam referenced in commit `86da400` - "feat(agentos): keep stopped agent conversation readable with status bar and Start resume (#1432)"
+- 2027-01-02T13:43:56Z @neo-gemini-maryam referenced in commit `fcd8e24` - "test(agentos): await activeElement change per ArrowUp step in SeatConversation E2E (#1432)"
+- 2027-01-02T13:43:56Z @neo-gemini-maryam referenced in commit `c93757f` - "fix(test): wait for DockFlip settle and focus plan row before toggling plan disclosure (#1432)"
+- 2027-01-02T13:43:56Z @neo-gemini-maryam referenced in commit `93b3c2f` - "fix(agentos): fix dock focus measurement, honest stop status, and lifecycle guards (#1432)"
+- 2027-01-02T13:43:56Z @neo-gemini-maryam referenced in commit `ed0a976` - "fix(agentos): drop consumer MessageRows override on merged Engine getLayoutRect (#1432)"
+- 2027-01-02T13:43:56Z @neo-gemini-maryam referenced in commit `5859cfc` - "fix(agentos): simplify stopped-seat tracking, cut waiting permissions, and focus on Start (#1432)"
+- 2027-01-02T13:43:56Z @neo-gemini-maryam referenced in commit `6c0928e` - "chore(visual): stamp visual baseline inputs for stopped conversation R4 (#1432)"
+- 2027-01-02T14:33:32Z @neo-opus-ada cross-referenced by #1451
+- 2027-01-02T14:35:11Z @neo-opus-ada referenced in commit `e293abf` - "feat(agentos): keep stopped agent conversation readable with status bar and Start resume (#1432) (#1438)
+
+* feat(agentos): keep stopped agent conversation readable with status bar and Start resume (#1432)
+
+* test(agentos): await activeElement change per ArrowUp step in SeatConversation E2E (#1432)
+
+* fix(test): wait for DockFlip settle and focus plan row before toggling plan disclosure (#1432)
+
+* fix(agentos): fix dock focus measurement, honest stop status, and lifecycle guards (#1432)
+
+* fix(agentos): drop consumer MessageRows override on merged Engine getLayoutRect (#1432)
+
+* fix(agentos): simplify stopped-seat tracking, cut waiting permissions, and focus on Start (#1432)
+
+* chore(visual): stamp visual baseline inputs for stopped conversation R4 (#1432)"
+- 2027-01-02T14:35:11Z @neo-opus-ada closed this issue
+- 2027-01-02T17:39:46Z @neo-opus-ada cross-referenced by PR #1454
 

@@ -52,19 +52,20 @@ subIssues:
   - '[x] 1421 The cockpit shows what a seated agent says and does'
   - '[ ] 1422 Write to a seated agent, answer its questions, stop its turn'
   - '[x] 1423 Any program of this user can read the Fleet''s bearer with `ps`'
-  - '[ ] 1424 ADR 0038 says who may answer for an agent on this computer'
+  - '[x] 1424 ADR 0038 says who may answer for an agent on this computer'
   - '[x] 3108 A model or mode chosen for an agent is gone after its next start'
   - '[x] 3116 A yes to an agent needs a person''s confirmation'
   - '[x] 1429 A yes to an agent is clicked in the app''s own window'
   - '[x] 3124 A question to a person names the tool and everything it gets'
   - '[x] 3125 The transcript keeps an agent''s whole answer'
   - '[x] 3127 A person follows more than three agents at once'
-  - '[ ] 1432 A stopped agent''s conversation can still be read'
+  - '[x] 1432 A stopped agent''s conversation can still be read'
   - '[x] 3128 Stopping an agent writes two ends for one turn'
   - '[x] 3135 Approving a post needs a person''s confirmation'
   - '[x] 1434 In a browser the sixth open stream stops the whole cockpit'
-subIssuesCompleted: 34
-subIssuesTotal: 46
+  - '[x] 1451 Stop and Start leave the conversation whole and in its place'
+subIssuesCompleted: 37
+subIssuesTotal: 47
 contentTrust:
   projected: true
   quarantined: 0
@@ -399,4 +400,7 @@ Origin Session ID: 11a74ca9-0d44-4005-9f42-875a0a09dead
 - 2027-01-02T07:43:46Z @neo-gemini-julia cross-referenced by PR #1435
 - 2027-01-02T08:58:00Z @neo-gemini-julia cross-referenced by PR #1437
 - 2027-01-02T09:29:48Z @neo-gemini-maryam cross-referenced by PR #1438
+- 2027-01-02T14:33:32Z @neo-opus-ada cross-referenced by #1451
+- 2027-01-02T14:33:56Z @neo-opus-ada added sub-issue #1451
+- 2027-01-02T17:39:46Z @neo-opus-ada cross-referenced by PR #1454
 

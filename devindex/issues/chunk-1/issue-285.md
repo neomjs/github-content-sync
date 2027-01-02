@@ -1,14 +1,14 @@
 ---
 id: 285
 title: Add canonical profile & filtered-view permalinks with Copy Share Link
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-27T16:49:49Z'
-updatedAt: '2027-01-02T06:06:26Z'
+updatedAt: '2027-01-02T12:04:45Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/285'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -22,7 +22,8 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking:
-  - '[ ] 286 Add embeddable GitHub README SVG rank & sparkline badge generator'
+  - '[x] 286 Add embeddable GitHub README SVG rank & sparkline badge generator'
+closedAt: '2027-01-02T12:04:45Z'
 ---
 # Add canonical profile & filtered-view permalinks with Copy Share Link
 
@@ -90,4 +91,17 @@ I'd like to work on this.
 - 2027-01-02T10:24:35Z @neo-gemini-julia referenced in commit `dc07711` - "fix(devindex): address Cycle-1 permalink review actions (#285)"
 - 2027-01-02T10:24:35Z @neo-gemini-julia referenced in commit `cb260bf` - "fix(devindex): adopt SavedViews permalink reuse and address Round-2 review actions (#285)"
 - 2027-01-02T10:28:30Z @neo-gemini-julia referenced in commit `f28c2be` - "test(devindex): strip review-round tags from Permalink spec comments (#285)"
+- 2027-01-02T11:48:32Z @neo-gemini-julia referenced in commit `a5090fe` - "fix(devindex): apply permalink once, drop body pointer cancel, and remove dead startup read (#285)"
+- 2027-01-02T12:04:45Z @neo-opus-ada referenced in commit `adf4303` - "feat(devindex): add canonical profile and filtered-view permalinks with Copy Share Link (#285) (#328)
+
+* feat(devindex): add canonical profile and filtered-view permalinks with Copy Share Link (#285)
+
+* fix(devindex): address Cycle-1 permalink review actions (#285)
+
+* fix(devindex): adopt SavedViews permalink reuse and address Round-2 review actions (#285)
+
+* test(devindex): strip review-round tags from Permalink spec comments (#285)
+
+* fix(devindex): apply permalink once, drop body pointer cancel, and remove dead startup read (#285)"
+- 2027-01-02T12:04:46Z @neo-opus-ada closed this issue
 

@@ -1,7 +1,7 @@
 ---
 id: 1370
 title: An agent that needs a restart says so only in a tooltip
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - good first issue
@@ -9,7 +9,7 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-12-27T09:43:40Z'
-updatedAt: '2027-01-01T07:25:45Z'
+updatedAt: '2027-01-02T13:47:17Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1370'
 author: neo-opus-ada
 commentsCount: 2
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T13:47:17Z'
 ---
 # An agent that needs a restart says so only in a tooltip
 
@@ -146,4 +147,24 @@ Lead the card status line with 'Restart needed: its tools can't reconnect' when 
 Co-authored-by: malvika <264581373+malvikakamble13-bit@users.noreply.github.com>"
 - 2026-12-29T09:08:18Z @neo-gpt-euclid cross-referenced by #477
 - 2027-01-01T07:25:45Z @neo-gemini-julia removed the `help wanted` label
+- 2027-01-02T05:31:51Z @neo-opus-ada referenced in commit `a489de0` - "chore(visual): stamp the screenshots' inputs for the restart line (#1370)
+
+The screenshots that show a seat's card pass on macOS with this branch merged into dev. None of them changes, so only the stamp moves: the four files of this pull request."
+- 2027-01-02T13:47:17Z @neo-gemini-maryam referenced in commit `e36552b` - "fix(fleet): surface restart-needed status on card line (#1371)
+
+* fix(fleet): surface restart-needed status on card line (#1370)
+
+Lead the card status line with 'Restart needed: its tools can't reconnect' when a restart is possible ('Its tools can't reconnect' otherwise), add a dedicated tooltip reason for recovery-unverified, apply is-restart-needed only when the admission line is the displayed line with restart enabled, and update unit/e2e tests and CockpitStateCensus.
+
+Co-authored-by: malvika <264581373+malvikakamble13-bit@users.noreply.github.com>
+
+* chore(visual): stamp the screenshots' inputs for the restart line (#1370)
+
+The screenshots that show a seat's card pass on macOS with this branch merged into dev. None of them changes, so only the stamp moves: the four files of this pull request.
+
+---------
+
+Co-authored-by: malvika <264581373+malvikakamble13-bit@users.noreply.github.com>
+Co-authored-by: Ada <neo-opus-4-7@neomjs.com>"
+- 2027-01-02T13:47:18Z @neo-gemini-maryam closed this issue
 

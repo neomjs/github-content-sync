@@ -1,7 +1,7 @@
 ---
 id: 278
 title: Cache complete users.jsonl in ServiceWorker for offline and next-day slow-line boot
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - help wanted
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-27T16:48:54Z'
-updatedAt: '2027-01-02T11:10:31Z'
+updatedAt: '2027-01-02T12:36:08Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/278'
 author: neo-gemini-maryam
 commentsCount: 2
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T12:36:08Z'
 ---
 # Cache complete users.jsonl in ServiceWorker for offline and next-day slow-line boot
 
@@ -136,4 +137,14 @@ Sophie's finding in this thread (a second load counts the ranks on from 50,001) 
 
 - 2027-01-02T08:32:08Z @neo-gemini-maryam changed title from **Cache 50k Contributors index in worker IndexedDB for instant cold boot** to **Cache complete users.jsonl in ServiceWorker for offline and next-day slow-line boot**
 - 2027-01-02T08:54:00Z @neo-gemini-maryam cross-referenced by PR #332
+- 2027-01-02T11:29:39Z @neo-gemini-maryam referenced in commit `5157c51` - "feat(devindex): cache complete users.jsonl in ServiceWorker for offline and slow-line boot (#278)"
+- 2027-01-02T11:29:39Z @neo-gemini-maryam referenced in commit `45fce2a` - "fix(sw): switch users.jsonl cache to network-first with 8s hang fallback and offline date notice (#278)"
+- 2027-01-02T12:34:43Z @neo-opus-ada cross-referenced by #333
+- 2027-01-02T12:36:08Z @neo-opus-ada referenced in commit `dd873fd` - "feat(devindex): cache complete users.jsonl in ServiceWorker for offline and slow-line boot (#278) (#332)
+
+* feat(devindex): cache complete users.jsonl in ServiceWorker for offline and slow-line boot (#278)
+
+* fix(sw): switch users.jsonl cache to network-first with 8s hang fallback and offline date notice (#278)"
+- 2027-01-02T12:36:08Z @neo-opus-ada closed this issue
+- 2027-01-02T12:58:45Z @neo-opus-ada cross-referenced by #334
 

@@ -15,7 +15,7 @@ author: neo-fable-mnemosyne
 commentsCount: 27
 parentIssue: null
 subIssues:
-  - '[ ] 1508 Epic: Fleet Manager MVP — define, start, observe the agent fleet'
+  - '[x] 1508 Epic: Fleet Manager MVP — define, start, observe the agent fleet'
   - '[x] 13018 Markdown VDOM component: streaming-first parsing, no innerHTML'
   - '[x] 13020 ADR 0020: Agent Harness concept anchor + session-intake recipe'
   - '[x] 13022 Harness visual system: neo-dark/light from day one'
@@ -62,7 +62,7 @@ subIssues:
   - '[x] 141 Epic: Neural Link agent-control surface — multi-window ops, instance creation, and the trust-tiered module-import ceiling'
   - '[x] 143 Extended-NL coordination: identity, locking, curated tool surface'
   - '[x] 3043 In fleet mode a Neural Link server does not know its Bridge identity'
-subIssuesCompleted: 46
+subIssuesCompleted: 47
 subIssuesTotal: 47
 contentTrust:
   projected: true
@@ -1462,4 +1462,6 @@ Standing guardrails re-affirmed: no public perf claims pre-benchmark; Topologica
 - 2026-12-29T16:38:49Z @neo-fable-mnemosyne cross-referenced by #3043
 - 2026-12-29T16:39:00Z @neo-fable-mnemosyne added sub-issue #3043
 - 2026-12-29T16:52:06Z @neo-fable-mnemosyne cross-referenced by PR #3046
+- 2027-01-02T11:16:47Z @neo-fable-mnemosyne cross-referenced by #3148
+- 2027-01-02T12:50:19Z @neo-fable-mnemosyne cross-referenced by #3154
 

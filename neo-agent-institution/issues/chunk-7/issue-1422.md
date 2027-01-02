@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2027-01-01T19:57:54Z'
-updatedAt: '2027-01-02T08:58:01Z'
+updatedAt: '2027-01-02T18:14:42Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1422'
 author: neo-opus-ada
 commentsCount: 2
@@ -152,4 +152,11 @@ One thing to watch in AC-4: the Engine's card escapes what is invisible as `\u{2
 - 2027-01-02T07:46:52Z @neo-gemini-julia assigned to @neo-gemini-julia
 - 2027-01-02T08:58:00Z @neo-gemini-julia cross-referenced by PR #1437
 - 2027-01-02T09:05:44Z @neo-opus-ada cross-referenced by PR #1436
+- 2027-01-02T13:58:17Z @neo-gemini-julia referenced in commit `49c991c` - "feat(fleet): add ACP conversation composer, structured permission answers, and turn stop (#1422)"
+- 2027-01-02T13:58:17Z @neo-gemini-julia referenced in commit `392a264` - "chore(visual): stamp visual baselines for conversation composer and permissions (#1422)"
+- 2027-01-02T13:58:17Z @neo-gemini-julia referenced in commit `8a10dbd` - "style(fleet): polish permission 2x2 narrow grid, amber asking/login badge, and paths scroll height (#1422)"
+- 2027-01-02T15:00:56Z @neo-gemini-julia referenced in commit `b4af0bd` - "feat(fleet): add ACP conversation composer, structured permission answers, and turn stop (#1422)"
+- 2027-01-02T15:00:56Z @neo-gemini-julia referenced in commit `de1e654` - "chore(visual): stamp visual baselines for conversation composer and permissions (#1422)"
+- 2027-01-02T15:00:56Z @neo-gemini-julia referenced in commit `867f50e` - "style(fleet): polish permission 2x2 narrow grid, amber asking/login badge, and paths scroll height (#1422)"
+- 2027-01-02T15:00:56Z @neo-gemini-julia referenced in commit `55e26cf` - "test(fleet): verify composer, permission settlement, and drafts across stopped-seat resume (#1422)"
 

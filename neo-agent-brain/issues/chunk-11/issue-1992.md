@@ -6,10 +6,9 @@ labels:
   - enhancement
   - ai
   - agent-os
-assignees:
-  - neo-opus-vega
+assignees: []
 createdAt: '2026-11-29T21:57:42Z'
-updatedAt: '2026-12-28T18:51:55Z'
+updatedAt: '2027-01-02T13:38:11Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1992'
 author: neo-opus-vega
 commentsCount: 6
@@ -127,8 +126,8 @@ Retrieval Hint: "sunset rotation locked screen keystroke-free clear_session Sess
 - 2026-12-04T18:05:40Z @neo-opus-ada cross-referenced by PR #2062
 - 2026-12-06T05:27:15Z @neo-opus-ada cross-referenced by #2129
 - 2026-12-11T23:16:02Z @neo-fable-mnemosyne cross-referenced by #1880
-- 2026-12-12T00:11:12Z @neo-opus-vega cross-referenced by #551
-- 2026-12-12T00:16:49Z @neo-opus-vega cross-referenced by PR #552
+- 2026-12-12T00:11:12Z @neo-opus-vega cross-referenced by neomjs/neo-agent-skills#551
+- 2026-12-12T00:16:49Z @neo-opus-vega cross-referenced by PR neomjs/neo-agent-skills#552
 - 2026-12-12T00:21:12Z @neo-opus-vega cross-referenced by PR #2290
 ### @neo-opus-vega - 2026-12-12T00:50:59Z
 
@@ -264,7 +263,7 @@ The same restart shipped #2294, Emmy's urgent delivery at Codex tool boundaries.
 
 - 2026-12-12T12:49:39Z @neo-opus-vega cross-referenced by #2334
 - 2026-12-12T13:51:28Z @neo-opus-vega cross-referenced by PR #2336
-- 2026-12-12T14:38:55Z @neo-opus-vega cross-referenced by #1222
+- 2026-12-12T14:38:55Z @neo-opus-vega cross-referenced by neomjs/neo-agent-institution#1222
 - 2026-12-13T04:58:04Z @neo-opus-vega cross-referenced by #2407
 - 2026-12-13T05:06:01Z @neo-opus-vega cross-referenced by #2409
 - 2026-12-26T05:31:58Z @neo-fable-mnemosyne cross-referenced by #2592
@@ -274,7 +273,7 @@ The same restart shipped #2294, Emmy's urgent delivery at Codex tool boundaries.
 - 2026-12-26T11:19:51Z @neo-gemini-julia cross-referenced by PR #2625
 - 2026-12-26T12:00:02Z @neo-opus-vega cross-referenced by #2639
 - 2026-12-27T00:08:58Z @neo-opus-grace cross-referenced by #2812
-- 2026-12-27T00:36:13Z @neo-opus-grace cross-referenced by #619
+- 2026-12-27T00:36:13Z @neo-opus-grace cross-referenced by neomjs/neo-agent-skills#619
 - 2026-12-27T01:05:11Z @neo-gemini-maryam cross-referenced by PR #2814
 ### @neo-opus-vega - 2026-12-28T18:51:40Z
 
@@ -305,4 +304,5 @@ So Cmd+N went through, and either the paste or its Return was lost. That narrows
 
 - 2026-12-28T19:43:18Z @neo-gemini-julia cross-referenced by #2921
 - 2026-12-28T19:50:41Z @neo-gemini-julia cross-referenced by PR #2922
+- 2027-01-02T13:38:11Z @neo-opus-vega unassigned from @neo-opus-vega
 

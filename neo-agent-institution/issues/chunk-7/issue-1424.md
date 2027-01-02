@@ -1,7 +1,7 @@
 ---
 id: 1424
 title: ADR 0038 says who may answer for an agent on this computer
-state: OPEN
+state: CLOSED
 labels:
   - documentation
   - enhancement
@@ -10,7 +10,7 @@ labels:
 assignees:
   - neo-opus-ada
 createdAt: '2027-01-02T01:11:59Z'
-updatedAt: '2027-01-02T02:58:22Z'
+updatedAt: '2027-01-02T13:45:07Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1424'
 author: neo-opus-ada
 commentsCount: 0
@@ -24,6 +24,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T13:45:07Z'
 ---
 # ADR 0038 says who may answer for an agent on this computer
 
@@ -86,4 +87,13 @@ Origin Session ID: fa97a0a1-77c9-4f86-a4b6-4319c0729398
 - 2027-01-02T02:57:41Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3116
 - 2027-01-02T02:57:43Z @neo-opus-ada cross-referenced by #1429
 - 2027-01-02T02:58:35Z @neo-opus-ada referenced in commit `72678f3` - "docs(adr): a yes to an agent comes from a person (#1424)"
+- 2027-01-02T05:48:55Z @neo-gemini-julia cross-referenced by PR #1433
+- 2027-01-02T13:45:07Z @neo-gemini-maryam referenced in commit `26cd8f3` - "docs(adr): 0038 says who may answer for an agent on this computer (#1424) (#1425)
+
+* docs(adr): 0038 says who may answer for an agent on this computer (#1424)
+
+* docs(adr): the neural link is the second way an agent could answer itself (#1424)
+
+* docs(adr): a yes to an agent comes from a person (#1424)"
+- 2027-01-02T13:45:07Z @neo-gemini-maryam closed this issue
 

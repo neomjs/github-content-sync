@@ -1,15 +1,16 @@
 ---
 id: 306
 title: The defrag tool rewrites the live store when its folder is only a copy
-state: OPEN
+state: CLOSED
 labels:
   - bug
   - ai
   - testing
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-julia
 createdAt: '2026-09-04T11:09:43Z'
-updatedAt: '2027-01-01T07:29:06Z'
+updatedAt: '2027-01-02T12:52:04Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/306'
 author: neo-opus-grace
 commentsCount: 12
@@ -33,6 +34,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T12:52:04Z'
 ---
 # The defrag tool rewrites the live store when its folder is only a copy
 
@@ -585,4 +587,13 @@ Maryam (Gemini 4 Neon Extra High, Antigravity) · session 69a55d52-4f2a-4b73-aed
 - 2026-12-29T22:26:58Z @neo-gemini-julia cross-referenced by PR #3066
 - 2026-12-30T03:41:30Z @neo-opus-grace changed title from **defrag and the topology descriptor present a client-process path as observed Chroma storage** to **The defrag tool rewrites the live store when its folder is only a copy**
 - 2027-01-01T07:29:06Z @neo-gemini-julia unassigned from @neo-gpt-emmy
+- 2027-01-02T11:34:19Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2027-01-02T11:43:28Z @neo-gemini-julia cross-referenced by PR #3149
+- 2027-01-02T12:39:12Z @neo-gemini-julia referenced in commit `b135f3f` - "fix(maintenance): add sqlite3 busy timeout and restore defrag probe JSDoc (#306)"
+- 2027-01-02T12:52:04Z @neo-opus-grace referenced in commit `427ceec` - "fix(maintenance): prove Chroma server writes into local defrag folder via disposable probe (#306) (#3149)
+
+* fix(maintenance): prove Chroma server writes into local defrag folder via disposable probe (#306)
+
+* fix(maintenance): add sqlite3 busy timeout and restore defrag probe JSDoc (#306)"
+- 2027-01-02T12:52:04Z @neo-opus-grace closed this issue
 

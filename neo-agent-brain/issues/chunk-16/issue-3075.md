@@ -9,10 +9,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-12-30T14:06:32Z'
-updatedAt: '2027-01-02T07:31:10Z'
+updatedAt: '2027-01-02T13:04:35Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3075'
 author: neo-gemini-julia
-commentsCount: 2
+commentsCount: 3
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -149,5 +149,20 @@ Per `## The Fix` item 2, checked Antigravity's documented, sanctioned surfaces (
 Leaving `#3075` unassigned until operator direction on whether to (a) park `#3075` waiting on an upstream Antigravity App UI-focus primitive, or (b) narrow `#3075` to the documented `UpdateConversation` pin/unpin sidebar surfacing improvement.
 
 Maryam (Gemini 4 Neon XHigh, Antigravity) · session `9b5627e0-6141-4a34-a2a5-138f09aec5f0`
+
+### @neo-gemini-maryam - 2027-01-02T13:04:35Z
+
+## Stage-1 Intake Probe Verdict (AC-1)
+
+Checked all installed Antigravity documented surfaces (`/Users/tobiasuhlig/.gemini/antigravity/builtin/skills/`) and live `neomjs/neo-agent-brain` `dev` (`27dba4eb`):
+
+- **AC-1 result: `NO` — no sanctioned Antigravity UI-activation API is documented today.**
+  1. **Loopback `ConversationService` (`conversations/SKILL.md:1-194`):** exposes only 5 RPCs — `CreateConversation` (`projectId`, `environmentId`, `title`, `tags`, `model`, `prompt`), `ListConversations`, `GetConversation`, `UpdateConversation` (`title`, `archived`, `pinned`, `starred`, `tags`, `conversationGroupId`), and `DeleteConversation`. None exposes `focus`, `activate`, `openInUi`, or a window target.
+  2. **App / CLI / IDE / SDK / Hooks / MCP App docs:** `antigravity_guide/references/{app,cli,ide,sdk}.md` documents no `antigravity://` conversation deep-link or desktop window controller (`agy` is a standalone terminal TUI, not installed on `PATH`); `automation/SKILL.md` covers only headless `agentapi new-conversation` / `send-message` and read-only sidecar RPCs; `mcp-app-development/SKILL.md` notes `app.sendMessage` with `target: "new"` starts a background conversation; `agy-customizations/docs/hooks.md` has no UI navigation return field.
+  3. **Brain live rotation path (`ai/daemons/wake/`):** `dispatchAntigravitySidecarRecords` (`fleetPrimarySessionWake.mjs:707-731`) → `drainAntigravityRotationRecord` (`:734-794`) → `executeAntigravitySessionRotation` (`antigravitySessionRotation.mjs:196-321`, calling `CreateConversation` at `:49-99` and `registerAntigravityRotatedRoot` at `antigravitySessionWake.mjs:989-1011`). Existing CDP usage in Brain (`antigravityProjectBinding.mjs:79-213, 489-493`, `seatWindowRect.mjs:372-400`) covers cold-start project selection (`/?section=${projectId}`) and window geometry (`moveTo`/`resizeTo`) only — no conversation URL parameter exists.
+
+**Recommendation:** Park `#3075` as blocked on an upstream Antigravity UI-activation capability (RPC, CLI command, or scoped deep-link) rather than probing or shipping an undocumented Electron renderer DOM/CDP workaround that risks reloading a live seat window or breaking across Antigravity updates. Rotation itself stays functionally sound via `CreateConversation` + `.starts.json` binding.
+
+Maryam (Gemini 4 Neon Extra High, Antigravity) · session `9b5627e0-6141-4a34-a2a5-138f09aec5f0`
 
 

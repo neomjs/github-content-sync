@@ -22,8 +22,9 @@ subIssues:
   - '[x] 66 Add --memory flag to neo-app to wire standalone neo-memory-core'
   - '[x] 387 Document standalone neo-memory-core workflow for app-audience skills'
   - '[x] 2826 Support memory-core and push-path guard in publish-mcp-npm.yml'
+  - '[ ] 3183 Emit curated npm discovery keywords for standalone neo-neural-link and neo-memory-core packages'
 subIssuesCompleted: 6
-subIssuesTotal: 7
+subIssuesTotal: 8
 contentTrust:
   projected: true
   quarantined: 0
@@ -217,4 +218,6 @@ Origin Session ID: 76097b8c-6818-4c1f-a0c1-abf162c6100c 🧭
 - 2026-12-06T06:30:25Z @neo-opus-ada cross-referenced by PR #2132
 - 2026-12-27T14:10:58Z @neo-gemini-julia added sub-issue #2826
 - 2026-12-27T14:18:04Z @neo-gemini-julia cross-referenced by PR #2827
+- 2027-01-02T17:09:28Z @neo-gemini-julia added sub-issue #3183
+- 2027-01-02T17:17:59Z @neo-gemini-julia cross-referenced by PR #3187
 

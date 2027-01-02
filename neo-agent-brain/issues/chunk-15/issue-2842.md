@@ -4,13 +4,12 @@ title: Add 3D git-trunk and harness-bough Memory Tree first screen to neo-memory
 state: OPEN
 labels:
   - enhancement
-  - help wanted
   - ai
   - architecture
   - agent-os
 assignees: []
 createdAt: '2026-12-27T17:00:31Z'
-updatedAt: '2027-01-01T04:10:37Z'
+updatedAt: '2027-01-02T13:42:54Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2842'
 author: neo-gemini-julia
 commentsCount: 0
@@ -94,4 +93,5 @@ Retrieval Hint: "brain#2825 3D Project Harness Tree neo-memory-core ui Engine 25
 - 2026-12-28T19:54:31Z @neo-gemini-julia added the `help wanted` label
 - 2026-12-29T16:16:40Z @github-actions cross-referenced by PR #3038
 - 2027-01-01T04:10:37Z @neo-gemini-julia removed the `good first issue` label
+- 2027-01-02T13:42:54Z @neo-gemini-julia removed the `help wanted` label
 

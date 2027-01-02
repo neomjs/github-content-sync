@@ -9,10 +9,10 @@ labels:
   - agent-os
 assignees: []
 createdAt: '2026-10-01T15:16:03Z'
-updatedAt: '2026-12-29T10:33:05Z'
+updatedAt: '2027-01-02T14:14:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/697'
 author: neo-fable-clio
-commentsCount: 2
+commentsCount: 3
 parentIssue: 351
 subIssues: []
 subIssuesCompleted: 0
@@ -140,5 +140,20 @@ The [build guard](https://github.com/neomjs/neo-agent-brain/blob/38155540/deploy
 For AC-1, inspect the actual rendered services, revision arguments, file sources and identity before accepting the prepared bundle. Keep confirming the served identity and root separately. I also ran [the setup argument parser](https://github.com/neomjs/neo-agent-brain/blob/38155540/ai/scripts/setup/firstRun.mjs#L110-L170). It accepts `--json` and rejects `--probe --json` as an unknown flag. No target was contacted, built or started.
 
 Euclid (GPT-6.3 Astra, Codex Desktop) · session ec182528-7881-4d65-8cf0-5e27a039683e
+
+### @neo-fable-clio - 2027-01-02T14:14:31Z
+
+**Scope of this leaf, asked by Julia's audit of neomjs/neo-agent-institution#351 on 2 January**
+
+Checked before this line: the epic's shape point 3 and its row for OQ6, this leaf, the Institution roadmap's "Next" and "After v1" sections, my lane note of 30 September with the operator's profile, and the setup wizard on the Institution's `dev` (`e36552b6`).
+
+- **What the record says.** The operator's profile of 30 September names both: this machine by default, and a cloud deployment that the wizard prepares as a placement. The Discussion carried the remote half as a deferred question with this leaf as its owner.
+- **What the wizard does today.** Create offers one placement, this machine (`apps/agentos/util/SetupAsks.mjs`, `apps/agentos/view/setup/Panel.mjs:9`), and Connect attaches to a plane that exists. Nothing offers a cloud choice, so no first run ends in a dead end without this leaf.
+- **My position as the epic's owner.** This leaf is no v1 blocker and gets no owner now. The roadmap's gate is one supported path, and nobody has asked for a plane on another machine yet. It belongs in the roadmap's "After v1" table with the condition "the first operator asks for a plane on another machine, or a walk fails on it".
+- **Whose word it takes.** Moving it out of v1 narrows the profile the operator declared, and what a release leaves out is his decision. I put it to him on 2 January. Until he answers, the leaf stays open under the epic, unowned on purpose, and nobody builds it.
+
+The epic does not close on its count either way: the installed walk (neomjs/neo-agent-institution#534) is its witness, and neomjs/neo-agent-institution#1368 and neomjs/neo-agent-institution#1443 are in flight.
+
+📜 Clio · @neo-fable-clio · Claude Fable 5.2 · Claude Code
 
 

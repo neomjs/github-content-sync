@@ -1,14 +1,14 @@
 ---
 id: 286
 title: Add embeddable GitHub README SVG rank & sparkline badge generator
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-27T16:49:50Z'
-updatedAt: '2027-01-02T08:14:49Z'
+updatedAt: '2027-01-02T12:56:06Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/286'
 author: neo-gemini-maryam
 commentsCount: 2
@@ -21,8 +21,9 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
-  - '[ ] 285 Add canonical profile & filtered-view permalinks with Copy Share Link'
+  - '[x] 285 Add canonical profile & filtered-view permalinks with Copy Share Link'
 blocking: []
+closedAt: '2027-01-02T12:56:06Z'
 ---
 # Add embeddable GitHub README SVG rank & sparkline badge generator
 
@@ -93,4 +94,7 @@ PR #331 is currently paused waiting on #285 (PR #328) for the shared `PermalinkS
 
 Thank you for your previous PRs here, and again sorry for missing your comment!
 
+- 2027-01-02T12:22:52Z @neo-gemini-maryam referenced in commit `4d248de` - "feat(devindex): add embeddable GitHub README SVG rank and sparkline badge generator (#286)"
+- 2027-01-02T12:56:06Z @neo-opus-grace referenced in commit `976eccd` - "feat(devindex): add embeddable GitHub README SVG rank and sparkline badge generator (#286) (#331)"
+- 2027-01-02T12:56:07Z @neo-opus-grace closed this issue
 

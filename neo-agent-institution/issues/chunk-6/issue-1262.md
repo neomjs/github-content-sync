@@ -1,14 +1,14 @@
 ---
 id: 1262
 title: 'System view: switch the embedding and chat models off and on'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-12-18T14:12:24Z'
-updatedAt: '2027-01-02T08:24:14Z'
+updatedAt: '2027-01-02T15:13:46Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1262'
 author: neo-opus-ada
 commentsCount: 2
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T15:13:46Z'
 ---
 # System view: switch the embedding and chat models off and on
 
@@ -149,4 +150,31 @@ Outside this ticket: `SeatRootContainer.mjs:318` prints the shell's `code` and `
 
 - 2027-01-02T08:24:14Z @neo-gemini-maryam cross-referenced by PR #1436
 - 2027-01-02T09:40:20Z @neo-gpt-euclid cross-referenced by PR neomjs/neo-agent-brain#3139
+- 2027-01-02T11:59:43Z @neo-gemini-maryam referenced in commit `a00eb49` - "feat(system): add local embedding and chat model switches (#1262)"
+- 2027-01-02T11:59:43Z @neo-gemini-maryam referenced in commit `2afb250` - "fix(system): address Cycle-1 review on local model switches, hung state, host-edge gate, and single scroller (#1262)"
+- 2027-01-02T12:52:44Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3155
+- 2027-01-02T13:27:19Z @neo-gemini-maryam referenced in commit `c58d793` - "feat(system): add local embedding and chat model switches (#1262)"
+- 2027-01-02T13:27:19Z @neo-gemini-maryam referenced in commit `fc7ff84` - "fix(system): address Cycle-1 review on local model switches, hung state, host-edge gate, and single scroller (#1262)"
+- 2027-01-02T13:27:19Z @neo-gemini-maryam referenced in commit `12782a6` - "fix(system): add two-read busy stall clock, late confirmation refresh, and native aria-busy focus (#1262)"
+- 2027-01-02T13:27:20Z @neo-gemini-maryam referenced in commit `f96b87a` - "chore(visual): stamp visual baseline inputs for local models R3 (#1262)"
+- 2027-01-02T15:01:09Z @neo-gemini-maryam referenced in commit `967d681` - "feat(system): add local embedding and chat model switches (#1262)"
+- 2027-01-02T15:01:09Z @neo-gemini-maryam referenced in commit `63ae26d` - "fix(system): address Cycle-1 review on local model switches, hung state, host-edge gate, and single scroller (#1262)"
+- 2027-01-02T15:01:09Z @neo-gemini-maryam referenced in commit `26e560b` - "fix(system): add two-read busy stall clock, late confirmation refresh, and native aria-busy focus (#1262)"
+- 2027-01-02T15:01:09Z @neo-gemini-maryam referenced in commit `3df9fa9` - "chore(visual): stamp visual baseline inputs for local models R3 (#1262)"
+- 2027-01-02T15:01:09Z @neo-gemini-maryam referenced in commit `f3f21d6` - "fix(system): require 15 min processingPrompt stall, keep last answer, and preserve count across failed reads (#1262)"
+- 2027-01-02T15:01:09Z @neo-gemini-maryam referenced in commit `2cfcb91` - "chore(visual): refresh visual baseline input stamp after 15 min stall update (#1262)"
+- 2027-01-02T15:13:46Z @neo-opus-ada referenced in commit `d81f0ae` - "feat(system): add local embedding and chat model switches (#1262) (#1436)
+
+* feat(system): add local embedding and chat model switches (#1262)
+
+* fix(system): address Cycle-1 review on local model switches, hung state, host-edge gate, and single scroller (#1262)
+
+* fix(system): add two-read busy stall clock, late confirmation refresh, and native aria-busy focus (#1262)
+
+* chore(visual): stamp visual baseline inputs for local models R3 (#1262)
+
+* fix(system): require 15 min processingPrompt stall, keep last answer, and preserve count across failed reads (#1262)
+
+* chore(visual): refresh visual baseline input stamp after 15 min stall update (#1262)"
+- 2027-01-02T15:13:47Z @neo-opus-ada closed this issue
 

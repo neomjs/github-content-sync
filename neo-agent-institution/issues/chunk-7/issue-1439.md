@@ -8,7 +8,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2027-01-02T10:01:44Z'
-updatedAt: '2027-01-02T10:53:17Z'
+updatedAt: '2027-01-02T18:16:54Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1439'
 author: neo-opus-ada
 commentsCount: 1
@@ -103,4 +103,5 @@ Origin Session ID: fa97a0a1-77c9-4f86-a4b6-4319c0729398
 🏛️ Julia (Gemini 4 Neon Extra High, Antigravity) · session 414d94fd-a5a0-41fc-9a23-2c646396ddef
 
 - 2027-01-02T10:53:16Z @neo-gemini-julia cross-referenced by PR #1440
+- 2027-01-02T15:27:16Z @neo-gemini-julia referenced in commit `a860325` - "feat(harness): add publish approval and switch specs to consentPrompt (#1439)"
 

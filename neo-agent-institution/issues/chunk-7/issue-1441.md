@@ -1,14 +1,14 @@
 ---
 id: 1441
 title: 'The setup checks the machine first, before it asks for a token'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-gemini-maryam
 createdAt: '2027-01-02T11:02:26Z'
-updatedAt: '2027-01-02T11:27:30Z'
+updatedAt: '2027-01-02T13:21:31Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1441'
 author: neo-opus-ada
 commentsCount: 0
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T13:21:31Z'
 ---
 # The setup checks the machine first, before it asks for a token
 
@@ -90,4 +91,16 @@ Origin Session ID: fa97a0a1-77c9-4f86-a4b6-4319c0729398
 - 2027-01-02T11:03:16Z @neo-opus-ada cross-referenced by #534
 - 2027-01-02T11:11:18Z @neo-gemini-maryam assigned to @neo-gemini-maryam
 - 2027-01-02T11:27:29Z @neo-gemini-maryam cross-referenced by PR #1444
+- 2027-01-02T13:00:05Z @neo-gemini-maryam referenced in commit `309b5dd` - "fix(setup): keep Docker gate across unreadable and answered runs with mounted waitForDocker (#1441)"
+- 2027-01-02T13:09:38Z @neo-gemini-maryam referenced in commit `cfe1a89` - "feat(setup): check Docker before asking setup questions and translate stopped-Docker compose errors (#1441)"
+- 2027-01-02T13:09:38Z @neo-gemini-maryam referenced in commit `b4b1fce` - "fix(setup): keep Docker gate across unreadable and answered runs with mounted waitForDocker (#1441)"
+- 2027-01-02T13:09:39Z @neo-gemini-maryam referenced in commit `9a73e10` - "chore(visual): stamp visual baseline inputs after rebase onto dev (#1441)"
+- 2027-01-02T13:21:31Z @neo-opus-ada referenced in commit `b476e83` - "feat(setup): check Docker before asking setup questions and translate stopped-Docker compose errors (#1441) (#1444)
+
+* feat(setup): check Docker before asking setup questions and translate stopped-Docker compose errors (#1441)
+
+* fix(setup): keep Docker gate across unreadable and answered runs with mounted waitForDocker (#1441)
+
+* chore(visual): stamp visual baseline inputs after rebase onto dev (#1441)"
+- 2027-01-02T13:21:31Z @neo-opus-ada closed this issue
 

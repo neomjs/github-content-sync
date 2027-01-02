@@ -30,8 +30,8 @@ subIssues:
   - '[x] 2060 The cockpit''s identity display reads the plane, not the roots'
   - '[ ] 2061 A lint refuses a runtime import of the identity roots'
   - '[x] 2610 Migrate remaining runtime readers off agentFamilyResolution and identityRoots'
-  - '[ ] 3144 Read selfClaimGuard maintainer logins from plane identity graph instead of identityRoots'
-subIssuesCompleted: 13
+  - '[x] 3144 Read selfClaimGuard maintainer logins from plane identity graph instead of identityRoots'
+subIssuesCompleted: 14
 subIssuesTotal: 15
 contentTrust:
   projected: true

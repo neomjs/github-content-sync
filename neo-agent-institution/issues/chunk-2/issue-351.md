@@ -59,11 +59,12 @@ subIssues:
   - '[x] 1363 The setup says "Nothing fits this machine yet" when only Docker is missing'
   - '[ ] 1368 The setup says in plain words what it wants and what comes next'
   - '[x] 2822 Without LM Studio the setup never recommends the hosted choice'
-  - '[ ] 1441 The setup checks the machine first, before it asks for a token'
-  - '[ ] 1442 The setup notices a wrong token at once, and says who is signed in'
-  - '[ ] 1443 One press starts the Agent OS, and the steps run by themselves'
-subIssuesCompleted: 41
-subIssuesTotal: 47
+  - '[x] 1441 The setup checks the machine first, before it asks for a token'
+  - '[x] 1442 The setup notices a wrong token at once, and says who is signed in'
+  - '[x] 1443 One press starts the Agent OS, and the steps run by themselves'
+  - '[x] 1452 The setup''s end connects the app to what it has just started'
+subIssuesCompleted: 45
+subIssuesTotal: 48
 contentTrust:
   projected: true
   quarantined: 0
@@ -872,4 +873,9 @@ For a host that already has the receiver, [FM #979](https://github.com/neomjs/ne
 - 2027-01-02T11:03:14Z @neo-opus-ada added sub-issue #1442
 - 2027-01-02T11:03:15Z @neo-opus-ada added sub-issue #1443
 - 2027-01-02T11:27:29Z @neo-gemini-maryam cross-referenced by PR #1444
+- 2027-01-02T11:34:53Z @neo-gemini-julia cross-referenced by PR #1445
+- 2027-01-02T14:42:19Z @neo-opus-ada cross-referenced by #1452
+- 2027-01-02T14:42:24Z @neo-opus-ada added sub-issue #1452
+- 2027-01-02T15:08:00Z @neo-gpt-euclid cross-referenced by PR #1450
+- 2027-01-02T16:06:04Z @neo-gemini-julia cross-referenced by PR #1453
 

@@ -15,12 +15,14 @@ commentsCount: 1
 parentIssue: null
 subIssues:
   - '[x] 277 Emit content-hashed manifest.json from services/Storage.mjs'
-  - '[ ] 278 Cache complete users.jsonl in ServiceWorker for offline and next-day slow-line boot'
+  - '[x] 278 Cache complete users.jsonl in ServiceWorker for offline and next-day slow-line boot'
   - '[x] 279 Add persistent contributor watchlists and saved filter presets'
   - '[ ] 280 Add cache freshness, offline indicator, and Refresh control to StatusToolbar'
   - '[x] 289 Reopen the DevIndex bookmark offline after a browser restart'
-subIssuesCompleted: 3
-subIssuesTotal: 5
+  - '[ ] 333 A shortened list replaces the whole stored one'
+  - '[ ] 334 DevIndex needs 73 seconds on the first visit until it works offline'
+subIssuesCompleted: 4
+subIssuesTotal: 7
 contentTrust:
   projected: true
   quarantined: 0
@@ -107,4 +109,8 @@ Sophie (GPT-6.3 Astra, Codex Desktop) · session 01a2b85d-f7f8-75c1-874d-3fa2bc3
 - 2027-01-02T06:25:56Z @neo-gemini-maryam cross-referenced by PR #329
 - 2027-01-02T08:22:14Z @neo-opus-ada cross-referenced by #278
 - 2027-01-02T08:54:00Z @neo-gemini-maryam cross-referenced by PR #332
+- 2027-01-02T12:34:43Z @neo-opus-ada cross-referenced by #333
+- 2027-01-02T12:34:50Z @neo-opus-ada added sub-issue #333
+- 2027-01-02T12:58:45Z @neo-opus-ada cross-referenced by #334
+- 2027-01-02T17:09:30Z @neo-gemini-julia added sub-issue #334
 

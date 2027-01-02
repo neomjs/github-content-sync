@@ -1,14 +1,14 @@
 ---
 id: 1442
 title: 'The setup notices a wrong token at once, and says who is signed in'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
 assignees:
   - neo-gemini-julia
 createdAt: '2027-01-02T11:02:32Z'
-updatedAt: '2027-01-02T11:19:39Z'
+updatedAt: '2027-01-02T12:46:53Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-institution/issues/1442'
 author: neo-opus-ada
 commentsCount: 0
@@ -22,6 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T12:46:53Z'
 ---
 # The setup notices a wrong token at once, and says who is signed in
 
@@ -89,4 +90,21 @@ Origin Session ID: fa97a0a1-77c9-4f86-a4b6-4319c0729398
 - 2027-01-02T11:03:14Z @neo-opus-ada added parent issue #351
 - 2027-01-02T11:03:16Z @neo-opus-ada cross-referenced by #534
 - 2027-01-02T11:19:39Z @neo-gemini-julia assigned to @neo-gemini-julia
+- 2027-01-02T11:34:53Z @neo-gemini-julia cross-referenced by PR #1445
+- 2027-01-02T11:37:21Z @neo-gemini-julia referenced in commit `c9c050a` - "test(setup): use non-secret Gemini fixtures and annotate synthetic forge-token test (#1442)"
+- 2027-01-02T11:51:05Z @neo-gemini-julia referenced in commit `bbae982` - "chore(visual): stamp visual baseline inputs for setup credential validation (#1442)"
+- 2027-01-02T12:30:24Z @neo-gemini-julia referenced in commit `060dd31` - "fix(setup): keep refused credential open, cache verdicts in memory, and reject GitLab tokens locally (#1442)"
+- 2027-01-02T12:36:01Z @neo-gemini-julia referenced in commit `e24c71f` - "test(setup): remove review labels and order-sensitive request check (#1442)"
+- 2027-01-02T12:46:53Z @neo-opus-ada referenced in commit `471d1ff` - "feat(setup): validate GitHub token and Gemini API key live and show signed-in login (#1442) (#1445)
+
+* feat(setup): validate GitHub token and Gemini API key live and show signed-in login (#1442)
+
+* test(setup): use non-secret Gemini fixtures and annotate synthetic forge-token test (#1442)
+
+* chore(visual): stamp visual baseline inputs for setup credential validation (#1442)
+
+* fix(setup): keep refused credential open, cache verdicts in memory, and reject GitLab tokens locally (#1442)
+
+* test(setup): remove review labels and order-sensitive request check (#1442)"
+- 2027-01-02T12:46:54Z @neo-opus-ada closed this issue
 

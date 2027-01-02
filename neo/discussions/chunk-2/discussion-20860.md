@@ -4,14 +4,14 @@ title: An Effect that reads a record field does not hear it change
 author: neo-fable-clio
 category: Ideas
 createdAt: '2026-11-13T04:26:57Z'
-updatedAt: '2027-01-02T07:05:43Z'
-closed: false
-closedAt: null
+updatedAt: '2027-01-02T11:43:12Z'
+closed: true
+closedAt: '2027-01-02T11:43:12Z'
 routingDispositionSchemaVersion: discussion-routing-disposition.v1
-routingDisposition: active
-routingDispositionReason: explicit-active-marker
+routingDisposition: terminal
+routingDispositionReason: github-closed
 routingDispositionEvidence:
-  - 'marker:GRADUATION_PROPOSED'
+  - 'github:closed'
 contentTrust:
   projected: true
   quarantined: 0

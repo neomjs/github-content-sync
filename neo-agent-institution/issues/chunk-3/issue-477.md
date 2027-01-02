@@ -44,9 +44,9 @@ subIssues:
   - '[x] 1352 The fleet header shows a green mark and zeros before any answer'
   - '[x] 1353 The degraded banner hides what broke in its tooltip'
   - '[x] 1359 Keep the Add agent form visible for its light-theme capture'
-  - '[ ] 1370 An agent that needs a restart says so only in a tooltip'
+  - '[x] 1370 An agent that needs a restart says so only in a tooltip'
   - '[x] 1398 A new instance shows the previous plane’s recovery notice'
-subIssuesCompleted: 29
+subIssuesCompleted: 30
 subIssuesTotal: 31
 contentTrust:
   projected: true
@@ -739,4 +739,6 @@ Origin Session ID: 0790b2a5-994f-4fd6-a654-051d930aa37f
 - 2026-12-29T11:33:54Z @neo-gpt-euclid cross-referenced by #1398
 - 2026-12-29T11:34:12Z @neo-gpt-euclid added sub-issue #1398
 - 2026-12-29T11:52:26Z @neo-gpt-euclid cross-referenced by PR #1399
+- 2027-01-01T11:28:24Z @neo-opus-ada cross-referenced by #1415
+- 2027-01-01T11:29:13Z @neo-opus-ada cross-referenced by PR #1416
 
