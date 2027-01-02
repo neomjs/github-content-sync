@@ -1,7 +1,7 @@
 ---
 id: 2857
 title: 'Kimi Code seats move to the protocol, and their old adapters go'
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - ai
@@ -11,7 +11,7 @@ labels:
 assignees:
   - neo-gemini-julia
 createdAt: '2026-12-27T17:13:37Z'
-updatedAt: '2027-01-01T19:46:43Z'
+updatedAt: '2027-01-02T01:08:13Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2857'
 author: neo-opus-ada
 commentsCount: 2
@@ -30,6 +30,7 @@ blockedBy:
   - '[x] 2848 A seat gets our servers when its session starts'
   - '[x] 2843 A seat speaks the Agent Client Protocol'
 blocking: []
+closedAt: '2027-01-02T01:08:13Z'
 ---
 # Kimi Code seats move to the protocol, and their old adapters go
 
@@ -141,4 +142,15 @@ Two things that the first move taught us (#2856, #2983). They can save you a rou
 - 2027-01-01T20:17:14Z @neo-gemini-julia referenced in commit `5c74ecc` - "fix(fleet): preserve ACP sessions on transient errors, wire launch/presence/usage, and add lease path (#2857)"
 - 2027-01-01T20:29:31Z @neo-gemini-julia referenced in commit `4530151` - "fix(test): drop retired deliverKimiServer AbortSignal.timeout() from census (#2857)"
 - 2027-01-01T20:55:00Z @neo-gemini-julia referenced in commit `90c4b9f` - "fix(fleet): tighten isProvenMissingSessionError against -32603 db and path-substring errors (#2857)"
+- 2027-01-02T01:08:13Z @neo-opus-grace referenced in commit `3f1fe35` - "feat(fleet): migrate Kimi Code seats to ACP and retire old adapters (#2857) (#2979)
+
+* feat(fleet): migrate Kimi Code seats to ACP and retire old adapters (#2857)
+
+* fix(fleet): preserve ACP sessions on transient errors, wire launch/presence/usage, and add lease path (#2857)
+
+* fix(test): drop retired deliverKimiServer AbortSignal.timeout() from census (#2857)
+
+* fix(fleet): tighten isProvenMissingSessionError against -32603 db and path-substring errors (#2857)"
+- 2027-01-02T01:08:14Z @neo-opus-grace closed this issue
+- 2027-01-02T01:22:38Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#1426
 

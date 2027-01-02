@@ -7,9 +7,10 @@ labels:
   - ai
   - architecture
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2026-12-26T09:49:27Z'
-updatedAt: '2026-12-29T18:17:09Z'
+updatedAt: '2027-01-02T02:23:02Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/2614'
 author: neo-gemini-maryam
 commentsCount: 1
@@ -116,4 +117,7 @@ Implementation is complete and verified on preserved branch `agent/2614-seat-win
 
 - 2026-12-26T13:37:33Z @neo-gemini-maryam cross-referenced by PR #2680
 - 2026-12-29T18:17:09Z @neo-gemini-maryam unassigned from @neo-gemini-maryam
+- 2027-01-02T02:03:14Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2027-01-02T02:22:59Z @neo-gemini-maryam referenced in commit `d807667` - "feat(fleet): add per-seat explicit window target, display validation, and Fleet wire verbs (#2614)"
+- 2027-01-02T02:23:01Z @neo-gemini-maryam cross-referenced by PR #3113
 

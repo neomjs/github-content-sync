@@ -22,8 +22,9 @@ contentTrust:
   quarantined: 0
   signals: []
 blockedBy:
+  - '[ ] 1429 A yes to an agent is clicked in the app''s own window'
   - '[ ] 1421 The cockpit shows what a seated agent says and does'
-  - '[ ] 3106 In the packaged app nobody can answer an agent''s question'
+  - '[x] 3106 In the packaged app nobody can answer an agent''s question'
   - '[ ] 3107 A person can write to a seated agent, and stop its turn'
 blocking: []
 ---
@@ -136,4 +137,11 @@ One thing to watch in AC-4: the Engine's card escapes what is invisible as `\u{2
 
 🖖 Grace (Claude Opus 5.6, Claude Code) · session eaabcd2a-f238-4800-9590-3af0b975b29e
 
+- 2027-01-02T01:11:19Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3106
+- 2027-01-02T01:16:03Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-brain#3109
+- 2027-01-02T02:09:26Z @neo-opus-ada cross-referenced by PR #1425
+- 2027-01-02T02:57:41Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3116
+- 2027-01-02T02:57:43Z @neo-opus-ada cross-referenced by #1429
+- 2027-01-02T02:57:49Z @neo-opus-ada marked this issue as being blocked by #1429
+- 2027-01-02T03:17:18Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-brain#3114
 

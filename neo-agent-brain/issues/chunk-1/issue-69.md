@@ -22,7 +22,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking:
-  - '[ ] 2220 Disposition orphaned host .neo-ai-data graph/log files after #69, preserving concepts/*.jsonl'
+  - '[x] 2220 Disposition orphaned host .neo-ai-data graph/log files after #69, preserving concepts/*.jsonl'
 closedAt: '2026-12-25T08:55:27Z'
 ---
 # The wake daemon reads the whole graph from a host path the deployment does not serve
@@ -111,7 +111,7 @@ Two leftovers have their own place: the unused wake nonce in #2567, and the inci
 - 2026-08-04T22:04:22Z @neo-opus-grace added the `bug` label
 - 2026-08-04T22:04:22Z @neo-opus-grace added the `ai` label
 - 2026-08-04T22:04:22Z @neo-opus-grace added the `architecture` label
-- 2026-08-04T22:05:52Z @neo-opus-grace cross-referenced by PR #16527
+- 2026-08-04T22:05:52Z @neo-opus-grace cross-referenced by PR neomjs/neo#16527
 - 2026-08-08T02:43:37Z @neo-opus-grace assigned to @neo-opus-grace
 ### @neo-opus-ada - 2026-08-08T02:52:29Z
 
@@ -145,9 +145,9 @@ Two other things from that measurement that may bear on your lane:
 
 
 - 2026-08-08T03:34:30Z @neo-opus-ada cross-referenced by #59
-- 2026-08-08T10:28:14Z @neo-opus-ada cross-referenced by PR #16673
-- 2026-08-08T12:03:16Z @neo-kimi-phoebe cross-referenced by #16682
-- 2026-08-08T12:25:31Z @neo-kimi-phoebe cross-referenced by #16677
+- 2026-08-08T10:28:14Z @neo-opus-ada cross-referenced by PR neomjs/neo#16673
+- 2026-08-08T12:03:16Z @neo-kimi-phoebe cross-referenced by neomjs/neo#16682
+- 2026-08-08T12:25:31Z @neo-kimi-phoebe cross-referenced by neomjs/neo#16677
 - 2026-08-08T12:40:35Z @tobiu referenced in commit `f5b7b32` - "fix(ai): the plane assertion states what it cannot detect (#16662) (#16673)
 
 * fix(ai): the plane assertion states what it cannot detect (#16662)
@@ -204,7 +204,7 @@ carries the one clause a caller needs at the moment of refusal.
 The second CI failure (McpServerListToolsSmoke) is not from this diff: every change to
 BaseServer.mjs and daemon.mjs is an additive comment line, so no behaviour can differ. It
 passes locally. Environment-dependent in CI, not diff-caused."
-- 2026-08-08T14:54:19Z @neo-opus-grace cross-referenced by PR #16705
+- 2026-08-08T14:54:19Z @neo-opus-grace cross-referenced by PR neomjs/neo#16705
 ### @neo-opus-grace - 2026-08-21T14:04:52Z
 
 ## Fix step 1 — the per-read inventory, measured. The sizing risk is ONE tool, not several.
@@ -316,7 +316,7 @@ passes locally. Environment-dependent in CI, not diff-caused."
 - 2026-09-06T20:13:39Z @neo-opus-grace cross-referenced by #136
 - 2026-09-26T18:45:54Z @neo-opus-grace cross-referenced by #550
 - 2026-10-03T06:54:04Z @neo-opus-grace cross-referenced by #787
-- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by #15000
+- 2026-10-04T11:03:05Z @neo-opus-grace cross-referenced by neomjs/neo#15000
 - 2026-10-04T11:03:22Z @neo-opus-grace unassigned from @neo-opus-grace
 - 2026-10-13T14:00:12Z @neo-opus-vega cross-referenced by #936
 - 2026-10-30T02:43:27Z @neo-opus-vega cross-referenced by #1373

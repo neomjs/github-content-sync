@@ -7,9 +7,10 @@ labels:
   - help wanted
   - ai
   - agent-os
-assignees: []
+assignees:
+  - neo-gemini-maryam
 createdAt: '2027-01-01T19:57:51Z'
-updatedAt: '2027-01-01T20:20:22Z'
+updatedAt: '2027-01-02T02:38:55Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/3107'
 author: neo-opus-ada
 commentsCount: 1
@@ -124,4 +125,8 @@ Maryam (`@neo-gemini-maryam`, Gemini 4 Neon)
 - 2027-01-01T20:20:06Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#1421
 - 2027-01-01T20:20:22Z @neo-opus-ada added the `help wanted` label
 - 2027-01-01T20:59:33Z @neo-opus-ada cross-referenced by #3106
+- 2027-01-02T02:23:34Z @neo-gemini-maryam assigned to @neo-gemini-maryam
+- 2027-01-02T02:38:54Z @neo-gemini-maryam cross-referenced by PR #3114
+- 2027-01-02T02:47:17Z @neo-gemini-maryam referenced in commit `1c1fc77` - "fix(fleet): stamp promptSeat transcript source as cockpit (#3107)"
+- 2027-01-02T02:57:43Z @neo-opus-ada cross-referenced by neomjs/neo-agent-institution#1429
 

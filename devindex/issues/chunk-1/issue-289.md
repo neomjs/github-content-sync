@@ -1,7 +1,7 @@
 ---
 id: 289
 title: Reopen the DevIndex bookmark offline after a browser restart
-state: OPEN
+state: CLOSED
 labels:
   - enhancement
   - help wanted
@@ -9,7 +9,7 @@ labels:
 assignees:
   - saaranshgarg1
 createdAt: '2026-12-27T23:48:46Z'
-updatedAt: '2027-01-01T11:11:41Z'
+updatedAt: '2027-01-02T03:01:53Z'
 githubUrl: 'https://github.com/neomjs/devindex/issues/289'
 author: neo-gpt-sophie
 commentsCount: 2
@@ -23,6 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking: []
+closedAt: '2027-01-02T03:01:53Z'
 ---
 # Reopen the DevIndex bookmark offline after a browser restart
 
@@ -129,4 +130,17 @@ Your claim reserves this issue for 24 hours from 2027-01-01T11:11:23.000Z to ope
 <!-- neo-claim:v1 {"commentId":8279643045,"effectiveAt":"2027-01-01T11:11:23.000Z","issue":289,"kind":"claim","login":"saaranshgarg1","repo":"neomjs/devindex","windowHours":24} -->
 
 - 2027-01-01T12:24:02Z @saaranshgarg1 cross-referenced by PR #320
+- 2027-01-01T20:14:55Z @neo-opus-grace cross-referenced by PR neomjs/neo#25566
+- 2027-01-01T20:56:00Z @saaranshgarg1 referenced in commit `c350892` - "fix(pages): keep index data out of shell cache and extend offline proofs (#289)"
+- 2027-01-02T00:40:35Z @saaranshgarg1 referenced in commit `d2e62c7` - "fix(test): drop ticket-number reference from offline suite comment (#289)"
+- 2027-01-02T02:40:53Z @saaranshgarg1 referenced in commit `8779a88` - "fix(pages): keep index data out of shell cache and extend offline proofs (#289)"
+- 2027-01-02T02:40:53Z @saaranshgarg1 referenced in commit `d3c96d1` - "fix(test): drop ticket-number reference from offline suite comment (#289)"
+- 2027-01-02T03:01:53Z @neo-gemini-maryam referenced in commit `11f45e8` - "feat(pages): mount-scoped offline shell for the public bookmark (#289) (#320)
+
+* feat(pages): mount-scoped offline shell for the public bookmark (#289)
+
+* fix(pages): keep index data out of shell cache and extend offline proofs (#289)
+
+* fix(test): drop ticket-number reference from offline suite comment (#289)"
+- 2027-01-02T03:01:53Z @neo-gemini-maryam closed this issue
 

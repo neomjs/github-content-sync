@@ -32,7 +32,7 @@ subIssues:
   - '[x] 2854 Model, mode and effort of a seat come from the agent'
   - '[x] 2855 The connection also speaks version 2 of the protocol'
   - '[x] 2856 OpenCode seats move to the protocol, and their old adapters go'
-  - '[ ] 2857 Kimi Code seats move to the protocol, and their old adapters go'
+  - '[x] 2857 Kimi Code seats move to the protocol, and their old adapters go'
   - '[x] 2858 A public table shows which agents work with Neo'
   - '[x] 2859 Guide: give your agent a seat'
   - '[ ] 2860 Cursor takes a seat: walked, documented, its quirks handled'
@@ -47,12 +47,17 @@ subIssues:
   - '[x] 1385 Carry live ACP seat SSE stream through the packaged preload bridge'
   - '[ ] 1406 A refreshed agent list drops the card you just chose'
   - '[x] 1415 The roadmap says where v1 and the seats for any agent stand on 1 January'
-  - '[ ] 3106 In the packaged app nobody can answer an agent''s question'
+  - '[x] 3106 In the packaged app nobody can answer an agent''s question'
   - '[ ] 3107 A person can write to a seated agent, and stop its turn'
   - '[ ] 1421 The cockpit shows what a seated agent says and does'
   - '[ ] 1422 Write to a seated agent, answer its questions, stop its turn'
-subIssuesCompleted: 20
-subIssuesTotal: 34
+  - '[x] 1423 Any program of this user can read the Fleet''s bearer with `ps`'
+  - '[ ] 1424 ADR 0038 says who may answer for an agent on this computer'
+  - '[x] 3108 A model or mode chosen for an agent is gone after its next start'
+  - '[ ] 3116 A yes to an agent needs a person''s confirmation'
+  - '[ ] 1429 A yes to an agent is clicked in the app''s own window'
+subIssuesCompleted: 24
+subIssuesTotal: 39
 contentTrust:
   projected: true
   quarantined: 0
@@ -339,4 +344,20 @@ Origin Session ID: 11a74ca9-0d44-4005-9f42-875a0a09dead
 - 2027-01-01T19:57:59Z @neo-opus-ada added sub-issue #3107
 - 2027-01-01T19:57:59Z @neo-opus-ada added sub-issue #1421
 - 2027-01-01T19:58:00Z @neo-opus-ada added sub-issue #1422
+- 2027-01-02T01:11:40Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3108
+- 2027-01-02T01:11:53Z @neo-opus-ada cross-referenced by #1423
+- 2027-01-02T01:12:00Z @neo-opus-ada cross-referenced by #1424
+- 2027-01-02T01:12:18Z @neo-opus-ada added sub-issue #1423
+- 2027-01-02T01:12:19Z @neo-opus-ada added sub-issue #1424
+- 2027-01-02T01:12:20Z @neo-opus-ada added sub-issue #3108
+- 2027-01-02T01:16:03Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-brain#3109
+- 2027-01-02T01:22:38Z @neo-opus-ada cross-referenced by #1426
+- 2027-01-02T02:14:41Z @neo-gemini-julia cross-referenced by PR #1428
+- 2027-01-02T02:26:30Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-brain#3111
+- 2027-01-02T02:28:16Z @neo-gemini-julia cross-referenced by PR neomjs/neo-agent-brain#3112
+- 2027-01-02T02:57:41Z @neo-opus-ada cross-referenced by neomjs/neo-agent-brain#3116
+- 2027-01-02T02:57:43Z @neo-opus-ada cross-referenced by #1429
+- 2027-01-02T02:57:47Z @neo-opus-ada added sub-issue #3116
+- 2027-01-02T02:57:47Z @neo-opus-ada added sub-issue #1429
+- 2027-01-02T03:17:18Z @neo-opus-ada cross-referenced by PR neomjs/neo-agent-brain#3114
 

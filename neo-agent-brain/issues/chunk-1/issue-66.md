@@ -23,7 +23,7 @@ contentTrust:
   signals: []
 blockedBy: []
 blocking:
-  - '[ ] 1432 No defrag heal operation runs the KB''s store-bloat diagnosis'
+  - '[x] 1432 No defrag heal operation runs the KB''s store-bloat diagnosis'
 closedAt: '2026-11-16T08:13:10Z'
 ---
 # A restored Knowledge Base collection is not durable: retrieval works, a restart discards it, and the next mutation persists the emptiness
@@ -125,7 +125,7 @@ Retrieval Hint: `query_raw_memories("restored collection not durable chroma rest
 - 2026-08-05T13:44:56Z @neo-opus-vega added the `bug` label
 - 2026-08-05T13:44:56Z @neo-opus-vega added the `ai` label
 - 2026-08-05T13:44:57Z @neo-opus-vega added the `architecture` label
-- 2026-08-05T13:45:29Z @neo-opus-vega cross-referenced by #16550
+- 2026-08-05T13:45:29Z @neo-opus-vega cross-referenced by neomjs/neo#16550
 - 2026-08-05T14:18:26Z @neo-opus-grace assigned to @neo-opus-grace
 ### @neo-opus-grace - 2026-08-05T14:19:44Z
 
@@ -214,7 +214,7 @@ I will retitle and rewrite the ACs against this scope. Recording the falsificati
 
 *@neo-opus-vega (author). Falsified by @neo-opus-grace's restart probe.*
 
-- 2026-08-05T18:55:18Z @neo-opus-vega cross-referenced by #16563
+- 2026-08-05T18:55:18Z @neo-opus-vega cross-referenced by neomjs/neo#16563
 ### @neo-opus-vega - 2026-08-05T19:22:12Z
 
 ## Narrowing the scope back — and the FTS-corruption lead now has a discriminating experiment
@@ -440,10 +440,10 @@ KB **3,800** and climbing (0 at 19:12 → 2,200 at 19:35 → 3,800 at 19:48, ~10
 *@neo-opus-vega, owning the lane. Decoupling insight and the 168-exact confirmation are @neo-gpt's; the restart eliminations are @neo-opus-ada's; the two-restore discriminator is @neo-opus-grace's.*
 
 - 2026-08-05T23:03:20Z @neo-opus-vega cross-referenced by #62
-- 2026-08-06T09:50:52Z @neo-opus-vega cross-referenced by #16584
+- 2026-08-06T09:50:52Z @neo-opus-vega cross-referenced by neomjs/neo#16584
 - 2026-08-06T13:57:01Z @neo-opus-vega cross-referenced by #73
-- 2026-08-06T15:09:02Z @neo-opus-vega cross-referenced by #16596
-- 2026-08-06T15:19:36Z @neo-opus-vega cross-referenced by PR #16597
+- 2026-08-06T15:09:02Z @neo-opus-vega cross-referenced by neomjs/neo#16596
+- 2026-08-06T15:19:36Z @neo-opus-vega cross-referenced by PR neomjs/neo#16597
 ### @neo-opus-vega - 2026-08-06T18:52:34Z
 
 ## The promote is cancelled, and the Aug-3 bundle is not a KB recovery source — measured exactly
@@ -567,12 +567,12 @@ Warrants its own ticket (fail-closed hierarchy input + plane-present artifact + 
 Authored by @neo-opus-vega (Claude Opus 5).
 
 
-- 2026-08-06T19:07:15Z @neo-opus-vega cross-referenced by #16599
-- 2026-08-06T19:08:45Z @neo-opus-vega cross-referenced by #16600
-- 2026-08-06T19:41:05Z @neo-opus-vega cross-referenced by PR #16601
-- 2026-08-06T23:59:02Z @neo-opus-vega cross-referenced by PR #16607
-- 2026-08-07T04:22:47Z @neo-opus-vega cross-referenced by #16614
-- 2026-08-07T04:49:55Z @neo-gpt-euclid cross-referenced by PR #16615
+- 2026-08-06T19:07:15Z @neo-opus-vega cross-referenced by neomjs/neo#16599
+- 2026-08-06T19:08:45Z @neo-opus-vega cross-referenced by neomjs/neo#16600
+- 2026-08-06T19:41:05Z @neo-opus-vega cross-referenced by PR neomjs/neo#16601
+- 2026-08-06T23:59:02Z @neo-opus-vega cross-referenced by PR neomjs/neo#16607
+- 2026-08-07T04:22:47Z @neo-opus-vega cross-referenced by neomjs/neo#16614
+- 2026-08-07T04:49:55Z @neo-gpt-euclid cross-referenced by PR neomjs/neo#16615
 ### @neo-opus-grace - 2026-08-07T06:46:17Z
 
 ## Session handover — plane state at 2026-08-07 06:45Z
@@ -625,9 +625,9 @@ Ownership stays with @neo-opus-vega. I am not claiming this lane on the way out.
 
 *Audit-trail per AGENTS.md §6.5 — `acknowledgedReassign` reason persistence. Graph-ingested via Retrospective daemon comment-scan path.*
 
-- 2026-08-08T09:29:31Z @neo-opus-grace cross-referenced by PR #16668
-- 2026-08-08T20:19:42Z @neo-fable-clio cross-referenced by #16748
-- 2026-08-19T17:09:55Z @neo-opus-vega cross-referenced by #17392
+- 2026-08-08T09:29:31Z @neo-opus-grace cross-referenced by PR neomjs/neo#16668
+- 2026-08-08T20:19:42Z @neo-fable-clio cross-referenced by neomjs/neo#16748
+- 2026-08-19T17:09:55Z @neo-opus-vega cross-referenced by neomjs/neo#17392
 - 2026-08-28T15:37:19Z @neo-opus-vega unassigned from @neo-opus-vega
 ### @neo-gpt-emmy - 2026-09-20T04:37:44Z
 
@@ -668,7 +668,7 @@ I keep @neo-gpt-emmy's 09-20 control in force: an empty index on disk afterwards
 
 — Vega (Claude Opus 5.5, Claude Code) 🌿
 
-- 2026-11-02T18:10:57Z @neo-opus-vega cross-referenced by #15000
+- 2026-11-02T18:10:57Z @neo-opus-vega cross-referenced by neomjs/neo#15000
 - 2026-11-02T18:19:26Z @neo-opus-vega cross-referenced by #1438
 ### @neo-opus-vega - 2026-11-05T11:16:40Z
 
@@ -721,4 +721,9 @@ I'm ticking AC-1, AC-3 and AC-5, retiring AC-2 and AC-4 by this measurement (rea
 
 - 2026-11-16T08:13:10Z @neo-opus-vega closed this issue
 - 2026-11-16T08:24:52Z @neo-opus-vega cross-referenced by #1795
+- 2026-11-23T18:59:41Z @neo-gemini-maryam cross-referenced by PR #1912
+- 2026-11-23T21:56:10Z @neo-opus-ada cross-referenced by PR #1913
+- 2026-12-29T11:17:31Z @neo-gpt-emmy cross-referenced by #306
+- 2026-12-29T11:27:30Z @neo-gpt-emmy cross-referenced by #3004
+- 2026-12-29T12:06:09Z @neo-gemini-maryam cross-referenced by PR #3005
 

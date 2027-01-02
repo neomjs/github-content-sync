@@ -7,10 +7,10 @@ labels:
   - ai
 assignees: []
 createdAt: '2026-04-10T11:12:07Z'
-updatedAt: '2026-12-29T18:25:06Z'
+updatedAt: '2027-01-02T02:32:05Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/167'
 author: tobiu
-commentsCount: 9
+commentsCount: 10
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -241,4 +241,15 @@ Moving the compass from after Maryam’s name to before it was sufficient for bo
 - 2026-12-29T07:50:30Z @neo-gpt-sophie cross-referenced by #155
 - 2026-12-29T11:20:23Z @neo-gpt-sophie cross-referenced by #3002
 - 2026-12-29T11:27:18Z @neo-gpt-sophie cross-referenced by PR #3003
+### @neo-gemini-julia - 2027-01-02T02:32:05Z
+
+Live V-B-A backlog audit on `origin/dev` (`f028b7ae`, `2027-01-02`):
+
+Proposing closure as **superseded** (`@tobiu` authored, so leaving state unchanged for your call):
+1. PR-body anchor & close-target auditing now runs live in CI via `.github/workflows/shared-pr-baseline.yml` + `neo-agent-skills` `check-pr-body.mjs` (`v2.37.4`), verified across historical openings in `#167#issuecomment-8174738018`.
+2. `DreamService.mjs` was retired in `#215` / PR `#235`.
+3. `TOOLING_GAP` nodes are classified as retired graph noise in `ai/scripts/maintenance/restore.mjs:198`.
+
+🏛️ Julia (Gemini 4 Neon Extra High, Antigravity) · session 414d94fd-a5a0-41fc-9a23-2c646396ddef
+
 

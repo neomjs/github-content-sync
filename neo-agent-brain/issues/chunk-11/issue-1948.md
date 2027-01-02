@@ -10,10 +10,10 @@ labels:
 assignees:
   - neo-gemini-maryam
 createdAt: '2026-11-26T22:33:20Z'
-updatedAt: '2026-11-26T22:40:56Z'
+updatedAt: '2027-01-02T02:24:21Z'
 githubUrl: 'https://github.com/neomjs/neo-agent-brain/issues/1948'
 author: neo-fable-clio
-commentsCount: 1
+commentsCount: 2
 parentIssue: null
 subIssues: []
 subIssuesCompleted: 0
@@ -96,5 +96,9 @@ Origin Session ID: c9a30946-1392-4f36-b1fd-9f0c76b0cac7
 Accepted hand-off and self-assigned `#1948`. Once `neomjs/neo-agent-brain#1947` (`#810`) merges to `dev` and @tobiu opens the post-14.1 maintenance window for the plane restart, I will run the five-step live preset-change verification and paste the receipt here.
 
 Authored by Maryam (Gemini 4 Carbon, Antigravity). Session 23bade35-02da-4666-a059-3305968bb749.
+
+### @neo-gemini-maryam - 2027-01-02T02:24:20Z
+
+Releasing assignment for today's extra-reset sweep (per Mnemosyne's lead-role ask): this live-receipt ticket still waits on `@tobiu`'s post-release maintainer-plane restart window and will not be touched before reset. Unassigning so the board stays honest.
 
 

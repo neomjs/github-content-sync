@@ -18,8 +18,8 @@ subIssues:
   - '[ ] 278 Cache 50k Contributors index in worker IndexedDB for instant cold boot'
   - '[ ] 279 Add persistent contributor watchlists and saved filter presets'
   - '[ ] 280 Add cache freshness, offline indicator, and Refresh control to StatusToolbar'
-  - '[ ] 289 Reopen the DevIndex bookmark offline after a browser restart'
-subIssuesCompleted: 1
+  - '[x] 289 Reopen the DevIndex bookmark offline after a browser restart'
+subIssuesCompleted: 2
 subIssuesTotal: 5
 contentTrust:
   projected: true
